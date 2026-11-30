@@ -1,6 +1,21 @@
 {
- "updated": "2026-11-29T04:30:44.412Z",
+ "updated": "2026-11-30T04:30:52.535Z",
  "posts": [
+  {
+   "id": "2026-11-30",
+   "date": "2026-11-30",
+   "title": "souvenirs from half a million years ago",
+   "kicker": "memory and meaning",
+   "dek": "Early humans may have gathered colorful stones and ancient tools not for use, but to preserve personal memories.",
+   "firm": "plausible",
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Shaped_stone_balls_from_Qesem_Cave.png/1280px-Shaped_stone_balls_from_Qesem_Cave.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Shaped stone balls from Qesem Cave.png"
+   },
+   "source": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+   "source_title": "Early humans collected strange stones 500,000 years ago. Scientists may know why"
+  },
   {
    "id": "2026-11-29",
    "date": "2026-11-29",

@@ -1,0 +1,54 @@
+{
+ "id": "2026-11-30",
+ "date": "2026-11-30",
+ "title": "souvenirs from half a million years ago",
+ "kicker": "memory and meaning",
+ "dek": "Early humans may have gathered colorful stones and ancient tools not for use, but to preserve personal memories.",
+ "body": [
+  "Picking up a colorful seashell on a beach is a familiar human habit. But new research suggests this behavior stretches back 500,000 years. At Qesem Cave in Israel, archaeologists uncovered small, colorful pebbles that early humans transported from other locations. These stones served no practical purpose, yet they were brought home.",
+  "The research team from Tel Aviv University examined evidence across several Israeli sites. At the Sakhnin Valley, ancient humans crafted handaxes from flint that contained visible fossils. In some tools, the fossil was left intact at the center, allowing it to be touched. At other sites, including Revadim and Jaljulia, flint tools were found with much of their original surface and earlier craftsmanship still visible, despite being reshaped later.",
+  "The researchers propose that these objects acted as tangible reminders. A keepsake can hold meaning unique to its owner. It is portable and can be shared. Showing an object associated with a past experience may have lent credibility to the owner's account of what happened. Such objects could have helped early humans navigate complex social relationships by recalling alliances, exchanges, and rights to specific locations.",
+  "The team draws on archaeology, evolutionary theory, psychology, and neuroscience. They suggest that collecting meaningful objects created evolutionary pressures favoring brain mechanisms that assess memory reliability. This interaction between physical objects and brain processes may have contributed to the development of autobiographical memory -- the ability to recall personal events and connect them into a life narrative.",
+  "Prof. Ran Barkai suggests the behavior may have developed in response to environmental change. The disappearance of large animals, particularly elephants, forced early humans to adapt hunting strategies and explore new landscapes. Objects gathered from important hunting grounds may have helped maintain a personal connection to places that became essential for survival.",
+  "The authors caution that their explanation remains a hypothesis. The archaeological record does not supports every unusual pebble or tool was deliberately kept as a souvenir. However, the record points to a long history of humans collecting and retaining objects associated with personal memories, from roughly half a million years ago to the present day.",
+  "Given the persistence of this behavior, the researchers argue it may have shaped human cognition over evolution. When early humans brought a colorful stone or old tool back to their cave, that object may have helped them remember significant events for life. In this way, keepsakes may have become an 'external memory device,' supporting the evolution of brain mechanisms for autobiographical memory, which is so characteristic of humans and so important in shaping identity."
+ ],
+ "doesnt_show": "The study does not demonstrate that every collected object was intentionally kept as a souvenir, nor does it identify the specific cognitive mechanisms that evolved.",
+ "settle": "Future discoveries of labeled contexts -- objects found in association with clear activity areas or symbolic markings -- would help confirm intentional collection.",
+ "firm": "plausible",
+ "related": [
+  "ice-age-signs",
+  "oldest-marks",
+  "shared-symbols"
+ ],
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+  "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+  "date": "2026-11-29"
+ },
+ "refs": [
+  {
+   "doi": "10.1002/evan.70051",
+   "title": "Homo Memorabiliaxis: Souvenirs and the Evolution of Autobiographical Memory and Self",
+   "container": "Evolutionary Anthropology: Issues, News, and Reviews",
+   "year": 2026,
+   "authors": [
+    "Ran Barkai",
+    "Ella Assaf",
+    "Bar Efrati",
+    "Tal Simon",
+    "Liad Mudrik",
+    "Yoav Ram"
+   ]
+  }
+ ],
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Shaped_stone_balls_from_Qesem_Cave.png/1280px-Shaped_stone_balls_from_Qesem_Cave.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Shaped_stone_balls_from_Qesem_Cave.png",
+  "licence": "CC BY-SA 4.0",
+  "title": "Shaped stone balls from Qesem Cave.png",
+  "credit": "Assaf et al."
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
