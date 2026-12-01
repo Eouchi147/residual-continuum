@@ -1,0 +1,51 @@
+{
+ "id": "2026-12-01",
+ "date": "2026-12-01",
+ "title": "Pollen trapped in Roman ship tar traces ancient repairs",
+ "kicker": "Roman shipwreck",
+ "dek": "A 2,200-year-old wreck off Croatia carried pine tar and beeswax coatings. Pollen trapped in the sticky layers may reveal where the ship was built and fixed.",
+ "body": [
+  "A ship sank off the coast of Croatia about 2,200 years ago. Its wooden hull carried a secret in the sticky coatings meant to keep the sea out. Researchers have now identified two waterproofing recipes on the vessel known as Ilovik-Paržine 1. One was pine tar. The other mixed pine tar with beeswax. The study comes from researchers in France and Croatia and appears in Frontiers in Materials.",
+  "The team examined ten samples of the ship's protective coating. They used mass spectrometry to read the molecular signatures of the materials. Pine tar appeared throughout the samples. One sample contained beeswax as well, creating a substance Greek shipbuilders called zopissa. The wax made the coating more flexible and easier to spread while hot, a useful quality for wooden timbers that shift in waves.",
+  "The tar did more than seal wood. It captured microscopic pollen grains from the surrounding vegetation and preserved them for millennia. Different plants release pollen with distinctive shapes. By identifying the grains embedded in the coatings, the scientists could narrow down where the pitch was made or applied during repairs.",
+  "The pollen pointed to a mix of landscapes. Holly oak and pine suggested Mediterranean coastal forests. Alder and ash indicated vegetation near rivers or coastlines. Smaller amounts of fir and beech pointed to mountain environments. This pattern fits the northeastern Adriatic coast, where the mountains of Istria and Dalmatia rise close to the shoreline.",
+  "The coatings also tell a story of repeated work. The stern and central section shared one coating. The bow carried three different batches. These variations suggest the ship underwent several repairs using materials from different locations around the Mediterranean. Earlier work on the ship's ballast had already pointed to Brundisium, today Brindisi in Italy, as a likely place of construction.",
+  "The new pollen evidence suggests some coatings were applied near Brundisium. Other layers may have been added along the northeastern Adriatic coast, close to where the vessel sank. The researchers argue that pollen can preserve evidence of separate repair events even when the coatings look chemically identical.",
+  "This does not yet chart the ship's full voyage. It does not show exactly when each repair happened or supports the vessel visited every place represented by the pollen. More samples and wider pollen comparisons across the Adriatic would help settle the question."
+ ],
+ "doesnt_show": "It does not establish a precise itinerary or date each repair event, and it cannot confirm that pollen from distant regions came from the ship itself rather than local contamination.",
+ "settle": "Comparing the wreck's pollen with reference samples from shipyards across the Adriatic and testing additional coating layers would narrow the repair locations.",
+ "firm": "plausible",
+ "related": [
+  "early-seafarers",
+  "drowned-coasts"
+ ],
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261123232342.htm",
+  "title": "2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick",
+  "date": "2026-11-24"
+ },
+ "refs": [
+  {
+   "doi": "10.3389/fmats.2026.1758862",
+   "title": "Adhesive coatings in naval archaeology: molecular and palynological investigations on materials from the Roman Republican wreck Ilovik–Paržine 1 (Croatia)",
+   "container": "Frontiers in Materials",
+   "year": 2026,
+   "authors": [
+    "Armelle Charrie-Duhaut",
+    "Quentin Couillebault",
+    "Igor Miholjek",
+    "Giulia Boetto"
+   ]
+  }
+ ],
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Croatia_Pula_Town_Hall_BW_2014-10-11_12-00-09.jpg/1280px-Croatia_Pula_Town_Hall_BW_2014-10-11_12-00-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Croatia_Pula_Town_Hall_BW_2014-10-11_12-00-09.jpg",
+  "licence": "CC BY-SA 3.0",
+  "title": "Croatia Pula Town Hall BW 2014-10-11 12-00-09.jpg",
+  "credit": "Berthold Werner"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
