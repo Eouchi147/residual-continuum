@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-03",
+ "date": "2026-12-03",
+ "title": "bronze age disc may have been used to track celestial bodies",
+ "kicker": "stone age astronomy",
+ "dek": "A mysterious disc recovered from a Russian dolmen shows markings that could be an ancient measuring instrument.",
+ "body": [
+  "Researchers from the Institute for the History of Material Culture of the Russian Academy of Sciences examined the unusual object, known as the Kolikho disc, using trace analysis and digital modelling. The disc was originally found inside the Kolikho dolmen on the Black Sea coast in the Tuapse district of Russia. The funerary monument contained the remains of almost 80 people and has been dated to approximately 1820–1250 BC.",
+  "No closely comparable object is currently known, making the original purpose of the disc difficult to establish. Researchers spent several years studying how the object was manufactured and looking for evidence of how it had been used. A detailed 3D model allowed the team to record subtle markings across the stone that might otherwise have been overlooked.",
+  "Although the engraved lines and notches initially appear irregular, analysis indicated that they follow a common underlying arrangement. Researchers identified a centre, top and bottom to the disc, together with four groups of notches around its perimeter. The spacing of these marks appears to correspond to angular divisions of approximately five degrees. The team also identified what they interpret as corrections to the number and positioning of some notches.",
+  "This relationship between the shape of the disc and its engraved scale led researchers to consider whether it functioned as a measuring instrument. Viktor Trifonov, who led the research project, suggests the disc could have been used to measure vertical angles in a manner comparable to a simple form of astrolabe. Under the proposed reconstruction, the disc would have been held vertically while a movable bar was directed towards a selected celestial object.",
+  "Once aligned, the markings around the edge could potentially have been used to determine the object’s altitude above the horizon. Such a function could have been relevant to astronomical observations or navigation. Researchers stress, however, that the interpretation remains a hypothesis and that there is currently no direct evidence establishing that the disc was used in this way.",
+  "Images engraved on the opposite side may provide further clues, although their meaning is similarly uncertain. An eight-pointed star positioned near the centre has been tentatively associated with the North Star. Below it is a crescent-shaped image that researchers suggest could represent the Moon, a boat, or perhaps a combination of the two. Smaller symbols positioned above the possible boat have also been tentatively compared with constellations.",
+  "The study nevertheless raises the possibility that the Kolikho disc was more than a decorated funerary object and may preserve evidence for Bronze Age observations of the sky in the Western Caucasus. The disc is currently held in St Petersburg. Following completion of the research, it is expected to be transferred to the State Historical Museum in Moscow, where it is planned to be exhibited alongside the Kolikho dolmen."
+ ],
+ "doesnt_show": "The study does not confirm the disc was used as an instrument; it only describes possible markings and a proposed hypothesis.",
+ "settle": "Direct experimental use of a replica disc to measure known celestial altitudes would test the hypothesis.",
+ "firm": "plausible",
+ "related": [
+  "ice-age-signs",
+  "nebra-disc",
+  "gobekli-excavation"
+ ],
+ "source": {
+  "name": "HeritageDaily",
+  "url": "https://www.heritagedaily.com/2026/12/bronze-age-stone-disc-may-have-been-used-to-track-celestial-bodies/160245",
+  "title": "Bronze Age stone disc may have been used to track celestial bodies",
+  "date": "2026-12-02"
+ },
+ "refs": [],
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bolshoy_Tkhach%2C_Adygea%2C_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%A2%D1%85%D0%B0%D1%87%2C_%D0%BA%D1%83%D1%8D%D1%81%D1%82%D0%B0%2C_%D0%90%D0%B4%D1%8B%D0%B3%D0%B5%D1%8F.jpg/1280px-Bolshoy_Tkhach%2C_Adygea%2C_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%A2%D1%85%D0%B0%D1%87%2C_%D0%BA%D1%83%D1%8D%D1%81%D1%82%D0%B0%2C_%D0%90%D0%B4%D1%8B%D0%B3%D0%B5%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Bolshoy_Tkhach,_Adygea,_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%A2%D1%85%D0%B0%D1%87,_%D0%BA%D1%83%D1%8D%D1%81%D1%82%D0%B0,_%D0%90%D0%B4%D1%8B%D0%B3%D0%B5%D1%8F.jpg",
+  "licence": "CC BY 4.0",
+  "title": "Bolshoy Tkhach, Adygea, Большой Тхач, куэста, Адыгея.jpg",
+  "credit": "Vyacheslav Argenberg"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
