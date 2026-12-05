@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-04T04:30:47.089Z",
+ "updated": "2026-12-05T04:30:44.898Z",
  "posts": [
+  {
+   "id": "2026-12-05",
+   "date": "2026-12-05",
+   "title": "rainforest hominins where science said impossible",
+   "kicker": "late erectus",
+   "dek": "Fossil teeth from southern China show Homo erectus thriving in dense rainforest 324,000 to 184,000 years ago.",
+   "firm": "strong",
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/1_li_jiang_guilin_yangshuo_2011.jpg/1280px-1_li_jiang_guilin_yangshuo_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "1 li jiang guilin yangshuo 2011.jpg"
+   },
+   "source": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+   "source_title": "An extinct human species survived where scientists thought it couldn’t"
+  },
   {
    "id": "2026-12-04",
    "date": "2026-12-04",

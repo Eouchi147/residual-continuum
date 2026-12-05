@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-05",
+ "date": "2026-12-05",
+ "title": "rainforest hominins where science said impossible",
+ "kicker": "late erectus",
+ "dek": "Fossil teeth from southern China show Homo erectus thriving in dense rainforest 324,000 to 184,000 years ago.",
+ "body": [
+  "For nearly two million years Homo erectus outlasted our own species across a vast and varied world. These extinct human relatives spread from Africa into Asia reaching China and Java but scientists traditionally associated them with open grasslands and wooded savannas. Now an international team from Australia China and Europe has uncovered evidence that challenges conventional thinking about these ancient humans.",
+  "The findings published in Nature establish that Homo erectus inhabited dense tropical forests in southern China between 324,000 and 184,000 years ago. Such environments were previously considered too demanding for earlier human species with rainforest adaptation largely regarded as an achievement of modern humans. The discovery comes from eight fossilized human teeth and thousands of additional fossils excavated from two neighboring caves in Guangxi province.",
+  "Researchers confirmed the teeth belonged to Homo erectus by examining their physical features and ancient genetic signatures. To determine their age the team employed five independent dating methods examining both the fossil teeth and the surrounding cave sediments and mineral deposits. The results establish that Homo erectus occupied southern China well after scientists had believed the species disappeared from the region.",
+  "Beyond establishing when these ancient humans lived the fossilized teeth offered valuable clues about their surroundings and behavior. By examining the chemical composition of both human and animal teeth researchers were able to reconstruct the environment that existed hundreds of thousands of years ago. Teeth retain chemical signatures from the food and water an individual consumes during its lifetime.",
+  "Evidence from the two caves indicates that both the ancient humans and the surrounding wildlife depended on a dense tropical rainforest ecosystem. This stands in sharp contrast to the open grasslands and wooded landscapes traditionally associated with Homo erectus. The chemistry of the human teeth also provided an unexpected glimpse into how these prehistoric populations moved through their surroundings.",
+  "The researchers examined strontium a chemical element that becomes incorporated into tooth enamel and carries signatures associated with the geology of the surrounding environment. Because tooth enamel forms during childhood these signatures can help scientists identify the regions where an individual spent their early years. Some of the chemical signatures in the fossil teeth point well beyond the immediate cave region potentially towards northern Vietnam and mainland Southeast Asia.",
+  "This suggests these humans were far more mobile than previously recognized moving across surprisingly large distances through a complex rainforest landscape. Rather than being an insurmountable barrier tropical forests appear to have provided a viable habitat for some populations of Homo erectus. These findings change how we think about Homo erectus their ability to adapt to environmental challenges.",
+  "Taken together the fossil discoveries multiple dating methods and chemical evidence preserved in the teeth point to southern China as a potentially important refuge for some of the later populations of Homo erectus. The evidence paints a picture of an ancient human species with a much broader range of survival capabilities than previously recognized although these humans are often associated with open landscapes at least some populations were capable of inhabiting dense tropical forests."
+ ],
+ "doesnt_show": "The material does not explain why Homo erectus eventually disappeared from mainland Asia or whether they overlapped with Homo sapiens in this region.",
+ "settle": "Additional fossil sites with well-dated remains would clarify the timeline and geographic overlap with other hominins.",
+ "firm": "strong",
+ "related": [
+  "other-humans",
+  "drowned-coasts",
+  "first-americans"
+ ],
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+  "title": "An extinct human species survived where scientists thought it couldn’t",
+  "date": "2026-12-04"
+ },
+ "refs": [
+  {
+   "doi": "10.1038/s41586-026-11155-6",
+   "title": "Rainforest adaptation in late Homo erectus from southern China",
+   "container": "Nature",
+   "year": 2026,
+   "authors": [
+    "K. E. Westaway",
+    "R. Joannes-Boyau",
+    "W. Liao",
+    "Q. Shao",
+    "W. Yu",
+    "M. Quinn",
+    "A.-M. Bacon",
+    "H. Liang"
+   ]
+  },
+  {
+   "doi": "10.1038/s41586-026-11271-3",
+   "title": "Evidence for late Middle Pleistocene Homo erectus in mainland East Asia",
+   "container": "Nature",
+   "year": 2026,
+   "authors": [
+    "Wei Liao",
+    "Clément Zanolli",
+    "Ragnheiður Diljá Ásmundsdóttir",
+    "Zhongyou Wu",
+    "Zhixing Yi",
+    "Viridiana Villa-Islas",
+    "Zandra Fagernäs",
+    "Gaudry Troché"
+   ]
+  }
+ ],
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/1_li_jiang_guilin_yangshuo_2011.jpg/1280px-1_li_jiang_guilin_yangshuo_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:1_li_jiang_guilin_yangshuo_2011.jpg",
+  "licence": "CC BY-SA 4.0",
+  "title": "1 li jiang guilin yangshuo 2011.jpg",
+  "credit": "chensiyuan"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
