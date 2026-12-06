@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-05T04:30:44.898Z",
+ "updated": "2026-12-06T04:30:49.165Z",
  "posts": [
+  {
+   "id": "2026-12-06",
+   "date": "2026-12-06",
+   "title": "tiny ivory birds from 40,000 years ago",
+   "kicker": "ice age art",
+   "dek": "Two minuscule figurines found in a German cave rewrite what we know about early human artistry.",
+   "firm": "plausible",
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Lemberg_%28Schw%C3%A4bische_Alb%29_360%C2%B0.jpg/1280px-Lemberg_%28Schw%C3%A4bische_Alb%29_360%C2%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Lemberg (Schwäbische Alb) 360°.jpg"
+   },
+   "source": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+   "source_title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”"
+  },
   {
    "id": "2026-12-05",
    "date": "2026-12-05",
