@@ -17,7 +17,7 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The site assistant (/api/ask) answers on free models only, re-picked from OpenRouter's catalogue every 30 minutes (SETUP.md).
 - The studio: every hour Vercel Cron calls /api/studio?action=due; at each posting hour the next finished film from rc-render's films release goes to the connected networks, after the owner's yes in Approve each mode or on its own in Automatic mode (SETUP.md).
 - The films are rendered in the separate rc-render repo.
-- The redesign (7 Dec 2026): a unified glass navigation and design layer is on branch claude/project-thread-up0gfq, waiting for the owner to review the pull request (OPEN.md, item 3).
+- The redesign is live (merged 7 Dec 2026, PR #4): unified glass navigation and design layer, guided 13-room journey, per-device layouts, detail sweep, speed and accessibility pass (DECISIONS D6 to D10). The site always lands on Home unless opened from a fresh deep link (D9).
 - Two Vercel projects build every commit: residual-continuum serves residualcontinuum.com and holds the keys; residual-continuum-fdge has no keys and no domain of its own (OPEN.md, item 1).
 
 ## Not verified on 18 Nov
@@ -26,4 +26,3 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - Why the Phys.org feed returned no items in the health check of 17 Nov (OPEN.md, item 2).
 - The fix on a second day, and on a day when the feeds hold nothing new: one live run is one data point; the offline tests cover both cases.
 
-- 7 Dec 2026: third redesign pass (detail sweep, D8) pushed to PR #4; all 31 views checked, no script errors.
