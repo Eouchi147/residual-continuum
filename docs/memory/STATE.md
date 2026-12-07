@@ -25,3 +25,5 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The studio's posting state.
 - Why the Phys.org feed returned no items in the health check of 17 Nov (OPEN.md, item 2).
 - The fix on a second day, and on a day when the feeds hold nothing new: one live run is one data point; the offline tests cover both cases.
+
+- 7 Dec 2026: third redesign pass (detail sweep, D8) pushed to PR #4; all 31 views checked, no script errors.
