@@ -4618,6 +4618,263 @@ button.gl[aria-expanded="true"]{background:color-mix(in srgb,var(--accent) 16%,t
 /* print and forced colours keep working */
 @media print{.tb-in,.bottom-nav{box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}
 @media(forced-colors:active){.tb-in,.bottom-nav,.ask-launch,.cat4,.sy-links .btn{border:1px solid CanvasText!important}}
+
+/* =============================================================================
+   UNIFIED LAYER, part 2 (Dec 2026): buttons, press, journey, wayfinding,
+   and a layout for each kind of screen.
+   ============================================================================= */
+:root{
+  --u-gold-1:#f1cf9a;--u-gold-2:#d99b5c;--u-gold-ink:#1b130b;
+  --u-ring:0 0 0 2px var(--bg),0 0 0 4px color-mix(in srgb,var(--accent) 80%,#fff);
+  --u-spring:linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017 19.4%,1.067,1.099 24.3%,1.108 26%,1.1 27.9%,1.067 31.4%,1.003 37.5%,.985 41.6%,.988 48.5%,1.001 59.8%,1);
+}
+@supports not (transition-timing-function:linear(0,1)){:root{--u-spring:cubic-bezier(.34,1.45,.64,1)}}
+[data-theme="light"]{--u-gold-1:#c98f4f;--u-gold-2:#9a6a34;--u-gold-ink:#fffaf2}
+
+/* ---------- one focus ring everywhere -------------------------------------- */
+:where(button,a,[role="button"],summary,input,textarea,select):focus-visible{outline:none!important;box-shadow:var(--u-ring)!important}
+.nav-btn:focus-visible,.u-chip:focus-visible,.u-cta:focus-visible{border-radius:999px}
+
+/* ---------- press: every control gives way a little, then springs back ------ */
+.u-ripw{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none;z-index:3}
+.u-rip{position:absolute;border-radius:50%;pointer-events:none;transform:scale(0);opacity:.22;
+  background:radial-gradient(circle,currentColor 0%,currentColor 30%,transparent 70%);animation:u-rip .6s var(--u-ease) forwards}
+.u-rip.is-out{opacity:0;transition:opacity .5s}
+@keyframes u-rip{to{transform:scale(1)}}
+.door .u-rip,.u-next-card .u-rip{color:#fff}
+.btn,.gz-btn,.gd-go,.gd-go-b,.chip,.vchip,.pl-chip,.lx-more,.u-chip,.u-cta,.nav-btn,.tb-act button,.xsearch,.sheet-b{
+  transition:transform .5s var(--u-spring),background-color .25s,border-color .25s,box-shadow .3s,color .2s}
+.btn:active,.gz-btn:active,.gd-go:active,.gd-go-b:active,.chip:active,.vchip:active,.pl-chip:active,.lx-more:active,.u-chip:active,.u-cta:active,.sheet-b:active{transform:scale(.95);transition-duration:.1s}
+
+/* ---------- the house buttons ----------------------------------------------- */
+/* secondary: a glass pill */
+.btn,.gz-btn,.gd-go-b,.lx-more,.u-chip{border-radius:999px!important}
+.u-chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;font:500 14px/1 Inter,system-ui,sans-serif;cursor:pointer;
+  color:var(--text);background:var(--lg-tint);border:1px solid var(--lg-line);box-shadow:var(--lg-hi)}
+.u-chip:hover{background:var(--lg-tint-hover)}
+.u-chip svg{width:16px;height:16px;flex:none}
+.u-chip--back{color:var(--muted)}
+.u-chip--back:hover{color:var(--text)}
+/* primary: liquid gold with a sheen that sweeps across on hover */
+.u-cta,.gd-go,.btn--ink{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:46px;padding:0 22px;border-radius:999px!important;border:0!important;cursor:pointer;
+  font:600 15px/1 Inter,system-ui,sans-serif!important;letter-spacing:-.005em;color:var(--u-gold-ink)!important;
+  background:linear-gradient(180deg,var(--u-gold-1),var(--u-gold-2))!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(0,0,0,.18),0 8px 22px -10px color-mix(in srgb,var(--u-gold-2) 80%,transparent)!important}
+.u-cta::after,.gd-go::after,.btn--ink::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.55) 48%,transparent 66%);transform:translateX(-120%)}
+.u-cta:hover,.gd-go:hover,.btn--ink:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -1px 0 rgba(0,0,0,.18),0 12px 30px -10px color-mix(in srgb,var(--u-gold-2) 90%,transparent)!important;transform:translateY(-1px)}
+.u-cta--s{min-height:36px;padding:0 14px;font-size:13.5px!important}
+@media(prefers-reduced-motion:no-preference){
+  .u-cta:hover::after,.gd-go:hover::after,.btn--ink:hover::after{transform:translateX(120%);transition:transform .9s var(--u-ease)}
+}
+.u-x{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:999px;border:1px solid var(--lg-line);background:var(--lg-tint);color:var(--text);cursor:pointer;transition:background-color .2s,transform .4s var(--u-spring)}
+.u-x:hover{background:var(--lg-tint-hover)}
+.u-x:active{transform:scale(.9)}
+.u-x svg{width:18px;height:18px}
+.u-x--s{width:32px;height:32px}
+.u-x--s svg{width:15px;height:15px}
+.u-eyebrow{font:700 11px/1.2 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink,var(--accent))}
+
+/* ---------- the journey button in the bar ----------------------------------- */
+.tb-act .u-jb{width:auto!important;padding:0 12px 0 8px!important;gap:7px;display:inline-flex;align-items:center;font:600 12.5px/1 Inter,system-ui,sans-serif;color:var(--text)!important}
+.u-ring{width:22px;height:22px;transform:rotate(-90deg);flex:none}
+.u-ring circle{fill:none;stroke-width:2.6}
+.u-ring-t{stroke:color-mix(in srgb,var(--text) 14%,transparent)}
+.u-ring-f{stroke:var(--accent);stroke-linecap:round;transition:stroke-dashoffset 1s var(--u-ease)}
+.u-jb-l{display:none}
+.u-jb-n{font-variant-numeric:tabular-nums;color:var(--muted)}
+@media(min-width:1400px){.u-jb-l{display:inline}}
+@media(max-width:420px){.u-jb-n{display:none}.tb-act .u-jb{padding:0!important;width:40px!important;justify-content:center}}
+
+/* ---------- the next stop, at the end of every room -------------------------- */
+.u-next{max-width:1120px;margin:var(--u-sec-gap) auto 0;padding:0}
+.page:not(.wide) .u-next{max-width:860px}
+.u-next-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;margin-bottom:14px}
+.u-rail{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.u-rail li{width:18px;height:4px;border-radius:4px;background:color-mix(in srgb,var(--text) 14%,transparent);transition:background-color .4s,width .6s var(--u-spring)}
+.u-rail li.is-seen{background:color-mix(in srgb,var(--accent) 65%,transparent)}
+.u-rail li.is-here{width:34px;background:var(--accent)}
+.u-next-card{position:relative;display:flex;align-items:flex-end;gap:16px;width:100%;min-height:clamp(220px,30vw,320px);padding:clamp(20px,3vw,34px);
+  border:0;border-radius:28px;overflow:hidden;isolation:isolate;cursor:pointer;text-align:left;color:#fff;
+  background:linear-gradient(150deg,color-mix(in srgb,var(--c) 60%,#1a1816),color-mix(in srgb,var(--c) 14%,#0d0c0b));
+  box-shadow:0 1px 2px rgba(0,0,0,.25),0 30px 60px -30px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.08);
+  transition:transform .6s var(--u-spring),box-shadow .4s}
+.u-next-card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(0,0,0,.25),0 40px 70px -30px rgba(0,0,0,.75),inset 0 0 0 1px rgba(255,255,255,.12)}
+.u-next-card:active{transform:scale(.985);transition-duration:.12s}
+.u-next-bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center 40%;opacity:0;transform:scale(1.06);
+  transition:opacity 1s var(--u-ease),transform 1.6s var(--u-ease)}
+.u-next-bg.is-on{opacity:.72;transform:scale(1)}
+.u-next-card:hover .u-next-bg.is-on{transform:scale(1.04)}
+.u-next-card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,9,8,.05) 20%,rgba(10,9,8,.55) 62%,rgba(10,9,8,.85))}
+.u-next-tx{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.u-next-tx small{font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,240,220,.8)}
+.u-next-tx b{font:700 clamp(34px,5.4vw,64px)/.95 Newsreader,Georgia,serif;letter-spacing:-.03em;text-wrap:balance}
+.u-next-tx em{font:italic 500 clamp(16px,1.7vw,20px)/1.35 Newsreader,Georgia,serif;color:rgba(255,248,238,.88)}
+.u-next-go{display:grid;place-items:center;flex:none;width:58px;height:58px;border-radius:999px;color:#fff;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.3);
+  -webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);transition:transform .6s var(--u-spring),background-color .3s}
+.u-next-go svg{width:24px;height:24px}
+.u-next-card:hover .u-next-go{transform:translateX(4px);background:rgba(255,255,255,.24)}
+.u-next-more{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.u-next-more .u-chip--map{margin-left:auto}
+@media(max-width:599px){
+  .u-next-card{border-radius:24px;min-height:240px}
+  .u-next-go{width:48px;height:48px}
+  .u-next-more .u-chip--map{margin-left:0}
+  .u-rail li{width:12px}.u-rail li.is-here{width:24px}
+}
+
+/* ---------- the journey map --------------------------------------------------- */
+.u-jscrim{position:fixed;inset:0;z-index:80;background:rgba(12,10,9,.45);opacity:0;transition:opacity .35s}
+.u-jopen .u-jscrim{opacity:1}
+.u-jpanel{position:fixed;z-index:81;display:flex;flex-direction:column;overflow:hidden;
+  background:var(--lg-bg-strong);-webkit-backdrop-filter:blur(30px) saturate(180%);backdrop-filter:blur(30px) saturate(180%);
+  border:1px solid var(--lg-line);box-shadow:var(--lg-hi),0 40px 100px -30px rgba(0,0,0,.7);color:var(--text);
+  transition:transform .55s var(--u-ease),opacity .35s}
+[data-theme="dark"] .u-jpanel{background:rgba(22,20,19,.86)}
+@media(min-width:900px){
+  .u-jpanel{top:12px;right:12px;bottom:12px;width:min(440px,calc(100vw - 24px));border-radius:28px;transform:translateX(calc(100% + 24px))}
+  .u-jopen .u-jpanel{transform:none}
+}
+@media(max-width:899px){
+  .u-jpanel{left:8px;right:8px;bottom:8px;max-height:min(86vh,760px);border-radius:28px;padding-bottom:env(safe-area-inset-bottom);transform:translateY(calc(100% + 16px))}
+  .u-jopen .u-jpanel{transform:none}
+  .u-jpanel::before{content:"";position:absolute;top:8px;left:50%;width:40px;height:4px;margin-left:-20px;border-radius:4px;background:color-mix(in srgb,var(--text) 22%,transparent)}
+}
+@media(min-width:600px) and (max-width:899px){.u-jpanel{left:50%;right:auto;width:min(560px,calc(100vw - 32px));margin-left:max(-280px,calc(-50vw + 16px));bottom:16px}}
+.u-jp-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:26px 22px 14px}
+.u-jp-head h2{font:700 34px/1 Newsreader,Georgia,serif;letter-spacing:-.025em;margin:6px 0 6px}
+.u-jp-head p{color:var(--muted);font-size:14.5px;line-height:1.45}
+.u-jp-bar{height:3px;margin:0 22px 8px;border-radius:3px;background:color-mix(in srgb,var(--text) 10%,transparent);overflow:hidden}
+.u-jp-bar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--u-gold-2),var(--u-gold-1));transition:width 1s var(--u-ease)}
+.u-jp-list{list-style:none;margin:0;padding:6px 10px;overflow-y:auto;flex:1;overscroll-behavior:contain;
+  counter-reset:j;-webkit-mask-image:linear-gradient(#000 calc(100% - 24px),transparent);mask-image:linear-gradient(#000 calc(100% - 24px),transparent)}
+.u-jp-list li{position:relative}
+.u-jp-list li:not(:last-child)::after{content:"";position:absolute;left:31px;top:48px;bottom:-8px;width:2px;border-radius:2px;background:color-mix(in srgb,var(--text) 10%,transparent)}
+.u-jp-list li.is-seen:not(:last-child)::after{background:color-mix(in srgb,var(--accent) 45%,transparent)}
+.u-jp-list button{display:flex;align-items:center;gap:14px;width:100%;padding:10px 12px;border:0;border-radius:18px;background:transparent;color:inherit;text-align:left;cursor:pointer;
+  transition:background-color .2s,transform .45s var(--u-spring)}
+.u-jp-list button:hover{background:var(--lg-tint-hover)}
+.u-jp-list button:active{transform:scale(.98)}
+.u-jp-n{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:999px;font:700 12px/1 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;
+  color:var(--muted);background:var(--lg-tint);border:1px solid var(--lg-line);position:relative;z-index:1}
+.u-jp-n svg{width:18px;height:18px}
+.is-seen .u-jp-n{color:var(--u-gold-ink);background:linear-gradient(180deg,var(--u-gold-1),var(--u-gold-2));border-color:transparent}
+.is-here .u-jp-n{color:var(--text);border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 20%,transparent)}
+.is-here button{background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.u-jp-t{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.u-jp-t b{font:600 17px/1.2 Newsreader,Georgia,serif}
+.u-jp-t small{font-size:13px;line-height:1.35;color:var(--muted)}
+.u-jp-tag{flex:none;padding:4px 9px;border-radius:999px;font:700 10px/1 Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink,var(--accent));background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.u-jp-tag--next{color:var(--muted);background:var(--lg-tint)}
+.u-jp-foot{display:flex;flex-wrap:wrap;gap:8px;padding:12px 22px 22px;border-top:1px solid var(--lg-line)}
+.u-jp-foot .u-cta{flex:1 1 220px}
+
+/* ---------- welcome back ------------------------------------------------------ */
+.u-toast{position:fixed;z-index:70;left:50%;bottom:calc(var(--nav-h,0px) + 20px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;
+  width:max-content;max-width:calc(100vw - 24px);padding:10px 10px 10px 16px;border-radius:999px;
+  background:var(--lg-bg-strong);-webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);border:1px solid var(--lg-line);box-shadow:var(--lg-hi),var(--lg-drop);
+  transform:translate(-50%,24px) scale(.96);opacity:0;pointer-events:none;transition:transform .6s var(--u-spring),opacity .35s}
+.u-toast.is-on{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+.u-toast-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 22%,transparent);flex:none}
+.u-toast-t{font-size:14px;line-height:1.35}
+@media(max-width:599px){.u-toast{border-radius:22px;flex-wrap:wrap;left:12px;right:12px;width:auto;padding:14px;gap:10px 12px;transform:translateY(24px) scale(.96)}.u-toast.is-on{transform:none}.u-toast-t{flex:1 1 calc(100% - 24px)}.u-toast .u-cta{margin-left:auto}}
+.tb-name{white-space:nowrap}
+@media(max-width:599px){.tb-name{font-size:16px!important}.tb-act{gap:0}}
+@media(max-width:374px){.tb-name{display:none}}
+
+/* ---------- section index on long rooms ---------------------------------------- */
+.u-toc{position:sticky;z-index:40;top:calc(env(safe-area-inset-top) + 8px);margin:clamp(18px,3vw,30px) 0 0;pointer-events:none;
+  transition:transform .45s var(--u-ease)}
+body:has(.topbar:not(.is-away)) .u-toc{transform:translateY(calc(var(--tb-h) + 2px))}
+@media(min-width:900px){.u-toc{top:calc(env(safe-area-inset-top) + 76px)}body:has(.topbar:not(.is-away)) .u-toc{transform:none}}
+.u-toc-in{display:flex;gap:2px;width:max-content;max-width:100%;margin:0 auto;padding:4px;overflow-x:auto;scrollbar-width:none;pointer-events:auto;border-radius:999px;
+  background:var(--lg-bg-strong);-webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);border:1px solid var(--lg-line);box-shadow:var(--lg-hi),var(--lg-drop)}
+.u-toc-in::-webkit-scrollbar{display:none}
+.u-toc a{flex:none;display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:999px;font:500 13px/1 Inter,system-ui,sans-serif;color:var(--muted);text-decoration:none;white-space:nowrap;
+  transition:color .25s,background-color .3s}
+.u-toc a:hover{color:var(--text)}
+.u-toc a.is-on{color:var(--text);background:color-mix(in srgb,var(--accent) 16%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 30%,transparent)}
+.u-crumb{margin:0 0 14px;align-self:flex-start;min-height:34px;font-size:13px}
+.ph--cine .u-crumb{color:rgba(255,245,232,.85);background:rgba(20,18,16,.32);border-color:rgba(255,240,220,.18);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+[data-theme="light"] .ph--cine .u-crumb{color:var(--text);background:rgba(255,252,246,.55);border-color:var(--lg-line)}
+
+/* ---------- small comforts ---------------------------------------------------- */
+@media(hover:hover) and (pointer:fine){
+  html{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--text) 22%,transparent) transparent}
+  ::-webkit-scrollbar{width:10px;height:10px}
+  ::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--text) 20%,transparent);border-radius:10px;border:3px solid var(--bg)}
+  ::-webkit-scrollbar-track{background:transparent}
+}
+::selection{background:color-mix(in srgb,var(--accent) 35%,transparent);color:var(--text)}
+.footer{border-top:1px solid var(--lg-line);margin-top:clamp(40px,6vw,72px)!important}
+
+/* =============================================================================
+   ONE LAYOUT PER SCREEN
+   phone   < 600   full-width floating tab bar, stacked cards, chips scroll
+   tablet  600-1099 a centred dock (portrait) or a compact bar (landscape),
+                   three columns, bigger touch targets
+   desktop >= 1100 the full bar, four columns, side-by-side journey
+   ============================================================================= */
+/* phone */
+@media(max-width:599px){
+  :root{--gutter:18px}
+  .page>.sec{margin-top:clamp(44px,12vw,64px)}
+  .sec .sec-h{font-size:clamp(28px,8vw,36px)!important}
+  .doors{gap:10px!important}
+  .door{border-radius:18px!important}
+  .door-tx b{font-size:clamp(19px,5.6vw,24px)!important}
+  .ph--cine h1{font-size:clamp(40px,11.5vw,56px)!important}
+  .ask-launch{right:14px!important}
+}
+/* tablet, portrait: a centred dock instead of an edge-to-edge bar */
+@media(min-width:600px) and (max-width:899px){
+  :root{--gutter:28px;--nav-h:90px}
+  .bottom-nav{left:50%!important;right:auto!important;width:min(560px,calc(100vw - 48px))!important;transform:translateX(-50%)!important;
+    bottom:calc(16px + env(safe-area-inset-bottom))!important;border-radius:28px!important}
+  .nav-btn{min-height:58px}
+  .nav-btn .lbl{font-size:11px}
+  .tb-in{max-width:none;margin-left:0;margin-right:0}
+  .doors,#page-explore .doors{grid-template-columns:repeat(3,1fr)!important;gap:14px!important}
+  .cat4s{grid-template-columns:repeat(2,1fr)!important}
+  .u-next-card{min-height:280px}
+}
+/* tablet, landscape and small laptops */
+@media(min-width:900px) and (max-width:1099px){
+  :root{--gutter:32px}
+  .doors,#page-explore .doors{grid-template-columns:repeat(3,1fr)!important;gap:14px!important}
+  .nav-btn{padding:0 12px!important}
+  .tb-act .u-jb .u-jb-n{display:none}
+  .tb-act .u-jb{padding:0!important;width:40px!important;justify-content:center}
+}
+/* desktop */
+@media(min-width:1100px){
+  .doors,#page-explore .doors{grid-template-columns:repeat(4,1fr)!important;gap:16px!important}
+  .u-next{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+}
+@media(min-width:1500px){
+  .tb-in{max-width:1280px}
+  .topbar.is-stuck .tb-in{max-width:1180px}
+}
+/* door grids never leave a lonely card: the first cards widen to fill the rows */
+@media(min-width:1100px){
+  .doors:not(.doors--wide)>.door:first-child:not(:only-child):nth-last-child(4n+1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .doors:not(.doors--wide)>.door:first-child:nth-last-child(4n+2),.doors:not(.doors--wide)>.door:first-child:nth-last-child(4n+2)+.door,
+  .doors:not(.doors--wide)>.door:first-child:nth-last-child(4n+3){grid-column:span 2;aspect-ratio:auto}
+}
+@media(min-width:600px) and (max-width:1099px){
+  .doors:not(.doors--wide)>.door:first-child:nth-last-child(3n+1):not(:only-child),.doors:not(.doors--wide)>.door:first-child:nth-last-child(3n+1):not(:only-child)+.door,
+  .doors:not(.doors--wide)>.door:first-child:nth-last-child(3n+2){grid-column:span 2;aspect-ratio:auto}
+}
+.door[style*="grid-column"],.doors>.door{min-height:0}
+/* coarse pointers get 44px targets everywhere */
+@media(pointer:coarse){
+  .u-chip,.sy-links .btn,.u-toc a{min-height:44px}
+  .u-toc a{min-height:38px}
+}
+@media print{.u-next,.u-toc,.u-jb,.u-toast,.u-jpanel,.u-jscrim,.u-crumb{display:none!important}}
+@media(forced-colors:active){.u-next-card,.u-chip,.u-cta,.u-toc-in,.u-jpanel{border:1px solid CanvasText!important}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "#site", "name": "Residual Continuum", "description": "Rises and collapses, drowned coastlines, lost knowledge and the biggest open cases of the human past, weighed on evidence, not authority.", "inLanguage": "en"}, {"@type": "ItemList", "name": "Case Files", "numberOfItems": 102, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Dead Sea Scrolls: Forty Years Behind Closed Doors"}, {"@type": "ListItem", "position": 2, "name": "The Door in the Great Pyramid: Who Holds the Key?"}, {"@type": "ListItem", "position": 3, "name": "The Sphinx Surveys: Was Independent Research Shut Down?"}, {"@type": "ListItem", "position": 4, "name": "Göbekli Tepe: Why Is So Little of It Dug?"}, {"@type": "ListItem", "position": 5, "name": "The Temple Mount: The Hill No One May Dig"}, {"@type": "ListItem", "position": 6, "name": "The Unpublished Past: Finds That Never Left the Storeroom"}, {"@type": "ListItem", "position": 7, "name": "MKUltra: The CIA's Secret Drug Experiments"}, {"@type": "ListItem", "position": 8, "name": "Tuskegee: Forty Years Without Treatment"}, {"@type": "ListItem", "position": 9, "name": "Stargate: The Pentagon's Psychic Spies"}, {"@type": "ListItem", "position": 10, "name": "Roswell: A Balloon, a Secret and a Legend"}, {"@type": "ListItem", "position": 11, "name": "UAP Disclosure: What the Government Has Admitted"}, {"@type": "ListItem", "position": 12, "name": "The First Signs: Ice Age Europe's 32 Symbols"}, {"@type": "ListItem", "position": 13, "name": "Older Than Us: The First Deliberate Marks"}, {"@type": "ListItem", "position": 14, "name": "Ice Age Notation: Records Before Writing?"}, {"@type": "ListItem", "position": 15, "name": "The Same Signs Everywhere: One Source or One Brain?"}, {"@type": "ListItem", "position": 16, "name": "Kalambo Falls: Carpentry Before Our Species"}, {"@type": "ListItem", "position": 17, "name": "The Ice Age Surgeons of Borneo"}, {"@type": "ListItem", "position": 18, "name": "The First Sailors Were Not Us"}, {"@type": "ListItem", "position": 19, "name": "Old Copper: Did a Billion Pounds Vanish?"}, {"@type": "ListItem", "position": 20, "name": "Denisovan Giants: How Big Were the Lost Humans?"}, {"@type": "ListItem", "position": 21, "name": "The Cart Ruts: Railway Lines Cut in Stone"}, {"@type": "ListItem", "position": 22, "name": "The Channeled Scablands: The Flood Geologists Laughed At"}, {"@type": "ListItem", "position": 23, "name": "The Taurid Stream: A Giant Comet Still Breaking Up?"}, {"@type": "ListItem", "position": 24, "name": "The Mammoth Mystery: Did a Cataclysm Kill the Giants?"}, {"@type": "ListItem", "position": 25, "name": "Amazon Garden Cities: Lost Knowledge or Local Genius?"}, {"@type": "ListItem", "position": 26, "name": "The Bimini Road: Atlantis Pavement or Beachrock?"}, {"@type": "ListItem", "position": 27, "name": "The Orion Correlation: Giza's Pyramids and the Stars"}, {"@type": "ListItem", "position": 28, "name": "Serpent Mound: How Old Is the Great Snake?"}, {"@type": "ListItem", "position": 29, "name": "The Great Year: Did Myths Remember the Turning Sky?"}, {"@type": "ListItem", "position": 30, "name": "Sacred Measures: Is the Earth Built Into the Pyramid?"}, {"@type": "ListItem", "position": 31, "name": "Thunder Beings: Did Rock Art Record a Plasma Sky?"}, {"@type": "ListItem", "position": 32, "name": "The Edfu Texts: A Lost Homeland on a Temple Wall?"}, {"@type": "ListItem", "position": 33, "name": "The Big Void: A Hidden Space in the Great Pyramid"}, {"@type": "ListItem", "position": 34, "name": "The Diary of Merer: What the Work Crews Wrote Down"}, {"@type": "ListItem", "position": 35, "name": "The Builders' Town: Who Worked at Giza"}, {"@type": "ListItem", "position": 36, "name": "The Khafre Scans: Pillars 600 Metres Down?"}, {"@type": "ListItem", "position": 37, "name": "Chambers Under the Sphinx: A Hall of Records?"}, {"@type": "ListItem", "position": 38, "name": "The Osiris Shaft: How Old Is Giza's Water Tomb?"}, {"@type": "ListItem", "position": 39, "name": "Granite Drill Cores: Lost Machines in Ancient Egypt?"}, {"@type": "ListItem", "position": 40, "name": "Temples That Sing: Sound and Ancient Stone"}, {"@type": "ListItem", "position": 41, "name": "Cymatic Temples: Did Sound Shape the Stones?"}, {"@type": "ListItem", "position": 42, "name": "The Giza Power Plant: Tomb or Machine?"}, {"@type": "ListItem", "position": 43, "name": "Malta's Temples: Older Than the Pyramids, but Ice Age?"}, {"@type": "ListItem", "position": 44, "name": "Was There a Lost Ice Age Civilisation?"}, {"@type": "ListItem", "position": 45, "name": "The Younger Dryas Comet: Did the Sky Fall 12,900 Years Ago?"}, {"@type": "ListItem", "position": 46, "name": "The Drowned Coasts: A Continent's Worth of Lost Land"}, {"@type": "ListItem", "position": 47, "name": "The First Americans: How Clovis-First Fell"}, {"@type": "ListItem", "position": 48, "name": "The Sphinx and the Rain: Older Than Khafre?"}, {"@type": "ListItem", "position": 49, "name": "Atlantis: Plato's Island and the 9600 BCE Coincidence"}, {"@type": "ListItem", "position": 50, "name": "Stories Older Than the Sea: Australia's Drowned Coasts"}, {"@type": "ListItem", "position": 51, "name": "The Other Humans: We Were Never Alone"}, {"@type": "ListItem", "position": 52, "name": "The Shigir Idol: A Wooden Giant Older Than Göbekli Tepe"}, {"@type": "ListItem", "position": 53, "name": "Oklo: The Two-Billion-Year-Old Nuclear Reactors"}, {"@type": "ListItem", "position": 54, "name": "The Herculaneum Scrolls: Reading a Burned Library"}, {"@type": "ListItem", "position": 55, "name": "The Band of Holes: A Spreadsheet Dug Into a Mountain?"}, {"@type": "ListItem", "position": 56, "name": "Lost Scripts: The Writing Nobody Can Read"}, {"@type": "ListItem", "position": 57, "name": "The Voynich Manuscript: Language or Beautiful Nonsense?"}, {"@type": "ListItem", "position": 58, "name": "The Sea Peoples and the End of the Bronze Age"}, {"@type": "ListItem", "position": 59, "name": "The Nebra Sky Disc: A Bronze Age Map of Heaven?"}, {"@type": "ListItem", "position": 60, "name": "The Plain of Jars: Stone Vessels of the Dead?"}, {"@type": "ListItem", "position": 61, "name": "The Stone Spheres of the Diquís: Round on Purpose"}, {"@type": "ListItem", "position": 62, "name": "The Longyou Caves: Halls Carved in Silence"}, {"@type": "ListItem", "position": 63, "name": "Derinkuyu: The City Beneath Cappadocia"}, {"@type": "ListItem", "position": 64, "name": "Nan Madol: The Basalt City on the Reef"}, {"@type": "ListItem", "position": 65, "name": "The Carolina Bays: Half a Million Ovals Pointing One Way"}, {"@type": "ListItem", "position": 66, "name": "The Eye of the Sahara: Atlantis in the Desert?"}, {"@type": "ListItem", "position": 67, "name": "The Piri Reis Map: Antarctica Before the Ice?"}, {"@type": "ListItem", "position": 68, "name": "Out-of-Place Artefacts: Impossible Objects on Trial"}, {"@type": "ListItem", "position": 69, "name": "Baalbek: The Heaviest Stones Ever Moved"}, {"@type": "ListItem", "position": 70, "name": "Puma Punku: The Lego Temple of the Andes"}, {"@type": "ListItem", "position": 71, "name": "Sacsayhuamán: Walls That Fit Like a Jigsaw"}, {"@type": "ListItem", "position": 72, "name": "Egypt's Stone Vases: Too Perfect for Human Hands?"}, {"@type": "ListItem", "position": 73, "name": "The Serapeum Boxes: Tombs for Bulls, or Something Older?"}, {"@type": "ListItem", "position": 74, "name": "Gunung Padang: The Pyramid That Was Retracted"}, {"@type": "ListItem", "position": 75, "name": "Yonaguni: A Drowned Staircase Off Japan"}, {"@type": "ListItem", "position": 76, "name": "Dwarka: Krishna's City Under the Sea?"}, {"@type": "ListItem", "position": 77, "name": "Rama Setu: A Bridge Built by an Army or by the Sea?"}, {"@type": "ListItem", "position": 78, "name": "Ancient Astronauts: Credit Where Credit Is Due"}, {"@type": "ListItem", "position": 79, "name": "The Flood: One Story, Many Waters"}, {"@type": "ListItem", "position": 80, "name": "Where the Ark Came to Rest: Ararat, Judi, Durupınar"}, {"@type": "ListItem", "position": 81, "name": "Yu the Great and the Flood That Made a Dynasty"}, {"@type": "ListItem", "position": 82, "name": "ʿĀd and Iram of the Pillars: The City Under the Sands"}, {"@type": "ListItem", "position": 83, "name": "Thamud, Salih and the Houses Carved in Mountains"}, {"@type": "ListItem", "position": 84, "name": "Sodom, the People of Lut, and a Comet Paper That Fell"}, {"@type": "ListItem", "position": 85, "name": "Dhul-Qarnayn and the Wall Against Gog and Magog"}, {"@type": "ListItem", "position": 86, "name": "Moses, Pharaoh and the Sea That Stepped Back"}, {"@type": "ListItem", "position": 87, "name": "The Tower of Babel Stood in Babylon"}, {"@type": "ListItem", "position": 88, "name": "The Queen of Sheba and the Flood of the Dam"}, {"@type": "ListItem", "position": 89, "name": "King Solomon's Mines: Right Century, Whose Kingdom?"}, {"@type": "ListItem", "position": 90, "name": "The Splitting of the Moon: What a Rille Can't Tell Us"}, {"@type": "ListItem", "position": 91, "name": "Joshua's Long Day: The Oldest Eclipse on Record?"}, {"@type": "ListItem", "position": 92, "name": "The Star of Bethlehem: A Sky Worth Reading"}, {"@type": "ListItem", "position": 93, "name": "Troy: The Myth the Experts Wrote Off"}, {"@type": "ListItem", "position": 94, "name": "Vinland: The Sagas Were Right"}, {"@type": "ListItem", "position": 95, "name": "Knossos: Inside the Minotaur's Labyrinth"}, {"@type": "ListItem", "position": 96, "name": "Jericho: The Walls That Fell Too Early"}, {"@type": "ListItem", "position": 97, "name": "Gilgamesh: Was the First Epic Hero a Real King?"}, {"@type": "ListItem", "position": 98, "name": "The Library of Alexandria Did Not Burn in a Day"}, {"@type": "ListItem", "position": 99, "name": "King Arthur: A Real Hero in Britain's Dark Age?"}, {"@type": "ListItem", "position": 100, "name": "The Oracle of Delphi: Did the Earth Speak Through Her?"}, {"@type": "ListItem", "position": 101, "name": "The Shroud of Turin: The Most Tested Cloth on Earth"}, {"@type": "ListItem", "position": 102, "name": "The Ark of the Covenant: Lost, Hidden or Guarded?"}]}]}</script>
 </head>
@@ -10438,25 +10695,286 @@ view();
 }catch(e){}})();
 </script>
 <script>
-/* unified layer: liquid pill and glass sheen (Dec 2026) */
+/* =============================================================================
+   UNIFIED LAYER, part 2 (Dec 2026): the journey, wayfinding and touch.
+   One path through the core rooms, a "next stop" at the end of every room,
+   a journey map in the bar, a welcome back, a section index on long rooms,
+   a way back from every sub-room, and a ripple on every press.
+   Everything degrades to the site as it was if this script fails.
+   ============================================================================= */
 (function(){
-  var RM=window.matchMedia('(prefers-reduced-motion: reduce)');
-  var ind=document.getElementById('nav-ind');
-  document.addEventListener('rc:view',function(){
-    if(!ind||RM.matches) return;
-    ind.classList.remove('is-liquid'); void ind.offsetWidth; ind.classList.add('is-liquid');
+'use strict';
+var RM=window.matchMedia('(prefers-reduced-motion: reduce)');
+var FINE=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+var html=document.documentElement;
+function $(s,r){ return (r||document).querySelector(s); }
+function $$(s,r){ return [].slice.call((r||document).querySelectorAll(s)); }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function view(){ return window.RC&&RC.view?RC.view():((location.hash||'#home').slice(1).split('/')[0]||'home'); }
+function go(p){ if(window.go) window.go(p); }
+
+/* ---------------------------------------------------------------- the path */
+var PATH=[
+  ['home','The opening','The Great Pyramid, built chapter by chapter','--ochre'],
+  ['start','The guide','The whole argument in eleven short steps','--ochre'],
+  ['timeline','Cycles','Rise, fall and reset over 300,000 years','--indigo'],
+  ['earth','Living Earth','Climate and life over 4.5 billion years','--malachite'],
+  ['articles','Open Cases','The biggest open questions, weighed on evidence','--lapis'],
+  ['marvels','Wonders','How did they build that?','--malachite'],
+  ['people','People','Real lives known from bones, footprints and letters','--rose'],
+  ['library','Witnesses','How the oldest texts reached us','--bronze'],
+  ['faiths','Faiths','Twelve traditions in their own words','--teal'],
+  ['reads','Long reads','Two full, footnoted investigations','--ochre'],
+  ['map','Map','Every place on one map','--teal'],
+  ['play','Play','Test what you now know','--carnelian'],
+  ['method','How we weigh evidence','The rules behind every verdict','--indigo']
+];
+var IDX={}; PATH.forEach(function(s,i){ IDX[s[0]]=i; });
+var PARENT={signs:'articles',dig:'articles',voices:'articles',power:'articles',hancock:'articles',
+  threads:'start',glossary:'start',mythread:'start',stand:'start'};
+var LABEL={articles:'Cases',start:'The guide',explore:'Explore'};
+function parentOf(p){ return PARENT[p]||'explore'; }
+function bgOf(p){ var el=$('#page-'+p+' .ph-bg[data-bg]'); return el?el.getAttribute('data-bg'):''; }
+
+/* progress lives in this browser only */
+var S={seen:[],last:'',t:0};
+try{ var raw=JSON.parse(localStorage.getItem('rc-journey')||'null'); if(raw&&raw.seen) S=raw; }catch(e){}
+function save(){ try{ localStorage.setItem('rc-journey',JSON.stringify(S)); }catch(e){} }
+function seen(p){ return S.seen.indexOf(p)>=0; }
+function done(){ return PATH.filter(function(s){ return seen(s[0]); }).length; }
+function nextAfter(p){
+  var i=IDX[p]; if(i===undefined) i=-1;
+  for(var k=1;k<=PATH.length;k++){ var s=PATH[(i+k)%PATH.length]; if(!seen(s[0])&&s[0]!==p) return s; }
+  return PATH[(i+1)%PATH.length];
+}
+function unseenOthers(p,skip,n){
+  return PATH.filter(function(s){ return s[0]!==p&&s[0]!==skip&&!seen(s[0]); }).slice(0,n);
+}
+
+/* photographs come through the site's own licence-checked loader */
+var W=(window.innerWidth||1200)<700?640:1024;
+function photo(el,p){
+  var t=bgOf(p); if(!t||!window.RC||!RC.commons) return;
+  RC.commons([t],W).then(function(map){ var r=map[t]; if(!r) return;
+    var img=new Image(); img.decoding='async';
+    img.onload=function(){ el.style.backgroundImage='url("'+r.src.replace(/"/g,'%22')+'")'; el.classList.add('is-on'); };
+    img.src=r.src; }).catch(function(){});
+}
+
+/* ------------------------------------------- the next stop, end of every room */
+function rail(cur){
+  return '<ol class="u-rail" aria-hidden="true">'+PATH.map(function(s){
+    return '<li class="'+(s[0]===cur?'is-here':seen(s[0])?'is-seen':'')+'"></li>'; }).join('')+'</ol>';
+}
+function nextCard(p){
+  var pg=document.getElementById('page-'+p); if(!pg) return;
+  var old=$(':scope > .u-next',pg); if(old) old.remove();
+  var core=IDX[p]!==undefined, n=nextAfter(p), ni=IDX[n[0]];
+  var alt=unseenOthers(p,n[0],2);
+  var back=core?'':'<button type="button" class="u-chip u-chip--back" data-go="'+parentOf(p)+'"><span aria-hidden="true">←</span> Back to '+esc(LABEL[parentOf(p)]||'Explore')+'</button>';
+  var box=document.createElement('section');
+  box.className='u-next'; box.setAttribute('aria-label','Where to go next');
+  box.style.setProperty('--c','var('+n[3]+')');
+  box.innerHTML=
+    '<div class="u-next-head"><span class="u-eyebrow">'+(core?'Your journey · '+done()+' of '+PATH.length+' rooms seen':'Continue the journey')+'</span>'+rail(core?p:'')+'</div>'+
+    '<button type="button" class="u-next-card" data-go="'+n[0]+'">'+
+      '<span class="u-next-bg" aria-hidden="true"></span>'+
+      '<span class="u-next-tx"><small>Next stop · '+String(ni+1).padStart(2,'0')+' of '+PATH.length+'</small>'+
+      '<b>'+esc(n[1])+'</b><em>'+esc(n[2])+'</em></span>'+
+      '<span class="u-next-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>'+
+    '</button>'+
+    '<div class="u-next-more">'+back+alt.map(function(s){ return '<button type="button" class="u-chip" data-go="'+s[0]+'">'+esc(s[1])+'</button>'; }).join('')+
+    '<button type="button" class="u-chip u-chip--map" data-journey="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M8 6h6a4 4 0 0 1 0 8h-4a4 4 0 0 0 0 8h6"/></svg>See the whole journey</button></div>';
+  var foot=$(':scope > .footer',pg);
+  if(foot) pg.insertBefore(box,foot); else pg.appendChild(box);
+  photo($('.u-next-bg',box),n[0]);
+}
+
+/* ---------------------------------------------- the journey map, from the bar */
+var jBtn, panel, scrim, lastFocus;
+function ring(){
+  var f=done()/PATH.length, C=2*Math.PI*9;
+  return '<svg class="u-ring" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="u-ring-t"/>'+
+    '<circle cx="12" cy="12" r="9" class="u-ring-f" stroke-dasharray="'+C.toFixed(2)+'" stroke-dashoffset="'+(C*(1-f)).toFixed(2)+'"/></svg>';
+}
+function paintBtn(){
+  if(!jBtn) return;
+  jBtn.innerHTML=ring()+'<span class="u-jb-l">Journey</span><span class="u-jb-n">'+done()+'/'+PATH.length+'</span>';
+  jBtn.setAttribute('aria-label','Your journey: '+done()+' of '+PATH.length+' rooms seen. Open the map');
+}
+function buildPanel(){
+  scrim=document.createElement('div'); scrim.className='u-jscrim'; scrim.hidden=true;
+  panel=document.createElement('div'); panel.className='u-jpanel'; panel.hidden=true;
+  panel.setAttribute('role','dialog'); panel.setAttribute('aria-modal','true'); panel.setAttribute('aria-labelledby','u-jh');
+  document.body.appendChild(scrim); document.body.appendChild(panel);
+  scrim.addEventListener('click',closePanel);
+  panel.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){ e.preventDefault(); closePanel(); }
+    if(e.key==='Tab'){ var f=$$('button',panel); if(!f.length) return;
+      if(e.shiftKey&&document.activeElement===f[0]){ e.preventDefault(); f[f.length-1].focus(); }
+      else if(!e.shiftKey&&document.activeElement===f[f.length-1]){ e.preventDefault(); f[0].focus(); } }
   });
-  if(ind) ind.addEventListener('animationend',function(){ ind.classList.remove('is-liquid'); });
-  if(RM.matches||!window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
-  var els=[document.querySelector('.tb-in'),document.querySelector('.bottom-nav')];
-  els.forEach(function(el){ if(!el) return; var raf=0, x=0;
+}
+function fillPanel(){
+  var cur=view(), here=IDX[cur]!==undefined?cur:parentOf(cur), n=nextAfter(cur);
+  panel.innerHTML=
+    '<div class="u-jp-head"><div><span class="u-eyebrow">One path through the record</span><h2 id="u-jh">Your journey</h2>'+
+    '<p>'+done()+' of '+PATH.length+' rooms seen. Take them in order, or jump anywhere.</p></div>'+
+    '<button type="button" class="u-x" data-close="1" aria-label="Close">'+
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>'+
+    '<div class="u-jp-bar" aria-hidden="true"><i style="width:'+(done()/PATH.length*100).toFixed(1)+'%"></i></div>'+
+    '<ol class="u-jp-list">'+PATH.map(function(s,i){
+      var st=s[0]===here?'is-here':seen(s[0])?'is-seen':'';
+      return '<li class="'+st+'" style="--c:var('+s[3]+')"><button type="button" data-go="'+s[0]+'">'+
+        '<span class="u-jp-n">'+(seen(s[0])&&s[0]!==here?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>':String(i+1).padStart(2,'0'))+'</span>'+
+        '<span class="u-jp-t"><b>'+esc(s[1])+'</b><small>'+esc(s[2])+'</small></span>'+
+        (s[0]===here?'<span class="u-jp-tag">You are here</span>':s[0]===n[0]?'<span class="u-jp-tag u-jp-tag--next">Next</span>':'')+
+        '<span class="vh">'+(seen(s[0])?', seen':'')+'</span></button></li>'; }).join('')+'</ol>'+
+    '<div class="u-jp-foot"><button type="button" class="u-cta" data-go="'+n[0]+'">Continue: '+esc(n[1])+' <span aria-hidden="true">→</span></button>'+
+    '<button type="button" class="u-chip" data-go="explore">Every other room</button></div>';
+}
+function openPanel(){
+  if(!panel) buildPanel();
+  fillPanel(); lastFocus=document.activeElement;
+  scrim.hidden=false; panel.hidden=false;
+  requestAnimationFrame(function(){ html.classList.add('u-jopen'); });
+  var b=$('.u-jp-list .is-here button',panel)||$('button',panel); if(b) b.focus({preventScroll:true});
+  var h=$('.u-jp-list .is-here',panel), l=$('.u-jp-list',panel); if(h&&l) l.scrollTop=Math.max(0,h.offsetTop-l.clientHeight/2+h.offsetHeight/2);
+}
+function closePanel(){
+  if(!panel||panel.hidden) return;
+  html.classList.remove('u-jopen');
+  var t=RM.matches?0:380;
+  setTimeout(function(){ panel.hidden=true; scrim.hidden=true; },t);
+  if(lastFocus&&lastFocus.focus) lastFocus.focus({preventScroll:true});
+}
+
+/* --------------------------------------------------- welcome back, once a visit */
+function welcome(last,t0){
+  var gone=Date.now()-(t0||0);
+  if(!last||last==='home'||gone<30*60*1000||view()!=='home'||!document.getElementById('page-'+last)) return;
+  var name=(PATH[IDX[last]]||[0,null])[1]||(function(){ try{ return JSON.parse($('#rc-data').textContent).views[last].label; }catch(e){ return last; } })();
+  var t=document.createElement('div'); t.className='u-toast'; t.setAttribute('role','status');
+  t.innerHTML='<span class="u-toast-dot" aria-hidden="true"></span><span class="u-toast-t">Welcome back. Pick up where you left off in <b>'+esc(name)+'</b>?</span>'+
+    '<button type="button" class="u-cta u-cta--s" data-go="'+last+'">Continue</button>'+
+    '<button type="button" class="u-x u-x--s" aria-label="Dismiss"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>';
+  document.body.appendChild(t);
+  function bye(){ t.classList.remove('is-on'); setTimeout(function(){ t.remove(); },500); }
+  t.addEventListener('click',function(e){ if(e.target.closest('button')) bye(); });
+  setTimeout(function(){ t.classList.add('is-on'); },1400);
+  setTimeout(bye,14000);
+}
+
+/* ----------------------------------------- section index on long rooms (scrollspy) */
+var tocIO=null;
+function toc(p){
+  var pg=document.getElementById('page-'+p); if(!pg||pg.__toc) return; pg.__toc=1;
+  var secs=$$(':scope > .sec',pg).filter(function(s){ return $('.sec-h',s); });
+  if(secs.length<3) return;
+  var nav=document.createElement('nav'); nav.className='u-toc'; nav.setAttribute('aria-label','On this page');
+  nav.innerHTML='<div class="u-toc-in">'+secs.map(function(s,i){
+    if(!s.id) s.id='u-sec-'+p+'-'+i;
+    var k=$('.kicker',s), h=$('.sec-h',s);
+    var label=(k&&k.textContent.trim())||h.textContent.trim();
+    return '<a href="#'+s.id+'" data-sec="'+s.id+'">'+esc(label)+'</a>'; }).join('')+'</div>';
+  /* it sits right after the first section heading's predecessor: just above the first section */
+  pg.insertBefore(nav,secs[0]);
+  nav.addEventListener('click',function(e){ var a=e.target.closest('a[data-sec]'); if(!a) return; e.preventDefault();
+    var t=document.getElementById(a.getAttribute('data-sec')); if(!t) return;
+    var y=t.getBoundingClientRect().top+window.scrollY-(window.innerWidth>=900?130:84);
+    window.scrollTo({top:y,behavior:RM.matches?'auto':'smooth'}); });
+  var links=$$('a',nav), cur=-1, raf=0;
+  function spy(){ raf=0; if(!pg.classList.contains('active')) return;
+    var line=window.innerHeight*0.4, k=-1;
+    secs.forEach(function(s,i){ if(s.getBoundingClientRect().top<line) k=i; });
+    if(k===cur) return; cur=k;
+    links.forEach(function(a,i){ a.classList.toggle('is-on',i===k); });
+    if(k<0) return; var a=links[k], inr=a.parentNode;
+    inr.scrollTo({left:a.offsetLeft-inr.clientWidth/2+a.clientWidth/2,behavior:RM.matches?'auto':'smooth'}); }
+  window.addEventListener('scroll',function(){ if(!raf) raf=requestAnimationFrame(spy); },{passive:true});
+  spy();
+}
+
+/* ------------------------------------------------ a way back from every sub-room */
+function backChip(p){
+  if(IDX[p]!==undefined||p==='explore'||p==='planet') return;
+  var pg=document.getElementById('page-'+p); if(!pg||pg.__back) return; pg.__back=1;
+  var par=parentOf(p), b=document.createElement('button');
+  b.type='button'; b.className='u-chip u-chip--back u-crumb'; b.setAttribute('data-go',par);
+  b.innerHTML='<span aria-hidden="true">←</span> '+esc(LABEL[par]||'Explore');
+  var head=$(':scope > .ph',pg)||$(':scope > .hero',pg);
+  var k=head?$('.kicker,.eyebrow',head):null;
+  if(k) k.parentNode.insertBefore(b,k); else if(head) head.insertBefore(b,head.firstChild); else pg.insertBefore(b,pg.firstChild);
+}
+
+/* ------------------------------------------------------ one room, every visit */
+function onView(e){
+  var p=e&&e.detail?e.detail:view();
+  if(!seen(p)){ S.seen.push(p); }
+  if(p!=='home'||!S.last) S.last=p; S.t=Date.now(); save();
+  nextCard(p); toc(p); backChip(p); paintBtn();
+  closePanel();
+}
+document.addEventListener('rc:view',onView);
+
+/* every [data-go] and [data-journey] here routes through the site's own go() */
+document.addEventListener('click',function(e){
+  var j=e.target.closest('[data-journey]'); if(j){ e.preventDefault(); openPanel(); return; }
+  var c=e.target.closest('.u-jpanel [data-close]'); if(c){ closePanel(); return; }
+  var g=e.target.closest('.u-next [data-go],.u-jpanel [data-go],.u-toast [data-go],.u-crumb[data-go]');
+  if(g){ e.preventDefault(); var to=g.getAttribute('data-go'); closePanel(); go(to); }
+});
+
+/* ------------------------------------------------- press: ripple, spring, haptic */
+var PRESS='.btn,.nav-btn,.door,.cat4,.xsearch,.tb-act button,.ask-launch,.u-chip,.u-cta,.u-next-card,.gd-go,.gd-card,.gd-next,.gz-btn,.chip,.sheet-b,.xp-head,.adv-card,.dir-t,.lr-cover,.pcard,.rc,.nw,.lesson,.vchip,.pl-chip,.u-jp-list button,.u-toc a,.lx-more,.cotd2';
+document.addEventListener('pointerdown',function(e){
+  if(e.button>0) return;
+  var el=e.target.closest(PRESS); if(!el||el.disabled) return;
+  if(!RM.matches){
+    var cs=getComputedStyle(el); if(cs.position==='static') el.style.position='relative';
+    var w=el.querySelector(':scope > .u-ripw');
+    if(!w){ w=document.createElement('span'); w.className='u-ripw'; w.setAttribute('aria-hidden','true'); el.appendChild(w); }
+    var r=el.getBoundingClientRect(), d=Math.max(r.width,r.height)*2.2;
+    var s=document.createElement('i'); s.className='u-rip';
+    s.style.width=s.style.height=d+'px';
+    s.style.left=(e.clientX-r.left-d/2)+'px'; s.style.top=(e.clientY-r.top-d/2)+'px';
+    w.appendChild(s);
+    var kill=function(){ s.classList.add('is-out'); setTimeout(function(){ s.remove(); },600); };
+    el.addEventListener('pointerup',kill,{once:true}); el.addEventListener('pointerleave',kill,{once:true});
+    setTimeout(kill,900);
+  }
+  if(!FINE&&navigator.vibrate&&el.matches('.nav-btn,.u-next-card,.u-cta')){ try{ navigator.vibrate(6); }catch(_){} }
+},{passive:true});
+
+/* ------------------------------------------- the bar: liquid pill and sheen */
+var ind=document.getElementById('nav-ind');
+document.addEventListener('rc:view',function(){
+  if(!ind||RM.matches) return;
+  ind.classList.remove('is-liquid'); void ind.offsetWidth; ind.classList.add('is-liquid');
+});
+if(ind) ind.addEventListener('animationend',function(){ ind.classList.remove('is-liquid'); });
+if(FINE&&!RM.matches){
+  var bar=$('.tb-in'), nav=$('.bottom-nav');
+  [bar,nav].forEach(function(el){ if(!el) return; var raf=0,x=0;
     el.addEventListener('pointermove',function(e){ x=e.clientX; if(raf) return;
-      raf=requestAnimationFrame(function(){ raf=0; var r=el.getBoundingClientRect(); el.style.setProperty('--gx',(x-r.left)+'px'); }); });
-    el.addEventListener('pointerleave',function(){ el.style.removeProperty('--gx'); });
+      raf=requestAnimationFrame(function(){ raf=0; var r=el.getBoundingClientRect(); el.style.setProperty('--gx',(x-r.left)+'px');
+        if(el===nav&&bar){ var rb=bar.getBoundingClientRect(); bar.style.setProperty('--gx',(x-rb.left)+'px'); } }); });
+    el.addEventListener('pointerleave',function(){ el.style.removeProperty('--gx'); if(bar) bar.style.removeProperty('--gx'); });
   });
-  /* on wide screens the rooms sit inside the bar, so the bar's sheen follows them too */
-  var nav=els[1], bar=els[0];
-  if(nav&&bar) nav.addEventListener('pointermove',function(e){ var r=bar.getBoundingClientRect(); bar.style.setProperty('--gx',(e.clientX-r.left)+'px'); });
+}
+
+/* ------------------------------------------------------------------ start */
+function start(){
+  var act=document.getElementById('tb-act');
+  if(act&&!jBtn){ jBtn=document.createElement('button'); jBtn.type='button'; jBtn.className='u-jb'; jBtn.setAttribute('data-journey','1');
+    act.insertBefore(jBtn,act.firstChild); }
+  var pl=S.last, pt=S.t;
+  onView({detail:view()});
+  welcome(pl,pt);
+}
+/* the bar's tools are added by another script; wait for them, then start */
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',function(){ setTimeout(start,0); });
+else setTimeout(start,0);
 })();
 </script>
 </body>
