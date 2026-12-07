@@ -6458,7 +6458,16 @@ window.addEventListener('hashchange',route);
   function set(){ document.documentElement.style.setProperty('--nav-h',n.offsetHeight+'px'); }
   set(); window.addEventListener('resize',set); })();
 drawPassport();
-if(!location.hash) window.go('home',true); else route();
+/* Land on Home. A room hash left in the address bar by an earlier visit (reload,
+   restored tab, reopened app) is not a deep link; a shared link to a room or an
+   item, opened fresh, still is. */
+(function(){
+  var h=(location.hash||'').replace('#',''), item=h.indexOf('/')>0, nt='navigate';
+  try{ var e=performance.getEntriesByType('navigation')[0]; if(e) nt=e.type; }catch(_){}
+  var stale=h && !item && nt!=='navigate';
+  if(!h||stale){ try{history.replaceState(null,'',location.pathname+location.search);}catch(_){} window.go('home',true); }
+  else route();
+})();
 })();
 
 

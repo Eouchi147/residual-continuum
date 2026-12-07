@@ -20,3 +20,6 @@ D7 · 7 Dec 2026 · The site is guided as one journey of 13 core rooms (home, gu
 
 ## D8 · 7 Dec 2026 · Detail sweep (UNIFIED LAYER part 3)
 Verdict stamps became level glass status pills (dark frosted on photos). Pastel photo placeholders became calm tinted dark gradients. Dashed boxes became solid hairline glass. Quiz answers, guide step pills, numbered goals, cosmic calendar readout, thread picks, search fields and scrolly case buttons share the same glass and gold language. Reason: the owner flagged the old sticker badges as outdated and asked for every component to feel new. Dashed lines that carry meaning in charts (gaps, links, thresholds) stay dashed.
+
+## D9 · 7 Dec 2026 · Always land on Home
+The site writes the current room into the URL hash, so a reload, restored tab or reopened app came back to the last room (Sam saw Cases on open). Now a room-only hash is honoured only on a fresh navigation (a shared link); reloads and restored tabs land on Home. Item links (#room/id) still reopen their story. Nothing auto-redirects to the last room; the journey only offers.
