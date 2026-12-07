@@ -4875,6 +4875,117 @@ body:has(.topbar:not(.is-away)) .u-toc{transform:translateY(calc(var(--tb-h) + 2
 }
 @media print{.u-next,.u-toc,.u-jb,.u-toast,.u-jpanel,.u-jscrim,.u-crumb{display:none!important}}
 @media(forced-colors:active){.u-next-card,.u-chip,.u-cta,.u-toc-in,.u-jpanel{border:1px solid CanvasText!important}}
+
+/* =============================================================================
+   UNIFIED LAYER, part 3 (Dec 2026): the detail sweep. Every leftover piece of
+   the old look (rubber stamps, dashed boxes, tilted cards, heavy outlines)
+   gets the same glass language as the rest.
+   ============================================================================= */
+/* ---------- verdict badges: glass status pills, level, no rubber stamp ------ */
+.vstamp{transform:none!important;gap:6px!important;padding:6px 11px 6px 9px!important;border-radius:999px!important;
+  border:1px solid color-mix(in srgb,var(--vc,var(--text)) 38%,transparent)!important;
+  background:color-mix(in srgb,var(--vc,var(--text)) 12%,transparent)!important;
+  color:color-mix(in srgb,var(--vc,var(--text)) 78%,var(--text))!important;
+  font:600 10.5px/1 Inter,system-ui,sans-serif!important;letter-spacing:.08em!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10)!important}
+.vstamp svg{width:12px!important;height:12px!important;stroke-width:2.4!important}
+.vstamp--when,.vstamp--mys{text-transform:none!important;letter-spacing:.01em!important;font-size:11.5px!important}
+/* on photographs the pill turns to dark frosted glass so it always reads */
+.cards .pcard .xp-head>.vstamp,.jr .pcard .xp-head>.vstamp{
+  background:color-mix(in srgb,var(--vc,#fff) 16%,rgba(14,12,11,.58))!important;
+  color:color-mix(in srgb,var(--vc,#fff) 45%,#fff)!important;
+  border-color:color-mix(in srgb,var(--vc,#fff) 45%,rgba(255,255,255,.12))!important;
+  -webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 6px 18px -8px rgba(0,0,0,.6)!important}
+.cards .pcard .xp-head>.vstamp::before,.jr .pcard .xp-head>.vstamp::before{content:"";width:6px;height:6px;border-radius:50%;flex:none;
+  background:color-mix(in srgb,var(--vc,#fff) 80%,#fff);box-shadow:0 0 8px color-mix(in srgb,var(--vc,#fff) 70%,transparent)}
+.cards .pcard .xp-head>.vstamp svg,.jr .pcard .xp-head>.vstamp svg{display:none}
+.sh-v .vstamp{font-size:11.5px!important;padding:8px 14px 8px 11px!important}
+.stamp-in .vstamp,.sh-v .vstamp{animation:u-pill .55s var(--u-ease) both!important}
+@keyframes u-pill{from{opacity:0;transform:translateY(6px) scale(.94)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.stamp-in .vstamp,.sh-v .vstamp{animation:none!important}}
+/* cards no longer tilt on hover */
+.cards .pcard:hover,.cards .pcard:nth-child(even):hover,.adv-card:hover{transform:translateY(-4px)!important}
+.entry-card:hover .ec-ico{transform:scale(1.06)!important}
+.theme-t:hover{transform:none!important}
+/* ---------- photo card placeholders: calm tinted dark, never pastel -------- */
+.cards .pcard .cm,.lr-cover .cm,.lr-ph{background:linear-gradient(160deg,color-mix(in srgb,var(--c,var(--accent)) 52%,#1b1917),color-mix(in srgb,var(--c,var(--accent)) 14%,#0f0e0d))!important}
+.cards .pcard .cm svg{opacity:.2!important}
+.cards .pcard{box-shadow:0 1px 2px rgba(0,0,0,.16),0 14px 34px -18px rgba(0,0,0,.5),inset 0 0 0 1px rgba(255,255,255,.06)}
+.sh-hero{background:linear-gradient(160deg,color-mix(in srgb,var(--c,var(--accent)) 46%,#1b1917),color-mix(in srgb,var(--c,var(--accent)) 12%,#0f0e0d))!important}
+/* ---------- boxes: solid hairline glass, no dashed outlines ----------------- */
+.debate,.stamp,.wmys,.face-s,.dp-empty,.tl-ap-f,.gd-next,.gd-cn--x{
+  border:1px solid color-mix(in srgb,var(--text) 11%,transparent)!important;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--text) 5%,transparent),color-mix(in srgb,var(--text) 2%,transparent))!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.stamp{border-radius:18px!important;border-top:2px solid color-mix(in srgb,var(--c,var(--accent)) 70%,transparent)!important}
+.face-s{border-color:color-mix(in srgb,var(--ochre) 34%,transparent)!important;background:color-mix(in srgb,var(--ochre) 7%,transparent)!important}
+.tl-ap-f{border-color:color-mix(in srgb,var(--accent) 30%,transparent)!important;background:color-mix(in srgb,var(--accent) 6%,transparent)!important}
+.gd-next{border-radius:18px!important;transition:transform .35s var(--u-spring),border-color .2s,background .2s!important}
+.gd-next:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,transparent)!important}
+.flip-f{border:1px solid color-mix(in srgb,var(--carnelian) 45%,transparent)!important;background:color-mix(in srgb,var(--carnelian) 8%,var(--bg))!important}
+.flip-b{border:1px solid color-mix(in srgb,var(--malachite) 45%,transparent)!important}
+/* ---------- guide step selector: glass segmented pills ---------------------- */
+.gd-sp{border-radius:999px!important;border:1px solid color-mix(in srgb,var(--text) 10%,transparent)!important;
+  background:color-mix(in srgb,var(--text) 4%,transparent)!important;font-weight:600!important;
+  transition:transform .35s var(--u-spring),background .2s,color .2s,border-color .2s!important}
+.gd-sp:hover{background:color-mix(in srgb,var(--text) 9%,transparent)!important;color:var(--text)!important}
+.gd-sp.seen{color:var(--text)!important;border-color:color-mix(in srgb,var(--accent) 36%,transparent)!important;
+  background:color-mix(in srgb,var(--accent) 9%,transparent)!important}
+.gd-sp.on{background:linear-gradient(180deg,var(--u-gold-1),var(--u-gold-2))!important;color:var(--u-gold-ink)!important;border-color:transparent!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 16px -8px color-mix(in srgb,var(--u-gold-2) 80%,transparent)}
+.gd-steps{-webkit-backdrop-filter:blur(18px) saturate(170%)!important;backdrop-filter:blur(18px) saturate(170%)!important}
+/* ---------- numbered markers: gold glass discs ------------------------------ */
+.goal-n{border-radius:50%!important;background:linear-gradient(180deg,var(--u-gold-1),var(--u-gold-2))!important;color:var(--u-gold-ink)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px -8px color-mix(in srgb,var(--u-gold-2) 80%,transparent)}
+.goal{border-color:color-mix(in srgb,var(--text) 10%,transparent)!important;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--text) 5%,transparent),color-mix(in srgb,var(--text) 2%,transparent))!important;
+  transition:transform .35s var(--u-spring),border-color .2s}
+.goal:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 30%,transparent)!important}
+/* ---------- cosmic calendar readout: glass, not a white slab ---------------- */
+.cc-out{background:linear-gradient(180deg,color-mix(in srgb,var(--text) 8%,transparent),color-mix(in srgb,var(--text) 3%,transparent))!important;
+  color:var(--text)!important;border:1px solid color-mix(in srgb,var(--text) 12%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.08);
+  border-left:3px solid var(--u-gold-2)}
+.cc-months span{border-radius:999px!important;background:color-mix(in srgb,var(--text) 5%,transparent)!important}
+/* ---------- quiz answers: soft glass rows with a lift ----------------------- */
+.opt{border:1px solid color-mix(in srgb,var(--text) 12%,transparent)!important;
+  background:color-mix(in srgb,var(--text) 4%,transparent)!important;border-radius:18px!important;display:flex;align-items:center;gap:12px;
+  transition:transform .35s var(--u-spring),border-color .2s,background .2s!important}
+.opt:hover:not([disabled]){transform:translateY(-2px)!important;border-color:color-mix(in srgb,var(--accent) 50%,transparent)!important;
+  background:color-mix(in srgb,var(--accent) 8%,transparent)!important}
+.opt:hover:not([disabled]) .k{background:linear-gradient(180deg,var(--u-gold-1),var(--u-gold-2));color:var(--u-gold-ink)}
+.opt .k{transition:background .2s,color .2s;background:color-mix(in srgb,var(--text) 9%,transparent)!important}
+.opt.right{border-color:var(--v-solid)!important;background:color-mix(in srgb,var(--v-solid) 14%,transparent)!important}
+.opt.wrong{border-color:var(--v-debunked)!important;background:color-mix(in srgb,var(--v-debunked) 14%,transparent)!important}
+.opt.right .k{background:var(--v-solid)!important;color:#fff}.opt.wrong .k{background:var(--v-debunked)!important;color:#fff}
+.opt.right{animation:u-pill .45s var(--u-ease)}
+.opt.wrong{animation:u-shake .4s ease}
+@keyframes u-shake{25%{transform:translateX(-4px)}50%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
+@media(prefers-reduced-motion:reduce){.opt.right,.opt.wrong{animation:none}}
+.guess-range{accent-color:var(--u-gold-2)}
+/* ---------- your thread picks: glass cards, gold save, soft dismiss -------- */
+.fy-card{background:linear-gradient(180deg,color-mix(in srgb,var(--c,var(--accent)) 9%,transparent),color-mix(in srgb,var(--text) 3%,transparent) 60%)!important;
+  border:1px solid color-mix(in srgb,var(--text) 10%,transparent)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.07);
+  transition:opacity .25s ease,transform .35s var(--u-spring),border-color .2s!important}
+.fy-card::before{inset:0 0 auto 0!important;width:auto!important;height:2px!important;background:linear-gradient(90deg,var(--c,var(--accent)),transparent)!important}
+.fy-card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--c,var(--accent)) 35%,transparent)!important}
+.fy-card.saved{outline:0!important;border-color:color-mix(in srgb,var(--u-gold-2) 70%,transparent)!important;box-shadow:0 0 0 1px color-mix(in srgb,var(--u-gold-2) 50%,transparent),inset 0 1px 0 rgba(255,255,255,.07)}
+.fy-save{background:linear-gradient(180deg,var(--u-gold-1),var(--u-gold-2))!important;color:var(--u-gold-ink)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.fy-no{border:1px solid color-mix(in srgb,var(--text) 12%,transparent)!important;background:color-mix(in srgb,var(--text) 4%,transparent)!important}
+.fy-no:hover{color:var(--text)!important}
+.fy-act button{transition:transform .3s var(--u-spring)}.fy-act button:active{transform:scale(.94)}
+/* ---------- fields: one glass search input ---------------------------------- */
+#gl-q,#src-q{width:100%;height:46px;border-radius:999px!important;padding:0 18px 0 44px!important;font:500 15px Inter,system-ui,sans-serif;color:var(--text);
+  border:1px solid color-mix(in srgb,var(--text) 12%,transparent)!important;
+  background:color-mix(in srgb,var(--text) 4%,transparent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%238f8a83' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='m13 13 3.5 3.5'/%3E%3C/svg%3E") no-repeat 17px 50%!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06);outline:0;transition:border-color .2s,background-color .2s,box-shadow .2s}
+#gl-q:focus,#src-q:focus{border-color:color-mix(in srgb,var(--accent) 60%,transparent)!important;background-color:color-mix(in srgb,var(--text) 6%,transparent)!important;
+  box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 16%,transparent)}
+#gl-q::-webkit-search-cancel-button,#src-q::-webkit-search-cancel-button{filter:grayscale(1) opacity(.6)}
+/* ---------- small fixes ----------------------------------------------------- */
+.cm.gd-ph,.cm.way-ph,.cm.dir-ph,.cm.rc-ph,.cotd2>.cm{background-color:color-mix(in srgb,var(--c,var(--accent)) 38%,#171513)!important}
+.cm.gd-ph svg,.cm.way-ph svg,.cm.dir-ph svg{color:#fff;opacity:.22}
+.u-crumb{width:max-content!important;max-width:100%}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "#site", "name": "Residual Continuum", "description": "Rises and collapses, drowned coastlines, lost knowledge and the biggest open cases of the human past, weighed on evidence, not authority.", "inLanguage": "en"}, {"@type": "ItemList", "name": "Case Files", "numberOfItems": 102, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Dead Sea Scrolls: Forty Years Behind Closed Doors"}, {"@type": "ListItem", "position": 2, "name": "The Door in the Great Pyramid: Who Holds the Key?"}, {"@type": "ListItem", "position": 3, "name": "The Sphinx Surveys: Was Independent Research Shut Down?"}, {"@type": "ListItem", "position": 4, "name": "Göbekli Tepe: Why Is So Little of It Dug?"}, {"@type": "ListItem", "position": 5, "name": "The Temple Mount: The Hill No One May Dig"}, {"@type": "ListItem", "position": 6, "name": "The Unpublished Past: Finds That Never Left the Storeroom"}, {"@type": "ListItem", "position": 7, "name": "MKUltra: The CIA's Secret Drug Experiments"}, {"@type": "ListItem", "position": 8, "name": "Tuskegee: Forty Years Without Treatment"}, {"@type": "ListItem", "position": 9, "name": "Stargate: The Pentagon's Psychic Spies"}, {"@type": "ListItem", "position": 10, "name": "Roswell: A Balloon, a Secret and a Legend"}, {"@type": "ListItem", "position": 11, "name": "UAP Disclosure: What the Government Has Admitted"}, {"@type": "ListItem", "position": 12, "name": "The First Signs: Ice Age Europe's 32 Symbols"}, {"@type": "ListItem", "position": 13, "name": "Older Than Us: The First Deliberate Marks"}, {"@type": "ListItem", "position": 14, "name": "Ice Age Notation: Records Before Writing?"}, {"@type": "ListItem", "position": 15, "name": "The Same Signs Everywhere: One Source or One Brain?"}, {"@type": "ListItem", "position": 16, "name": "Kalambo Falls: Carpentry Before Our Species"}, {"@type": "ListItem", "position": 17, "name": "The Ice Age Surgeons of Borneo"}, {"@type": "ListItem", "position": 18, "name": "The First Sailors Were Not Us"}, {"@type": "ListItem", "position": 19, "name": "Old Copper: Did a Billion Pounds Vanish?"}, {"@type": "ListItem", "position": 20, "name": "Denisovan Giants: How Big Were the Lost Humans?"}, {"@type": "ListItem", "position": 21, "name": "The Cart Ruts: Railway Lines Cut in Stone"}, {"@type": "ListItem", "position": 22, "name": "The Channeled Scablands: The Flood Geologists Laughed At"}, {"@type": "ListItem", "position": 23, "name": "The Taurid Stream: A Giant Comet Still Breaking Up?"}, {"@type": "ListItem", "position": 24, "name": "The Mammoth Mystery: Did a Cataclysm Kill the Giants?"}, {"@type": "ListItem", "position": 25, "name": "Amazon Garden Cities: Lost Knowledge or Local Genius?"}, {"@type": "ListItem", "position": 26, "name": "The Bimini Road: Atlantis Pavement or Beachrock?"}, {"@type": "ListItem", "position": 27, "name": "The Orion Correlation: Giza's Pyramids and the Stars"}, {"@type": "ListItem", "position": 28, "name": "Serpent Mound: How Old Is the Great Snake?"}, {"@type": "ListItem", "position": 29, "name": "The Great Year: Did Myths Remember the Turning Sky?"}, {"@type": "ListItem", "position": 30, "name": "Sacred Measures: Is the Earth Built Into the Pyramid?"}, {"@type": "ListItem", "position": 31, "name": "Thunder Beings: Did Rock Art Record a Plasma Sky?"}, {"@type": "ListItem", "position": 32, "name": "The Edfu Texts: A Lost Homeland on a Temple Wall?"}, {"@type": "ListItem", "position": 33, "name": "The Big Void: A Hidden Space in the Great Pyramid"}, {"@type": "ListItem", "position": 34, "name": "The Diary of Merer: What the Work Crews Wrote Down"}, {"@type": "ListItem", "position": 35, "name": "The Builders' Town: Who Worked at Giza"}, {"@type": "ListItem", "position": 36, "name": "The Khafre Scans: Pillars 600 Metres Down?"}, {"@type": "ListItem", "position": 37, "name": "Chambers Under the Sphinx: A Hall of Records?"}, {"@type": "ListItem", "position": 38, "name": "The Osiris Shaft: How Old Is Giza's Water Tomb?"}, {"@type": "ListItem", "position": 39, "name": "Granite Drill Cores: Lost Machines in Ancient Egypt?"}, {"@type": "ListItem", "position": 40, "name": "Temples That Sing: Sound and Ancient Stone"}, {"@type": "ListItem", "position": 41, "name": "Cymatic Temples: Did Sound Shape the Stones?"}, {"@type": "ListItem", "position": 42, "name": "The Giza Power Plant: Tomb or Machine?"}, {"@type": "ListItem", "position": 43, "name": "Malta's Temples: Older Than the Pyramids, but Ice Age?"}, {"@type": "ListItem", "position": 44, "name": "Was There a Lost Ice Age Civilisation?"}, {"@type": "ListItem", "position": 45, "name": "The Younger Dryas Comet: Did the Sky Fall 12,900 Years Ago?"}, {"@type": "ListItem", "position": 46, "name": "The Drowned Coasts: A Continent's Worth of Lost Land"}, {"@type": "ListItem", "position": 47, "name": "The First Americans: How Clovis-First Fell"}, {"@type": "ListItem", "position": 48, "name": "The Sphinx and the Rain: Older Than Khafre?"}, {"@type": "ListItem", "position": 49, "name": "Atlantis: Plato's Island and the 9600 BCE Coincidence"}, {"@type": "ListItem", "position": 50, "name": "Stories Older Than the Sea: Australia's Drowned Coasts"}, {"@type": "ListItem", "position": 51, "name": "The Other Humans: We Were Never Alone"}, {"@type": "ListItem", "position": 52, "name": "The Shigir Idol: A Wooden Giant Older Than Göbekli Tepe"}, {"@type": "ListItem", "position": 53, "name": "Oklo: The Two-Billion-Year-Old Nuclear Reactors"}, {"@type": "ListItem", "position": 54, "name": "The Herculaneum Scrolls: Reading a Burned Library"}, {"@type": "ListItem", "position": 55, "name": "The Band of Holes: A Spreadsheet Dug Into a Mountain?"}, {"@type": "ListItem", "position": 56, "name": "Lost Scripts: The Writing Nobody Can Read"}, {"@type": "ListItem", "position": 57, "name": "The Voynich Manuscript: Language or Beautiful Nonsense?"}, {"@type": "ListItem", "position": 58, "name": "The Sea Peoples and the End of the Bronze Age"}, {"@type": "ListItem", "position": 59, "name": "The Nebra Sky Disc: A Bronze Age Map of Heaven?"}, {"@type": "ListItem", "position": 60, "name": "The Plain of Jars: Stone Vessels of the Dead?"}, {"@type": "ListItem", "position": 61, "name": "The Stone Spheres of the Diquís: Round on Purpose"}, {"@type": "ListItem", "position": 62, "name": "The Longyou Caves: Halls Carved in Silence"}, {"@type": "ListItem", "position": 63, "name": "Derinkuyu: The City Beneath Cappadocia"}, {"@type": "ListItem", "position": 64, "name": "Nan Madol: The Basalt City on the Reef"}, {"@type": "ListItem", "position": 65, "name": "The Carolina Bays: Half a Million Ovals Pointing One Way"}, {"@type": "ListItem", "position": 66, "name": "The Eye of the Sahara: Atlantis in the Desert?"}, {"@type": "ListItem", "position": 67, "name": "The Piri Reis Map: Antarctica Before the Ice?"}, {"@type": "ListItem", "position": 68, "name": "Out-of-Place Artefacts: Impossible Objects on Trial"}, {"@type": "ListItem", "position": 69, "name": "Baalbek: The Heaviest Stones Ever Moved"}, {"@type": "ListItem", "position": 70, "name": "Puma Punku: The Lego Temple of the Andes"}, {"@type": "ListItem", "position": 71, "name": "Sacsayhuamán: Walls That Fit Like a Jigsaw"}, {"@type": "ListItem", "position": 72, "name": "Egypt's Stone Vases: Too Perfect for Human Hands?"}, {"@type": "ListItem", "position": 73, "name": "The Serapeum Boxes: Tombs for Bulls, or Something Older?"}, {"@type": "ListItem", "position": 74, "name": "Gunung Padang: The Pyramid That Was Retracted"}, {"@type": "ListItem", "position": 75, "name": "Yonaguni: A Drowned Staircase Off Japan"}, {"@type": "ListItem", "position": 76, "name": "Dwarka: Krishna's City Under the Sea?"}, {"@type": "ListItem", "position": 77, "name": "Rama Setu: A Bridge Built by an Army or by the Sea?"}, {"@type": "ListItem", "position": 78, "name": "Ancient Astronauts: Credit Where Credit Is Due"}, {"@type": "ListItem", "position": 79, "name": "The Flood: One Story, Many Waters"}, {"@type": "ListItem", "position": 80, "name": "Where the Ark Came to Rest: Ararat, Judi, Durupınar"}, {"@type": "ListItem", "position": 81, "name": "Yu the Great and the Flood That Made a Dynasty"}, {"@type": "ListItem", "position": 82, "name": "ʿĀd and Iram of the Pillars: The City Under the Sands"}, {"@type": "ListItem", "position": 83, "name": "Thamud, Salih and the Houses Carved in Mountains"}, {"@type": "ListItem", "position": 84, "name": "Sodom, the People of Lut, and a Comet Paper That Fell"}, {"@type": "ListItem", "position": 85, "name": "Dhul-Qarnayn and the Wall Against Gog and Magog"}, {"@type": "ListItem", "position": 86, "name": "Moses, Pharaoh and the Sea That Stepped Back"}, {"@type": "ListItem", "position": 87, "name": "The Tower of Babel Stood in Babylon"}, {"@type": "ListItem", "position": 88, "name": "The Queen of Sheba and the Flood of the Dam"}, {"@type": "ListItem", "position": 89, "name": "King Solomon's Mines: Right Century, Whose Kingdom?"}, {"@type": "ListItem", "position": 90, "name": "The Splitting of the Moon: What a Rille Can't Tell Us"}, {"@type": "ListItem", "position": 91, "name": "Joshua's Long Day: The Oldest Eclipse on Record?"}, {"@type": "ListItem", "position": 92, "name": "The Star of Bethlehem: A Sky Worth Reading"}, {"@type": "ListItem", "position": 93, "name": "Troy: The Myth the Experts Wrote Off"}, {"@type": "ListItem", "position": 94, "name": "Vinland: The Sagas Were Right"}, {"@type": "ListItem", "position": 95, "name": "Knossos: Inside the Minotaur's Labyrinth"}, {"@type": "ListItem", "position": 96, "name": "Jericho: The Walls That Fell Too Early"}, {"@type": "ListItem", "position": 97, "name": "Gilgamesh: Was the First Epic Hero a Real King?"}, {"@type": "ListItem", "position": 98, "name": "The Library of Alexandria Did Not Burn in a Day"}, {"@type": "ListItem", "position": 99, "name": "King Arthur: A Real Hero in Britain's Dark Age?"}, {"@type": "ListItem", "position": 100, "name": "The Oracle of Delphi: Did the Earth Speak Through Her?"}, {"@type": "ListItem", "position": 101, "name": "The Shroud of Turin: The Most Tested Cloth on Earth"}, {"@type": "ListItem", "position": 102, "name": "The Ark of the Covenant: Lost, Hidden or Guarded?"}]}]}</script>
 </head>
