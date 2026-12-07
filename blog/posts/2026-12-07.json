@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-07",
+ "date": "2026-12-07",
+ "title": "chance and constraint reshaped human faces and brains",
+ "kicker": "evolution reconsidered",
+ "dek": "A new study finds random processes and biological limits, not just natural selection, drove the shift to larger brains and smaller faces.",
+ "body": [
+  "A new study published in Nature Communications challenges the idea that natural selection consistently drove human evolution. Researchers from the University of Tennessee-Knoxville and the Senckenberg Centre for Human Evolution and Palaeoenvironment examined 87 fossil skulls spanning the genus Homo, from habilis to modern sapiens. They compared the fossil data against six evolutionary models to see which best explained the changes in brain case and facial size.",
+  "The results suggest that neutral processes and long periods of stasis explain the patterns better than consistent directional selection. Random genetic drift, stabilizing selection that preserves existing traits, and biological constraints all played larger roles than scientists once thought. The lineage did not march steadily toward modern anatomy; instead, it wandered within limits.",
+  "Significant brain expansions, such as those seen in Homo heidelbergensis and later in Neanderthals and our own species, may have occurred when those constraints temporarily eased. Cultural innovation likely acted as a buffer, reducing pressure on physical traits by enabling new ways to process food and survive in diverse habitats. This allowed evolutionary change to accelerate when technology and behavior shifted.",
+  "The study does not dismiss natural selection entirely, but it repositions its role. Rather than asking why humans continuously evolved larger brains and smaller faces, the authors suggest investigating the conditions that allowed populations to break free from existing constraints. This reframing could reshape how we understand the evolution of our genus.",
+  "Neanderthal faces appear remarkably stable over long periods, while modern humans ended up with considerably smaller faces than other lineages. The researchers propose that profound behavioral shifts accompanying the emergence of Homo sapiens may have triggered the final release from constraints, producing the distinctive facial anatomy that separates us from our relatives.",
+  "The findings open new questions about the timing and triggers of evolutionary change in the human lineage. They invite a closer look at the interplay between biology, culture, and environment across deep time. Future work may pinpoint exactly when and why the limits loosened, allowing major anatomical shifts to occur.",
+  "The study relies on a rich dataset of well-preserved fossils, but it cannot yet explain the precise mechanisms that released constraints in specific periods. It also does not fully account for regional variation or the role of climate fluctuations in driving or resisting change. These gaps leave room for more targeted investigations."
+ ],
+ "doesnt_show": "It does not yet explain the precise mechanisms that released evolutionary constraints in specific periods, nor does it fully account for regional variation or the role of climate fluctuations.",
+ "settle": "Ancient DNA and better-dated fossils from critical transition periods would clarify whether cultural innovation or biological thresholds triggered the observed shifts.",
+ "firm": "plausible",
+ "related": [
+  "other-humans",
+  "ice-age-signs",
+  "first-americans"
+ ],
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+  "title": "Ancient skulls challenge decades of thinking about human evolution",
+  "date": "2026-12-01"
+ },
+ "refs": [
+  {
+   "doi": "10.1038/s41467-026-74739-w",
+   "title": "Evolutionary drivers of encephalization and facial reduction in the genus Homo",
+   "container": "Nature Communications",
+   "year": 2026,
+   "authors": [
+    "Mark Hubbe",
+    "Katerina Harvati"
+   ]
+  }
+ ],
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Milwaukee_Public_Museum_November_2023_061_%28Africa--Eastern_Africa%29.jpg/1280px-Milwaukee_Public_Museum_November_2023_061_%28Africa--Eastern_Africa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_Public_Museum_November_2023_061_(Africa--Eastern_Africa).jpg",
+  "licence": "CC BY-SA 4.0",
+  "title": "Milwaukee Public Museum November 2023 061 (Africa--Eastern Africa).jpg",
+  "credit": "Michael Barera"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
