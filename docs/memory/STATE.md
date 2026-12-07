@@ -17,6 +17,7 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The site assistant (/api/ask) answers on free models only, re-picked from OpenRouter's catalogue every 30 minutes (SETUP.md).
 - The studio: every hour Vercel Cron calls /api/studio?action=due; at each posting hour the next finished film from rc-render's films release goes to the connected networks, after the owner's yes in Approve each mode or on its own in Automatic mode (SETUP.md).
 - The films are rendered in the separate rc-render repo.
+- The redesign (7 Dec 2026): a unified glass navigation and design layer is on branch claude/project-thread-up0gfq, waiting for the owner to review the pull request (OPEN.md, item 3).
 - Two Vercel projects build every commit: residual-continuum serves residualcontinuum.com and holds the keys; residual-continuum-fdge has no keys and no domain of its own (OPEN.md, item 1).
 
 ## Not verified on 18 Nov

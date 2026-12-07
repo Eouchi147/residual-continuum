@@ -22,7 +22,7 @@ Live: https://residualcontinuum.com
 
 Weight of evidence: Established, Strong evidence, Plausible, Mixed record, Open question, Awaiting discovery, Ruled out.
 
-Bottom nav: Home, Cycles, Cases, Wonders, Explore (a floating dock on large screens). Everything else lives under Explore. Every card opens as a full-screen story sheet; the browser Back button closes it. Deep links work: `#articles/case-lost-civilization`, `#timeline/age-05`, `#faiths/faith-islam`, `#reads/read-2`.
+Navigation: Home, Guide, Cases, Wonders, Explore. On large screens they sit inside one floating frosted-glass bar with the brand, saved stops, search and theme; on phones the same rooms are a floating glass tab bar with a liquid pill that slides to the room you open. Everything else lives under Explore. Every card opens as a full-screen story sheet; the browser Back button closes it. Deep links work: `#articles/case-lost-civilization`, `#timeline/age-05`, `#faiths/faith-islam`, `#reads/read-2`.
 
 ## Speed and motion
 

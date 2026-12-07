@@ -4407,6 +4407,217 @@ button.gl[aria-expanded="true"]{background:color-mix(in srgb,var(--accent) 16%,t
 .cx-w{display:block;margin:4px 0 6px;font:500 17px/1.3 Newsreader,Georgia,serif}
 .cx p{margin:6px 0 0;font:400 14px/1.65 Inter,system-ui,sans-serif}
 .cx-l{display:block;font:600 11.5px Inter,system-ui,sans-serif;color:var(--muted);margin-bottom:1px}
+
+/* =============================================================================
+   UNIFIED LAYER (Dec 2026): one navigation, one glass, one rhythm.
+   Everything below overrides the earlier passes on purpose. Blur is kept to
+   floating layers only (the bar, the dock, the Ask button, dialogs): AUDIT.md
+   finding 1, blur over a flat field costs GPU and shows nothing.
+   ============================================================================= */
+:root{
+  --lg-bg:rgba(255,252,246,.62);
+  --lg-bg-strong:rgba(255,252,246,.82);
+  --lg-line:rgba(26,24,21,.10);
+  --lg-hi:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -1px 0 rgba(26,24,21,.04);
+  --lg-drop:0 1px 2px rgba(26,24,21,.06),0 12px 36px -12px rgba(26,24,21,.22);
+  --lg-blur:blur(22px) saturate(180%);
+  --lg-tint:rgba(26,24,21,.045);
+  --lg-tint-hover:rgba(26,24,21,.08);
+  --u-radius:20px;
+  --u-sec-gap:clamp(56px,8vw,104px);
+  --u-ease:cubic-bezier(.22,1,.36,1);
+}
+[data-theme="dark"]{
+  --lg-bg:rgba(30,28,26,.52);
+  --lg-bg-strong:rgba(22,20,19,.72);
+  --lg-line:rgba(255,244,228,.10);
+  --lg-hi:inset 0 1px 0 rgba(255,250,240,.12),inset 0 -1px 0 rgba(0,0,0,.25);
+  --lg-drop:0 1px 2px rgba(0,0,0,.3),0 18px 48px -14px rgba(0,0,0,.6);
+  --lg-tint:rgba(255,244,228,.05);
+  --lg-tint-hover:rgba(255,244,228,.09);
+}
+
+/* the shared glass: a frosted body, a hairline rim, a lit top edge, a soft drop */
+.u-glass,.tb-in,.bottom-nav,.ask-launch,.cmd{
+  background:var(--lg-bg)!important;
+  -webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);
+  border:1px solid var(--lg-line)!important;
+  box-shadow:var(--lg-hi),var(--lg-drop)!important}
+/* liquid sheen: a soft light that sits on the glass and follows the pointer */
+.tb-in{position:relative;isolation:isolate}
+.bottom-nav{isolation:isolate}
+.tb-in::before,.bottom-nav::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
+  background:
+    radial-gradient(140px 60px at var(--gx,-200px) 0%,rgba(255,255,255,.16),transparent 70%),
+    linear-gradient(180deg,rgba(255,255,255,.07),transparent 55%);
+  opacity:.9;transition:opacity .4s}
+[data-theme="light"] .tb-in::before,[data-theme="light"] .bottom-nav::before{
+  background:radial-gradient(140px 60px at var(--gx,-200px) 0%,rgba(255,255,255,.7),transparent 70%),linear-gradient(180deg,rgba(255,255,255,.5),transparent 55%)}
+
+/* ---------- top bar: a floating capsule on every screen ---------------------- */
+.topbar,.topbar.is-stuck,[data-theme="dark"] .topbar.is-stuck{background:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-bottom-color:transparent!important;box-shadow:none!important}
+.topbar{pointer-events:none;view-transition-name:none!important}
+.tb-in{view-transition-name:rc-top}
+.topbar .tb-in{pointer-events:auto}
+.tb-in{width:100%;height:52px;margin-top:8px;border-radius:999px;padding:0 6px 0 14px;max-width:1180px;
+  transition:max-width .6s var(--u-ease),box-shadow .4s,background-color .4s,transform .5s var(--u-ease)}
+.topbar.is-stuck .tb-in{background:var(--lg-bg-strong)!important}
+.tb-brand{padding:6px 4px;border-radius:999px}
+.tb-act{gap:2px}
+.tb-act button,.tb-act .cmd-t,.tb-act .theme-t,.tb-act .tb-mt{width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;
+  border-radius:999px!important;background:transparent!important;border:0!important;box-shadow:none!important;color:var(--text)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+  transition:background-color .25s,transform .45s var(--spring,var(--u-ease))!important}
+.tb-act button:hover{background:var(--lg-tint-hover)!important;transform:none!important}
+.tb-act button:active{transform:scale(.9)!important}
+.tb-crumb{font-size:10.5px}
+
+/* ---------- the dock: a floating glass tab bar on phones and tablets -------- */
+@media(max-width:899px){
+  :root{--nav-h:84px}
+  .bottom-nav{left:10px!important;right:10px!important;bottom:calc(10px + env(safe-area-inset-bottom))!important;border-radius:26px!important;
+    padding:5px!important}
+  .nav-btn{min-height:54px;border-radius:21px}
+  .nav-ind{border-radius:21px!important;top:5px}
+  .nav-btn .dot{display:none}
+  .nav-btn .lbl{font-size:10px;letter-spacing:.06em}
+  body{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+  .ask-launch{bottom:calc(var(--nav-h) + 12px + env(safe-area-inset-bottom))!important}
+  .tb-in{margin-left:-6px;margin-right:-6px}
+  /* a story sheet dims the whole page; the dock stays above the dim and below the sheet */
+  .sheet-scrim{bottom:0!important}
+  .bottom-nav{z-index:59!important}
+}
+
+/* ---------- wide screens: one bar holds brand, rooms and tools -------------- */
+@media(min-width:900px){
+  :root{--tb-h:68px;--nav-h:0px}
+  .tb-in{height:54px;margin-top:10px}
+  .topbar.is-stuck .tb-in{max-width:1080px}
+  /* the dock moves up into the capsule; its own glass falls away */
+  .bottom-nav{top:calc(env(safe-area-inset-top) + 13px)!important;bottom:auto!important;left:50%!important;right:auto!important;
+    transform:translateX(-50%)!important;min-width:0!important;width:auto!important;padding:4px!important;border-radius:999px!important;
+    background:transparent!important;border-color:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+    z-index:46!important}
+  .bottom-nav::before{display:none}
+  .nav-btn{min-width:0!important;min-height:40px!important;height:40px;padding:0 15px!important;border-radius:999px!important;gap:7px!important}
+  .nav-btn .nav-ic{display:none}
+  .nav-btn .dot{display:none}
+  .nav-btn .lbl{font:500 14px/1 Inter,system-ui,sans-serif!important;letter-spacing:-.005em!important;text-transform:none!important}
+  .nav-btn.active .lbl{font-weight:600!important}
+  .nav-ind{height:40px!important;border-radius:999px!important}
+  [data-theme="light"] .nav-ind{background:rgba(26,24,21,.07);box-shadow:inset 0 0 0 1px rgba(26,24,21,.06)}
+  body{padding-bottom:48px!important}
+  .ask-launch{bottom:calc(24px + env(safe-area-inset-bottom))!important}
+  .sheet{top:24px!important;bottom:24px!important}
+  .sheet-scrim{bottom:0!important}
+  .topbar.is-away,.topbar.is-away .tb-in{transform:none!important}
+}
+/* tight desktops: keep the mark, drop the wordmark so the rooms never collide */
+@media(min-width:900px) and (max-width:1099px){.tb-name{display:none}}
+/* roomy desktops: search becomes a real field in the bar */
+@media(min-width:1240px){
+  .tb-act .cmd-t{width:auto!important;padding:0 10px 0 12px!important;gap:8px;background:var(--lg-tint)!important;margin-right:4px}
+  .tb-act .cmd-t .cmd-t-l{display:inline!important;font:500 13px/1 Inter,system-ui,sans-serif;color:var(--muted)}
+  .tb-act .cmd-t .cmd-k{display:inline-block!important;font:600 10.5px/1 Inter,system-ui,sans-serif;padding:4px 6px;border-radius:6px;background:var(--lg-tint-hover);color:var(--muted);border:0}
+}
+
+/* ---------- the opening scene runs up under the floating bar -------------- */
+#page-home{padding-top:0!important}
+#page-home>.story{margin-top:calc(-1 * (var(--tb-h) + env(safe-area-inset-top)))!important}
+@media(max-width:899px){#page-home .story-stage{padding-top:0}}
+@media(min-width:900px){
+  #page-home .story-stage{top:0!important;height:100vh!important;height:100svh!important}
+  #page-home .gz--intro{padding-top:calc(var(--tb-h) + 24px)}
+  #page-home .gz-count{top:calc(var(--tb-h) + 18px)!important}
+  #page-home .story-in>.pyr-sky{top:0!important;height:100vh!important;height:100svh!important}
+}
+
+/* ---------- Ask: a glass pill that matches the bar -------------------------- */
+.ask-launch{border-radius:999px!important;color:var(--text)!important}
+.ask-launch:hover{background:var(--lg-bg-strong)!important}
+
+/* ---------- room headers: no seam where the photo ends ---------------------- */
+.ph--cine>.ph-bg,.ph.ph--cine::before{-webkit-mask-image:linear-gradient(180deg,#000 50%,transparent);mask-image:linear-gradient(180deg,#000 50%,transparent)}
+.ph--cine .kicker{display:inline-flex;align-items:center;gap:10px}
+/* the older rooms get the same header as the rest */
+#page-atlas>.hero,#page-support>.hero{padding:clamp(96px,14vw,150px) 0 clamp(20px,3vw,32px);text-align:left}
+#page-atlas>.hero h1,#page-support>.hero h1,
+#page-passages>h1.serif,#page-persistence>h1.serif,#page-dispatches>h1.serif{
+  font:700 clamp(44px,7.4vw,84px)/.96 Newsreader,Georgia,serif!important;letter-spacing:-.03em!important;margin:0 0 16px!important;text-wrap:balance}
+#page-passages>.eyebrow:first-child,#page-persistence>.eyebrow:first-child,#page-dispatches>.eyebrow:first-child{margin-top:clamp(96px,14vw,150px)}
+#page-atlas>.hero .sub,#page-support>.hero .sub{font-size:clamp(16.5px,1.7vw,20px);line-height:1.55;max-width:56ch;color:var(--muted)}
+
+/* ---------- one section rhythm ---------------------------------------------- */
+.page>.sec{margin-top:var(--u-sec-gap)}
+.page>.sec:first-of-type{margin-top:clamp(28px,4vw,48px)}
+.sec .kicker{letter-spacing:.18em}
+.sec .sec-sub{max-width:60ch;margin-top:8px}
+
+/* ---------- quick links under a header: one row of glass chips -------------- */
+.sy-links{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 10px;margin:4px 0 18px!important;
+  -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
+.sy-links::-webkit-scrollbar{display:none}
+.sy-links .btn{flex:none;white-space:nowrap;min-height:40px;padding:0 16px;border-radius:999px;font-size:14px;font-weight:500;
+  background:var(--lg-tint)!important;border:1px solid var(--lg-line)!important;color:var(--text)!important;box-shadow:var(--lg-hi);
+  transition:background-color .25s,transform .45s var(--spring,var(--u-ease))}
+.sy-links .btn:hover{background:var(--lg-tint-hover)!important;transform:translateY(-1px)}
+.sy-links .btn:active{transform:scale(.96)}
+@media(min-width:1100px){.sy-links{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none}}
+
+/* ---------- search field on Explore ----------------------------------------- */
+.xsearch{border-radius:999px!important;background:var(--lg-tint)!important;border:1px solid var(--lg-line)!important;box-shadow:var(--lg-hi)!important;
+  transition:background-color .25s,border-color .25s,transform .45s var(--spring,var(--u-ease))}
+.xsearch:hover{background:var(--lg-tint-hover)!important;border-color:color-mix(in srgb,var(--accent) 40%,var(--lg-line))!important}
+
+/* ---------- doors (photo cards): calmer tint, glass label, one hover -------- */
+.door{border-radius:var(--u-radius)!important;box-shadow:0 1px 2px rgba(0,0,0,.18),0 14px 34px -18px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.06)}
+.door .cm{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 58%,#1b1917),color-mix(in srgb,var(--c) 16%,#0f0e0d))!important}
+.door .cm svg{opacity:.22;color:#fff}
+.door::after{background:linear-gradient(180deg,rgba(10,9,8,0) 34%,rgba(10,9,8,.28) 58%,color-mix(in srgb,var(--c) 18%,rgba(10,9,8,.88)) 100%)!important;opacity:1!important}
+.door::before{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;pointer-events:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px rgba(255,255,255,.07)}
+.door-tx{color:#fff}
+.door-n{background:rgba(18,16,14,.38)!important;color:#fff!important;border:1px solid rgba(255,255,255,.18);
+  -webkit-backdrop-filter:blur(12px) saturate(160%);backdrop-filter:blur(12px) saturate(160%);font-weight:600!important}
+.door:hover,.door:nth-child(even):hover{transform:translateY(-4px)!important;box-shadow:0 2px 4px rgba(0,0,0,.2),0 24px 48px -20px rgba(0,0,0,.65),inset 0 0 0 1px rgba(255,255,255,.1)}
+.door:active{transform:scale(.97)!important}
+
+/* ---------- category cards on Cases: tinted glass instead of solid candy ---- */
+.cat4,[data-theme="dark"] .cat4{
+  background:
+    radial-gradient(140% 90% at 0% 0%,color-mix(in srgb,var(--c) 30%,transparent),transparent 62%),
+    linear-gradient(180deg,var(--lg-tint),transparent)!important;
+  color:var(--text)!important;border:1px solid color-mix(in srgb,var(--c) 26%,var(--lg-line))!important;border-radius:var(--u-radius)!important;
+  box-shadow:var(--lg-hi),0 10px 30px -18px rgba(0,0,0,.5)!important}
+.cat4 svg{color:var(--c);opacity:1!important}
+.cat4 small{color:var(--muted);opacity:1!important}
+.cat4-n{color:color-mix(in srgb,var(--c) 70%,var(--text))}
+.cat4:hover{transform:translateY(-3px)!important;border-color:color-mix(in srgb,var(--c) 50%,transparent)!important}
+.cat4.on,.cat4[aria-pressed="true"]{background:color-mix(in srgb,var(--c) 26%,transparent)!important;border-color:var(--c)!important}
+
+/* ---------- dialogs pick up the same glass ---------------------------------- */
+.cmd{background:var(--lg-bg-strong)!important;border-radius:22px!important}
+
+/* ---------- motion: small, springy, and only when asked for ------------------ */
+@media(prefers-reduced-motion:no-preference){
+  /* the pill squashes as it slides, like a drop of liquid */
+  .mo .nav-ind.is-liquid{animation:u-liquid .6s var(--u-ease)}
+  @keyframes u-liquid{0%{scale:1 1}30%{scale:1.08 .82}62%{scale:.97 1.05}100%{scale:1 1}}
+  /* the bar settles in on first load */
+  .mo .tb-in{animation:u-drop .9s var(--u-ease) both}
+  .mo .bottom-nav{animation:u-rise .9s .08s var(--u-ease) both}
+  @media(min-width:900px){.mo .bottom-nav{animation:u-fade .9s .15s var(--u-ease) both}}
+  @keyframes u-drop{from{opacity:0;transform:translateY(-14px) scale(.98)}to{opacity:1;transform:none}}
+  @keyframes u-rise{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
+  @keyframes u-fade{from{opacity:0}to{opacity:1}}
+  .mo .ask-launch .ask-mark{animation:u-breathe 4.8s ease-in-out infinite}
+  @keyframes u-breathe{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 0%,transparent)}50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 18%,transparent)}}
+}
+@media(prefers-reduced-motion:reduce){
+  .tb-in,.bottom-nav,.nav-ind,.door,.cat4,.sy-links .btn{animation:none!important;transition:none!important}
+}
+/* print and forced colours keep working */
+@media print{.tb-in,.bottom-nav{box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}
+@media(forced-colors:active){.tb-in,.bottom-nav,.ask-launch,.cat4,.sy-links .btn{border:1px solid CanvasText!important}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "#site", "name": "Residual Continuum", "description": "Rises and collapses, drowned coastlines, lost knowledge and the biggest open cases of the human past, weighed on evidence, not authority.", "inLanguage": "en"}, {"@type": "ItemList", "name": "Case Files", "numberOfItems": 102, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Dead Sea Scrolls: Forty Years Behind Closed Doors"}, {"@type": "ListItem", "position": 2, "name": "The Door in the Great Pyramid: Who Holds the Key?"}, {"@type": "ListItem", "position": 3, "name": "The Sphinx Surveys: Was Independent Research Shut Down?"}, {"@type": "ListItem", "position": 4, "name": "Göbekli Tepe: Why Is So Little of It Dug?"}, {"@type": "ListItem", "position": 5, "name": "The Temple Mount: The Hill No One May Dig"}, {"@type": "ListItem", "position": 6, "name": "The Unpublished Past: Finds That Never Left the Storeroom"}, {"@type": "ListItem", "position": 7, "name": "MKUltra: The CIA's Secret Drug Experiments"}, {"@type": "ListItem", "position": 8, "name": "Tuskegee: Forty Years Without Treatment"}, {"@type": "ListItem", "position": 9, "name": "Stargate: The Pentagon's Psychic Spies"}, {"@type": "ListItem", "position": 10, "name": "Roswell: A Balloon, a Secret and a Legend"}, {"@type": "ListItem", "position": 11, "name": "UAP Disclosure: What the Government Has Admitted"}, {"@type": "ListItem", "position": 12, "name": "The First Signs: Ice Age Europe's 32 Symbols"}, {"@type": "ListItem", "position": 13, "name": "Older Than Us: The First Deliberate Marks"}, {"@type": "ListItem", "position": 14, "name": "Ice Age Notation: Records Before Writing?"}, {"@type": "ListItem", "position": 15, "name": "The Same Signs Everywhere: One Source or One Brain?"}, {"@type": "ListItem", "position": 16, "name": "Kalambo Falls: Carpentry Before Our Species"}, {"@type": "ListItem", "position": 17, "name": "The Ice Age Surgeons of Borneo"}, {"@type": "ListItem", "position": 18, "name": "The First Sailors Were Not Us"}, {"@type": "ListItem", "position": 19, "name": "Old Copper: Did a Billion Pounds Vanish?"}, {"@type": "ListItem", "position": 20, "name": "Denisovan Giants: How Big Were the Lost Humans?"}, {"@type": "ListItem", "position": 21, "name": "The Cart Ruts: Railway Lines Cut in Stone"}, {"@type": "ListItem", "position": 22, "name": "The Channeled Scablands: The Flood Geologists Laughed At"}, {"@type": "ListItem", "position": 23, "name": "The Taurid Stream: A Giant Comet Still Breaking Up?"}, {"@type": "ListItem", "position": 24, "name": "The Mammoth Mystery: Did a Cataclysm Kill the Giants?"}, {"@type": "ListItem", "position": 25, "name": "Amazon Garden Cities: Lost Knowledge or Local Genius?"}, {"@type": "ListItem", "position": 26, "name": "The Bimini Road: Atlantis Pavement or Beachrock?"}, {"@type": "ListItem", "position": 27, "name": "The Orion Correlation: Giza's Pyramids and the Stars"}, {"@type": "ListItem", "position": 28, "name": "Serpent Mound: How Old Is the Great Snake?"}, {"@type": "ListItem", "position": 29, "name": "The Great Year: Did Myths Remember the Turning Sky?"}, {"@type": "ListItem", "position": 30, "name": "Sacred Measures: Is the Earth Built Into the Pyramid?"}, {"@type": "ListItem", "position": 31, "name": "Thunder Beings: Did Rock Art Record a Plasma Sky?"}, {"@type": "ListItem", "position": 32, "name": "The Edfu Texts: A Lost Homeland on a Temple Wall?"}, {"@type": "ListItem", "position": 33, "name": "The Big Void: A Hidden Space in the Great Pyramid"}, {"@type": "ListItem", "position": 34, "name": "The Diary of Merer: What the Work Crews Wrote Down"}, {"@type": "ListItem", "position": 35, "name": "The Builders' Town: Who Worked at Giza"}, {"@type": "ListItem", "position": 36, "name": "The Khafre Scans: Pillars 600 Metres Down?"}, {"@type": "ListItem", "position": 37, "name": "Chambers Under the Sphinx: A Hall of Records?"}, {"@type": "ListItem", "position": 38, "name": "The Osiris Shaft: How Old Is Giza's Water Tomb?"}, {"@type": "ListItem", "position": 39, "name": "Granite Drill Cores: Lost Machines in Ancient Egypt?"}, {"@type": "ListItem", "position": 40, "name": "Temples That Sing: Sound and Ancient Stone"}, {"@type": "ListItem", "position": 41, "name": "Cymatic Temples: Did Sound Shape the Stones?"}, {"@type": "ListItem", "position": 42, "name": "The Giza Power Plant: Tomb or Machine?"}, {"@type": "ListItem", "position": 43, "name": "Malta's Temples: Older Than the Pyramids, but Ice Age?"}, {"@type": "ListItem", "position": 44, "name": "Was There a Lost Ice Age Civilisation?"}, {"@type": "ListItem", "position": 45, "name": "The Younger Dryas Comet: Did the Sky Fall 12,900 Years Ago?"}, {"@type": "ListItem", "position": 46, "name": "The Drowned Coasts: A Continent's Worth of Lost Land"}, {"@type": "ListItem", "position": 47, "name": "The First Americans: How Clovis-First Fell"}, {"@type": "ListItem", "position": 48, "name": "The Sphinx and the Rain: Older Than Khafre?"}, {"@type": "ListItem", "position": 49, "name": "Atlantis: Plato's Island and the 9600 BCE Coincidence"}, {"@type": "ListItem", "position": 50, "name": "Stories Older Than the Sea: Australia's Drowned Coasts"}, {"@type": "ListItem", "position": 51, "name": "The Other Humans: We Were Never Alone"}, {"@type": "ListItem", "position": 52, "name": "The Shigir Idol: A Wooden Giant Older Than Göbekli Tepe"}, {"@type": "ListItem", "position": 53, "name": "Oklo: The Two-Billion-Year-Old Nuclear Reactors"}, {"@type": "ListItem", "position": 54, "name": "The Herculaneum Scrolls: Reading a Burned Library"}, {"@type": "ListItem", "position": 55, "name": "The Band of Holes: A Spreadsheet Dug Into a Mountain?"}, {"@type": "ListItem", "position": 56, "name": "Lost Scripts: The Writing Nobody Can Read"}, {"@type": "ListItem", "position": 57, "name": "The Voynich Manuscript: Language or Beautiful Nonsense?"}, {"@type": "ListItem", "position": 58, "name": "The Sea Peoples and the End of the Bronze Age"}, {"@type": "ListItem", "position": 59, "name": "The Nebra Sky Disc: A Bronze Age Map of Heaven?"}, {"@type": "ListItem", "position": 60, "name": "The Plain of Jars: Stone Vessels of the Dead?"}, {"@type": "ListItem", "position": 61, "name": "The Stone Spheres of the Diquís: Round on Purpose"}, {"@type": "ListItem", "position": 62, "name": "The Longyou Caves: Halls Carved in Silence"}, {"@type": "ListItem", "position": 63, "name": "Derinkuyu: The City Beneath Cappadocia"}, {"@type": "ListItem", "position": 64, "name": "Nan Madol: The Basalt City on the Reef"}, {"@type": "ListItem", "position": 65, "name": "The Carolina Bays: Half a Million Ovals Pointing One Way"}, {"@type": "ListItem", "position": 66, "name": "The Eye of the Sahara: Atlantis in the Desert?"}, {"@type": "ListItem", "position": 67, "name": "The Piri Reis Map: Antarctica Before the Ice?"}, {"@type": "ListItem", "position": 68, "name": "Out-of-Place Artefacts: Impossible Objects on Trial"}, {"@type": "ListItem", "position": 69, "name": "Baalbek: The Heaviest Stones Ever Moved"}, {"@type": "ListItem", "position": 70, "name": "Puma Punku: The Lego Temple of the Andes"}, {"@type": "ListItem", "position": 71, "name": "Sacsayhuamán: Walls That Fit Like a Jigsaw"}, {"@type": "ListItem", "position": 72, "name": "Egypt's Stone Vases: Too Perfect for Human Hands?"}, {"@type": "ListItem", "position": 73, "name": "The Serapeum Boxes: Tombs for Bulls, or Something Older?"}, {"@type": "ListItem", "position": 74, "name": "Gunung Padang: The Pyramid That Was Retracted"}, {"@type": "ListItem", "position": 75, "name": "Yonaguni: A Drowned Staircase Off Japan"}, {"@type": "ListItem", "position": 76, "name": "Dwarka: Krishna's City Under the Sea?"}, {"@type": "ListItem", "position": 77, "name": "Rama Setu: A Bridge Built by an Army or by the Sea?"}, {"@type": "ListItem", "position": 78, "name": "Ancient Astronauts: Credit Where Credit Is Due"}, {"@type": "ListItem", "position": 79, "name": "The Flood: One Story, Many Waters"}, {"@type": "ListItem", "position": 80, "name": "Where the Ark Came to Rest: Ararat, Judi, Durupınar"}, {"@type": "ListItem", "position": 81, "name": "Yu the Great and the Flood That Made a Dynasty"}, {"@type": "ListItem", "position": 82, "name": "ʿĀd and Iram of the Pillars: The City Under the Sands"}, {"@type": "ListItem", "position": 83, "name": "Thamud, Salih and the Houses Carved in Mountains"}, {"@type": "ListItem", "position": 84, "name": "Sodom, the People of Lut, and a Comet Paper That Fell"}, {"@type": "ListItem", "position": 85, "name": "Dhul-Qarnayn and the Wall Against Gog and Magog"}, {"@type": "ListItem", "position": 86, "name": "Moses, Pharaoh and the Sea That Stepped Back"}, {"@type": "ListItem", "position": 87, "name": "The Tower of Babel Stood in Babylon"}, {"@type": "ListItem", "position": 88, "name": "The Queen of Sheba and the Flood of the Dam"}, {"@type": "ListItem", "position": 89, "name": "King Solomon's Mines: Right Century, Whose Kingdom?"}, {"@type": "ListItem", "position": 90, "name": "The Splitting of the Moon: What a Rille Can't Tell Us"}, {"@type": "ListItem", "position": 91, "name": "Joshua's Long Day: The Oldest Eclipse on Record?"}, {"@type": "ListItem", "position": 92, "name": "The Star of Bethlehem: A Sky Worth Reading"}, {"@type": "ListItem", "position": 93, "name": "Troy: The Myth the Experts Wrote Off"}, {"@type": "ListItem", "position": 94, "name": "Vinland: The Sagas Were Right"}, {"@type": "ListItem", "position": 95, "name": "Knossos: Inside the Minotaur's Labyrinth"}, {"@type": "ListItem", "position": 96, "name": "Jericho: The Walls That Fell Too Early"}, {"@type": "ListItem", "position": 97, "name": "Gilgamesh: Was the First Epic Hero a Real King?"}, {"@type": "ListItem", "position": 98, "name": "The Library of Alexandria Did Not Burn in a Day"}, {"@type": "ListItem", "position": 99, "name": "King Arthur: A Real Hero in Britain's Dark Age?"}, {"@type": "ListItem", "position": 100, "name": "The Oracle of Delphi: Did the Earth Speak Through Her?"}, {"@type": "ListItem", "position": 101, "name": "The Shroud of Turin: The Most Tested Cloth on Earth"}, {"@type": "ListItem", "position": 102, "name": "The Ark of the Covenant: Lost, Hidden or Guarded?"}]}]}</script>
 </head>
@@ -10225,6 +10436,28 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
 window.addEventListener('pagehide',leave);
 view();
 }catch(e){}})();
+</script>
+<script>
+/* unified layer: liquid pill and glass sheen (Dec 2026) */
+(function(){
+  var RM=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var ind=document.getElementById('nav-ind');
+  document.addEventListener('rc:view',function(){
+    if(!ind||RM.matches) return;
+    ind.classList.remove('is-liquid'); void ind.offsetWidth; ind.classList.add('is-liquid');
+  });
+  if(ind) ind.addEventListener('animationend',function(){ ind.classList.remove('is-liquid'); });
+  if(RM.matches||!window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  var els=[document.querySelector('.tb-in'),document.querySelector('.bottom-nav')];
+  els.forEach(function(el){ if(!el) return; var raf=0, x=0;
+    el.addEventListener('pointermove',function(e){ x=e.clientX; if(raf) return;
+      raf=requestAnimationFrame(function(){ raf=0; var r=el.getBoundingClientRect(); el.style.setProperty('--gx',(x-r.left)+'px'); }); });
+    el.addEventListener('pointerleave',function(){ el.style.removeProperty('--gx'); });
+  });
+  /* on wide screens the rooms sit inside the bar, so the bar's sheen follows them too */
+  var nav=els[1], bar=els[0];
+  if(nav&&bar) nav.addEventListener('pointermove',function(e){ var r=bar.getBoundingClientRect(); bar.style.setProperty('--gx',(e.clientX-r.left)+'px'); });
+})();
 </script>
 </body>
 </html>
