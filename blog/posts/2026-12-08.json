@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-08",
+ "date": "2026-12-08",
+ "title": "royal burial chamber found inside sahura's pyramid",
+ "kicker": "archaeology revealed",
+ "dek": "Centuries of reconstruction crumbled as the true chamber emerged from rubble.",
+ "body": [
+  "The Pyramid of Sahura at Abusir has guarded its secrets beneath tons of fallen stone. For nearly two hundred years, the central room was mistaken for the pharaoh's final resting place. Now, a conservation project launched in 2019 has proved that room was only an antechamber. The real burial chamber lies beyond, accessed through a doorway in the western wall.",
+  "Inside the burial chamber, massive limestone beams from a three-layered gabled ceiling still span the space. One suspended beam measures about nine metres long and weighs roughly 80 tonnes. After stabilizing the precarious masonry, archaeologists cleared metres of accumulated rubble to reveal the chamber's true scale. The room measures 8.85 by 3.65 metres, a floor area of about 32.3 square metres, making it the largest securely documented royal burial chamber from the 5th and 6th Dynasties.",
+  "Sections of the ceiling and walls survived in surprisingly good condition. Four massive limestone beams from the first layer of the ceiling remain in their original positions. The western wall and part of the northern wall are constructed from fine white Tura limestone. Near the western end, a square pit cut into the original floor was intended for the royal canopic chest. The pit is 0.72 metres square and 0.27 metres deep, its edges damaged from ancient disturbance.",
+  "Excavations uncovered substantial fragments of a royal basalt sarcophagus. One lid fragment, found upside down near the entrance, measures 1.28 by 0.60 metres. Beneath it, remnants of rope were discovered, though researchers note its date and relationship to the fragment's movement remain unestablished. A larger chest fragment, found about 2.2 metres from the western wall, preserves part of the base and two adjoining sides, indicating the original sarcophagus was carved from a massive basalt block.",
+  "Numerous smaller sarcophagus fragments were scattered throughout the chamber, some displaced into the neighbouring antechamber. Chisel marks on surviving limestone indicate that parts of the burial chamber were deliberately attacked, likely by ancient tomb robbers. Beneath the original position of the sarcophagus, an opening in the limestone floor contains additional pieces of basalt, suggesting the robbers dismantled the coffin while searching for concealed goods.",
+  "This discovery fundamentally rewrites the accepted reconstruction of Sahura's pyramid. Earlier investigators, beginning with John Perring in 1837, interpreted the accessible central room as the burial chamber because the western extension remained hidden beneath collapse. The new findings show that room served as an antechamber connecting the burial chamber to the west with a corridor and eight magazines to the east. The identification is supported by the chamber entrance, surviving walls and floor, ceiling beams, canopic-chest pit and sarcophagus fragments.",
+  "The findings provide the first archaeologically documented view of Sahura's actual burial place. They offer new evidence for understanding royal pyramid architecture during Egypt's early 5th Dynasty. The project demonstrates how modern conservation can resolve problems created by centuries of collapse and quarrying."
+ ],
+ "doesnt_show": "The exact date of the burial and the canopic chest's contents remain unknown.",
+ "settle": "Radiocarbon dating of the rope fragments and slag analysis of the basalt could confirm the chamber's chronology and robbers' activity.",
+ "firm": "strong",
+ "related": [
+  "sphinx-surveys",
+  "temple-mount-access",
+  "ice-age-signs"
+ ],
+ "source": {
+  "name": "HeritageDaily",
+  "url": "https://www.heritagedaily.com/2026/12/archaeologists-identify-royal-burial-chamber-inside-pharaoh-sahuras-pyramid/160268",
+  "title": "Archaeologists identify royal burial chamber inside Pharaoh Sahura’s pyramid",
+  "date": "2026-12-04"
+ },
+ "refs": [
+  {
+   "doi": "10.1177/03075133261496303",
+   "title": "The Discovery of the Burial Chamber of Sahura’s Pyramid at Abusir: New Architectural and Archaeological Evidence",
+   "container": "The Journal of Egyptian Archaeology",
+   "year": 2026,
+   "authors": [
+    "Mohamed Ismail Khaled"
+   ]
+  }
+ ],
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Taposiris_Magna_Lighthouse_02.JPG/1280px-Taposiris_Magna_Lighthouse_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Taposiris_Magna_Lighthouse_02.JPG",
+  "licence": "CC BY-SA 3.0",
+  "title": "Taposiris Magna Lighthouse 02.JPG",
+  "credit": "Einsamer Schütze"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
