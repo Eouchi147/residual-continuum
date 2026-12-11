@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-11",
+ "date": "2026-12-11",
+ "title": "Iron Age monuments form a flower of circles in western France",
+ "kicker": "Monumental pattern",
+ "dek": "Forty-four enclosures arranged in a distinctive flower-like layout reveal a level of planning that challenges assumptions about Iron Age societies in the region.",
+ "body": [
+  "Archaeologists in western France have mapped a complex of 44 prehistoric monuments arranged in a pattern that resembles a flower from above. Circular enclosures sit at the center while larger open structures radiate outward like petals, creating a deliberate geometric design across the landscape.",
+  "The monuments were identified through aerial survey and geophysical prospection rather than excavation. Their layout suggests a single coordinated design rather than gradual accumulation, implying that Iron Age communities here could organize labor and surveying at a scale rarely attributed to them in current textbooks.",
+  "Each circular enclosure measures tens of meters across. The surrounding petal structures are open, lacking the ditches and banks that define the central rings. This contrast in form hints at different functions: the circles may have enclosed space for gatherings or rituals while the petals framed processional routes or marked boundaries visible from a distance.",
+  "No verified radiocarbon dates or artifact assemblages have been published for the site. The Iron Age attribution rests on morphological comparison with known enclosures in the region. Without direct dating, the complex could span multiple phases or even earlier periods, a possibility the current evidence cannot rule out.",
+  "The flower pattern itself is unusual in the European Iron Age record. Most known enclosures appear singly or in loose clusters. A radial design of this clarity suggests either a powerful central authority capable of imposing a plan or a shared cosmological template that guided construction across generations.",
+  "Western France holds dense concentrations of later prehistoric monuments, yet few have been surveyed with the resolution applied here. The discovery raises the likelihood that other planned landscapes remain hidden beneath modern fields, detectable only through the same non-invasive methods.",
+  "HeritageDaily reports the investigation but does not name the research team, the specific commune, or the institution directing the work. The absence of a peer-reviewed publication means the interpretation rests on a press summary rather than detailed stratigraphic or chronological data."
+ ],
+ "doesnt_show": "The summary provides no direct dates, no excavation results, and no artifact evidence to confirm the Iron Age attribution or the sequence of construction.",
+ "settle": "Targeted excavation with radiocarbon sampling from ditch fills and structural features would establish the chronology and test whether the flower pattern was built in a single phase.",
+ "firm": "plausible",
+ "related": [
+  "plain-of-jars",
+  "cart-ruts",
+  "amazon-cities"
+ ],
+ "source": {
+  "name": "HeritageDaily",
+  "url": "https://www.heritagedaily.com/2026/12/iron-age-flower-of-monumental-enclosures-investigated-in-france/160313",
+  "title": "Iron Age ‘flower’ of monumental enclosures investigated in France",
+  "date": "2026-12-09"
+ },
+ "refs": [],
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Western_Jackdaw_2025_05_23_03.jpg/1280px-Western_Jackdaw_2025_05_23_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Western_Jackdaw_2025_05_23_03.jpg",
+  "licence": "CC BY 4.0",
+  "title": "Western Jackdaw 2025 05 23 03.jpg",
+  "credit": "Alexis Lours"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
