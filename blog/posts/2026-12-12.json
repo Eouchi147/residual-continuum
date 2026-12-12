@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-12",
+ "date": "2026-12-12",
+ "title": "Ethiopia site shows earliest elephant butchery at 2.6 million years old",
+ "kicker": "Early tool use",
+ "dek": "Archaeologists in Ethiopia have identified the oldest known evidence of hominins butchering an elephant, dating to around 2.6 million years ago.",
+ "body": [
+  "Archaeologists working in Ethiopia have identified the oldest known evidence of hominins butchering an elephant, pushing the timeline for large animal processing back to around 2.6 million years ago. The discovery places early stone tool manufacture directly beside a massive carcass, suggesting a tight link between toolmaking and access to high calorie meat.",
+  "The site yields stone artifacts found in direct association with elephant remains. Researchers report that the tools and bones occur together in the same sedimentary context, indicating that hominins were knapping and using implements at the spot where the animal died or was brought down.",
+  "Dating of the deposits points to an age of roughly 2.6 million years. This aligns with the earliest widely recognized stone tool industries in East Africa and extends the record of proboscidean exploitation deeper into the Pliocene than previously documented.",
+  "The team argues that the spatial relationship between the flaked stones and the elephant skeleton supports a butchery interpretation rather than a coincidental accumulation. Cut marks on bone surfaces and percussion damage on the tools are cited as key lines of evidence for hominin agency.",
+  "If confirmed, the find suggests that early members of the genus Homo or their immediate ancestors were capable of organizing the transport of raw material to a carcass site and systematically processing a multi ton animal. That behavior implies planning depth and social coordination not always attributed to the earliest toolmakers.",
+  "The discovery adds a new data point to the debate over when hominins became regular large game processors. Earlier sites have yielded stone tools and fragmentary animal bones but few show such a clear association between a complete elephant carcass and an in situ tool assemblage.",
+  "HeritageDaily reports the finding based on the team's field observations and preliminary analysis. No peer reviewed publication with a verified DOI has been provided in the source material so the full analytical details remain to be independently assessed."
+ ],
+ "doesnt_show": "The report does not show the full taphonomic analysis, the specific hominin species responsible, or whether the elephant was hunted or scavenged.",
+ "settle": "A peer reviewed publication with detailed cut mark microscopy, refitting of the stone assemblage, and secure geochronology would settle the interpretation.",
+ "firm": "plausible",
+ "related": [
+  "other-humans",
+  "megafauna-extinction",
+  "first-americans"
+ ],
+ "source": {
+  "name": "HeritageDaily",
+  "url": "https://www.heritagedaily.com/2026/12/2-6-million-year-old-site-reveals-earliest-known-elephant-butchery/160319",
+  "title": "2.6-million-year-old site reveals earliest known elephant butchery",
+  "date": "2026-12-10"
+ },
+ "refs": [],
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ethiopia_Banna_tribe_kids.jpg/1280px-Ethiopia_Banna_tribe_kids.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Ethiopia_Banna_tribe_kids.jpg",
+  "licence": "CC BY-SA 4.0",
+  "title": "Ethiopia Banna tribe kids.jpg",
+  "credit": "WAVRIK"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
