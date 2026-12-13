@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-13",
+ "date": "2026-12-13",
+ "title": "Neanderthal tools and a 12,000-year-old settlement share a Normandy hillside",
+ "kicker": "Deep time overlap",
+ "dek": "Excavations near Évreux reveal Neanderthal stone tools in ancient soils beneath a Late Glacial campsite dated to roughly 10,000 BC.",
+ "body": [
+  "Archaeologists working on the outskirts of Évreux in northern France have uncovered a rare vertical sequence of human occupation. The team found stone tools associated with Neanderthals locked in much older sediments, then traced a later settlement layer up to the surface dating to the Late Glacial period around 10,000 BC.",
+  "The site sits on a hillside where erosion and soil formation have stacked distinct archaeological horizons. In the deeper strata, the stone tool forms and manufacturing techniques point to Neanderthal authorship. Above them, a well-defined occupation floor yields evidence of hunter-gatherer groups who returned after the last glacial maximum.",
+  "No single discovery rewrites the timeline, but the superposition is valuable. It shows two very different human populations exploiting the same landscape across a massive climate transition. The Neanderthal layer represents a world before the Younger Dryas cold snap. The upper settlement belongs to people who navigated the rapid warming that followed.",
+  "The excavation reports the Late Glacial date as approximately 10,000 BC based on the archaeological context of the upper layer. The Neanderthal material rests in underlying soils that are clearly older, though the summary does not specify a numerical age for that deeper horizon.",
+  "Such stratified sites are uncommon in this part of Normandy. Most known Neanderthal finds come from cave contexts or isolated surface scatters. Here, the open-air setting and the clear separation of layers give researchers a cleaner read on behavioral change across the Middle to Upper Paleolithic transition.",
+  "The stone tool assemblages differ sharply. The lower industry relies on prepared-core Levallois methods typical of Neanderthals. The upper kit shifts toward bladelet production and microliths, hallmarks of the Final Paleolithic groups who recolonized northern Europe as the ice sheets retreated.",
+  "Faunal remains and sediment analysis from the upper layer suggest a tundra-steppe environment giving way to birch and pine. That environmental proxy matches the broader regional sequence for the Allerød interstadial. The Neanderthal layer formed under colder, more unstable conditions, though the summary does not detail its paleoenvironmental indicators."
+ ],
+ "doesnt_show": "The summary does not provide direct dates for the Neanderthal layer, nor does it describe the dating methods used for either horizon. It also does not report whether ancient DNA or protein analysis was attempted on any human remains.",
+ "settle": "Direct dating of the Neanderthal horizon and paleoenvironmental reconstruction for both layers would clarify the time gap and the adaptive challenges each population faced.",
+ "firm": "plausible",
+ "related": [
+  "other-humans",
+  "drowned-coasts",
+  "younger-dryas-impact"
+ ],
+ "source": {
+  "name": "HeritageDaily",
+  "url": "https://www.heritagedaily.com/2026/12/neanderthal-tools-and-12000-year-old-settlement-found-in-normandy/160304",
+  "title": "Neanderthal tools and 12,000-year-old settlement found in Normandy",
+  "date": "2026-12-08"
+ },
+ "refs": [],
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/John_Sell_Cotman_-_Chateau_Navarre%2C_near_Evreux%2C_Normandy_-_Google_Art_Project.jpg/1280px-John_Sell_Cotman_-_Chateau_Navarre%2C_near_Evreux%2C_Normandy_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Sell_Cotman_-_Chateau_Navarre,_near_Evreux,_Normandy_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "title": "John Sell Cotman - Chateau Navarre, near Evreux, Normandy - Google Art Project.jpg",
+  "credit": "John Sell Cotman"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
