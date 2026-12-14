@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-14",
+ "date": "2026-12-14",
+ "title": "LiDAR reveals 88 star mounds on Samoa's eastern coast",
+ "kicker": "Samoan archaeology",
+ "dek": "A National University of Samoa team has ground-truthed 25 of 88 LiDAR-detected star mounds in Aleipata district, the first systematic study of these unique Sāmoan features.",
+ "body": [
+  "On the eastern tip of Upolu, laser light pierced the canopy and found geometry. National LiDAR maps had already flagged 88 star mounds packed into 31 square kilometres of Aleipata district, a density that made the area an obvious first target for the newly formed Aleipata Star Mounds Project.",
+  "The project runs out of the National University of Samoa's Centre for Samoan Studies. Over two field seasons in 2024 and 2025, a research team walked the LiDAR coordinates, identifying, mapping and measuring 25 of the 88 mounds. They recorded composition, condition and spatial patterns for each feature.",
+  "Star mounds exist only in the Sāmoan archipelago. Their name comes from the radiating arms or platforms that give each mound a stellate plan when seen from above. Until now, distribution data relied on earlier surveys that could not penetrate dense vegetation or cover large areas systematically.",
+  "LiDAR changed that. The national dataset gave the team a census before they set foot in the field. The 88 mounds cluster on the eastern end of Upolu, suggesting Aleipata was a focal zone for whatever practice built these structures.",
+  "The 25 mounds examined so far represent the first stage of a larger programme. The team argues that ground-truthing the full LiDAR catalogue will let them test whether mound size, arm count or orientation correlate with topography, visibility or settlement patterns.",
+  "No dates are reported in this initial publication. The study presents morphological and distributional data only. Chronology, function and cultural meaning remain open questions for later phases of the project.",
+  "The work is notable for being led from the Centre for Samoan Studies at the National University of Samoa, with fieldwork conducted by Samoan researchers on Sāmoan soil. The dataset will be expanded as the project returns to the remaining 63 mounds."
+ ],
+ "doesnt_show": "The study does not provide any radiocarbon or other chronological dates for the mounds. It does not establish who built them, when, or for what purpose.",
+ "settle": "Excavation and dating of a representative sample of the 88 mounds would establish a chronology and allow functional hypotheses to be tested.",
+ "firm": "strong",
+ "related": [],
+ "source": {
+  "name": "Archaeology in Oceania",
+  "url": "https://doi.org/10.1002/arco.70037",
+  "title": "The Aleipata Star Mounds Project: New Data on Distribution",
+  "date": "2026-12-09"
+ },
+ "refs": [
+  {
+   "doi": "10.1002/arco.70037",
+   "title": "The Aleipata Star Mounds Project: New Data on Distribution",
+   "container": "Archaeology in Oceania",
+   "year": 2026,
+   "authors": [
+    "Dionne Fonotī",
+    "Greg Jackmond",
+    "Brian T. Alofaituli"
+   ]
+  }
+ ],
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/ISS012-E-23604_NASA_East_Upolu.jpg/1280px-ISS012-E-23604_NASA_East_Upolu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS012-E-23604_NASA_East_Upolu.jpg",
+  "licence": "Public domain",
+  "title": "ISS012-E-23604 NASA East Upolu.jpg",
+  "credit": "NASA uploaded by Teinesavaii"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}

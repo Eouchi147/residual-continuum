@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-13T04:30:45.280Z",
+ "updated": "2026-12-14T04:30:49.150Z",
  "posts": [
+  {
+   "id": "2026-12-14",
+   "date": "2026-12-14",
+   "title": "LiDAR reveals 88 star mounds on Samoa's eastern coast",
+   "kicker": "Samoan archaeology",
+   "dek": "A National University of Samoa team has ground-truthed 25 of 88 LiDAR-detected star mounds in Aleipata district, the first systematic study of these unique Sāmoan features.",
+   "firm": "strong",
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/ISS012-E-23604_NASA_East_Upolu.jpg/1280px-ISS012-E-23604_NASA_East_Upolu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "ISS012-E-23604 NASA East Upolu.jpg"
+   },
+   "source": "Archaeology in Oceania",
+   "source_url": "https://doi.org/10.1002/arco.70037",
+   "source_title": "The Aleipata Star Mounds Project: New Data on Distribution"
+  },
   {
    "id": "2026-12-13",
    "date": "2026-12-13",
