@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-18",
+ "date": "2026-12-18",
+ "title": "Cave walls hold human DNA from thousands of years ago",
+ "kicker": "Ancient genetics",
+ "dek": "Researchers recovered mitochondrial DNA from painted and unpainted rock surfaces in Iberian caves, linking some samples to Western hunter-gatherers.",
+ "body": [
+  "Scientists have shown for the first time that cave walls can preserve ancient human DNA for thousands of years. The discovery emerged from the First Art project, a collaboration among institutions in Spain, Portugal, the United Kingdom, China, and Germany, working with the Max Planck Institute for Evolutionary Anthropology. The team originally set out to date and analyze the chemistry of early cave art, then expanded to ask whether prehistoric humans left genetic traces on the rock itself.",
+  "Researchers examined 24 rock art panels across 11 caves, sampling painted surfaces, unpainted wall fragments, sediments, bones, and a rare prehistoric airbrush made from a bird bone found in Altamira Cave. They targeted mineral crusts covering pigment, simple markings, hand stencils, and figurative painting fragments. The samples came from sites including Escoural Cave in Portugal and Covarón Cave in northern Spain.",
+  "Of 54 samples analyzed, five yielded authentic ancient human mitochondrial DNA. Mitochondrial DNA exists in many copies per cell, making it more likely to survive in degraded material. A calcite crust over pigment on Panel 11 in Escoural Cave returned human DNA. Two unpainted wall fragments from a deeper passage in the same cave and two unpainted samples near rock art in Covarón Cave also succeeded. These unpainted samples had been collected as negative controls.",
+  "Two of the positive samples contained only human mitochondrial DNA with no detectable animal DNA. The researchers argue this points to direct deposition, possibly through saliva or other bodily fluids during pigment application. The other three positive samples held a mixture of human and animal DNA, which may have reached the walls indirectly through water or sediment movement rather than direct contact.",
+  "Three samples carried predominantly female DNA, one carried mostly male DNA, and the fifth could not be assigned a biological sex. Nuclear DNA analysis of the two Covarón samples confirmed they came from modern humans linked to a population known as Western hunter-gatherers, who lived in Europe before farming spread. The genetic profile matches earlier findings from ancient populations on the Iberian Peninsula.",
+  "The prehistoric airbrush from Altamira Cave yielded no ancient human DNA. The team attributes this to extensive modern human contamination from decades of handling combined with the tiny amount of material sampled. The result underscores how easily ancient genetic traces can be obscured on objects that have been repeatedly touched since excavation.",
+  "Senior author Matthias Meyer, a paleogeneticist at the Max Planck Institute, says the study changes where researchers can look for ancient DNA. The team recovered genetic material not only from pigmented areas but from cave walls showing no visible sign of past human activity. This opens questions about who touched a given wall, their sex, their population affiliation, and how far they ventured into deep cave systems.",
+  "First author Alba Bossoms Mesa, a doctoral researcher at the Max Planck Institute, emphasizes that the DNA traces cannot yet be directly connected to the creation of rock art. Hipólito Collado Giraldo, an archaeologist and rock art specialist with the Extremadura Government who assembled the First Art team, notes the approach could reveal how people used caves and where they left their marks without disturbing archaeological deposits."
+ ],
+ "doesnt_show": "The DNA recovered cannot be directly linked to the artists who made the paintings. The samples are too few to establish population patterns or confirm whether the genetic traces come from art creation, ritual, exploration, or other activities.",
+ "settle": "Larger sample sets from more caves with secure archaeological contexts and direct dating of the mineral crusts would test whether wall DNA reliably reflects the artists or other visitors.",
+ "firm": "strong",
+ "related": [
+  "ice-age-signs",
+  "oldest-marks",
+  "ice-age-writing"
+ ],
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+  "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+  "date": "2026-12-17"
+ },
+ "refs": [
+  {
+   "doi": "10.1038/s41467-026-74234-2",
+   "title": "Investigating ancient human DNA preservation on cave walls and in rock art",
+   "container": "Nature Communications",
+   "year": 2026,
+   "authors": [
+    "Alba Bossoms Mesa",
+    "Elena Essel",
+    "Louisa Jáuregui",
+    "Aurore Galtier",
+    "Elena I. Zavala",
+    "Kevin Nota",
+    "Merlin Szymanski",
+    "Julia Zorn"
+   ]
+  }
+ ],
+ "image": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Hieroglyph_A5-ALT_18D_-_M%C3%B6ller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Hieroglyph_A5-ALT_18D_-_M%C3%B6ller.png",
+  "licence": "Public domain",
+  "title": "Hieroglyph A5-ALT 18D - Möller.png",
+  "credit": "scribes in Ancient Egypt"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}

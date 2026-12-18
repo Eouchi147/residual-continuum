@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-17T04:31:10.272Z",
+ "updated": "2026-12-18T04:30:49.044Z",
  "posts": [
+  {
+   "id": "2026-12-18",
+   "date": "2026-12-18",
+   "title": "Cave walls hold human DNA from thousands of years ago",
+   "kicker": "Ancient genetics",
+   "dek": "Researchers recovered mitochondrial DNA from painted and unpainted rock surfaces in Iberian caves, linking some samples to Western hunter-gatherers.",
+   "firm": "strong",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Hieroglyph_A5-ALT_18D_-_M%C3%B6ller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "Hieroglyph A5-ALT 18D - Möller.png"
+   },
+   "source": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+   "source_title": "Ancient cave walls have been hiding human DNA for thousands of years"
+  },
   {
    "id": "2026-12-17",
    "date": "2026-12-17",
