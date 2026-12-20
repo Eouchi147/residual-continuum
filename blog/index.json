@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-19T04:30:48.715Z",
+ "updated": "2026-12-20T04:33:40.726Z",
  "posts": [
+  {
+   "id": "2026-12-20",
+   "date": "2026-12-20",
+   "title": "Lead ink makes carbonized scrolls readable",
+   "kicker": "X-ray, AI, ancient ink",
+   "dek": "Traces of lead in Herculaneum papyri could let researchers virtually unroll fragile scrolls without destroying them.",
+   "firm": "plausible",
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Antigua_ciudad_de_Herculano%2C_Italia%2C_2023-03-27%2C_DD_141.jpg/1280px-Antigua_ciudad_de_Herculano%2C_Italia%2C_2023-03-27%2C_DD_141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Antigua ciudad de Herculano, Italia, 2023-03-27, DD 141.jpg"
+   },
+   "source": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+   "source_title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets"
+  },
   {
    "id": "2026-12-19",
    "date": "2026-12-19",

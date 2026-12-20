@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-20",
+ "date": "2026-12-20",
+ "title": "Lead ink makes carbonized scrolls readable",
+ "kicker": "X-ray, AI, ancient ink",
+ "dek": "Traces of lead in Herculaneum papyri could let researchers virtually unroll fragile scrolls without destroying them.",
+ "body": [
+  "A team from the University of California, Berkeley, and the National Institute of Standards and Technology reports that lead in ancient Roman ink may finally help read the Herculaneum scrolls. The scrolls were carbonized by Mount Vesuvius in 79 CE, turning them into brittle lumps that resist physical opening. Both the ink and the papyrus are mostly carbon, which makes standard X-ray imaging unable to tell them apart. The researchers found that even small amounts of lead in the ink stand out clearly against the carbon background.",
+  "To test their idea, the team created experimental scrolls. They wrote on fresh papyrus with inks containing lead, then heated them to mimic volcanic carbonization. Using X-ray fluorescence, they detected lead at every concentration. They then combined X-ray tomography with custom software to recover the written words inside the carbonized lumps. Because the experimental scrolls contained known text, the researchers could also use them to train and refine their virtual unrolling algorithms. This dual approach, detecting lead and improving the software, could unlock many previously unreadable manuscripts.",
+  "The Herculaneum papyri were buried under 65 to 70 feet of volcanic material when Vesuvius erupted. Earlier attempts to read them using X-ray tomography have had limited success because the ink and substrate share similar atomic compositions. The new work specifically targets the lead content as a chemical marker. If lead is present, it creates a detectable contrast that could guide researchers to the most promising candidates for virtual unrolling. The method does not work on scrolls that lack lead in their ink, but many surviving examples may contain it.",
+  "The findings were published in PLOS One by Douglas Seiler, Jacob Michael LaManna, David Kreimer, and colleagues. The work at NIST was funded by the Department of Commerce, Radiation Physics Division, and the Center for Neutron Research. The open-access publication ensures that other scholars can immediately test the screening method on their own collections. The researchers emphasize that this is a screening tool, not a complete reading solution, but it represents a significant step forward for the field.",
+  "The team cautions that many scrolls may have been written with carbon-based inks that contain no lead. Those manuscripts will remain difficult to read with this particular method. Additionally, the lead detection step adds time and cost to the workflow, which may limit its use for very large collections. The experimental scrolls provide a valuable training set, but real ancient materials may behave differently under X-ray exposure. The authors call for further testing on actual Herculaneum fragments to confirm the technique's reliability."
+ ],
+ "doesnt_show": "The method cannot read scrolls that were written with carbon-only inks, and it does not yet provide full text recovery without additional physical or computational work.",
+ "settle": "Confirmation of lead detection and readable text on actual Herculaneum papyri in situ would settle whether the technique is broadly applicable.",
+ "firm": "plausible",
+ "related": [
+  "herculaneum-scrolls"
+ ],
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+  "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+  "date": "2026-12-16"
+ },
+ "refs": [
+  {
+   "doi": "10.1371/journal.pone.0353485",
+   "title": "A model carbonized papyrus scroll opens a novel path to identifying readable scrolls of the Herculaneum Library",
+   "container": "PLOS One",
+   "year": 2026,
+   "authors": [
+    "Douglas Seiler",
+    "Jacob Michael LaManna",
+    "Michael McOsker",
+    "David Kreimer",
+    "Michael Cyrus Daugherty",
+    "Jens Dopke"
+   ]
+  }
+ ],
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Antigua_ciudad_de_Herculano%2C_Italia%2C_2023-03-27%2C_DD_141.jpg/1280px-Antigua_ciudad_de_Herculano%2C_Italia%2C_2023-03-27%2C_DD_141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Antigua_ciudad_de_Herculano,_Italia,_2023-03-27,_DD_141.jpg",
+  "licence": "CC BY-SA 4.0",
+  "title": "Antigua ciudad de Herculano, Italia, 2023-03-27, DD 141.jpg",
+  "credit": "Diego Delso"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
