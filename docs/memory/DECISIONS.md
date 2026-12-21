@@ -32,3 +32,6 @@ The owner asked for a "Website by Busier.ca" link on all his websites. It is the
 
 ## D12 · 21 Dec 2026 · The daily writer may only say what its source says
 All 82 daily posts were checked against their sources. Free models had invented places, institutions, dates and measurements, mostly when the story page could not be read, and copied source wording at other times. 29 posts were rewritten, others corrected, 28 repeats removed (one entry per find), unrelated images removed. api/_check.js now refuses a draft with names or numbers missing from the source, or copied wording; unread stories are skipped; the minimum length dropped from 380 to 170 words, because a floor rewards padding.
+
+## D13 · 21 Dec 2026 · December 2026 findings, and what counts as solid
+The Greenland platinum spike and the age of Monte Verde moved from solid to disputed, because each now has a published challenge. No verdict changed. Alexander's tomb enters as an open question, not a find: no name, coffin or body is reported and nothing is peer reviewed. Findings known only from press or project reports are described as reported.

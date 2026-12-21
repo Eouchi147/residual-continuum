@@ -11,14 +11,14 @@ Live: https://residualcontinuum.com
 | Home | A scroll story: the Great Pyramid is built chapter by chapter, with callouts and a running tally of what is documented and what is still unexplained |
 | Living Earth | 49 turning points over 4.5 billion years: climate, animals, plants, the planet and humans side by side, a live globe that changes era by era, four gauges (temperature, CO2, oxygen, sea level) with uncertainty, and the Earth's one-day clock |
 | Cycles | 13 ages over 300,000 years (rise, fall, reset), an interactive chart with Greenland temperature and sea level, and a long read for each age |
-| Open Cases | 57 cases in five groups: the Lost Ice Age World, Mysteries of the Earth, Impossible Megaliths, Peoples of the Sacred Texts, and Legends and Relics. Sacred-text cases also rate each text's own words line by line |
+| Open Cases | 105 cases in twelve groups, among them the Lost Ice Age World, Mysteries of the Earth, Impossible Megaliths, Peoples of the Sacred Texts, and Legends and Relics. Sacred-text cases also rate each text's own words line by line |
 | Faiths | Twelve religious traditions in their own words: their claims (faith kept apart from testable history), how their scriptures reached us with a six-part textual record that starts with how close each text stands to its founder and whether it keeps the founder's own language, and where they meet: 14 shared themes, 20 shared figures and 14 lineages |
 | Long reads | Two full, footnoted investigations (the flood horizon, Göbekli Tepe) in their own reading room with progress and contents |
 | Wonders | 24 deep dives with animated step-through drawings, counters, timelines and rated debates |
-| People | 26 real people known from bones, footprints, letters and complaints |
+| People | 27 real people known from bones, footprints, letters and complaints |
 | Witnesses | How ancient and sacred texts survived (Quran, Hebrew Bible, New Testament, Vedas, Homer, Gilgamesh and more), plus 22 texts and finds |
 | How we weigh evidence | The rules, the two meters, when the experts were wrong, when the challengers were wrong, and every source |
-| Map, Play, Lab | 107 map pins, a quiz and guess-the-year game, and interactive data |
+| Map, Play, Lab | 156 map pins, a quiz and guess-the-year game, and interactive data |
 
 Weight of evidence: Established, Strong evidence, Plausible, Mixed record, Open question, Awaiting discovery, Ruled out.
 

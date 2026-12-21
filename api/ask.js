@@ -97,7 +97,7 @@ taught: rises and collapses, drowned coastlines, lost knowledge, and old
 stories and sacred texts that may remember real events. It covers Cycles
 (thirteen ages of rise and fall over 300,000 years), Living Earth (49 turning
 points of climate, animals and plants over 4.5 billion years and what each did
-to the planet and to people), Open Cases (99 cases: signs
+to the planet and to people), Open Cases (105 cases: signs
 across the world, including Genevieve von Petzinger's Ice Age signs; the
 files of the challengers Graham Hancock, Randall Carlson, Jimmy Corsetti of
 Bright Insight, Michael Button and Tyler Engle of Bass Forge, each weighed; Who Controls the Evidence (gatekeeping of sites, finds and data, above all in Egypt and Israel) and What Governments Did (MKUltra, Tuskegee, Stargate, Roswell, UAP), with on-record facts kept apart from off-record claims; the lost Ice Age world, mysteries of the Earth, impossible megaliths, peoples of the sacred

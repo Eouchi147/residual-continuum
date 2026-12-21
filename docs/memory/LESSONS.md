@@ -15,3 +15,5 @@ L4 · 17 Nov 2026 · The duplicate check read a field the writer never stored: i
 L5 · 21 Dec 2026 · "Never invent" in a prompt did not stop free models inventing: the 10 Dec post moved an Austrian find to Hungary, with a made-up museum and year. Rule: check generated text against its source in code, never write from a headline alone, and never set a word minimum that the facts cannot fill.
 
 L6 · 21 Dec 2026 · Image search on loose terms attached a jackdaw to a French dig and local people to an elephant find. Rule: attach an image only when its file is named after the site; otherwise show none.
+
+L7 · 21 Dec 2026 · Three published cases were missing from the assistant's reading list, and the case counts in README and api/ask.js were stale (57 and 99, with 102 live). Rule: a new page is finished only when every list and count that names it is updated in the same commit.
