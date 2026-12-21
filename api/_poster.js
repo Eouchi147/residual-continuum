@@ -121,6 +121,7 @@ export async function finishPending(ctx) {
       touched = true;
       out.push({ key, net, ok: !!n.ok, pending: !!n.pending });
       if (n.ok) await log("posted", { film: rec.film, net, url: n.url || "", finished: true });
+      else if (!n.pending) await log("failed", { film: rec.film, net, error: n.error || "", finished: true });
     }
     if (touched) await writeSlot(rec);
   }

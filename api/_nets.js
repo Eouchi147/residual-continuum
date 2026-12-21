@@ -77,6 +77,22 @@ async function readPiece(id, a, b, state) {
   throw new Error("the film could not be read from the render farm");
 }
 
+/* How long a film runs, in seconds. The plan carries a length for the chapter
+   clips only, so for every other film it is read from the file itself (the mvhd
+   box, at the head of the mp4). null when it cannot be read. */
+export function mp4Seconds(buf) {
+  const i = buf.indexOf("mvhd", 0, "latin1");
+  if (i < 4 || i + 36 > buf.length) return null;
+  const v1 = buf[i + 4] === 1;
+  const scale = buf.readUInt32BE(i + (v1 ? 24 : 16));
+  const ticks = v1 ? Number(buf.readBigUInt64BE(i + 28)) : buf.readUInt32BE(i + 20);
+  return scale && ticks ? ticks / scale : null;
+}
+async function filmSeconds(f) {
+  if (Number(f.dur) > 0) return Number(f.dur);
+  try { return mp4Seconds(await readPiece(f.id, 0, 65535, {})); } catch { return null; }
+}
+
 /* ================================================================ YouTube */
 const G_TOKEN = "https://oauth2.googleapis.com/token";
 const gid = () => env("GOOGLE_CLIENT_ID") || env("YT_CLIENT_ID");
@@ -216,6 +232,14 @@ async function metaExchange(code, net) {
   if (ig && ig.id) await putTok("instagram", { igId: ig.id, token: page.access_token, who: "@" + (ig.username || "") });
   return { ok: true, who: page.name + (ig && ig.id ? " + Instagram @" + ig.username : " (no Instagram professional account is linked to this Page yet)") };
 }
+/* the reason Facebook gives, from whichever phase failed */
+const fbWhy = st => {
+  for (const k of ["uploading_phase", "processing_phase", "publishing_phase"]) {
+    const p = (st && st[k]) || {}, e = p.error || (Array.isArray(p.errors) && p.errors[0]);
+    if (e) return clip(String(e.message || e.code || e), 160);
+  }
+  return "";
+};
 async function fbStatus(videoId, tok, tries = 1) {
   let last = { ok: false, pending: { fb: videoId } };
   for (let i = 0; i < tries; i++) {
@@ -225,7 +249,7 @@ async function fbStatus(videoId, tok, tries = 1) {
     const ph = String((j.status && j.status.video_status) || "").toLowerCase();
     const url = j.permalink_url ? (/^https?:/.test(j.permalink_url) ? j.permalink_url : "https://www.facebook.com" + j.permalink_url) : "";
     if (ph === "ready" || (j.published === true && ph !== "error" && ph !== "processing")) return { ok: true, id: videoId, url };
-    if (ph === "error") return { ok: false, error: "Facebook could not process the reel" };
+    if (["error", "upload_failed", "expired"].includes(ph)) return { ok: false, error: "Facebook could not process the video (" + (fbWhy(j.status) || ph) + ")" };
     last = { ok: false, pending: { fb: videoId }, note: "Facebook is processing the reel" };
   }
   return last;
@@ -240,9 +264,11 @@ const facebook = {
   exchange: code => metaExchange(code, "facebook"),
   async send(f, w, ctx) {
     const t = await getTok("facebook"); if (!t) return { ok: false, skipped: "Facebook is not connected" };
-    /* Reels through the API take 3 to 90 seconds: a longer vertical film (a
-       chapter clip) goes up as a Page video, which Facebook shows as a reel */
-    if (f.kind === "long" || Number(f.dur) > 88) return fbLong(f, w, t, ctx, null);
+    /* Reels through the API take 3 to 90 seconds. A longer vertical film goes up
+       as a Page video, and so does one whose length could not be read: that
+       route has no such limit. Every main Short runs past 90 seconds. */
+    const secs = f.kind === "long" ? null : await filmSeconds(f);
+    if (!secs || secs > 88) return fbLong(f, w, t, ctx, null);
     const st = await jfetch(`${GRAPH}/${t.pageId}/video_reels`, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + t.token }, body: JSON.stringify({ upload_phase: "start" }) });
     if (!st.ok || !st.j || !st.j.video_id || !st.j.upload_url) return { ok: false, error: "Facebook start: " + said(st.j, st.t, "http " + st.r.status) };
     const up = await jfetch(st.j.upload_url, { method: "POST", headers: { authorization: "OAuth " + t.token, file_url: doorUrl(f.id) } });
@@ -308,10 +334,14 @@ async function igPublish(t, cid) {
   }
   return { ok: false, pending: { ig: cid }, note: "Instagram is still processing the reel" };
 }
+/* code: Instagram's state for the reel ("" when it did not answer); why: its own words */
 async function igStatus(t, cid) {
-  const s = await jfetch(`${GRAPH}/${cid}?fields=status_code`, { headers: { authorization: "Bearer " + t.token } });
-  return (s.j && s.j.status_code) || "";
+  const s = await jfetch(`${GRAPH}/${cid}?fields=status_code,status`, { headers: { authorization: "Bearer " + t.token } });
+  const code = (s.j && s.j.status_code) || "";
+  return { code, why: code ? clip(String(s.j.status || ""), 160) : said(s.j, s.t, "http " + s.r.status) };
 }
+const igFailed = s => ({ ok: false, error: "Instagram could not process the video (" + s.code + (s.why ? ": " + s.why : "") + ")" });
+const IG_MAX = 300e6;                                     // Instagram's limit for a reel's file
 const instagram = {
   label: "Instagram Reels", kind: "oauth", vars: ["META_APP_ID", "META_APP_SECRET"], via: "facebook",
   ready: metaReady,
@@ -319,25 +349,27 @@ const instagram = {
   exchange: code => metaExchange(code, "instagram"),
   async send(f, w, ctx) {
     const t = await getTok("instagram"); if (!t) return { ok: false, skipped: "Instagram is not connected (connect Facebook with an Instagram professional account linked to the Page)" };
+    let size = 0; try { size = await filmSize(f.id); } catch { }
+    if (size > IG_MAX) return { ok: false, fatal: true, error: "the film is " + Math.round(size / 1e6) + " MB and Instagram takes 300 MB at most: it needs a smaller render" };
     const c = await jfetch(`${GRAPH}/${t.igId}/media`, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + t.token },
       body: JSON.stringify({ media_type: "REELS", video_url: doorUrl(f.id), caption: w.text, share_to_feed: true }) });
     if (!c.ok || !c.j || !c.j.id) return { ok: false, error: "Instagram container: " + said(c.j, c.t, "http " + c.r.status) };
     const cid = c.j.id, t0 = Date.now();
     while (Date.now() - t0 < 45e3 && (!ctx || ctx.left() > 25e3)) {
       await sleep(3000);
-      const code = await igStatus(t, cid);
-      if (code === "FINISHED") return igPublish(t, cid);
-      if (code === "ERROR" || code === "EXPIRED") return { ok: false, error: "Instagram could not process the video (" + code + ")" };
+      const s = await igStatus(t, cid);
+      if (s.code === "FINISHED") return igPublish(t, cid);
+      if (s.code === "ERROR" || s.code === "EXPIRED") return igFailed(s);
     }
     return { ok: false, pending: { ig: cid }, note: "Instagram is still processing; it is published on the next run" };
   },
   async finish(p) {
     const t = await getTok("instagram"); if (!t) return { ok: false, error: "Instagram is not connected" };
-    const cid = p.ig || p; const code = await igStatus(t, cid);
-    if (code === "PUBLISHED") return { ok: true, id: cid };
-    if (code === "FINISHED") return igPublish(t, cid);
-    if (code === "ERROR" || code === "EXPIRED") return { ok: false, error: "Instagram could not process the video (" + code + ")" };
-    return { ok: false, pending: p };
+    const cid = p.ig || p; const s = await igStatus(t, cid);
+    if (s.code === "PUBLISHED") return { ok: true, id: cid };
+    if (s.code === "FINISHED") return igPublish(t, cid);
+    if (s.code === "ERROR" || s.code === "EXPIRED") return igFailed(s);
+    return s.code ? { ok: false, pending: p } : { ok: false, pending: p, note: "Instagram did not give the reel's state: " + s.why };
   },
 };
 
