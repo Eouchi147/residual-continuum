@@ -1,25 +1,20 @@
 {
  "id": "2026-12-21",
  "date": "2026-12-21",
- "title": "a monumental drain beneath jerusalem",
- "kicker": "ancient engineering",
- "dek": "A 2,800-year-old drainage channel has been uncovered, reshaping views of city life in the First Temple period.",
+ "title": "A monumental drain ran beneath Iron Age Jerusalem",
+ "kicker": "Ancient engineering",
+ "dek": "A stone channel 156 metres long, cut into the heart of the city no later than the early 8th century BCE, suggests Jerusalem was planned and growing earlier than many reconstructions allow.",
  "body": [
-  "Archaeologists have revealed a monumental drainage channel constructed around 2,800 years ago beneath Jerusalem. The find dates to the First Temple period and shows a level of urban planning previously unrecognized for that era. The channel was built with carefully fitted stone blocks and a carefully graded slope, designed to move water quickly through the city.",
-  "The excavation, conducted in the ancient city of David, exposed a section of the drainage system that runs for several meters. Workers found pottery sherds and other artifacts within the fill, which help anchor the construction date. The style of masonry and the associated finds point to work carried out during the time of the Judean kingdom, before the Babylonian destruction.",
-  "Researchers say the drain would have served a dual purpose: carrying away rainwater and refuse, and perhaps providing a hidden route for people moving beneath the streets. Its scale and construction quality suggest that the city's rulers invested in infrastructure on a scale that matches other contemporary capitals in the region. The discovery adds to a growing body of evidence that Jerusalem was a well-organized urban center during the Iron Age.",
-  "The channel was found beneath later streets and buildings, which had covered it for centuries. Excavators had to remove layers of debris and collapse to reach the original stonework. The careful orientation of the drain shows that the builders understood the lay of the land and planned the route to avoid major architectural features.",
-  "Pottery recovered from the channel's interior includes jars and bowls that match types known from the seventh century BCE. These artifacts are consistent with the final decades of the First Temple period, a time of both prosperity and conflict in Judah's history. The dating relies on typological comparison with other securely dated assemblages from the same area.",
-  "Scholars not involved in the dig note that the find fits a pattern of sophisticated water management at Iron Age sites across the Levant. Similar channels have been identified at other settlements, but the Jerusalem example is notable for its size and central location. The publication of the full excavation report will be awaited to confirm the exact chronology and function.",
-  "The discovery was made public by the Israel Antiquities Authority and reported in the press this month. Funding for the work came from a mix of governmental and private sources interested in the city's past. The team says further study will focus on mapping the full extent of the channel and understanding how it connected to other known underground features."
+  "You could almost walk it. The channel is just over a metre high and about 1.2 metres wide, walled with cut stone blocks up to a metre long, and it runs for 156 metres from the northern City of David towards the Temple Mount. Excavators working at the Givati Parking Lot call it Channel 4473, and they have published it in the journal 'Atiqot.",
+  "Its age rests on three lines of evidence: the order of the layers, the pottery, and radiocarbon. Together they place construction no later than the early 8th century BCE. The channel then stayed in use until the Babylonians destroyed the city in 586 BCE.",
+  "Part of this system had been seen before. On 10 October 1867 the British engineer Charles Warren entered a related tunnel and followed it for about 122 metres, mapping roughly 183 metres in all. He could not date it. The new dig can.",
+  "The detail that matters is on the sides. Plastered gutters branch off to the east and the west, which suggests water was being managed for buildings on both slopes of the central valley. The excavators read that as coordinated planning, and as a sign that people were already living on the Western Hill earlier than usually thought. Nearby, Building 100 held ivory fragments, seals and wine vessels: the belongings of people with means."
  ],
- "doesnt_show": "The exact date of construction within the seventh century BCE has not been pinned down by radiocarbon or absolute methods, and the full length of the drain remains unknown.",
- "settle": "Targeted radiocarbon dating of organic material from the channel's primary fill would clarify whether the drain was built early or late in the seventh century.",
- "firm": "plausible",
+ "doesnt_show": "The channel shows planning and labour, but not who ordered it. How early the Western Hill was settled, and how densely, is still argued over.",
+ "settle": "More dated structures on the Western Hill side of the valley, tied to the gutters that branch towards them.",
+ "firm": "strong",
  "related": [
-  "temple-mount-access",
-  "scrolls-monopoly",
-  "exodus"
+  "temple-mount-access"
  ],
  "source": {
   "name": "HeritageDaily",
@@ -29,5 +24,5 @@
  },
  "refs": [],
  "image": null,
- "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+ "drafted": "Rewritten on 21 December 2026 with an AI model and checked against the source above. The first version, written by a free model, had errors or copied wording. Report an error and it will be corrected in place, with a note."
 }

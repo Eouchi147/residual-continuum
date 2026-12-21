@@ -1,25 +1,20 @@
 {
  "id": "2026-11-05",
  "date": "2026-11-05",
- "title": "a mysterious 4000 year old wall rewriting north africa's history",
- "kicker": "archaeology morocco",
- "dek": "A massive defensive structure reshapes understanding of ancient societies.",
+ "title": "Bronze Age Morocco built a wall to hold a ridge",
+ "kicker": "North Africa",
+ "dek": "A ditch, rampart and wall at Oued Beht, about 4,000 to 3,500 years old, is the earliest known large defence in north Africa outside Egypt.",
  "body": [
-  "In the hills of north-west Morocco, overlooking the river that gives the site its name, research at Oued Beht is bringing to light a previously unknown chapter of the region's past. The discovery of a substantial built structure suggests that, during the second millennium BC, communities in north-west Africa were actively shaping their environment. They were also engaging in broader networks of interaction across the Mediterranean world.",
-  "Our new study shows how we uncovered the earliest known large-scale construction of a probably defensive nature in north Africa beyond the Nile Valley. It is about 4000 to 3500 years old. It is not known exactly what threats these wall-like structures were designed to counter. They likely relate to increasing competition over land, resources, and possibly control of movement through the landscape, rather than to invaders. Constructions like these suggest communities felt the need to protect themselves or assert power over strategic locations.",
-  "This discovery pushes back the evidence for organized defensive architecture in the Maghreb and suggests that societies in this region at this time were more complex and structured than previously believed. Our study also reveals how the ridge of Oued Beht would become a focal point again in the medieval period, during the 11th to 13th centuries AD. The same defensive structure was rebuilt, a hamlet or farm was established on a nearby hilltop, and people were buried in a cemetery between the two areas.",
-  "For a long time, the later prehistory of north Africa's Maghreb region has been poorly understood. Compared with neighboring areas such as Iberia in south-western Europe or Athens in the eastern Mediterranean, archaeological evidence was often fragmentary. In the last few years this has changed completely. Excavations at Oued Beht have revealed a large concentration of human activity spread across at least ten hectares. The earliest major phase dates to the mid-fourth and early third millennia BC, or the Final Neolithic period.",
-  "Environmental evidence from plant and animal remains in the prehistoric era indicates a farming community cultivating crops such as barley and wheat. They also exploited wild plants and kept livestock. The site was also an important center of craft production. Thousands of polished stone axes and other tools have been discovered, along with finely made pottery, sometimes decorated with painted patterns. It is still uncertain whether prehistoric Oued Beht functioned as a permanent village, a seasonal center, or something less familiar. But it was clearly a major focus in the landscape of north-west Morocco.",
-  "The presence of potentially ancient earthworks and walls had been noted since the 1930s. The French archaeologist Armand Ruhlmann first documented a configuration of three walls, with the fourth side protected by the natural scarp of the ridge, describing a defensive éperon barré (barred spur). Their precise nature and date remained uncertain until now. New excavations have clarified the existence of a multi-phase ditch, rampart and wall built across a narrow section of the Oued Beht ridge between the river and a ravine. This cut off and protected the ridge's southern tip.",
-  "Radiocarbon dating of deposits associated with these structures gave us the timelines in our study. They place its original construction at a time equivalent to the Bronze Age of the remaining western Mediterranean. This makes it the earliest confirmed defensive construction in north Africa outside Egypt. This structure raises important questions about the society that built it. Building an embankment and ditch system required planning, coordination and the mobilization of labor. This suggests a community capable of organizing complex construction initiatives."
+  "The ridge at Oued Beht, in north-west Morocco, drops to a river on one side and a ravine on the other. Someone closed off its southern tip with a ditch, a rampart and a wall. A French archaeologist, Armand Ruhlmann, described walls here in the 1930s, but nobody could date them.",
+  "Excavations in 2023 have. Radiocarbon places the first construction about 4,000 to 3,500 years ago. The team, writing in Libyan Studies, calls it the earliest known large-scale building of a probably defensive kind in north Africa beyond the Nile Valley.",
+  "The place was already old by then. Between about 3400 and 2900 BCE it was a farming centre of at least ten hectares, with barley, wheat, livestock, painted pottery and thousands of polished stone axes. In the 11th to 13th centuries CE people came back, rebuilt the wall and buried their dead nearby.",
+  "Defended against whom? The authors think of rivalry over land, resources and routes, not of invaders."
  ],
- "doesnt_show": "What specific threats the wall was designed to counter, and whether the site was a permanent village or seasonal center.",
- "settle": "Further excavation and radiocarbon dating of associated settlements will clarify the wall's function and the society's scale.",
+ "doesnt_show": "The wall is probably defensive, and no attacker is known. Whether people lived here all year is also open.",
+ "settle": "Finding what stood inside the wall while it was in use.",
  "firm": "strong",
  "related": [
-  "ice-age-signs",
-  "sea-peoples",
-  "gobekli-excavation"
+  "sea-peoples"
  ],
  "source": {
   "name": "ScienceDaily",
@@ -46,11 +41,11 @@
   }
  ],
  "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Rivers_of_North_-_West_Morocco_OSM.png/1280px-Rivers_of_North_-_West_Morocco_OSM.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Rivers_of_North_-_West_Morocco_OSM.png",
-  "licence": "CC BY-SA 3.0",
-  "title": "Rivers of North - West Morocco OSM.png",
-  "credit": "Hans Braxmeier &amp; Peter in s, Location map:Sting"
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Oued_beht_KHEMISSET.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Oued_beht_KHEMISSET.jpg",
+  "licence": "CC BY-SA 4.0",
+  "title": "Oued beht KHEMISSET.jpg",
+  "credit": "Ayoub.khallouq"
  },
- "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+ "drafted": "Rewritten on 21 December 2026 with an AI model and checked against the source above. The first version, written by a free model, had errors or copied wording. Report an error and it will be corrected in place, with a note."
 }

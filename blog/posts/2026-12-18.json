@@ -46,12 +46,6 @@
    ]
   }
  ],
- "image": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Hieroglyph_A5-ALT_18D_-_M%C3%B6ller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "page": "https://commons.wikimedia.org/wiki/File:Hieroglyph_A5-ALT_18D_-_M%C3%B6ller.png",
-  "licence": "Public domain",
-  "title": "Hieroglyph A5-ALT 18D - Möller.png",
-  "credit": "scribes in Ancient Egypt"
- },
+ "image": null,
  "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
 }

@@ -29,3 +29,6 @@ The 1,700-entry bibliography moved to t/sources.html and loads when the method r
 
 ## D11 · 17 Dec 2026 · Footer credit for Busier.ca
 The owner asked for a "Website by Busier.ca" link on all his websites. It is the last small link in each room footer of index.html (26 footers, class ft-fix) and in the nav of watch.html, a normal link to https://busier.ca. Nothing else changed.
+
+## D12 · 21 Dec 2026 · The daily writer may only say what its source says
+All 82 daily posts were checked against their sources. Free models had invented places, institutions, dates and measurements, mostly when the story page could not be read, and copied source wording at other times. 27 posts were rewritten, others corrected, 28 repeats removed (one entry per find), unrelated images removed. api/_check.js now refuses a draft with names or numbers missing from the source, or copied wording; unread stories are skipped; the minimum length dropped from 380 to 170 words, because a floor rewards padding.

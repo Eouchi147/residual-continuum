@@ -209,7 +209,7 @@ async function attempt(id, req, signal) {
   const text = (out.choices?.[0]?.message?.content || "").trim();
   if (!text) throw Object.assign(new Error("empty reply" + (out.choices?.[0]?.finish_reason ? " (" + out.choices[0].finish_reason + ")" : "")), { soft: true });
   let value;
-  try { value = req.parse(text); } catch (_) { throw Object.assign(new Error("unusable reply"), { soft: true }); }
+  try { value = req.parse(text); } catch (e) { throw Object.assign(new Error("unusable reply: " + String(e && e.message || e).slice(0, 110)), { soft: true }); }
   record(id, Date.now() - t0);
   return { value, model: out.model || id, id };
 }

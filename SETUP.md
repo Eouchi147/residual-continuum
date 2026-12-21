@@ -15,8 +15,9 @@
 1. Reads the newest stories from ScienceDaily (archaeology, ancient civilizations, early humans), HeritageDaily and Phys.org, plus new journal papers from CrossRef.
 2. Every story already posted (the same link or the same title as a post in `blog/index.json`) is left out (`api/_seen.js`), then the best free model picks the single most fascinating new find for this site.
 3. The full story is read, any DOI in it is checked against CrossRef (a DOI that does not resolve is dropped).
-4. The model writes the article in the site's voice. It is checked automatically: no proof language, no em dashes, no email addresses, a minimum length, a real source link. A draft that breaks the rules is thrown away and another model writes it.
-5. An openly licensed Wikimedia Commons image is attached with its credit.
+4. A story whose page cannot be read in full is skipped and the next one is tried: with only a headline to go on, the models invent the rest.
+5. The model writes the article in the site's voice, and `api/_check.js` compares it with the source. A name or number that is not in the source, copied wording, lower-case writing, proof language or an email address: the draft is thrown away and another model writes it. One stray sentence outside the opening is cut instead.
+   An openly licensed Wikimedia Commons image is attached with its credit, but only when its file name carries the site's name. No image beats a wrong one.
 6. Two small files are committed to the repository: `blog/posts/<date>.json` and `blog/index.json`. Vercel redeploys and the entry appears on the Daily discovery page and on Home. `index.html` is never touched.
 
 Every entry says it was written with a free AI model from the linked source. To correct one, edit its file in `blog/posts/` on GitHub.

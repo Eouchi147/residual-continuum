@@ -28,12 +28,6 @@
   "date": "2026-11-11"
  },
  "refs": [],
- "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Nahal_Ezov_%282%29.JPG/1280px-Nahal_Ezov_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Nahal_Ezov_(2).JPG",
-  "licence": "CC BY-SA 3.0",
-  "title": "Nahal Ezov (2).JPG",
-  "credit": "Hanay"
- },
+ "image": null,
  "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
 }

@@ -1,25 +1,19 @@
 {
  "id": "2026-10-18",
  "date": "2026-10-18",
- "title": "a miniature fish among the dead",
- "kicker": "Neolithic Siberia",
- "dek": "A tiny stone lure placed in a grave 7,600 years ago rewrites the origins of fishing technology.",
+ "title": "A stone fish was buried beside Lake Baikal 7,600 years ago",
+ "kicker": "Grave goods",
+ "dek": "Less than five centimetres long, with a groove for a line, it is the earliest known lure of its kind in the region.",
  "body": [
-  "At Khuzhir-Nuge-IX on the Olkhon shore of Lake Baikal, an oval grave held a body laid on its right side, knees bent, covered with a stone cairn. Red ochre stained the ritual, but beneath the cairn lay a surprise: a 4.85-centimetre-long fish carved from grey shale. The figurine bears a defined back, a carved mouth, and tiny eye notches. A deep circular groove circles its centre, suggesting it once tied to a line.",
-  "The grave goods include a large bone implement and 12 other stone objects. The fish sits apart. Its miniature size and worked detail mark it not as a tool for butchery, but as something made for the water. Comparable lures from the region, found in settlements, date to about 7,400 years ago. This burial pushes the appearance of such objects back by 150 to 200 years, to the very beginning of the Kitoi culture.",
-  "The Kitoi people lived as hunter-fisher communities between 7,000 and 8,000 years ago. Their lives were tuned to the lake: nets, hooks, and now, it seems, artificial lures. That this fish was placed in a formal burial, rather than lost in a midden, shows that fishing gear had taken on meaning beyond the everyday. It may have marked the deceased's skill, their role, or simply their place in a world defined by the lake's resources.",
-  "Yet the evidence stops short of interpretation. The authors, publishing in Archaeology, Ethnography and Anthropology of Eurasia, note that the object's function remains uncertain. Was it a toy, a totem, or a practical lure meant to serve the dead in the afterlife? The grave's poor bone preservation prevents any answer about the individual's sex or age. We know what the object is, but not why it was chosen.",
-  "The discovery does reveal a timeline. By 7,600 years ago, Kitoi mortuary practices already included fishing-related items. The grave at Khuzhir-Nuge-IX is the earliest known example in the region. It supports that the relationship between these Neolithic people and Lake Baikal's fish was not just economic but ritual. The lake gave food, and now we see it gave symbolism too.",
-  "Skepticism is warranted. The groove could have served purposes we cannot reconstruct without more context. The fish shape might be incidental, a convenient pebble worked into form. Without experimental replication or comparative ethnography, the line between tool and totem remains blurred. The authors themselves admit that symbolic meaning cannot be ruled out, but cannot be supports from the data alone.",
-  "What is clear is that the Neolithic of Lake Baikal was more complex than a simple struggle for survival. Technology, belief, and environment were intertwined. A tiny stone fish, buried with care, tells us that even 7,600 years ago, people were thinking about what they left behind. The lake's depths gave up a lure; the grave gave up a question.",
-  "What would settle this is a find that links the lure to a clear context: a fishing settlement with the same type of groove, or a burial with written or oral tradition that names the object. Until then, we have a remarkable artifact, but not a definitive answer. The fish is there. The meaning is still swimming in the dark."
+  "Somebody carved it with care: a defined back, a mouth, small marks for eyes. The fish is grey shale, 4.85 centimetres long, and a deep groove runs round its middle, where a line could be tied.",
+  "It lay in a grave at Khuzhir-Nuge-IX, on the Olkhon side of Lake Baikal. The dead person had been placed on their right side with knees bent, treated with red ochre and covered with large stones. There were 12 stone objects in all, and a large bone tool. Radiocarbon on teeth dates the burial to about 7,600 years ago.",
+  "Similar stone fish from the region are read as lures for predatory fish, used from a boat or through a hole in the ice. Until now the oldest were about 7,400 years old, so this one adds 150 to 200 years.",
+  "The Kitoi people who buried it lived by hunting and fishing. Fishing gear often went into their graves. It may say something about the person, or about the way the community saw its dead."
  ],
- "doesnt_show": "It does not show whether the fish was used in life before burial, nor does it confirm a symbolic or religious function for the object.",
- "settle": "A contemporary fishing site with similar lures would confirm practical use; a textual or ethnographic record would confirm symbolic meaning.",
+ "doesnt_show": "The bones are too poorly preserved to give age or sex, and nothing shows whether the fish had caught anything or carried a meaning of its own.",
+ "settle": "Wear traces in the groove, compared with lures found at campsites.",
  "firm": "plausible",
  "related": [
-  "drowned-coasts",
-  "first-americans",
   "ice-age-signs"
  ],
  "source": {
@@ -47,5 +41,5 @@
   "title": "Baikal, Cape Burhan, Olkhon Island, Lake Baikal, Russia.jpg",
   "credit": "Vyacheslav Argenberg"
  },
- "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+ "drafted": "Rewritten on 21 December 2026 with an AI model and checked against the source above. The first version, written by a free model, had errors or copied wording. Report an error and it will be corrected in place, with a note."
 }

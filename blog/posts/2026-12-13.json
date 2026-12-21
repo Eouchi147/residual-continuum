@@ -1,25 +1,20 @@
 {
  "id": "2026-12-13",
  "date": "2026-12-13",
- "title": "Neanderthal tools and a 12,000-year-old settlement share a Normandy hillside",
- "kicker": "Deep time overlap",
- "dek": "Excavations near Évreux reveal Neanderthal stone tools in ancient soils beneath a Late Glacial campsite dated to roughly 10,000 BC.",
+ "title": "A Normandy valley kept two Ice Age worlds",
+ "kicker": "Deep soils",
+ "dek": "At Évreux, hunters camped around 10,000 BCE. A few hundred metres away, far older soils hold stone tools attributed to Neanderthals.",
  "body": [
-  "Archaeologists working on the outskirts of Évreux in northern France have uncovered a rare vertical sequence of human occupation. The team found stone tools associated with Neanderthals locked in much older sediments, then traced a later settlement layer up to the surface dating to the Late Glacial period around 10,000 BC.",
-  "The site sits on a hillside where erosion and soil formation have stacked distinct archaeological horizons. In the deeper strata, the stone tool forms and manufacturing techniques point to Neanderthal authorship. Above them, a well-defined occupation floor yields evidence of hunter-gatherer groups who returned after the last glacial maximum.",
-  "No single discovery rewrites the timeline, but the superposition is valuable. It shows two very different human populations exploiting the same landscape across a massive climate transition. The Neanderthal layer represents a world before the Younger Dryas cold snap. The upper settlement belongs to people who navigated the rapid warming that followed.",
-  "The excavation reports the Late Glacial date as approximately 10,000 BC based on the archaeological context of the upper layer. The Neanderthal material rests in underlying soils that are clearly older, though the summary does not specify a numerical age for that deeper horizon.",
-  "Such stratified sites are uncommon in this part of Normandy. Most known Neanderthal finds come from cave contexts or isolated surface scatters. Here, the open-air setting and the clear separation of layers give researchers a cleaner read on behavioral change across the Middle to Upper Paleolithic transition.",
-  "The stone tool assemblages differ sharply. The lower industry relies on prepared-core Levallois methods typical of Neanderthals. The upper kit shifts toward bladelet production and microliths, hallmarks of the Final Paleolithic groups who recolonized northern Europe as the ice sheets retreated.",
-  "Faunal remains and sediment analysis from the upper layer suggest a tundra-steppe environment giving way to birch and pine. That environmental proxy matches the broader regional sequence for the Allerød interstadial. The Neanderthal layer formed under colder, more unstable conditions, though the summary does not detail its paleoenvironmental indicators."
+  "On the western edge of Évreux, in northern France, archaeologists from Inrap have been digging a site called Grande Pièce. In a small valley known as the swallow's tail they found the traces of a camp from about 10,000 BCE, near the end of the last Ice Age: mostly worked stone, with animal bones, mainly horse. Bone from this period rarely survives in the region.",
+  "Several hundred metres to the south, deep test pits cut into a much older story. Soils formed there between roughly 110,000 and 70,000 BCE, as the climate slid from forest towards cold steppe. Windblown dust had sealed them by about 20,000 BCE.",
+  "Inside those old soils lay a small group of Middle Palaeolithic stone tools, including a Levallois core, a stone prepared so that a flake of a planned shape can be struck from it. Inrap attributes them to Neanderthals.",
+  "The value is in the sequence. Few places in Normandy let you read the change from woodland to mammoth steppe layer by layer, with people in the picture."
  ],
- "doesnt_show": "The summary does not provide direct dates for the Neanderthal layer, nor does it describe the dating methods used for either horizon. It also does not report whether ancient DNA or protein analysis was attempted on any human remains.",
- "settle": "Direct dating of the Neanderthal horizon and paleoenvironmental reconstruction for both layers would clarify the time gap and the adaptive challenges each population faced.",
+ "doesnt_show": "The two finds are not stacked in one spot, and only a small number of the older tools were recovered. Laboratory dates are still to come.",
+ "settle": "The planned radiocarbon and luminescence dates, with pollen from the buried soils.",
  "firm": "plausible",
  "related": [
-  "other-humans",
-  "drowned-coasts",
-  "younger-dryas-impact"
+  "other-humans"
  ],
  "source": {
   "name": "HeritageDaily",
@@ -35,5 +30,5 @@
   "title": "John Sell Cotman - Chateau Navarre, near Evreux, Normandy - Google Art Project.jpg",
   "credit": "John Sell Cotman"
  },
- "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+ "drafted": "Rewritten on 21 December 2026 with an AI model and checked against the source above. The first version, written by a free model, had errors or copied wording. Report an error and it will be corrected in place, with a note."
 }

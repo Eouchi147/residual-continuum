@@ -4,10 +4,10 @@
   {
    "id": "2026-12-21",
    "date": "2026-12-21",
-   "title": "a monumental drain beneath jerusalem",
-   "kicker": "ancient engineering",
-   "dek": "A 2,800-year-old drainage channel has been uncovered, reshaping views of city life in the First Temple period.",
-   "firm": "plausible",
+   "title": "A monumental drain ran beneath Iron Age Jerusalem",
+   "kicker": "Ancient engineering",
+   "dek": "A stone channel 156 metres long, cut into the heart of the city no later than the early 8th century BCE, suggests Jerusalem was planned and growing earlier than many reconstructions allow.",
+   "firm": "strong",
    "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/12/2800-year-old-monumental-drainage-system-revealed-beneath-jerusalem/160402",
@@ -16,9 +16,9 @@
   {
    "id": "2026-12-20",
    "date": "2026-12-20",
-   "title": "Lead ink makes carbonized scrolls readable",
-   "kicker": "X-ray, AI, ancient ink",
-   "dek": "Traces of lead in Herculaneum papyri could let researchers virtually unroll fragile scrolls without destroying them.",
+   "title": "Lead in the ink could pick out the readable Herculaneum scrolls",
+   "kicker": "X-rays and ink",
+   "dek": "Researchers wrote, rolled and charred their own papyrus, then read words inside it. A trace of lead in the ink may tell scholars which buried scrolls to try first.",
    "firm": "plausible",
    "image": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Antigua_ciudad_de_Herculano%2C_Italia%2C_2023-03-27%2C_DD_141.jpg/1280px-Antigua_ciudad_de_Herculano%2C_Italia%2C_2023-03-27%2C_DD_141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -31,14 +31,11 @@
   {
    "id": "2026-12-19",
    "date": "2026-12-19",
-   "title": "hundred dwellings buried beneath a runway",
-   "kicker": "Bronze Age city",
-   "dek": "A 5,500-year-old settlement with 100 dwellings has emerged from a construction zone in Russia's North Caucasus.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Caucasus%2C_Ingushetia%2C_%D0%98%D0%BD%D0%B3%D1%83%D1%88%D1%81%D0%BA%D0%B8%D0%B5_%D0%B1%D0%BE%D0%B5%D0%B2%D1%8B%D0%B5_%D0%B8_%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2%D1%8B%D0%B5_%D0%B1%D0%B0%D1%88%D0%BD%D0%B8_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82%D0%B5%2C_%D0%B3%D0%BE%D1%80%D1%8B_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0.jpg/1280px-Caucasus%2C_Ingushetia%2C_%D0%98%D0%BD%D0%B3%D1%83%D1%88%D1%81%D0%BA%D0%B8%D0%B5_%D0%B1%D0%BE%D0%B5%D0%B2%D1%8B%D0%B5_%D0%B8_%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2%D1%8B%D0%B5_%D0%B1%D0%B0%D1%88%D0%BD%D0%B8_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82%D0%B5%2C_%D0%B3%D0%BE%D1%80%D1%8B_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Caucasus, Ingushetia, Ингушские боевые и смотровые башни на закате, горы Кавказа.jpg"
-   },
+   "title": "A town of the Maykop culture lay under a planned airport",
+   "kicker": "Early Bronze Age",
+   "dek": "About 100 dwellings, 9,000 diagnostic pieces of pottery and what may be counting tokens: the most fully excavated Maykop settlement so far has come out of the ground in the North Caucasus.",
+   "firm": "strong",
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/12/5500-year-old-maykop-settlement-with-100-dwellings-uncovered-in-north-caucasus/160409",
    "source_title": "5,500-year-old Maykop settlement with 100 dwellings uncovered in North Caucasus"
@@ -50,10 +47,7 @@
    "kicker": "Ancient genetics",
    "dek": "Researchers recovered mitochondrial DNA from painted and unpainted rock surfaces in Iberian caves, linking some samples to Western hunter-gatherers.",
    "firm": "strong",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Hieroglyph_A5-ALT_18D_-_M%C3%B6ller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Hieroglyph A5-ALT 18D - Möller.png"
-   },
+   "image": null,
    "source": "ScienceDaily",
    "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
    "source_title": "Ancient cave walls have been hiding human DNA for thousands of years"
@@ -61,9 +55,9 @@
   {
    "id": "2026-12-17",
    "date": "2026-12-17",
-   "title": "146000-year-old tools reveal ancient humans thrived in ice age cold",
-   "kicker": "stone tools",
-   "dek": "New dates push human innovation back to a brutal glacial period in central China.",
+   "title": "These toolmakers worked through an ice age 146,000 years ago",
+   "kicker": "Older than thought",
+   "dek": "Crystals grown inside a buried rib bone have moved some of the stone tools at Lingjing, in central China, from a warm spell into a glacial cold.",
    "firm": "strong",
    "image": null,
    "source": "ScienceDaily",
@@ -73,10 +67,10 @@
   {
    "id": "2026-12-16",
    "date": "2026-12-16",
-   "title": "massive stone slabs spotted in turre hills",
-   "kicker": "andalusia hills",
-   "dek": "A hobbyist's find raises questions about the prehistory of southern Spain.",
-   "firm": "plausible",
+   "title": "A possible dolmen turns up in the hills of Almería",
+   "kicker": "Unconfirmed find",
+   "dek": "A local history enthusiast has spotted what may be a prehistoric tomb of upright slabs near Turre, in southern Spain. Nobody has dug it or dated it yet.",
+   "firm": "contested",
    "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/12/possible-5000-year-old-dolmen-identified-in-southern-spain/160387",
@@ -85,14 +79,11 @@
   {
    "id": "2026-12-15",
    "date": "2026-12-15",
-   "title": "bronze age settlement uncovered beneath mediterranean waves",
-   "kicker": "submerged ruins",
-   "dek": "offshore dig reveals structures and possible burial sites from a forgotten coast.",
+   "title": "A Bronze Age shore lies a metre under the sea near Haifa",
+   "kicker": "Drowned coast",
+   "dek": "Walls, three pits and ten stone anchors in Neve Yam Bay show that the harbour settlement of Tel Nami once reached land that is now sea floor.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Zdru%C5%BEenjem_-_lokalne_volitve_2018.jpg/1280px-Zdru%C5%BEenjem_-_lokalne_volitve_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Združenjem - lokalne volitve 2018.jpg"
-   },
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/12/submerged-bronze-age-settlement-found-off-mediterranean-coast/160363",
    "source_title": "Submerged Bronze Age settlement found off Mediterranean coast"
@@ -100,7 +91,7 @@
   {
    "id": "2026-12-14",
    "date": "2026-12-14",
-   "title": "LiDAR reveals 88 star mounds on Samoa's eastern coast",
+   "title": "Eighty-eight star mounds stand on Samoa's eastern coast",
    "kicker": "Samoan archaeology",
    "dek": "A National University of Samoa team has ground-truthed 25 of 88 LiDAR-detected star mounds in Aleipata district, the first systematic study of these unique Sāmoan features.",
    "firm": "strong",
@@ -115,9 +106,9 @@
   {
    "id": "2026-12-13",
    "date": "2026-12-13",
-   "title": "Neanderthal tools and a 12,000-year-old settlement share a Normandy hillside",
-   "kicker": "Deep time overlap",
-   "dek": "Excavations near Évreux reveal Neanderthal stone tools in ancient soils beneath a Late Glacial campsite dated to roughly 10,000 BC.",
+   "title": "A Normandy valley kept two Ice Age worlds",
+   "kicker": "Deep soils",
+   "dek": "At Évreux, hunters camped around 10,000 BCE. A few hundred metres away, far older soils hold stone tools attributed to Neanderthals.",
    "firm": "plausible",
    "image": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/John_Sell_Cotman_-_Chateau_Navarre%2C_near_Evreux%2C_Normandy_-_Google_Art_Project.jpg/1280px-John_Sell_Cotman_-_Chateau_Navarre%2C_near_Evreux%2C_Normandy_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -130,14 +121,11 @@
   {
    "id": "2026-12-12",
    "date": "2026-12-12",
-   "title": "Ethiopia site shows earliest elephant butchery at 2.6 million years old",
-   "kicker": "Early tool use",
-   "dek": "Archaeologists in Ethiopia have identified the oldest known evidence of hominins butchering an elephant, dating to around 2.6 million years ago.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ethiopia_Banna_tribe_kids.jpg/1280px-Ethiopia_Banna_tribe_kids.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Ethiopia Banna tribe kids.jpg"
-   },
+   "title": "Someone butchered an elephant 2.6 million years ago",
+   "kicker": "First toolmakers",
+   "dek": "In Ethiopia's Afar, hundreds of stone tools lie around one elephant. It is the oldest known case of toolmakers cutting up an animal of that size.",
+   "firm": "strong",
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/12/2-6-million-year-old-site-reveals-earliest-known-elephant-butchery/160319",
    "source_title": "2.6-million-year-old site reveals earliest known elephant butchery"
@@ -145,14 +133,11 @@
   {
    "id": "2026-12-11",
    "date": "2026-12-11",
-   "title": "Iron Age monuments form a flower of circles in western France",
-   "kicker": "Monumental pattern",
-   "dek": "Forty-four enclosures arranged in a distinctive flower-like layout reveal a level of planning that challenges assumptions about Iron Age societies in the region.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Western_Jackdaw_2025_05_23_03.jpg/1280px-Western_Jackdaw_2025_05_23_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Western Jackdaw 2025 05 23 03.jpg"
-   },
+   "title": "Forty-four ditched monuments grew like a flower in western France",
+   "kicker": "Iron Age rings",
+   "dek": "Round enclosures sit in the middle, open ones spread around them like petals. The place was used, and added to, for well over a thousand years.",
+   "firm": "strong",
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/12/iron-age-flower-of-monumental-enclosures-investigated-in-france/160313",
    "source_title": "Iron Age ‘flower’ of monumental enclosures investigated in France"
@@ -160,14 +145,11 @@
   {
    "id": "2026-12-10",
    "date": "2026-12-10",
-   "title": "submerged cargo of 500 iron age bars discovered in the danube",
-   "kicker": "iron age trade",
-   "dek": "More than five hundred iron bars found along a danube channel may be the remains of a vessel lost two millennia ago.",
+   "title": "A tonne of Iron Age metal came out of a lost Danube channel",
+   "kicker": "Lost cargo",
+   "dek": "Gravel workers in Upper Austria hit more than 500 iron bars. The likeliest explanation is a cargo that went down about 2,200 years ago.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Stockholms_sk%C3%A4rg%C3%A5rd_annotated.png/1280px-Stockholms_sk%C3%A4rg%C3%A5rd_annotated.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Stockholms skärgård annotated.png"
-   },
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/12/submerged-cargo-of-500-iron-age-bars-discovered-in-the-danube/160310",
    "source_title": "Submerged cargo of 500 Iron Age bars discovered in the Danube"
@@ -175,14 +157,11 @@
   {
    "id": "2026-12-09",
    "date": "2026-12-09",
-   "title": "world oldest known incense traces identified in neolithic arabia",
-   "kicker": "neolithic arabia",
-   "dek": "researchers find chemical evidence of aromatic burning at a 7,000-year-old stone site",
-   "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Red_Sea%E2%80%99s_Northern_Harrat_Beach_in_Umluj%2C_Saudi_Arabia_%282025%29.jpg/1280px-Red_Sea%E2%80%99s_Northern_Harrat_Beach_in_Umluj%2C_Saudi_Arabia_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Red Sea’s Northern Harrat Beach in Umluj, Saudi Arabia (2025).jpg"
-   },
+   "title": "The oldest known incense was burned in a desert monument in Arabia",
+   "kicker": "Smoke and stone",
+   "dek": "About 7,000 years ago, someone at a stone mustatil in northern Saudi Arabia laid aromatic plants on embers. The scent was pistachio and conifer, not frankincense.",
+   "firm": "strong",
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/12/worlds-oldest-known-incense-traces-identified-in-neolithic-arabia/160307",
    "source_title": "World’s oldest known incense traces identified in Neolithic Arabia"
@@ -190,14 +169,11 @@
   {
    "id": "2026-12-08",
    "date": "2026-12-08",
-   "title": "royal burial chamber found inside sahura's pyramid",
-   "kicker": "archaeology revealed",
-   "dek": "Centuries of reconstruction crumbled as the true chamber emerged from rubble.",
+   "title": "Sahura's real burial chamber has been found, one room further in",
+   "kicker": "Inside a pyramid",
+   "dek": "For almost two centuries, plans of the pyramid at Abusir marked the wrong room. Clearing the rubble has revealed the king's actual burial place.",
    "firm": "strong",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Taposiris_Magna_Lighthouse_02.JPG/1280px-Taposiris_Magna_Lighthouse_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Taposiris Magna Lighthouse 02.JPG"
-   },
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/12/archaeologists-identify-royal-burial-chamber-inside-pharaoh-sahuras-pyramid/160268",
    "source_title": "Archaeologists identify royal burial chamber inside Pharaoh Sahura’s pyramid"
@@ -205,14 +181,11 @@
   {
    "id": "2026-12-07",
    "date": "2026-12-07",
-   "title": "chance and constraint reshaped human faces and brains",
+   "title": "Chance and constraint shaped human faces and brains",
    "kicker": "evolution reconsidered",
    "dek": "A new study finds random processes and biological limits, not just natural selection, drove the shift to larger brains and smaller faces.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Milwaukee_Public_Museum_November_2023_061_%28Africa--Eastern_Africa%29.jpg/1280px-Milwaukee_Public_Museum_November_2023_061_%28Africa--Eastern_Africa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Milwaukee Public Museum November 2023 061 (Africa--Eastern Africa).jpg"
-   },
+   "image": null,
    "source": "ScienceDaily",
    "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
    "source_title": "Ancient skulls challenge decades of thinking about human evolution"
@@ -220,14 +193,11 @@
   {
    "id": "2026-12-06",
    "date": "2026-12-06",
-   "title": "tiny ivory birds from 40,000 years ago",
-   "kicker": "ice age art",
-   "dek": "Two minuscule figurines found in a German cave rewrite what we know about early human artistry.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Lemberg_%28Schw%C3%A4bische_Alb%29_360%C2%B0.jpg/1280px-Lemberg_%28Schw%C3%A4bische_Alb%29_360%C2%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Lemberg (Schwäbische Alb) 360°.jpg"
-   },
+   "title": "Two ivory birds, each the size of a fingernail",
+   "kicker": "Ice Age art",
+   "dek": "Carved from mammoth ivory about 40,000 years ago, one seems to be sitting and the other to have its wings spread.",
+   "firm": "strong",
+   "image": null,
    "source": "ScienceDaily",
    "source_url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
    "source_title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”"
@@ -235,9 +205,9 @@
   {
    "id": "2026-12-05",
    "date": "2026-12-05",
-   "title": "rainforest hominins where science said impossible",
-   "kicker": "late erectus",
-   "dek": "Fossil teeth from southern China show Homo erectus thriving in dense rainforest 324,000 to 184,000 years ago.",
+   "title": "Homo erectus was living in rainforest 184,000 years ago",
+   "kicker": "The other humans",
+   "dek": "Eight teeth from two caves in southern China show late Homo erectus at home in dense tropical forest, a habitat once thought to be ours alone.",
    "firm": "strong",
    "image": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/1_li_jiang_guilin_yangshuo_2011.jpg/1280px-1_li_jiang_guilin_yangshuo_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -250,14 +220,11 @@
   {
    "id": "2026-12-04",
    "date": "2026-12-04",
-   "title": "submerged prehistoric structure stretches 150 metres off croatian coast",
-   "kicker": "prehistoric foundations",
-   "dek": "well-preserved wooden logs emerge from five metres of Adriatic seabed",
+   "title": "A 150-metre structure lies under the Adriatic, still undated",
+   "kicker": "Drowned coast",
+   "dek": "Off Pakoštane in Croatia, stacked logs seem to have carried a long stone construction. Nobody knows yet how old it is or what it was for.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Panorama_of_Umag%2C_Istria%2C_Croatia.jpg/1280px-Panorama_of_Umag%2C_Istria%2C_Croatia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Panorama of Umag, Istria, Croatia.jpg"
-   },
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/12/submerged-prehistoric-structure-stretches-150-metres-off-croatian-coast/160242",
    "source_title": "Submerged prehistoric structure stretches 150 metres off Croatian coast"
@@ -265,14 +232,11 @@
   {
    "id": "2026-12-03",
    "date": "2026-12-03",
-   "title": "bronze age disc may have been used to track celestial bodies",
-   "kicker": "stone age astronomy",
-   "dek": "A mysterious disc recovered from a Russian dolmen shows markings that could be an ancient measuring instrument.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bolshoy_Tkhach%2C_Adygea%2C_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%A2%D1%85%D0%B0%D1%87%2C_%D0%BA%D1%83%D1%8D%D1%81%D1%82%D0%B0%2C_%D0%90%D0%B4%D1%8B%D0%B3%D0%B5%D1%8F.jpg/1280px-Bolshoy_Tkhach%2C_Adygea%2C_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%A2%D1%85%D0%B0%D1%87%2C_%D0%BA%D1%83%D1%8D%D1%81%D1%82%D0%B0%2C_%D0%90%D0%B4%D1%8B%D0%B3%D0%B5%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Bolshoy Tkhach, Adygea, Большой Тхач, куэста, Адыгея.jpg"
-   },
+   "title": "A carved disc from a Caucasus tomb may have measured the sky",
+   "kicker": "Sky watchers",
+   "dek": "Notches about five degrees apart have led Russian researchers to ask whether a Bronze Age disc worked like a simple astrolabe. They call it a hypothesis.",
+   "firm": "contested",
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/12/bronze-age-stone-disc-may-have-been-used-to-track-celestial-bodies/160245",
    "source_title": "Bronze Age stone disc may have been used to track celestial bodies"
@@ -280,9 +244,9 @@
   {
    "id": "2026-12-02",
    "date": "2026-12-02",
-   "title": "8500-year-old settlement identified in egypt's western desert",
-   "kicker": "prehistoric oasis",
-   "dek": "Archaeologists uncover one of the largest known residential sites from the Holocene in Egypt's harshest reaches.",
+   "title": "A large settlement stood in Egypt's desert when it was green",
+   "kicker": "Green Sahara",
+   "dek": "Around 200 stone structures and tool scatters near Farafra point to people living beside vanished lakes about 8,500 years ago.",
    "firm": "plausible",
    "image": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/White_Desert%2C_Farafra_depression%2C_Egypt.jpg/1280px-White_Desert%2C_Farafra_depression%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -299,10 +263,7 @@
    "kicker": "Roman shipwreck",
    "dek": "A 2,200-year-old wreck off Croatia carried pine tar and beeswax coatings. Pollen trapped in the sticky layers may reveal where the ship was built and fixed.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Croatia_Pula_Town_Hall_BW_2014-10-11_12-00-09.jpg/1280px-Croatia_Pula_Town_Hall_BW_2014-10-11_12-00-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Croatia Pula Town Hall BW 2014-10-11 12-00-09.jpg"
-   },
+   "image": null,
    "source": "ScienceDaily",
    "source_url": "https://www.sciencedaily.com/releases/2026/11/261123232342.htm",
    "source_title": "2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick"
@@ -310,7 +271,7 @@
   {
    "id": "2026-11-30",
    "date": "2026-11-30",
-   "title": "souvenirs from half a million years ago",
+   "title": "Souvenirs from half a million years ago",
    "kicker": "memory and meaning",
    "dek": "Early humans may have gathered colorful stones and ancient tools not for use, but to preserve personal memories.",
    "firm": "plausible",
@@ -329,10 +290,7 @@
    "kicker": "mycenaean burial",
    "dek": "Construction crews found the tomb during a highway bypass project. It dates to the Late Bronze Age.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bourtzi_castle_harbour_Karystos_Euboea_Greece.jpg/1280px-Bourtzi_castle_harbour_Karystos_Euboea_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Bourtzi castle harbour Karystos Euboea Greece.jpg"
-   },
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/11/monumental-3200-year-old-mycenaean-tomb-unearthed-on-euboea/160185",
    "source_title": "Monumental 3,200-year-old Mycenaean tomb unearthed on Euboea"
@@ -342,7 +300,7 @@
    "date": "2026-11-28",
    "title": "Shells and ash reveal Kushite royal faience workshop",
    "kicker": "Napatan Craft",
-   "dek": "Archaeologists have identified a 2,700-year-old faience workshop outside Sanam Temple in Sudan. The site produced funerary figures for rulers of the Kingdom of Kush using locally sourced materials.",
+   "dek": "Archaeologists have identified a 2,700-year-old faience workshop outside Sanam Temple in Sudan. The site produced funerary figures for rulers of the Kingdom of Kush with crushed shell, much of it probably from the Red Sea.",
    "firm": "strong",
    "image": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sanam%2CSudan_SE.jpg/1280px-Sanam%2CSudan_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -374,10 +332,7 @@
    "kicker": "Verica reconsidered",
    "dek": "New research from Bournemouth University argues that Verica, the exiled ruler whose appeal to Claudius preceded the Roman invasion of Britain in AD 43, was a woman. Coins bearing the title rex and a feminine image are central to the claim.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Hampshire_Scouts_necker.jpg/330px-Hampshire_Scouts_necker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Hampshire Scouts necker.jpg"
-   },
+   "image": null,
    "source": "ScienceDaily",
    "source_url": "https://www.sciencedaily.com/releases/2026/11/261122060338.htm",
    "source_title": "Archaeologists reveal a powerful Iron Age king may have been a woman"
@@ -404,10 +359,7 @@
    "kicker": "Troy landscape",
    "dek": "Archaeologists have identified a constructed mound near the ancient settlement of Rhoiteion. Its location and erosion damage align with classical accounts of the hero's monument.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kumamoto_Prefectural_Ancient_Burial_Mound_Museum_02.jpg/1280px-Kumamoto_Prefectural_Ancient_Burial_Mound_Museum_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Kumamoto Prefectural Ancient Burial Mound Museum 02.jpg"
-   },
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/11/ancient-burial-mound-near-troy-could-be-linked-to-legendary-warrior-ajax/160121",
    "source_title": "Ancient burial mound near Troy could be linked to legendary warrior Ajax"
@@ -445,9 +397,9 @@
   {
    "id": "2026-11-21",
    "date": "2026-11-21",
-   "title": "neolithic greenstone axe found beside tuscan thermal spring",
-   "kicker": "alps to tuscan",
-   "dek": "an unused polished axe travelled hundreds of kilometres to rest beside hot waters",
+   "title": "An unused Alpine axe lay beside a hot spring in Tuscany",
+   "kicker": "Carried far",
+   "dek": "Made of green stone from the western Alps, polished and never used, it was found in a cave where people came to a thermal spring in the 5th millennium BCE.",
    "firm": "plausible",
    "image": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Terme_di_Sorano.jpg/1280px-Terme_di_Sorano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -464,10 +416,7 @@
    "kicker": "Altar Stone",
    "dek": "Geologists have ruled out more possible birthplaces for Stonehenge's Altar Stone, tightening the search on northeastern Scotland without yet finding a match.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Chlorops_serenus_female%2C_Salisbury_Plain%2C_Nine-mile_River.jpg/1280px-Chlorops_serenus_female%2C_Salisbury_Plain%2C_Nine-mile_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Chlorops serenus female, Salisbury Plain, Nine-mile River.jpg"
-   },
+   "image": null,
    "source": "ScienceDaily",
    "source_url": "https://www.sciencedaily.com/releases/2026/11/261117033914.htm",
    "source_title": "Stonehenge’s six-ton mystery deepens as scientists narrow their search"
@@ -475,10 +424,10 @@
   {
    "id": "2026-11-19",
    "date": "2026-11-19",
-   "title": "green arabia: hippos in the desert 125,000 years ago",
-   "kicker": "125,000 years",
-   "dek": "Ancient lakes once filled the Arabian Empty Quarter, and people lived beside them.",
-   "firm": "plausible",
+   "title": "Hippos, hunters and perhaps poison in a green Arabia",
+   "kicker": "Green Arabia",
+   "dek": "About 125,000 years ago a lake of 340 square kilometres lay in what is now the Empty Quarter. People made thousands of tools on its shore.",
+   "firm": "strong",
    "image": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Figure_4._Regional_archaeology_and_palaeohydrology_of_the_Mundafan_area.png/1280px-Figure_4._Regional_archaeology_and_palaeohydrology_of_the_Mundafan_area.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "title": "Figure 4. Regional archaeology and palaeohydrology of the Mundafan area.png"
@@ -488,58 +437,13 @@
    "source_title": "125,000 years ago, hippos roamed what is now the vast Arabian Desert"
   },
   {
-   "id": "2026-11-18",
-   "date": "2026-11-18",
-   "title": "green arabia lake reveals 25000-year-old human life",
-   "kicker": "stone tools",
-   "dek": "ancient lake shore held tools, animal bones and plant remains",
-   "firm": "strong",
-   "image": null,
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/11/25000-year-old-site-reveals-life-in-a-green-arabian-desert/160035",
-   "source_title": "25,000-year-old site reveals life in a green Arabian desert"
-  },
-  {
-   "id": "2026-11-17",
-   "date": "2026-11-17",
-   "title": "megalithic tombs persisted into the bronze age in spain",
-   "kicker": "bronze age",
-   "dek": "new research shows collective tombs at Trafalgar were built and used during the early 2nd millennium BC",
-   "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cadiz_Spain_Painted-walls-01.jpg/1280px-Cadiz_Spain_Painted-walls-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Cadiz Spain Painted-walls-01.jpg"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/11/massive-megalithic-tombs-persisted-into-the-bronze-age-in-spain/160008",
-   "source_title": "Massive megalithic tombs persisted into the Bronze Age in Spain"
-  },
-  {
    "id": "2026-11-16",
    "date": "2026-11-16",
    "title": "Fingerprints in 15,000 year old clay show children helped make figurines at Natufian sites",
    "kicker": "Natufian clay figurines",
    "dek": "A re-examination of heated clay fragments from three Israeli sites reveals 154 figurative objects, pushing the region's symbolic clay tradition back into the Epipalaeolithic.",
    "firm": "strong",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Nahal_Ezov_%282%29.JPG/1280px-Nahal_Ezov_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Nahal Ezov (2).JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/11/15000-year-old-clay-figurines-rewrite-origins-of-symbolic-art-in-southwest-asia/159991",
-   "source_title": "15,000-year-old clay figurines rewrite origins of symbolic art in Southwest Asia"
-  },
-  {
-   "id": "2026-11-15",
-   "date": "2026-11-15",
-   "title": "Fifteen thousand year old clay birds point to an earlier symbolic tradition",
-   "kicker": "Natufian clay art",
-   "dek": "Researchers re-examined heated clay from three Natufian settlements and identified 154 figurative artefacts, including birds, animals and human forms, dating to a time before agriculture.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Our_Lady_of_Mount_Carmel_and_St_Pauls_Pro-Cathedral.jpg/1280px-Our_Lady_of_Mount_Carmel_and_St_Pauls_Pro-Cathedral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Our Lady of Mount Carmel and St Pauls Pro-Cathedral.jpg"
-   },
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/11/15000-year-old-clay-figurines-rewrite-origins-of-symbolic-art-in-southwest-asia/159991",
    "source_title": "15,000-year-old clay figurines rewrite origins of symbolic art in Southwest Asia"
@@ -547,115 +451,22 @@
   {
    "id": "2026-11-14",
    "date": "2026-11-14",
-   "title": "massive megalithic tombs persisted into the bronze age in spain",
-   "kicker": "bronze age burial",
-   "dek": "Two monumental tombs at Trafalgar continued use well into the 2nd millennium BC.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Ayuntamiento_de_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-08%2C_DD_03-05_HDR.JPG/1280px-Ayuntamiento_de_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-08%2C_DD_03-05_HDR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Ayuntamiento de Cádiz, España, 2015-12-08, DD 03-05 HDR.JPG"
-   },
+   "title": "People were still filling megalithic tombs in Bronze Age Spain",
+   "kicker": "Late giants",
+   "dek": "Two collective tombs at Cape Trafalgar were in use between about 1875 and 1625 BCE, long after the great age of Iberian megaliths.",
+   "firm": "strong",
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/11/massive-megalithic-tombs-persisted-into-the-bronze-age-in-spain/160008",
    "source_title": "Massive megalithic tombs persisted into the Bronze Age in Spain"
   },
   {
-   "id": "2026-11-13",
-   "date": "2026-11-13",
-   "title": "Fifteen thousand year old clay birds rewrite the story of symbolic art in Southwest Asia",
-   "kicker": "Natufian figurines",
-   "dek": "A re-examination of museum collections reveals 154 clay objects from three Natufian sites, pushing the region's figurative tradition back into the Epipalaeolithic.",
-   "firm": "strong",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Nahal_Ezov_%282%29.JPG/1280px-Nahal_Ezov_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Nahal Ezov (2).JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/11/15000-year-old-clay-figurines-rewrite-origins-of-symbolic-art-in-southwest-asia/159991",
-   "source_title": "15,000-year-old clay figurines rewrite origins of symbolic art in Southwest Asia"
-  },
-  {
    "id": "2026-11-12",
    "date": "2026-11-12",
-   "title": "10500-year-old wooden remains in german lake points to submerged prehistoric settlement",
-   "kicker": "lake arendsee",
-   "dek": "Worked timbers and stone tools lie 20 metres beneath the surface, preserved by waterlogged sediment.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Arendsee_See.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Arendsee See.JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/11/10500-year-old-wooden-remains-in-german-lake-points-to-submerged-prehistoric-settlement/159943",
-   "source_title": "10,500-year-old wooden remains in German lake points to submerged prehistoric settlement"
-  },
-  {
-   "id": "2026-11-11",
-   "date": "2026-11-11",
-   "title": "10500-year-old wooden remains in german lake points to submerged prehistoric settlement",
-   "kicker": "lake arendsee",
-   "dek": "Worked timbers and stone tools lie 20 metres beneath the surface, preserved by a salt dome's slow subsidence.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Arendsee_See.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Arendsee See.JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/11/10500-year-old-wooden-remains-in-german-lake-points-to-submerged-prehistoric-settlement/159943",
-   "source_title": "10,500-year-old wooden remains in German lake points to submerged prehistoric settlement"
-  },
-  {
-   "id": "2026-11-10",
-   "date": "2026-11-10",
-   "title": "10500-year-old wooden remains in german lake point to submerged prehistoric settlement",
-   "kicker": "prehistoric structures",
-   "dek": "Worked timbers and stone tools emerge from lakebed mud, offering a rare glimpse of Mesolithic activity.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Arendsee_See.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Arendsee See.JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/11/10500-year-old-wooden-remains-in-german-lake-points-to-submerged-prehistoric-settlement/159943",
-   "source_title": "10,500-year-old wooden remains in German lake points to submerged prehistoric settlement"
-  },
-  {
-   "id": "2026-11-09",
-   "date": "2026-11-09",
-   "title": "10,500-year-old wooden remains in German lake",
-   "kicker": "prehistoric settlement",
-   "dek": "Underwater archaeologists found worked timbers and stone tools at Lake Arendsee.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Arendsee_See.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Arendsee See.JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/11/10500-year-old-wooden-remains-in-german-lake-points-to-submerged-prehistoric-settlement/159943",
-   "source_title": "10,500-year-old wooden remains in German lake points to submerged prehistoric settlement"
-  },
-  {
-   "id": "2026-11-08",
-   "date": "2026-11-08",
-   "title": "10,500-year-old timbers rise from lakebed",
-   "kicker": "prehistoric structures",
-   "dek": "Wood and stone emerge from a German lake, offering rare insight into Mesolithic life.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Innenministerium_Land_Sachsen-Anhalt_%28cropped%29.JPG/1280px-Innenministerium_Land_Sachsen-Anhalt_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Innenministerium Land Sachsen-Anhalt (cropped).JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/11/10500-year-old-wooden-remains-in-german-lake-points-to-submerged-prehistoric-settlement/159943",
-   "source_title": "10,500-year-old wooden remains in German lake points to submerged prehistoric settlement"
-  },
-  {
-   "id": "2026-11-07",
-   "date": "2026-11-07",
-   "title": "10,500-year-old timbers emerge from german lakebed",
-   "kicker": "prehistoric settlement",
-   "dek": "Worked wood and stone tools found 20 metres under lake water.",
-   "firm": "plausible",
+   "title": "Worked timbers 10,500 years old lie in a German lake",
+   "kicker": "Mesolithic carpentry",
+   "dek": "Twenty metres down in Lake Arendsee, split boards and a felled post survive from a time when buildings are usually known only as stains in the soil.",
+   "firm": "strong",
    "image": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Arendsee_See.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "title": "Arendsee See.JPG"
@@ -667,14 +478,11 @@
   {
    "id": "2026-11-06",
    "date": "2026-11-06",
-   "title": "30000-year-old dna reveals ice age europeans were far more connected than we thought",
-   "kicker": "ancient connections",
-   "dek": "New genetic evidence rewrites how prehistoric Europeans moved, mated, and survived.",
+   "title": "Ice Age Europe was less divided than its genes had suggested",
+   "kicker": "Ancient DNA",
+   "dek": "A woman buried in the Pyrenean foothills about 30,000 years ago carried ancestry from both ends of the continent.",
    "firm": "strong",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Paysage_Dordogne_Domme.jpg/1280px-Paysage_Dordogne_Domme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Paysage Dordogne Domme.jpg"
-   },
+   "image": null,
    "source": "ScienceDaily",
    "source_url": "https://www.sciencedaily.com/releases/2026/10/261031221153.htm",
    "source_title": "30,000-year-old DNA reveals Ice Age Europeans were far more connected than we thought"
@@ -682,69 +490,9 @@
   {
    "id": "2026-11-05",
    "date": "2026-11-05",
-   "title": "a mysterious 4000 year old wall rewriting north africa's history",
-   "kicker": "archaeology morocco",
-   "dek": "A massive defensive structure reshapes understanding of ancient societies.",
-   "firm": "strong",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Rivers_of_North_-_West_Morocco_OSM.png/1280px-Rivers_of_North_-_West_Morocco_OSM.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Rivers of North - West Morocco OSM.png"
-   },
-   "source": "ScienceDaily",
-   "source_url": "https://www.sciencedaily.com/releases/2026/10/261030003022.htm",
-   "source_title": "A mysterious 4,000-year-old wall is rewriting North Africa’s history"
-  },
-  {
-   "id": "2026-11-04",
-   "date": "2026-11-04",
-   "title": "A 4000 year old wall in Morocco changes what we knew about North Africa's past",
-   "kicker": "Oued Beht",
-   "dek": "Excavations at a ridge above the Oued Beht river reveal the earliest confirmed defensive construction in North Africa outside Egypt, dating to the second millennium BC.",
-   "firm": "strong",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Oued_beht_KHEMISSET.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Oued beht KHEMISSET.jpg"
-   },
-   "source": "ScienceDaily",
-   "source_url": "https://www.sciencedaily.com/releases/2026/10/261030003022.htm",
-   "source_title": "A mysterious 4,000-year-old wall is rewriting North Africa’s history"
-  },
-  {
-   "id": "2026-11-03",
-   "date": "2026-11-03",
-   "title": "a mysterious 4000 year old wall rewrites north africa's history",
-   "kicker": "bronze age defense",
-   "dek": "a massive fortification in morocco reveals unexpectedly sophisticated societies",
-   "firm": "strong",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Rivers_of_North_-_West_Morocco_OSM.png/1280px-Rivers_of_North_-_West_Morocco_OSM.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Rivers of North - West Morocco OSM.png"
-   },
-   "source": "ScienceDaily",
-   "source_url": "https://www.sciencedaily.com/releases/2026/10/261030003022.htm",
-   "source_title": "A mysterious 4,000-year-old wall is rewriting North Africa’s history"
-  },
-  {
-   "id": "2026-11-02",
-   "date": "2026-11-02",
-   "title": "A 4,000-Year-Old Wall Rewrites North Africa’s Past",
-   "kicker": "Morocco",
-   "dek": "A massive defensive wall built around 2000 BCE has been uncovered in Morocco, revealing a complex society capable of coordinated labor and territorial defense.",
-   "firm": "strong",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Oued_beht_KHEMISSET.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Oued beht KHEMISSET.jpg"
-   },
-   "source": "ScienceDaily",
-   "source_url": "https://www.sciencedaily.com/releases/2026/10/261030003022.htm",
-   "source_title": "A mysterious 4,000-year-old wall is rewriting North Africa’s history"
-  },
-  {
-   "id": "2026-11-01",
-   "date": "2026-11-01",
-   "title": "A 4,000-year-old wall in Morocco rewrites North Africa's deep history",
-   "kicker": "Oued Beht",
-   "dek": "New excavations reveal the earliest confirmed defensive architecture in North Africa beyond the Nile Valley, showing complex societies connected to the wider Mediterranean.",
+   "title": "Bronze Age Morocco built a wall to hold a ridge",
+   "kicker": "North Africa",
+   "dek": "A ditch, rampart and wall at Oued Beht, about 4,000 to 3,500 years old, is the earliest known large defence in north Africa outside Egypt.",
    "firm": "strong",
    "image": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Oued_beht_KHEMISSET.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -757,7 +505,7 @@
   {
    "id": "2026-10-31",
    "date": "2026-10-31",
-   "title": "A 4500 year old shipwreck off Turkey rewrites early Mediterranean trade",
+   "title": "A 4,500-year-old cargo off Turkey may be the oldest shipwreck known",
    "kicker": "Early Bronze Age",
    "dek": "Pottery cargo from a wreck near Kekova dates to the pyramid age. The vessel itself is gone but the jars point to a network linking Egypt, the Levant and Anatolia.",
    "firm": "plausible",
@@ -772,39 +520,9 @@
   {
    "id": "2026-10-30",
    "date": "2026-10-30",
-   "title": "1.9-million-year-old jordan valley site rewrites human exit timeline",
-   "kicker": "early humans",
-   "dek": "New dating places 'Ubeidiya at the same age as Dmanisi, reshaping the story of our species' first steps beyond Africa.",
-   "firm": "strong",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Camels_in_Jordan_valley_%284568207363%29.jpg/1280px-Camels_in_Jordan_valley_%284568207363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Camels in Jordan valley (4568207363).jpg"
-   },
-   "source": "ScienceDaily",
-   "source_url": "https://www.sciencedaily.com/releases/2026/10/261025073042.htm",
-   "source_title": "1.9-million-year-old discovery rewrites the story of human evolution"
-  },
-  {
-   "id": "2026-10-29",
-   "date": "2026-10-29",
-   "title": "1.9-million-year-old discovery rewrites human migration story",
-   "kicker": "Jordan Valley",
-   "dek": "New dating places early humans in Jordan at least 1.9 million years ago, alongside Dmanisi in Georgia.",
-   "firm": "strong",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Camels_in_Jordan_valley_%284568207363%29.jpg/1280px-Camels_in_Jordan_valley_%284568207363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Camels in Jordan valley (4568207363).jpg"
-   },
-   "source": "ScienceDaily",
-   "source_url": "https://www.sciencedaily.com/releases/2026/10/261025073042.htm",
-   "source_title": "1.9-million-year-old discovery rewrites the story of human evolution"
-  },
-  {
-   "id": "2026-10-28",
-   "date": "2026-10-28",
-   "title": "Jordan Valley site pushes human arrival outside Africa back to 1.9 million years",
-   "kicker": "Early migration",
-   "dek": "New dating at 'Ubeidiya matches the age of Dmanisi in Georgia, suggesting multiple toolmaking groups left Africa at roughly the same time.",
+   "title": "People were in the Jordan Valley at least 1.9 million years ago",
+   "kicker": "Out of Africa",
+   "dek": "Three dating methods agree that 'Ubeidiya is far older than was thought, about the same age as Dmanisi in Georgia.",
    "firm": "strong",
    "image": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Tel_Ubeidiya_-_Gristmill.JPG/1280px-Tel_Ubeidiya_-_Gristmill.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -813,21 +531,6 @@
    "source": "ScienceDaily",
    "source_url": "https://www.sciencedaily.com/releases/2026/10/261025073042.htm",
    "source_title": "1.9-million-year-old discovery rewrites the story of human evolution"
-  },
-  {
-   "id": "2026-10-27",
-   "date": "2026-10-27",
-   "title": "Pottery cargo off Turkey may be oldest shipwreck ever found",
-   "kicker": "Early Bronze Age",
-   "dek": "A wreck near Kekova dated to roughly 2700–2400 BCE could push back the record by centuries. Only the jars survive, but their shapes and residues hint at a far-flung trade network.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Kekova_by_Piri_Reis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Kekova by Piri Reis.jpg"
-   },
-   "source": "ScienceDaily",
-   "source_url": "https://www.sciencedaily.com/releases/2026/10/261025073036.htm",
-   "source_title": "Archaeologists may have just found the world's oldest shipwreck"
   },
   {
    "id": "2026-10-26",
@@ -847,8 +550,8 @@
   {
    "id": "2026-10-25",
    "date": "2026-10-25",
-   "title": "how prehistoric communities survived a volcanic apocalypse",
-   "kicker": "jōmon resilience",
+   "title": "How Jōmon communities lived through a giant eruption",
+   "kicker": "Jōmon resilience",
    "dek": "A massive eruption 7,300 years ago reshaped lives across Japan, but not all regions fared the same.",
    "firm": "plausible",
    "image": {
@@ -864,27 +567,9 @@
    "date": "2026-10-24",
    "title": "Cut marks on mammoth bones suggest Ice Age hunters killed the giants at Breitenbach",
    "kicker": "Ice Age Europe",
-   "dek": "New finds at Germany's largest Aurignacian open-air site challenge the idea that early humans only scavenged ancient ivory. The evidence points to active hunting 30,000 years ago.",
+   "dek": "New finds at Germany's largest Aurignacian open-air site challenge the idea that early humans only scavenged ancient ivory. The evidence points to active hunting more than 30,000 years ago.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Breitenbach_am_Herzberg_Machtlos_Pano_S.png/1280px-Breitenbach_am_Herzberg_Machtlos_Pano_S.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Breitenbach am Herzberg Machtlos Pano S.png"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/10/30000-year-old-site-reveals-new-evidence-of-mammoth-hunting-in-ice-age-europe/159716",
-   "source_title": "30,000-year-old site reveals new evidence of mammoth hunting in Ice Age Europe"
-  },
-  {
-   "id": "2026-10-23",
-   "date": "2026-10-23",
-   "title": "Cut marks on mammoth bones suggest Ice Age hunters killed the giants themselves",
-   "kicker": "Breitenbach Germany",
-   "dek": "New finds at a 30,000-year-old open-air site challenge the idea that early humans only scavenged ancient ivory. Cut marks point to active hunting and butchery.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Breitenbach_am_Herzberg_Machtlos_Pano_S.png/1280px-Breitenbach_am_Herzberg_Machtlos_Pano_S.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Breitenbach am Herzberg Machtlos Pano S.png"
-   },
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/10/30000-year-old-site-reveals-new-evidence-of-mammoth-hunting-in-ice-age-europe/159716",
    "source_title": "30,000-year-old site reveals new evidence of mammoth hunting in Ice Age Europe"
@@ -904,14 +589,11 @@
   {
    "id": "2026-10-21",
    "date": "2026-10-21",
-   "title": "300,000-year-old tools found in portugal",
-   "kicker": "prehistoric finds",
-   "dek": "More than 200 stone artefacts recovered from a riverside location in central portugal.",
+   "title": "Stone tools at least 300,000 years old, still where they were dropped",
+   "kicker": "Western edge",
+   "dek": "At Vale do Forno in central Portugal, more than 200 pieces lie undisturbed in their original layer.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Alpiar%C3%A7a_Cegonha_01.jpg/1280px-Alpiar%C3%A7a_Cegonha_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Alpiarça Cegonha 01.jpg"
-   },
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/10/300000-year-old-site-may-represent-earliest-known-human-activity-in-western-iberia/159686",
    "source_title": "300,000-year-old site may represent earliest known human activity in western Iberia"
@@ -919,39 +601,24 @@
   {
    "id": "2026-10-20",
    "date": "2026-10-20",
-   "title": "submerged ice age coast reveals ancient aboriginal landscape",
-   "kicker": "sea country",
-   "dek": "diving rangers uncovered stone tools near a former river and a freshwater spring, supporting the sea floor holds deep cultural layers.",
-   "firm": "plausible",
+   "title": "Tools on the seabed map a drowned Aboriginal coast",
+   "kicker": "Sea Country",
+   "dek": "Two new underwater sites off Murujuga in Western Australia, one by a lost spring and one by a lost river, went under at least 9,000 years ago.",
+   "firm": "strong",
    "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Underwater_Archaeology_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Underwater Archaeology Centre.jpg"
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Burrup_rock_art.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "Burrup rock art.JPG"
    },
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/10/underwater-archaeological-discoveries-reveal-ancient-aboriginal-landscape-in-australia/159643",
    "source_title": "Underwater archaeological discoveries reveal ancient Aboriginal landscape in Australia"
   },
   {
-   "id": "2026-10-19",
-   "date": "2026-10-19",
-   "title": "300,000-year-old tools found exactly where they fell in portugal",
-   "kicker": "prehistoric tools",
-   "dek": "Archaeologists uncovered more than 200 stone artefacts in their original context, pushing back the timeline of human presence in western Iberia.",
-   "firm": "strong",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Alpiar%C3%A7a_Cegonha_01.jpg/1280px-Alpiar%C3%A7a_Cegonha_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Alpiarça Cegonha 01.jpg"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/10/300000-year-old-site-may-represent-earliest-known-human-activity-in-western-iberia/159686",
-   "source_title": "300,000-year-old site may represent earliest known human activity in western Iberia"
-  },
-  {
    "id": "2026-10-18",
    "date": "2026-10-18",
-   "title": "a miniature fish among the dead",
-   "kicker": "Neolithic Siberia",
-   "dek": "A tiny stone lure placed in a grave 7,600 years ago rewrites the origins of fishing technology.",
+   "title": "A stone fish was buried beside Lake Baikal 7,600 years ago",
+   "kicker": "Grave goods",
+   "dek": "Less than five centimetres long, with a groove for a line, it is the earliest known lure of its kind in the region.",
    "firm": "plausible",
    "image": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg/1280px-Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -962,61 +629,13 @@
    "source_title": "7,600-year-old stone fish found in Neolithic burial at Lake Baikal"
   },
   {
-   "id": "2026-10-17",
-   "date": "2026-10-17",
-   "title": "Ancient Aboriginal landscape found beneath Australia's seas",
-   "kicker": "Submerged past",
-   "dek": "Archaeologists have identified stone artefacts and landscape features beneath the waters of north-western Australia, revealing how Aboriginal communities lived on land now drowned by rising seas after the last Ice Age.",
-   "firm": "strong",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Burrup_rock_art.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Burrup rock art.JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/10/underwater-archaeological-discoveries-reveal-ancient-aboriginal-landscape-in-australia/159643",
-   "source_title": "Underwater archaeological discoveries reveal ancient Aboriginal landscape in Australia"
-  },
-  {
-   "id": "2026-10-16",
-   "date": "2026-10-16",
-   "title": "Stone tools found beneath Australia's drowned coast",
-   "kicker": "Ancient landscape",
-   "dek": "Archaeologists have identified submerged stone artefacts linked to a freshwater spring and a rocky hill in north-western Australia, revealing how Aboriginal communities used landscapes now under the sea.",
-   "firm": "strong",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Burrup_rock_art.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Burrup rock art.JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/10/underwater-archaeological-discoveries-reveal-ancient-aboriginal-landscape-in-australia/159643",
-   "source_title": "Underwater archaeological discoveries reveal ancient Aboriginal landscape in Australia"
-  },
-  {
-   "id": "2026-10-15",
-   "date": "2026-10-15",
-   "title": "underwater discoveries reveal ancient aboriginal landscape",
-   "kicker": "sea country",
-   "dek": "rising seas drowned more than two million square kilometres of australia's continental shelf, but the archaeological record survived beneath the waves.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Underwater_Archaeology_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Underwater Archaeology Centre.jpg"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/10/underwater-archaeological-discoveries-reveal-ancient-aboriginal-landscape-in-australia/159643",
-   "source_title": "Underwater archaeological discoveries reveal ancient Aboriginal landscape in Australia"
-  },
-  {
    "id": "2026-10-14",
    "date": "2026-10-14",
-   "title": "first adult erectus found 200,000 years early",
-   "kicker": "south africa",
-   "dek": "A 2-million-year-old skull fragment reshapes the origin story of our genus.",
+   "title": "A two-million-year-old adult Homo erectus from South Africa",
+   "kicker": "Early Homo",
+   "dek": "The first adult of the species from Drimolen joins a child's skull found earlier, and backs an early start in southern Africa.",
    "firm": "strong",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hamerkop_eating_fish%2C_South_Africa_-_2023-1.jpg/1280px-Hamerkop_eating_fish%2C_South_Africa_-_2023-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Hamerkop eating fish, South Africa - 2023-1.jpg"
-   },
+   "image": null,
    "source": "ScienceDaily",
    "source_url": "https://www.sciencedaily.com/releases/2026/10/261007042113.htm",
    "source_title": "Scientists found Homo erectus 200,000 years earlier than expected"
@@ -1024,14 +643,11 @@
   {
    "id": "2026-10-13",
    "date": "2026-10-13",
-   "title": "Melting ice in Norway's highest mountains reveals 6,000-year-old arrows and toys",
-   "kicker": "Norwegian ice patches",
-   "dek": "Archaeologists are recovering prehistoric arrows, clothing, and children's toys from ice that has remained frozen for millennia. The finds are rewriting textbooks on Stone Age mountain use.",
+   "title": "Norway's melting ice is giving up 6,000-year-old arrows",
+   "kicker": "Out of the ice",
+   "dek": "One field season in the high mountains produced 48 prehistoric arrows. Clothing, tools and children's toys are coming out too.",
    "firm": "strong",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Boat_with_autumny_mountains_at_Digermulen%2C_Hinn%C3%B8ya%2C_Norway%2C_Norway%2C_2015_September.jpg/1280px-Boat_with_autumny_mountains_at_Digermulen%2C_Hinn%C3%B8ya%2C_Norway%2C_Norway%2C_2015_September.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Boat with autumny mountains at Digermulen, Hinnøya, Norway, Norway, 2015 September.jpg"
-   },
+   "image": null,
    "source": "HeritageDaily",
    "source_url": "https://www.heritagedaily.com/2026/10/melting-ice-reveals-6000-year-old-artefacts-in-norwegian-mountains/159518",
    "source_title": "Melting ice reveals 6,000-year-old artefacts in Norwegian mountains"
@@ -1052,77 +668,6 @@
    "source_title": "Neanderthals may have used prehistoric glue as an ancient antibiotic"
   },
   {
-   "id": "2026-10-11",
-   "date": "2026-10-11",
-   "title": "Ten-thousand-year-old posts and boards rest twenty metres down in a German lake",
-   "kicker": "Mesolithic woodwork",
-   "dek": "Divers recovered worked timbers from Lake Arendsee that may be the oldest wooden structures yet found in Central Europe.",
-   "firm": "strong",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Arendsee_See.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Arendsee See.JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/10/10500-year-old-wooden-structures-discovered-beneath-german-lake/159500",
-   "source_title": "10,500-year-old wooden structures discovered beneath German lake"
-  },
-  {
-   "id": "2026-10-10",
-   "date": "2026-10-10",
-   "title": "Wooden posts and split boards rest 20 metres down in a German lake",
-   "kicker": "Mesolithic timbers",
-   "dek": "Archaeologists recovered worked wood up to 10,500 years old from Lake Arendsee. The pieces may belong to structures built by hunter-gatherers millennia before farming arrived.",
-   "firm": "strong",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Arendsee_See.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Arendsee See.JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/10/10500-year-old-wooden-structures-discovered-beneath-german-lake/159500",
-   "source_title": "10,500-year-old wooden structures discovered beneath German lake"
-  },
-  {
-   "id": "2026-10-09",
-   "date": "2026-10-09",
-   "title": "Wooden posts and split boards survive 10,500 years beneath a German lake",
-   "kicker": "Mesolithic carpentry",
-   "dek": "Divers recovered worked timbers from 20 metres down in Lake Arendsee. The pieces show felling marks and could rewrite what we know about hunter-gatherer building.",
-   "firm": "strong",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Arendsee_See.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Arendsee See.JPG"
-   },
-   "source": "HeritageDaily",
-   "source_url": "https://www.heritagedaily.com/2026/10/10500-year-old-wooden-structures-discovered-beneath-german-lake/159500",
-   "source_title": "10,500-year-old wooden structures discovered beneath German lake"
-  },
-  {
-   "id": "2026-10-08",
-   "date": "2026-10-08",
-   "title": "10,500-year-old wooden posts found beneath german lake",
-   "kicker": "mesolithic wood",
-   "dek": "Divers recovered split boards and a tall post from lake arendsee, where waterlogged conditions have preserved stone-age timbers rarely seen elsewhere.",
-   "firm": "plausible",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Arendsee_See.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Arendsee See.JPG"
-   },
-   "source": "HeritageDaily"
-  },
-  {
-   "id": "2026-10-07",
-   "date": "2026-10-07",
-   "title": "Mesolithic timbers survive 10,500 years beneath a German lake",
-   "kicker": "Lake Arendsee",
-   "dek": "Worked posts and split boards found 20 metres underwater could rewrite what we know about hunter-gatherer construction in Central Europe.",
-   "firm": "strong",
-   "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Arendsee_See.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "title": "Arendsee See.JPG"
-   },
-   "source": "HeritageDaily"
-  },
-  {
    "id": "2026-10-05",
    "date": "2026-10-05",
    "title": "The Scouts at Ostia: A New Way to Bring the Ancient City to Its Neighbours",
@@ -1133,33 +678,9 @@
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Panoramica_Teatro_di_Ostia.jpg/1280px-Panoramica_Teatro_di_Ostia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "title": "Panoramica Teatro di Ostia.jpg"
    },
-   "source": "Il capitale culturale. Studies on the Value of Cultural Heritage"
-  },
-  {
-   "id": "2026-10-04",
-   "date": "2026-10-04",
-   "title": "When the Neighbors Are the Community",
-   "kicker": "Community Archaeology",
-   "dek": "A Scout Group steps into the role of heritage community at one of Rome's most urbanized archaeological sites, testing whether the concept can survive contact with a modern city.",
-   "firm": "solid",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Panoramica_Teatro_di_Ostia.jpg/1280px-Panoramica_Teatro_di_Ostia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Panoramica Teatro di Ostia.jpg"
-   },
-   "source": "Il capitale culturale. Studies on the Value of Cultural Heritage"
-  },
-  {
-   "id": "2026-10-01",
-   "date": "2026-10-01",
-   "title": "A Scout Group as a Heritage Community",
-   "kicker": "Public archaeology",
-   "dek": "In one of Rome's most urbanized districts, a pilot project with a Scout Group tests whether community archaeology can work where no clear heritage community exists.",
-   "firm": "solid",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Panoramica_Teatro_di_Ostia.jpg/1280px-Panoramica_Teatro_di_Ostia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Panoramica Teatro di Ostia.jpg"
-   },
-   "source": "Il capitale culturale. Studies on the Value of Cultural Heritage"
+   "source": "Il capitale culturale. Studies on the Value of Cultural Heritage",
+   "source_url": "https://doi.org/10.13138/2039-2362/3008",
+   "source_title": "From Research to Dissemination. An Experimental Project of Community Archaeology at the Archaeological Park of Ancient Ostia / Dalla ricerca alla divulgazione. Un Progetto sperimentale di archeologia di comunità al Parco Archeologico di Ostia Antica"
   },
   {
    "id": "2026-09-29",
@@ -1172,7 +693,9 @@
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/V%C3%A4sterhus_2014.jpg/1280px-V%C3%A4sterhus_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "title": "Västerhus 2014.jpg"
    },
-   "source": "ScienceDaily"
+   "source": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/09/260925005444.htm",
+   "source_title": "These medieval graves looked like family burials. DNA told a different story"
   },
   {
    "id": "2026-09-28",
@@ -1185,7 +708,9 @@
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Darwin_%28AU%29%2C_Darwin_Waterfront_--_2019_--_4423-5.jpg/1280px-Darwin_%28AU%29%2C_Darwin_Waterfront_--_2019_--_4423-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "title": "Darwin (AU), Darwin Waterfront -- 2019 -- 4423-5.jpg"
    },
-   "source": "ScienceDaily"
+   "source": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/09/260925005447.htm",
+   "source_title": "1.7-billion-year-old fossils reveal a crucial clue to the rise of complex life"
   },
   {
    "id": "2026-09-26",
@@ -1195,7 +720,9 @@
    "dek": "In Egypt's Western Desert, a small Roman-era pyramid tomb pairs hieroglyphic spells with a 19-line Greek poem for a man named Bisichthes.",
    "firm": "strong",
    "image": null,
-   "source": "HeritageDaily"
+   "source": "HeritageDaily",
+   "source_url": "https://www.heritagedaily.com/2026/09/roman-era-pyramid-tomb-with-rare-funerary-texts-discovered-in-egypt/159406",
+   "source_title": "Roman-era pyramid tomb with rare funerary texts discovered in Egypt"
   }
  ]
 }
