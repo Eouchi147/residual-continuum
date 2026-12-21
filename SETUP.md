@@ -40,11 +40,24 @@ Every entry says it was written with a free AI model from the linked source. To 
 
 # The Studio: the console and the AI social poster
 
-`/admin` (not linked anywhere) is the owner's console: the films and the render farm, the posting schedule, every network's connection, and the Director, an AI that runs the console with you. Files: `admin.html`, `api/studio.js` (the one endpoint), `api/_studio.js` (store, session, dials, plan), `api/_nets.js` (one module per network), `api/_poster.js` (the hourly poster), `api/_director.js` (the AI), `studio/plan.json` (the 144 films in posting order, with their captions and sources).
+`/admin` (not linked anywhere) is the owner's dashboard. It has three pages, and Settings behind the button at the top right:
+
+| Page | What it is for |
+|---|---|
+| Today | What needs the owner (posts to approve, a network that refused a film, the AI's ideas and requests, comments left to the owner), the next film, the posting switch (Off, Ask me first, Automatic), the week, and the daily discovery |
+| Films | Every film: watch it, post it, play it next, hold it back, edit its words. TikTok's by-hand panel and YouTube's private test upload are inside each film |
+| Results | Followers, the most watched films, what is working, the website's visits, the goals |
+| Settings | Posting times (shown in the owner's own time, kept in UTC), networks, what the AI may do, what it should know, the log |
+
+**Ask** opens the AI from any page.
+
+Files: `admin.html`, `api/studio.js` (the one endpoint), `api/_pilot.js` (what the dashboard reads), `api/_studio.js` (store, session, dials, plan), `api/_nets.js` (one module per network), `api/_poster.js` (the hourly poster), `api/_director.js` (the AI's actions and chat), `api/_explorer.js` (its daily thinking), `studio/plan.json` (the films in posting order, with their captions and sources).
+
+The earlier console also showed the AI's journal, playbook, experiments, trend radar and weekly review, the daily list of videos to comment on, and the follow-and-join checklist. They are no longer on a page. The code behind them still runs, and its endpoints in `api/studio.js` are unchanged.
 
 ## How it posts
 
-Every hour Vercel Cron calls `/api/studio?action=due`. At each posting hour (UTC, set in the console) the next film is chosen: films you pinned first, then the plan's order, among the films the render farm (`Eouchi147/rc-render`, release `films`) has finished. In **Approve each** mode the post waits for your yes in the console; in **Automatic** it goes to every connected network on its own. A network still processing a video is finished on the next run, never uploaded twice. A film already on a network is never sent there again.
+Every hour Vercel Cron calls `/api/studio?action=due`. At each posting hour (UTC, set in the console) the next film is chosen: films you pinned first, then the plan's order, among the films the render farm (`Eouchi147/rc-render`, release `films`) has finished. In **Ask me first** mode the post waits for your yes in the console; in **Automatic** it goes to every connected network on its own. A network still processing a video is finished on the next run, never uploaded twice. A film already on a network is never sent there again.
 
 ## What you set up once (Vercel → residual-continuum → Settings)
 
@@ -72,4 +85,4 @@ Tokens won by Connect are kept in the store, sealed with AES-GCM under a key der
 
 ## The Director (the AI)
 
-Free OpenRouter models only, through `api/_models.js`. It reads the whole studio and answers in the Director room; it can pin, hold, reorder, write captions per network and change the posting hours. While the "AI" dial reads **Proposes**, every change waits for your Approve; on **Acts** it makes non-publishing changes itself. Anything that publishes (post now, approve a slot, switching to Automatic) always waits for you.
+Free OpenRouter models only, through `api/_models.js`. It reads the whole studio and answers in Ask; it can pin, hold, reorder, write captions per network and change the posting hours. While "Make small changes on its own" is off in Settings, every change waits for your yes on Today; when it is on, the AI makes non-publishing changes itself. Anything that publishes (post now, approve a slot, switching to Automatic) always waits for you.

@@ -29,3 +29,6 @@ The 1,700-entry bibliography moved to t/sources.html and loads when the method r
 
 ## D11 · 17 Dec 2026 · Footer credit for Busier.ca
 The owner asked for a "Website by Busier.ca" link on all his websites. It is the last small link in each room footer of index.html (26 footers, class ft-fix) and in the nav of watch.html, a normal link to https://busier.ca. Nothing else changed.
+
+## D12 · 21 Dec 2026 · The admin is one simple dashboard
+The nine-room console became three pages (Today, Films, Results) plus Settings and an Ask panel. Today leads with one list of everything that waits for the owner, built in api/_pilot.js (needsYou). Nothing records which old tools were used, so the kept set is a judgement: posting, approving, fixing, films, results, connections. Left off the pages, with their code still running: the AI's journal, playbook, experiments, trend radar, weekly review, the daily comment drafts and the follow-and-join list. The poster (api/_poster.js, api/_nets.js) is untouched. TikTok's by-hand panel, the YouTube test upload and the policy line stay, because the platforms' reviews of the app rely on them. Reason: the owner found the console very complicated and asked for a renewal, not a reskin. Source: the owner's message of 21 Dec 2026.

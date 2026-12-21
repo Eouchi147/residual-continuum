@@ -4,392 +4,422 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#131211">
+<meta name="theme-color" content="#131110">
 <title>Studio · Residual Continuum</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#131211;--panel:#1b1a18;--panel2:#22201d;--line:rgba(245,241,235,.09);--text:#f5f1eb;--muted:#a59d92;--gold:#e8b87a;--gold2:#c98a4e;--green:#8fd9b0;--red:#e98a8a;--blue:#9fd0ff;--amber:#f0c674;--r:16px}
-*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--gold)}button{font:inherit;color:inherit;cursor:pointer}
-h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;margin:0;letter-spacing:-.01em}
-.mark{width:28px;height:28px;flex:none}
-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:12px 18px;background:rgba(19,18,17,.86);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--line)}
-header h1{font-size:20px}header .sub{color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-header .sp{flex:1}
-.pill{font-family:Inter,system-ui,sans-serif;display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);font-size:12px;color:var(--muted);white-space:nowrap}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--muted);display:inline-block}.dot.ok{background:var(--green)}.dot.bad{background:var(--red)}.dot.wait{background:var(--amber)}.dot.off{background:#5d574f}
-nav.tabs{display:flex;gap:4px;padding:10px 18px 0;overflow-x:auto;scrollbar-width:none}nav.tabs::-webkit-scrollbar{display:none}
-nav.tabs button{background:none;border:0;padding:9px 14px;border-radius:999px;color:var(--muted);font-weight:500;white-space:nowrap}
-nav.tabs button.on{background:var(--panel2);color:var(--text);box-shadow:inset 0 0 0 1px var(--line)}
-main{max-width:1240px;margin:0 auto;padding:18px 18px 110px}
-.grid{display:grid;gap:14px}.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}.g4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;min-width:0}
-.card h2{font-size:19px;margin-bottom:10px;display:flex;align-items:center;gap:10px}.card h2 .sp{flex:1}
-.kpi .n{font-family:Newsreader,serif;font-size:38px;line-height:1}.kpi .l{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-top:6px}
-.muted{color:var(--muted)}.small{font-size:12.5px}.tiny{font-size:11.5px}
-.btn{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-weight:500;font-size:13px;font-family:Inter,system-ui,sans-serif;text-decoration:none;display:inline-block}
-.btn:hover{border-color:rgba(232,184,122,.5)}.btn.gold{background:var(--gold);color:#1a1510;border-color:var(--gold)}.btn.red{color:var(--red)}.btn.green{color:var(--green)}
-.btn:disabled{opacity:.45;cursor:default}
-.seg{display:inline-flex;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:3px;max-width:100%;overflow-x:auto;scrollbar-width:none}.seg::-webkit-scrollbar{display:none}
-.seg button{background:none;border:0;padding:6px 12px;border-radius:9px;color:var(--muted);font-weight:500;font-size:13px;white-space:nowrap;flex:none}.seg button.on{background:var(--gold);color:#1a1510}
-.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.row.sb{justify-content:space-between}
-.eg{border-top:1px solid var(--line);padding:10px 0}.eg textarea{min-height:64px;margin-top:6px}.egd{border-top:1px solid var(--line);padding:8px 0}.egd summary{cursor:pointer}.egrow{gap:4px 8px;padding:5px 0;align-items:baseline}.egrow a{overflow-wrap:anywhere}.egrow .tiny{min-width:0;flex-basis:100%;padding-left:22px}
-.ttbox{margin-top:12px;padding:14px 16px}.ttgrid{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;align-items:start}.ttgrid video{width:100%;aspect-ratio:9/16;border-radius:10px;background:#000;object-fit:contain}
-.ttav{width:22px;height:22px;border-radius:50%;vertical-align:middle;margin-right:6px;object-fit:cover}.ttck{gap:6px}.ttck.off{opacity:.45}
-@media (max-width:640px){.ttgrid{grid-template-columns:1fr}.ttgrid video{max-width:200px}}
-.list{display:flex;flex-direction:column}.item{padding:11px 0;border-top:1px solid var(--line)}.item:first-child{border-top:0}
-.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{font-size:11.5px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--muted);text-decoration:none}
-.chip.ok{color:var(--green);border-color:rgba(143,217,176,.35)}.chip.bad{color:var(--red);border-color:rgba(233,138,138,.35)}.chip.wait{color:var(--amber);border-color:rgba(240,198,116,.35)}.chip.priv{color:var(--blue);border-color:rgba(159,208,255,.35)}
-.bar{height:10px;border-radius:6px;background:var(--panel2);overflow:hidden;position:relative}.bar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,var(--gold2),var(--gold));border-radius:6px;transition:width .6s cubic-bezier(.25,1,.5,1)}
-.bar.green i{background:linear-gradient(90deg,#4f9f78,var(--green))}.bar.blue i{background:linear-gradient(90deg,#4f7fa8,var(--blue))}
-.funnel .r{display:grid;grid-template-columns:96px 1fr 52px;align-items:center;gap:10px;margin:8px 0}.funnel .v{text-align:right;font-variant-numeric:tabular-nums}
-.nets{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.net{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px}.net b{display:block;font-weight:600;font-size:13.5px}.net .who{font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;color:var(--muted);font-weight:500;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;padding:8px 6px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--panel)}
-td{padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:middle}tr:hover td{background:rgba(245,241,235,.02)}
-.tbl{max-height:68vh;overflow:auto}
-input,textarea,select{background:#141312;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:9px 11px;font:inherit;width:100%}
-textarea{min-height:110px;resize:vertical;line-height:1.5}
-input:focus,textarea:focus,select:focus,button:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
-.drawer{position:fixed;inset:0;z-index:40;display:none}.drawer.on{display:block}.drawer .scrim{position:absolute;inset:0;background:rgba(0,0,0,.55)}
-.drawer .sheet{position:absolute;right:0;top:0;bottom:0;width:min(640px,100%);background:var(--panel);border-left:1px solid var(--line);overflow:auto;padding:20px}
-video{width:100%;max-height:60vh;border-radius:12px;background:#000}
-.chat{display:flex;flex-direction:column;gap:12px;max-height:62vh;overflow:auto;padding-right:4px}
-.msg{max-width:88%;padding:11px 14px;border-radius:14px;white-space:pre-wrap;line-height:1.5}.msg.user{align-self:flex-end;background:#2a2620;border:1px solid rgba(232,184,122,.25)}.msg.assistant{align-self:flex-start;background:var(--panel2);border:1px solid var(--line)}
-.msg .meta{font-size:11px;color:var(--muted);margin-top:6px}
-.prop{border:1px solid rgba(232,184,122,.35);background:rgba(232,184,122,.06);border-radius:12px;padding:10px 12px}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--panel2);border:1px solid var(--line);padding:10px 16px;border-radius:12px;z-index:60;max-width:90vw;box-shadow:0 8px 32px rgba(0,0,0,.4)}
-.login{max-width:380px;margin:12vh auto;padding:26px}.login h1{font-size:30px;margin-bottom:6px}
-.setup li{margin:6px 0}.code{font-family:ui-monospace,Menlo,monospace;font-size:12px;background:#141312;border:1px solid var(--line);border-radius:8px;padding:2px 6px;word-break:break-all}
-.hours{display:flex;gap:4px;flex-wrap:wrap}.hours button{width:34px;padding:5px 0;border-radius:8px;background:var(--panel2);border:1px solid var(--line);font-size:12px;color:var(--muted)}.hours button.on{background:var(--gold);color:#1a1510;border-color:var(--gold)}
-.timeline{display:flex;flex-direction:column;gap:0}.tl{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line)}.tl:first-child{border-top:0}
-footer{color:var(--muted);text-align:center;font-size:12px;padding:30px 0 0}
-.pol{font-size:11.5px;line-height:1.5;color:var(--muted);margin:14px auto 0;max-width:640px;text-align:center}.pol a{color:inherit;text-decoration:underline}
-/* The Explorer's room */
-.xhero{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center}
-.orb{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe2b8,var(--gold) 38%,var(--gold2) 70%,#5a3d22);box-shadow:0 0 0 6px rgba(232,184,122,.08),0 0 38px rgba(232,184,122,.35);position:relative}
-.orb.alive::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(232,184,122,.5);animation:pulse 2.8s cubic-bezier(.25,1,.5,1) infinite}
-.orb.sleep{filter:grayscale(.8) brightness(.7);box-shadow:none}
-@keyframes pulse{0%{transform:scale(.92);opacity:.9}100%{transform:scale(1.35);opacity:0}}
-@media (prefers-reduced-motion:reduce){.orb.alive::after{animation:none}}
-.north{font-family:Newsreader,serif;font-style:italic;font-size:19px;line-height:1.35;color:var(--text)}
-.goal{padding:10px 0;border-top:1px solid var(--line)}.goal:first-child{border-top:0}
-.goal .t{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.goal .v{font-variant-numeric:tabular-nums;white-space:nowrap}
-.mx{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.mx .m{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 12px 8px}
-.mx .m .n{font-family:Newsreader,serif;font-size:28px;line-height:1.1}.mx .m .d{font-size:12px}.up{color:var(--green)}.down{color:var(--red)}
-.mx svg{display:block;width:100%;height:54px;margin-top:6px}
-.kind{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;padding:2px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
-.kind.think{color:var(--gold);border-color:rgba(232,184,122,.4)}.kind.sense{color:var(--blue);border-color:rgba(159,208,255,.35)}.kind.learn,.kind.milestone{color:var(--green);border-color:rgba(143,217,176,.35)}.kind.trouble{color:var(--red);border-color:rgba(233,138,138,.35)}.kind.order,.kind.experiment,.kind.playbook{color:var(--amber);border-color:rgba(240,198,116,.35)}
-.act{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;padding:9px 0;border-top:1px solid var(--line)}.act:first-child{border-top:0}.act>.chip{align-self:start;justify-self:start;margin-top:1px}
-.hbar{display:grid;grid-template-columns:minmax(80px,140px) 1fr 64px;gap:10px;align-items:center;margin:6px 0;font-size:12.5px}
-details>summary{cursor:pointer;color:var(--muted);font-size:13px}details[open]>summary{margin-bottom:8px}
-.st{font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
-.st.on{color:var(--green);border-color:rgba(143,217,176,.4)}.st.behind{color:var(--amber);border-color:rgba(240,198,116,.4)}.st.off{color:var(--red);border-color:rgba(233,138,138,.4)}.st.done{color:var(--gold);border-color:rgba(232,184,122,.45)}.st.wait{color:var(--muted)}
-.dial{width:92px;height:92px;flex:none}.course{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center}
-@media (max-width:640px){.course{grid-template-columns:auto minmax(0,1fr);gap:12px}.course .dial{width:64px;height:64px}.course>.btn{grid-column:1/-1}.focus{font-size:18px}}.focus{font-family:Newsreader,serif;font-size:20px;line-height:1.35}
-.vbars{display:flex;align-items:flex-end;gap:3px;height:120px;margin-top:8px}.vbars .b{flex:1;min-width:3px;background:linear-gradient(180deg,var(--gold),var(--gold2));border-radius:3px 3px 0 0;position:relative}.vbars .b i{position:absolute;left:30%;right:30%;bottom:0;background:#9fd0ff;border-radius:2px 2px 0 0}
-.vlab{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:4px}
-.cmt{padding:9px 0;border-top:1px solid var(--line)}.cmt:first-child{border-top:0}
-.soul{white-space:pre-wrap;font-family:Newsreader,serif;font-size:15.5px;line-height:1.6;color:#e9e3da;max-width:72ch}
-@media (max-width:640px){.xhero{grid-template-columns:auto 1fr}.xhero .acts{grid-column:1/-1}}
-@media (max-width:640px){td:last-child .btn{display:block;margin:3px 0;width:100%}header{padding:10px 14px}main{padding:14px 14px 100px}.hide-s{display:none}.kpi .n{font-size:30px}.tl{grid-template-columns:96px 1fr}}
+/* One dashboard: Today, Films, Results, and Settings behind the gear. Glass only on what floats (AUDIT.md, finding 1). */
+:root{--bg:#131110;--panel:#1c1917;--panel2:#26221e;--line:rgba(255,244,228,.1);--text:#f5f1eb;--muted:#aca396;--gold:#e8b87a;--ink:#1b1510;--green:#8fd9b0;--red:#f0988f;--amber:#f0c674;
+  --glass:rgba(30,27,24,.72);--blur:blur(22px) saturate(170%);--hi:inset 0 1px 0 rgba(255,250,240,.12);--drop:0 18px 48px -14px rgba(0,0,0,.65);
+  --serif:Newsreader,Georgia,serif;--sans:Inter,system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1);--pad:clamp(16px,4vw,56px)}
+*{box-sizing:border-box}
+html{background:var(--bg);color-scheme:dark;scrollbar-color:#3a342e transparent}
+body{margin:0;color:var(--text);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(25px,2.4vw,32px)}h3{font-size:20px;line-height:1.25}
+a{color:var(--gold)}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.muted{color:var(--muted)}.small{font-size:14px}.tiny{font-size:13px}.num{font-variant-numeric:tabular-nums}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.sb{justify-content:space-between}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:rgba(255,244,228,.06);font-weight:500;font-size:15px;text-decoration:none;color:var(--text);transition:background .2s,transform .2s var(--ease)}
+.btn:hover{background:rgba(255,244,228,.12)}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.5;cursor:default;transform:none}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}.btn.gold:hover{background:#f2c88f}
+.btn.quiet{background:none;border-color:transparent;color:var(--muted);padding-inline:12px}.btn.quiet:hover{color:var(--text)}
+.link{background:none;border:0;padding:0;color:var(--gold);text-decoration:underline;text-underline-offset:3px;text-align:left}
+input:not([type=checkbox]),select,textarea{width:100%;background:#171412;border:1px solid var(--line);border-radius:14px;padding:11px 14px;min-height:44px}
+textarea{min-height:120px;resize:vertical;line-height:1.5}
+.seg{display:inline-flex;padding:4px;border-radius:999px;background:#0e0c0b;border:1px solid var(--line);max-width:100%}
+.seg button{border:0;background:none;min-height:40px;padding:6px 16px;border-radius:999px;color:var(--muted);font-weight:500;font-size:15px;white-space:nowrap;transition:background .25s,color .25s}
+.seg button[aria-pressed=true]{background:var(--gold);color:var(--ink)}
+.toggle{appearance:none;flex:none;width:50px;height:30px;margin:0;border-radius:99px;background:#3a342e;position:relative;cursor:pointer;transition:background .25s}
+.toggle::after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:var(--text);transition:transform .3s var(--ease)}
+.toggle:checked{background:var(--gold)}.toggle:checked::after{transform:translateX(20px);background:var(--ink)}
+details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--muted);list-style:none}details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"";width:8px;height:8px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(45deg) translate(-2px,-2px);margin-left:12px;transition:transform .25s}details[open]>summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+
+/* the bar */
+.bar{position:sticky;top:12px;z-index:20;margin:12px var(--pad) 0;display:flex;align-items:center;gap:8px;padding:7px 8px 7px 16px;border-radius:999px;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--hi),var(--drop)}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-family:var(--serif);font-size:19px;margin-right:auto}.mark{width:28px;height:28px}
+.tabs{display:flex;gap:2px}.tabs a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;color:var(--muted);text-decoration:none;font-weight:500;font-size:15px;transition:color .2s,background .3s}
+.tabs a svg{display:none}.tabs a[aria-current]{color:var(--text);background:rgba(255,244,228,.1)}
+.badge{min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:var(--gold);color:var(--ink);font-size:12px;font-weight:600;display:inline-grid;place-items:center}
+.icon{width:44px;height:44px;flex:none;border-radius:50%;border:0;background:none;color:var(--muted);display:grid;place-items:center}.icon:hover,.icon[aria-current]{color:var(--text);background:rgba(255,244,228,.1)}
+.ic{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+main{max-width:1400px;margin:0 auto;padding:clamp(28px,4vw,56px) var(--pad) 120px;outline:0}
+main>*{animation:in .6s var(--ease) both}main>:nth-child(2){animation-delay:.06s}main>:nth-child(3){animation-delay:.12s}main>:nth-child(n+4){animation-delay:.18s}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+section+section{margin-top:clamp(48px,6vw,88px)}
+
+/* Today */
+.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,88px);align-items:start}
+.lead h1{font-size:clamp(42px,6.2vw,92px);line-height:.98;letter-spacing:-.03em;margin:16px 0 22px}
+.lead .sub{font-size:clamp(17px,1.4vw,20px);max-width:46ch;color:#d9d1c5}
+.posting{margin-top:28px;display:flex;gap:8px 16px;align-items:center;flex-wrap:wrap}.posting p{flex-basis:100%}
+.needs{margin-top:clamp(32px,4vw,52px);display:grid;gap:2px;border-radius:8px 34px 34px 34px;overflow:hidden}
+.need{background:var(--panel);padding:22px clamp(18px,2vw,28px);display:grid;gap:12px}
+.need p{max-width:62ch}.need .row{margin-top:2px}.need blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:18px}
+.next{position:sticky;top:96px;margin-right:calc(-1*max(var(--pad),(100vw - 1400px)/2 + var(--pad)))}
+.next .cover{height:clamp(400px,64vh,660px);border-radius:210px 0 0 28px}
+.next .slip{position:relative;margin:-150px 0 0 clamp(-90px,-5vw,-20px);max-width:430px;padding:22px 24px 24px;border-radius:8px 30px 30px 30px;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--hi),var(--drop)}
+.slip h2{margin:6px 0 8px}.slip .row{margin-top:18px}
+.cover{display:block;position:relative;overflow:hidden;background:#241d18;width:100%}.cover svg,.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:22px;border-top:1px solid var(--line)}
+.day{padding:14px 12px 4px 0;position:relative}.day::before{content:"";position:absolute;left:0;top:-1px;width:28px;height:2px;background:transparent}
+.day.now{grid-column:span 1}.day.now::before{background:var(--gold);width:100%}.day h3{font:500 14px var(--sans);letter-spacing:0;color:var(--muted);margin-bottom:10px}.day.now h3{color:var(--gold)}
+.slot{display:block;width:100%;text-align:left;border:0;background:none;padding:8px 0;font-size:14px;line-height:1.35}.slot:hover b{text-decoration:underline;text-underline-offset:3px}
+.slot b{font-weight:500;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.slot .st{color:var(--muted);font-size:13px;display:flex;align-items:center;gap:6px;margin-bottom:2px}.day.later .slot b{color:#cfc6b9}
+.dot{flex:none;width:8px;height:8px;border-radius:50%;background:#6a6157}.dot.ok{background:var(--green)}.dot.bad{background:var(--red)}.dot.wait{background:var(--amber)}
+.pulse{display:grid;grid-template-columns:5fr 3fr 4fr;gap:clamp(24px,4vw,64px);align-items:end}
+.stat{color:inherit;text-decoration:none;display:block;min-width:0}.stat .big{font-family:var(--serif);font-size:clamp(38px,4vw,58px);line-height:1;letter-spacing:-.02em}.stat:first-child .big{font-size:clamp(60px,9vw,132px)}
+.stat .chart{margin-top:14px}
+.disc{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px);align-items:start}.disc h2{margin:8px 0 10px}.disc .txt{max-width:62ch}
+.disc .cover{height:230px;border-radius:28px 28px 130px 8px}
+
+/* charts: one series each, one colour, hover for the value */
+.chart{position:relative;height:64px}.chart svg{width:100%;height:100%;display:block;overflow:visible}.chart.tall{height:200px}
+.tip{position:absolute;pointer-events:none;bottom:calc(100% + 6px);transform:translateX(-50%);background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:5px 10px;font-size:13px;white-space:nowrap;opacity:0;transition:opacity .15s;z-index:3}
+.cross{position:absolute;top:0;bottom:0;width:1px;background:rgba(255,244,228,.35);opacity:0;pointer-events:none}.axis{display:flex;justify-content:space-between;margin-top:8px}
+
+/* Films */
+.filters{display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap;margin:26px 0 28px}.filters .seg{overflow-x:auto;scrollbar-width:none}.filters input{max-width:300px;border-radius:999px;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:30px 18px}
+.film{border:0;background:none;padding:0;text-align:left;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;min-width:0;width:100%}.film .cover{aspect-ratio:4/5;border-radius:8px 26px 26px 26px;transition:transform .5s var(--ease)}.film:hover .cover{transform:translateY(-4px)}
+.film:nth-child(3n+2) .cover{border-radius:26px 26px 70px 8px}.film:nth-child(3n) .cover{border-radius:70px 8px 26px 26px}
+.film b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-family:var(--serif);font-weight:500;font-size:18px;line-height:1.22;margin:12px 0 4px}
+.film.first{grid-column:span 2;grid-row:span 2}.film.first .cover{aspect-ratio:auto;height:min(520px,60vw);border-radius:190px 28px 28px 28px}.film.first b{font-size:30px;line-height:1.1}
+.empty{padding:40px 0;max-width:46ch}
+
+/* Results */
+.reach{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,88px);align-items:end}.reach .huge{font-family:var(--serif);font-size:clamp(88px,17vw,250px);line-height:.9;letter-spacing:-.05em;margin:.14em 0 .04em -.04em}
+.lines{display:grid;gap:24px}.lines .l{display:grid;grid-template-columns:112px minmax(0,1fr) 72px;gap:18px;align-items:center}.lines .chart{height:46px}.lines .l>:last-child{text-align:right;font-family:var(--serif);font-size:26px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,88px)}.two.flip{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+.rank{list-style:none;margin:20px 0 0;padding:0}.rank li{padding:0}.rank button{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:16px;align-items:center;width:100%;border:0;background:none;text-align:left;padding:9px 0;min-height:44px}
+.rank .cover{width:52px;height:60px;border-radius:4px 16px 16px 16px}.rank i{display:block;height:6px;border-radius:0 4px 4px 0;background:var(--gold);margin-top:8px}
+.bars{margin-top:18px;display:grid;gap:12px}.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;font-size:15px}.bars i{grid-column:1/-1;height:6px;border-radius:0 4px 4px 0;background:var(--gold)}
+.said{font-family:var(--serif);font-size:clamp(21px,1.9vw,27px);line-height:1.35;max-width:32ch}.plain{margin:14px 0 0;padding:0;list-style:none}.plain li{padding:10px 0;border-top:1px solid var(--line)}
+.goal{padding:14px 0;border-top:1px solid var(--line)}.goal .track{height:6px;border-radius:0 4px 4px 0;background:var(--panel2);margin:9px 0 6px}.goal .track i{display:block;height:100%;border-radius:0 4px 4px 0;background:var(--gold)}
+
+/* Settings */
+.set{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:16px clamp(24px,5vw,80px);padding:34px 0;border-top:1px solid var(--line)}.set+.set{margin-top:0}.set>div:last-child{max-width:720px}
+.opt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;align-items:center;padding:14px 0}.opt+.opt{border-top:1px solid var(--line)}.opt>div p{max-width:56ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:none;font-size:15px}.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.chips select{width:auto;border-radius:999px;padding-right:30px}
+.code{font:13px ui-monospace,Menlo,monospace;background:#0e0c0b;border-radius:6px;padding:2px 7px;word-break:break-all}
+.log{max-height:420px;overflow:auto}.log div{padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+.flash{padding:16px 20px;border-radius:8px 24px 24px 24px;background:var(--panel);margin-bottom:28px}
+
+/* panels: a film, and Ask */
+dialog{border:0;padding:0;color:inherit;background:none;max-width:none;max-height:none}dialog::backdrop{background:rgba(8,7,6,.62)}
+.side{margin:0 0 0 auto;width:min(680px,100vw);height:100dvh;background:var(--panel);border-radius:56px 0 0 8px;overflow:auto;overscroll-behavior:contain}.side[open]{animation:slide .45s var(--ease)}
+@keyframes slide{from{transform:translateX(60px);opacity:0}}
+.pad{padding:26px clamp(18px,4vw,40px) 60px}.side .close{position:sticky;top:14px;z-index:2;float:right;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.side h2{font-size:clamp(28px,4vw,38px);margin:12px 0 10px}.side video{width:100%;max-height:62vh;background:#000;border-radius:8px 30px 30px 30px;margin:20px 0 18px;display:block}
+.where{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0}.words{margin-top:34px}.words textarea{margin:14px 0 10px;min-height:190px}
+.ask[open]{display:flex;flex-direction:column}.ask .pad{display:flex;flex-direction:column;flex:1;min-height:100%;padding-bottom:20px}.chat{flex:1;display:flex;flex-direction:column;gap:14px;padding:18px 0}
+.msg{max-width:90%;white-space:pre-wrap;overflow-wrap:anywhere}.msg.user{align-self:flex-end;background:var(--panel2);padding:11px 17px;border-radius:22px 22px 6px 22px}
+.ask form{position:sticky;bottom:12px;display:flex;gap:8px;background:var(--panel2);border-radius:28px;padding:6px;border:1px solid var(--line)}.ask form textarea{min-height:44px;height:44px;border:0;background:none;resize:none}
+.sure{margin:auto;width:min(440px,calc(100vw - 32px));background:var(--panel2);border-radius:8px 32px 32px 32px;padding:28px}.sure p{margin:10px 0 22px;color:#d9d1c5}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:60;background:var(--panel2);border:1px solid var(--line);border-radius:22px;padding:12px 20px;box-shadow:var(--drop);max-width:min(560px,92vw);animation:in .35s var(--ease)}
+.login{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,6vw,96px);align-items:center;min-height:72vh}.login h1{font-size:clamp(46px,7vw,96px);margin-bottom:14px}.login form{display:grid;gap:12px;margin:26px 0;max-width:380px}.login .cover{height:min(72vh,680px);border-radius:260px 28px 28px 8px}
+.pol{font-size:13px;line-height:1.55;color:var(--muted);max-width:70ch;margin-top:clamp(56px,7vw,96px)}.pol a{color:inherit}
+.drift{animation:drift 16s ease-in-out infinite alternate}@keyframes drift{to{transform:translate(-9px,12px)}}
+
+/* TikTok's own panel (see ttPanel) */
+.ttgrid{display:grid;grid-template-columns:170px minmax(0,1fr);gap:18px;align-items:start}.side .ttgrid video{margin:0;aspect-ratio:9/16;object-fit:cover;border-radius:14px}
+.ttav{width:22px;height:22px;border-radius:50%;vertical-align:middle;margin-right:6px}.ttck{gap:8px;min-height:32px}.ttck.off{opacity:.5}
+
+@media (max-width:1000px){.lead,.reach,.two,.two.flip,.login{grid-template-columns:minmax(0,1fr)}.next .cover{height:min(110vw,560px)}.next{position:relative;top:0;margin-left:12vw}.next .slip{margin-left:-12vw;margin-right:var(--pad);max-width:520px}
+  .week{grid-template-columns:minmax(0,1fr);border:0}.day{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0 14px;padding:12px 0;border-top:1px solid var(--line)}.day h3{padding-top:8px;margin:0}.day>div{min-width:0}
+  .pulse{grid-template-columns:1fr 1fr}.stat:first-child{grid-column:1/-1}.set{grid-template-columns:minmax(0,1fr)}.login .cover{height:34vh;order:-1}}
+@media (max-width:700px){.tabs{--glass:rgba(28,25,22,.88);position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:30;padding:6px;border-radius:30px;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--hi),var(--drop)}
+  .tabs a{flex:1;flex-direction:column;justify-content:center;gap:2px;min-height:54px;padding:4px;font-size:13px;border-radius:24px;position:relative}.tabs a svg{display:block}.tabs .badge{position:absolute;top:2px;left:calc(50% + 8px)}
+  .bar{position:relative;top:0;-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--panel)}.toast{bottom:96px}main{padding-bottom:130px}
+  .grid{grid-template-columns:1fr 1fr;gap:24px 14px}.film.first .cover{height:92vw}.filters input{max-width:none;margin:0}.filters .seg{width:100%}
+  .disc{grid-template-columns:minmax(0,1fr)}.disc .cover{height:160px;margin-right:22vw;width:auto}.lines .l{grid-template-columns:84px minmax(0,1fr) 58px;gap:12px}.ttgrid{grid-template-columns:1fr}.side .ttgrid video{max-width:180px}.side{border-radius:0}
+  .posting .seg{width:100%}.posting .seg button{flex:1;padding-inline:8px}.need .btn:not(.quiet){flex:1 1 auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header>
-  <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#f5f1eb" stroke-width="2.2"/><path d="M19 34a13 13 0 0 1 26 0z" fill="#e8b87a"/><line x1="7" y1="34" x2="57" y2="34" stroke="#f5f1eb" stroke-width="2.2"/><line x1="18" y1="40" x2="46" y2="40" stroke="#a59d92" stroke-width="1.6"/><line x1="24" y1="45" x2="40" y2="45" stroke="#a59d92" stroke-width="1.2"/></svg>
-  <div><h1>Studio</h1><div class="sub">Residual Continuum</div></div>
-  <div class="sp"></div>
-  <span class="pill hide-s" id="modePill"><span class="dot"></span><span>…</span></span>
-  <button class="btn" id="refreshBtn" title="Refresh">↻</button>
-  <button class="btn" id="logoutBtn" style="display:none">Lock</button>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-today" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 13h17M7.5 13a4.5 4.5 0 0 1 9 0"/></symbol>
+<symbol id="i-films" viewBox="0 0 24 24"><rect x="4" y="4" width="11" height="16" rx="2.5"/><path d="M18.5 6.5v11M8.3 9.3v5.4l4-2.7z"/></symbol>
+<symbol id="i-results" viewBox="0 0 24 24"><path d="M4 18c4 0 5-9 9-9 3 0 3 3 7-4M4 21h16"/></symbol>
+<symbol id="i-ask" viewBox="0 0 24 24"><path d="M5 5.5h14a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5h-7L7 20v-3.500H5A1.5 1.5 0 0 1 3.500 15V7A1.500 1.500 0 0 1 5 5.500z"/></symbol>
+<symbol id="i-set" viewBox="0 0 24 24"><path d="M4 8h9M19 8h1M4 16h2M12 16h8"/><circle cx="16" cy="8" r="2.600"/><circle cx="9" cy="16" r="2.600"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</defs></svg>
+<header class="bar" id="bar">
+  <a class="brand" href="#today"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#f5f1eb" stroke-width="2.2"/><path d="M19 34a13 13 0 0 1 26 0z" fill="#e8b87a"/><line x1="7" y1="34" x2="57" y2="34" stroke="#f5f1eb" stroke-width="2.2"/><line x1="18" y1="40" x2="46" y2="40" stroke="#a59d92" stroke-width="1.6"/><line x1="24" y1="45" x2="40" y2="45" stroke="#a59d92" stroke-width="1.2"/></svg><span>Studio</span></a>
+  <nav class="tabs" id="tabs" aria-label="Pages" hidden>
+    <a href="#today"><svg class="ic" aria-hidden="true"><use href="#i-today"/></svg>Today<span class="badge" id="badge" hidden></span></a>
+    <a href="#films"><svg class="ic" aria-hidden="true"><use href="#i-films"/></svg>Films</a>
+    <a href="#results"><svg class="ic" aria-hidden="true"><use href="#i-results"/></svg>Results</a>
+  </nav>
+  <button class="btn" id="askBtn" hidden><svg class="ic" aria-hidden="true"><use href="#i-ask"/></svg>Ask</button>
+  <a class="icon" id="setBtn" href="#settings" aria-label="Settings" hidden><svg class="ic" aria-hidden="true"><use href="#i-set"/></svg></a>
 </header>
-<nav class="tabs" id="tabs" style="display:none">
-  <button data-room="overview" class="on">Overview</button><button data-room="explorer">The Explorer</button><button data-room="engage">Engage</button><button data-room="visitors">Visitors</button><button data-room="director">Talk</button><button data-room="schedule">Schedule</button><button data-room="films">Films</button><button data-room="networks">Networks</button><button data-room="log">Log</button>
-</nav>
-<main id="main"></main>
-<div class="drawer" id="drawer"><div class="scrim" data-close></div><div class="sheet" id="sheet"></div></div>
+<main id="main" tabindex="-1"></main>
+<dialog class="side" id="filmBox" aria-label="Film"></dialog>
+<dialog class="side ask" id="askBox" aria-label="Ask"></dialog>
+<dialog class="sure" id="sureBox"></dialog>
+<div id="live" role="status"></div>
 <script>
 "use strict";
+/* The dashboard. Today says what is going on and what waits for you; Films holds every film; Results shows what works;
+   Settings holds what you set once. Everything it shows comes from ?action=pilot and ?action=pilot_films (api/_pilot.js). */
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const NETS = { youtube: "YouTube", tiktok: "TikTok", instagram: "Instagram", facebook: "Facebook", x: "X" };
-let S = { room: (location.hash.slice(1).split("?")[0]) || "overview", ov: null, plan: null, chat: null, filter: "all", q: "" };
+const PAGES = { today: pageToday, films: pageFilms, results: pageResults, settings: pageSettings };
+const OLD = { overview: "today", engage: "today", schedule: "today", director: "today", explorer: "results", visitors: "results", networks: "settings", log: "settings" };
+const S = { page: "", data: null, films: null, at: 0, filter: "ready", q: "", shown: 47, allNeeds: false };
 
 async function api(action, body, params) {
   const qs = new URLSearchParams({ action, ...(params || {}) }).toString();
   const r = await fetch("/api/studio?" + qs, body ? { method: "POST", headers: { "content-type": "application/json", "x-rc": "1" }, body: JSON.stringify(body), credentials: "same-origin" } : { credentials: "same-origin" });
-  const j = await r.json().catch(() => ({ error: "http " + r.status }));
-  if (r.status === 401 && action !== "login") { showLogin(); throw new Error("locked"); }
-  if (!r.ok) throw new Error(j.error || ("http " + r.status));
+  const j = await r.json().catch(() => ({ error: r.status === 504 ? "It took too long. It may still have gone through: look again in a minute." : "The server answered " + r.status }));
+  if (r.status === 401 && action !== "login") { login(); throw new Error("locked"); }
+  if (!r.ok) throw new Error(j.error || "The server answered " + r.status);
   return j;
 }
-function toast(msg, ms = 3800) { const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), ms); }
-const when = iso => { if (!iso) return ""; const d = new Date(iso); return d.toLocaleString(undefined, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); };
-const ago = iso => { if (!iso) return ""; const s = (Date.now() - Date.parse(iso)) / 1000; if (s < 90) return "just now"; if (s < 5400) return Math.round(s / 60) + " min ago"; if (s < 129600) return Math.round(s / 3600) + " h ago"; return Math.round(s / 86400) + " d ago"; };
-const slotTime = (date, hour) => { const h = String(hour).replace(/^[A-Z]/, "").slice(0, 2), m = /m(\d\d)/.exec(hour); const t = new Date(date + "T" + h + ":" + (m ? m[1] : "00") + ":00Z"); return isNaN(t) ? new Date(date + "T12:00:00Z") : t; };
-function chipFor(net, r) {
-  if (!r) return "";
-  const name = NETS[net] || net;
-  if (r.ok) return `<a class="chip ${r.private ? "priv" : "ok"}" ${r.url ? `href="${esc(r.url)}" target="_blank" rel="noopener"` : ""} title="${esc(r.note || "")}">${name}${r.private ? " · private" : ""}${r.already ? " · already" : ""}</a>`;
-  if (r.pending) return `<span class="chip wait" title="${esc(r.note || "processing")}">${name} · processing</span>`;
-  if (r.skipped) return `<span class="chip" title="${esc(r.skipped)}">${name} · not connected</span>`;
-  return `<span class="chip bad" title="${esc(r.error || "")}">${name} · failed</span>`;
+function toast(msg) { if (msg === "locked") return; msg = String(msg); msg = msg.charAt(0).toUpperCase() + msg.slice(1); $("#live").innerHTML = `<div class="toast">${esc(msg)}</div>`; clearTimeout(toast.t); toast.t = setTimeout(() => { $("#live").innerHTML = ""; }, 5000); }
+/* a press that talks to the server: the button says what it is doing, and any trouble is said out loud */
+async function busy(btn, label, fn) {
+  const was = btn.innerHTML; btn.disabled = true; btn.textContent = label;
+  try { return await fn(); } catch (e) { toast(e.message); } finally { if (btn.isConnected) { btn.disabled = false; btn.innerHTML = was; } }
+}
+function sure(title, text, yes) {
+  const d = $("#sureBox");
+  d.innerHTML = `<h2>${esc(title)}</h2><p>${esc(text)}</p><form method="dialog" class="row"><button class="btn gold" value="yes">${esc(yes)}</button><button class="btn quiet" value="no">Cancel</button></form>`;
+  d.returnValue = ""; d.showModal();
+  return new Promise(r => d.addEventListener("close", () => r(d.returnValue === "yes"), { once: true }));
 }
 
-const POL = `<p class="pol">Residual Continuum Studio publishes our own films to our own channels. It uses YouTube API Services: see the YouTube Terms of Service (youtube.com/t/terms) and the Google Privacy Policy (policies.google.com/privacy). <a href="/privacy.html">Privacy policy</a> · <a href="/terms.html">Terms of use</a></p>`;
-const FOOT = `<footer>Coherence is the measure, not final demonstration.${POL}</footer>`;
-/* --------------------------------------------------------------- login */
-function showLogin(setup) {
-  $("#tabs").style.display = "none"; $("#logoutBtn").style.display = "none";
-  const s = setup || {};
-  $("#main").innerHTML = `<div class="card login"><h1>Studio</h1><p class="muted">The console for the films, the schedule and the AI. Not linked from anywhere.</p>
-  ${s.password === false ? `<p class="small" style="color:var(--amber)">ADMIN_PASSWORD is not set in Vercel yet: see the setup steps below.</p>` : ""}
-  <form id="lf"><input type="password" id="pw" placeholder="Password" autocomplete="current-password" autofocus><div style="height:10px"></div><button class="btn gold" style="width:100%">Unlock</button></form>
-  ${setupList(s)}${POL}</div>`;
-  $("#lf").onsubmit = async e => { e.preventDefault(); try { await api("login", { password: $("#pw").value }); boot(); } catch (err) { toast(err.message); } };
-}
-function setupList(s) {
-  if (!s || (s.password && s.store && s.cron && s.ai)) return "";
-  const li = (ok, t) => `<li><span class="dot ${ok ? "ok" : "bad"}"></span> ${t}</li>`;
-  return `<ul class="setup small muted" style="list-style:none;padding:0;margin-top:18px">
-    ${li(s.password, "<b>ADMIN_PASSWORD</b> in Vercel → Settings → Environment Variables (you choose it), then Redeploy")}
-    ${li(s.store, "A store: Vercel → Storage → Upstash Redis (free) → connect to this project")}
-    ${li(s.cron, "<b>CRON_SECRET</b> (already used by the daily discovery)")}
-    ${li(s.ai, "<b>OPENROUTER_API_KEY</b> (already set for the site assistant)")}</ul>`;
-}
+/* ---------------------------------------------------------------- words */
+const fmt = n => n == null ? "·" : Math.abs(n) >= 1e6 ? (n / 1e6).toFixed(1) + "M" : Math.abs(n) >= 1e4 ? (n / 1e3).toFixed(n >= 1e5 ? 0 : 1) + "k" : Number(n).toLocaleString();
+const COUNT = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"];
+const many = (n, one, more) => n + " " + (n === 1 ? one : more || one + "s");
+const list = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+const clock = d => new Date(d).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+const dayKey = d => { d = new Date(d); return d.getFullYear() + "-" + d.getMonth() + "-" + d.getDate(); };
+const dayName = d => { const n = new Date(), t = new Date(n), y = new Date(n); t.setDate(n.getDate() + 1); y.setDate(n.getDate() - 1); const k = dayKey(d);
+  return k === dayKey(n) ? "Today" : k === dayKey(t) ? "Tomorrow" : k === dayKey(y) ? "Yesterday" : new Date(d).toLocaleDateString([], { weekday: "long" }); };
+const dateOf = d => new Date(d + "T12:00:00Z").toLocaleDateString([], { day: "numeric", month: "short" });
+const ago = iso => { const s = (Date.now() - Date.parse(iso)) / 1000; return !iso || isNaN(s) ? "" : s < 90 ? "just now" : s < 5400 ? Math.round(s / 60) + " min ago" : s < 129600 ? Math.round(s / 3600) + " h ago" : Math.round(s / 86400) + " days ago"; };
+const slotAt = (date, hour) => { const h = String(hour).replace(/^[A-Z]/, "").slice(0, 2), m = /m(\d\d)/.exec(hour); return new Date(date + "T" + h + ":" + (m ? m[1] : "00") + ":00Z"); };
+const hourName = h => clock(Date.UTC(2026, 0, 4, h));
+const titleOf = id => { const f = (S.films || []).find(x => x.id === id); return f ? f.title : String(id).replace(/-/g, " "); };
 
-/* ------------------------------------------------------------- rooms */
-async function load(room, force) {
-  S.room = room; $$("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.room === room));
-  if (!location.hash.startsWith("#" + room)) history.replaceState(null, "", "#" + room);
-  const R = { overview: roomOverview, explorer: roomExplorer, engage: roomEngage, visitors: roomVisitors, schedule: roomSchedule, films: roomFilms, director: roomDirector, networks: roomNetworks, log: roomLog }[room] || roomOverview;
-  try { await R(force); } catch (e) { if (e.message !== "locked") $("#main").innerHTML = `<div class="card"><h2>Something went wrong</h2><p class="muted">${esc(e.message)}</p></div>`; }
-  if (!S.ov) getOv().catch(() => {});   /* the header's mode pill, on every room */
+/* ---------------------------------------------------------------- covers
+   A picture for every film, drawn from its name in one of five scenes, always weighted to one side.
+   The same film always gets the same picture. The long films have real ones (images/watch). */
+const INKS = [["#1d2a2c", "#e8b87a", "#3f6a68", "#2c4a4a", "#c4693f"], ["#2b1a14", "#f0cfa0", "#a5492c", "#6f2f1f", "#e0a15c"], ["#1a1d2b", "#e6d3b4", "#4a527e", "#2f3557", "#c98a4e"], ["#25211a", "#d9643a", "#8a7a55", "#5a4f38", "#e8d3a4"], ["#14231d", "#ecc98f", "#3f7558", "#274a39", "#b4552f"], ["#2a1720", "#f2c18c", "#8a3b4f", "#572536", "#d99a5b"]];
+function cover(id, series, drift) {
+  let h = 2166136261; for (const c of String(id)) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  const rnd = () => { h = Math.imul(h ^ (h >>> 15), 2246822507) + 0x9e3779b9 | 0; return ((h ^ (h >>> 13)) >>> 0) / 4294967296; };
+  let k = 0; for (const c of String(series || id)) k = (k * 31 + c.charCodeAt(0)) >>> 0;
+  const [bg, disc, a, b, c] = INKS[k % INKS.length], side = rnd() < .5 ? -1 : 1;
+  const cx = 150 + side * (50 + rnd() * 75), cy = 95 + rnd() * 85, r = 62 + rnd() * 62, lean = -side * (45 + rnd() * 85);
+  const band = (y, tilt, col, amp) => { const l = y - tilt / 2, e = y + tilt / 2, m = (l + e) / 2; return `<path d="M-20 ${l.toFixed(0)}C60 ${(l - amp).toFixed(0)} 110 ${(m + amp).toFixed(0)} 170 ${m.toFixed(0)}S270 ${(e - amp).toFixed(0)} 320 ${e.toFixed(0)}V420H-20Z" fill="${col}"/>`; };
+  const sun = `<circle cx="${(cx - side * 34).toFixed(0)}" cy="${(cy + 22).toFixed(0)}" r="${(r * 1.75).toFixed(0)}" fill="none" stroke="${disc}" stroke-opacity=".28"/><circle ${drift ? 'class="drift"' : ""} cx="${cx.toFixed(0)}" cy="${cy.toFixed(0)}" r="${r.toFixed(0)}" fill="${disc}"/>`;
+  const f = n => n.toFixed(0), corner = side > 0 ? 300 : 0, y0 = 195 + rnd() * 45, gap = 30 + rnd() * 22;
+  const scene = [
+    /* strata under a low sun */
+    () => sun + band(y0, lean, a, 26) + band(y0 + gap, lean * .55, c, 18) + band(y0 + gap * 1.3, lean * .5, b, 20) + band(y0 + gap * 2.7, lean * -.25, bg, 14),
+    /* great steps, climbing to one side */
+    () => { const n = 4 + Math.floor(rnd() * 3), w = 300 / n, t = 45 + rnd() * 25; let o = sun; for (let i = 0; i < n; i++) { const hgt = 70 + i * t * .9, x = side > 0 ? 300 - (i + 1) * w : i * w; o += `<rect x="${f(x)}" y="${f(400 - hgt)}" width="${f(w + 1)}" height="${f(hgt)}" fill="${[a, b, a, c, b, a][i]}"/>`; } return o; },
+    /* rings spreading from a corner, like a flooded shore */
+    () => { let o = ""; const R = 330 + rnd() * 50, cols = [b, a, c, a, b, disc]; cols.forEach((col, i) => { o += `<circle ${drift && i === 5 ? 'class="drift"' : ""} cx="${corner}" cy="${f(400 - rnd() * 14)}" r="${f(R * (1 - i * .165))}" fill="${col}"/>`; }); return o + `<circle cx="${f(300 - corner + side * 62)}" cy="64" r="${f(14 + rnd() * 16)}" fill="${disc}"/>`; },
+    /* a standing stone and its long shadow */
+    () => { const x = side > 0 ? 58 + rnd() * 34 : 160 + rnd() * 34, w = 48 + rnd() * 26, top = 74 + rnd() * 50, k = side * (150 + rnd() * 90); return sun + `<rect y="292" width="300" height="108" fill="${a}"/><path d="M${f(x)} 330H${f(x + w)}L${f(x + w + k)} 400H${f(x + k * 1.05)}Z" fill="${bg}"/><path d="M${f(x)} 332L${f(x + 5)} ${f(top + 16)}Q${f(x + w * .4)} ${f(top - 12)} ${f(x + w - 4)} ${f(top + 26)}L${f(x + w)} 332Z" fill="${c}"/><path d="M${f(x + w * .62)} 332L${f(x + w * .6)} ${f(top + 6)}Q${f(x + w * .8)} ${f(top + 6)} ${f(x + w - 4)} ${f(top + 26)}L${f(x + w)} 332Z" fill="${b}"/>`; },
+    /* a gate cut in rock, off centre, with light behind it */
+    () => { const x = side > 0 ? 26 + rnd() * 30 : 130 + rnd() * 26, w = 104 + rnd() * 26; return `<rect width="300" height="400" fill="${b}"/><path d="M0 0H300V${f(70 + lean * .4)}L0 ${f(70 - lean * .4)}Z" fill="${a}"/>` + [[0, a], [15, c], [30, disc]].map(([i, col]) => `<path d="M${f(x + i)} 400V${f(190 + i)}A${f(w / 2 - i + 20)} ${f(w / 2 - i + 20)} 0 0 1 ${f(x + w + 40 - i)} ${f(190 + i)}V400Z" fill="${col}"/>`).join("") + `<path d="M${f(x + 30)} 400V${f(330)}L${f(x + w + 10)} ${f(300)}V400Z" fill="${bg}"/>`; },
+  ][drift && id === "residual" ? 0 : Math.floor(rnd() * 5)]();
+  return `<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="400" fill="${bg}"/>${scene}</svg>`;
 }
-async function getOv(force) { if (!S.ov || force) S.ov = await api("overview"); paintMode(); return S.ov; }
-function paintMode() {
-  const d = S.ov && S.ov.dials; if (!d) return;
-  const map = { off: ["off", "Poster off"], approve: ["wait", "Waits for your yes"], auto: ["ok", "Posting on its own"] };
-  const [c, t] = map[d.mode] || ["", d.mode];
-  $("#modePill").innerHTML = `<span class="dot ${c}"></span><span>${t}</span>`;
-}
+const pic = (id, series, drift) => `<span class="cover">${cover(id, series, drift)}${["long", "teaser"].includes(((S.films || []).find(f => f.id === id) || {}).kind) ? `<img src="/images/watch/${esc(String(id).replace(/-teaser$/, ""))}.webp" alt="" loading="lazy" onerror="this.remove()">` : ""}</span>`;
 
-async function roomOverview(force) {
-  const o = await getOv(force);
-  const f = o.films, max = Math.max(1, f.planned);
-  const pct = n => Math.round(100 * n / max);
-  const props = o.proposals || [];
-  const recs = (o.calendar.records || []).slice(0, 6), up = (o.calendar.upcoming || []).slice(0, 6);
-  const runs = (o.farm.runs || []).slice(0, 5);
-  const nets = o.nets.map(n => {
-    const c = n.connected ? (o.dials.nets[n.net] === false ? "off" : "ok") : (n.ready || n.kind === "form" ? "wait" : "bad");
-    const label = n.connected ? (o.dials.nets[n.net] === false ? "connected, paused" : (n.who || "connected")) : (n.via ? "through " + NETS[n.via] : (n.ready || n.kind === "form" ? "ready to connect" : "app keys needed"));
-    return `<div class="net"><b><span class="dot ${c}"></span> ${NETS[n.net]}</b><div class="who">${esc(label)}</div><div class="tiny muted" style="margin-top:4px">${o.perNet[n.net] || 0} posted</div></div>`;
-  }).join("");
-  $("#main").innerHTML = `
-  ${setupBanner(o.setup)}
-  ${o.explorer ? explorerCard(o.explorer) : ""}
-  ${props.length ? `<div class="card" style="margin-bottom:14px"><h2>The Explorer asks <span class="pill">${props.length}</span></h2>${props.map(propCard).join("")}</div>` : ""}
-  <div class="grid g4" style="margin-bottom:14px">
-    <div class="card kpi"><div class="n">${f.planned}</div><div class="l">Films planned</div></div>
-    <div class="card kpi"><div class="n">${f.rendered}</div><div class="l">Rendered by the farm</div></div>
-    <div class="card kpi"><div class="n">${f.posted}</div><div class="l">Posted</div></div>
-    <div class="card kpi"><div class="n">${o.nets.filter(n => n.connected).length}<span class="muted" style="font-size:20px">/${o.nets.length}</span></div><div class="l">Networks connected</div></div>
-  </div>
-  <div class="grid g2">
-    <div class="card"><h2>Pipeline</h2>
-      <div class="funnel">
-        <div class="r"><span class="small muted">Planned</span><div class="bar"><i style="width:100%"></i></div><span class="v">${f.planned}</span></div>
-        <div class="r"><span class="small muted">Rendered</span><div class="bar blue"><i style="width:${pct(f.rendered)}%"></i></div><span class="v">${f.rendered}</span></div>
-        <div class="r"><span class="small muted">Posted</span><div class="bar green"><i style="width:${pct(f.posted)}%"></i></div><span class="v">${f.posted}</span></div>
-      </div>
-      <p class="small muted" style="margin:10px 0 0">${f.rendered - f.posted > 0 ? `${f.rendered - f.posted} finished films are waiting their turn: at ${o.dials.slots.length} a day, that is about ${Math.ceil((f.rendered - f.posted) / Math.max(1, o.dials.slots.length))} days of posts ready.` : "Nothing finished is waiting: the farm is the bottleneck."}${f.farmError ? ` <span style="color:var(--red)">Farm: ${esc(f.farmError)}</span>` : ""}</p>
+/* ---------------------------------------------------------------- charts */
+function chart(pts, { bars = false, tall = false, unit = "" } = {}) {
+  const p = pts.filter(x => x.v != null);
+  if (p.length < 2) return `<p class="muted small">Not enough days counted yet.</p>`;
+  const W = 600, H = 100, v = p.map(x => x.v), hi = Math.max(...v, 1), lo = bars ? 0 : Math.min(...v), span = hi - lo || 1;
+  let body;
+  if (bars) { const w = W / p.length; body = p.map((x, i) => { const h = Math.max(x.v ? 2 : .6, 96 * x.v / hi); return `<rect x="${(i * w + w * .16).toFixed(1)}" y="${(H - h).toFixed(1)}" width="${(w * .68).toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="#e8b87a"/>`; }).join(""); }
+  else body = `<path d="${p.map((x, i) => (i ? "L" : "M") + (i / (p.length - 1) * W).toFixed(1) + " " + (94 - (x.v - lo) / span * 88).toFixed(1)).join("")}" fill="none" stroke="#e8b87a" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>`;
+  return `<div class="chart${tall ? " tall" : ""}" data-chart='${esc(JSON.stringify(p.map(x => [dateOf(x.d), fmt(x.v) + (unit ? " " + unit : "")])))}' ${bars ? "data-bars" : ""} role="img" aria-label="${esc(`${unit || "Value"} from ${dateOf(p[0].d)} to ${dateOf(p[p.length - 1].d)}: ${fmt(v[0])} at the start, ${fmt(v[v.length - 1])} at the end, ${fmt(hi)} at most`)}"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${body}</svg><i class="cross"></i><span class="tip"></span></div>`;
+}
+document.addEventListener("pointermove", e => {
+  const c = e.target.closest && e.target.closest(".chart"); $$(".chart.on").forEach(x => { if (x !== c) { x.classList.remove("on"); $(".tip", x).style.opacity = $(".cross", x).style.opacity = 0; } });
+  if (!c) return;
+  const pts = c._p || (c._p = JSON.parse(c.dataset.chart)), r = c.getBoundingClientRect(), t = Math.min(.9999, Math.max(0, (e.clientX - r.left) / r.width)), bars = "bars" in c.dataset;
+  const i = bars ? Math.floor(t * pts.length) : Math.round(t * (pts.length - 1)), x = (bars ? (i + .5) / pts.length : i / (pts.length - 1)) * r.width;
+  const tip = $(".tip", c), cross = $(".cross", c); c.classList.add("on"); tip.textContent = pts[i][0] + ": " + pts[i][1];
+  tip.style.left = Math.min(r.width - tip.offsetWidth / 2, Math.max(tip.offsetWidth / 2, x)) + "px"; cross.style.left = x + "px"; tip.style.opacity = 1; cross.style.opacity = bars ? 0 : 1;
+});
+
+/* ---------------------------------------------------------------- data */
+async function load(force) { if (!S.data || force) { S.data = await api("pilot"); S.at = Date.now(); const n = S.data.needs.length; $("#badge").textContent = n; $("#badge").hidden = !n; } return S.data; }
+async function loadFilms(force) { if (!S.films || force) { const j = await api("pilot_films"); S.films = j.films; S.farmError = j.farmError; } return S.films; }
+async function show(page, force) {
+  S.page = page; const token = S.token = {};
+  $$("#tabs a").forEach(a => a.getAttribute("href") === "#" + page ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  page === "settings" ? $("#setBtn").setAttribute("aria-current", "page") : $("#setBtn").removeAttribute("aria-current");
+  if (!S.data) $("#main").innerHTML = `<p class="muted">Reading the studio…</p>`;
+  try { await PAGES[page](force, () => S.token === token); }
+  catch (e) { if (e.message !== "locked" && S.token === token) { $("#main").innerHTML = `<section><h1>That did not load.</h1><p class="muted" style="margin:14px 0">${esc(e.message)}</p><button class="btn gold" id="again">Try again</button></section>`; $("#again").onclick = () => show(page, true); } }
+}
+function paint(html) { $("#main").innerHTML = html + POL; $$("#main [data-film]").forEach(b => b.onclick = () => openFilm(b.dataset.film)); }
+const again = async () => { S.films = null; if (S.page) await show(S.page, true); };
+
+/* ---------------------------------------------------------------- Today */
+const outcome = r => {
+  const x = Object.entries(r.results || {}).filter(([, v]) => v && !v.skipped), ok = x.filter(([, v]) => v.ok).map(([n]) => NETS[n]), bad = x.filter(([, v]) => !v.ok && !v.pending).map(([n]) => NETS[n]);
+  if (r.status === "queued") return ["wait", "Waits for you"]; if (r.status === "rejected" || r.status === "skipped") return ["", "Skipped"];
+  if (r.status === "pending" || r.status === "sending") return ["wait", "On its way"];
+  if (bad.length) return ["bad", ok.length ? "Not on " + list(bad) : "Did not go out"];
+  return ok.length ? ["ok", ok.length > 2 ? "On " + ok.length + " networks" : "On " + list(ok)] : ["", "Went nowhere"];
+};
+function idea(n) {
+  const a = n.args, t = a.id ? "“" + titleOf(a.id) + "”" : "";
+  return { pin: `Play ${t} next?`, unpin: `Put ${t} back in line?`, skip: `Hold back ${t}?`, unskip: `Release ${t}?`, caption: `New words for ${t} on ${NETS[a.net] || a.net}?`, write_captions: `Write new words for ${t}?`,
+    set_slots: `Post at ${list((a.hours || []).map(hourName))}?`, set_network: `Turn ${NETS[a.net] || a.net} ${a.on ? "on" : "off"}?`, set_mode: `Switch posting to ${{ off: "off", approve: "ask me first", auto: "automatic" }[a.mode] || a.mode}?`,
+    post_now: `Post ${t} now?`, approve: "Send the waiting film?", ai_captions: `${a.on ? "Let" : "Stop letting"} the AI write the words before each post?`, set_long: "Change when the long films go out?", set_goal: `Set a goal: ${a.label || a.metric || ""}?`, order: a.title || "A request" }[n.tool] || "An idea from the AI";
+}
+function ideaMore(n) { const a = n.args; return n.tool === "caption" ? `<blockquote>${esc(a.text)}</blockquote>` : n.tool === "set_long" ? `<p class="small muted">${a.on === false ? "Stop them." : [a.days ? "On " + list(a.days.map(d => longDay(d, a.hour ?? S.data.dials.long.hour))) : "", a.hour != null ? "at " + hourName(a.hour) : ""].filter(Boolean).join(" ")}</p>` : ""; }
+function needCard(n, i) {
+  const c = (h, body, act) => `<article class="need" data-need="${i}"><h3>${h}</h3>${body}<div class="row">${act}</div></article>`, p = t => t ? `<p class="muted">${esc(t)}</p>` : "";
+  switch (n.kind) {
+    case "setup": return c("The studio is missing a key", p("In Vercel, under Settings and then Environment Variables, add " + list(n.missing) + ", then redeploy."), "");
+    case "stopped": return c("The hourly posting has stopped", p("It last ran " + ago(n.since) + ". Nothing goes out until it runs again. Look at Cron Jobs in the Vercel project."), `<button class="btn gold" data-a="run">Run it now</button>`);
+    case "approve": return c("Ready to post: " + esc(n.title), p("Its time was " + dayName(slotAt(n.date, n.hour)).toLowerCase() + " at " + clock(slotAt(n.date, n.hour)) + "."), `<button class="btn gold" data-a="yes">Post it</button><button class="btn" data-film="${esc(n.film)}">Watch first</button><button class="btn quiet" data-a="no">Skip</button>`);
+    case "failed": return c(`${NETS[n.net]} did not take ${n.posts.length === 1 ? "“" + esc(n.posts[0].title) + "”" : many(n.posts.length, "film")}`, p(n.reconnect ? "It looks like the sign-in has lapsed. Reconnect, then try again." : "The reason it gave: " + n.posts[0].error) + (n.reconnect || n.posts.length > 1 ? `<details><summary class="small">What it said</summary><div class="small muted">${n.posts.map(x => `<p>${esc(x.title)}: ${esc(x.error)}</p>`).join("")}</div></details>` : ""),
+      `${n.reconnect ? `<button class="btn gold" data-a="connect">Reconnect</button>` : ""}<button class="btn ${n.reconnect ? "" : "gold"}" data-a="retry">Try again</button>`);
+    case "connect": return c(NETS[n.net] + " is on, but not connected", p("Films cannot go there until you sign in."), `${n.ready ? `<button class="btn gold" data-a="connect">Connect</button>` : `<a class="btn gold" href="#settings">See what it needs</a>`}<button class="btn quiet" data-a="off">Turn it off</button>`);
+    case "idea": return c(esc(idea(n)), ideaMore(n) + p(n.why), `<button class="btn gold" data-a="yes">Yes</button><button class="btn quiet" data-a="no">No</button>`);
+    case "request": return c(esc(n.title), p(n.why), `<button class="btn" data-a="done">Done</button><button class="btn quiet" data-a="dismiss">Not needed</button>`);
+    case "comment": return c(`A comment on ${esc(NETS[n.net] || n.net)} for you`, `<blockquote>${esc(n.comment)}</blockquote>` + p((n.film ? "Under “" + titleOf(n.film) + "”. " : "") + (n.why ? "Left to you: " + n.why + "." : "")), `<button class="btn" data-a="done">Dealt with</button>`);
+    case "runway": return c(`Films run out in ${many(n.days, "day")}`, p(many(n.ready, "finished film") + " left at today's pace. More need to be made, or fewer posted each day."), `<a class="btn" href="#settings">Change the pace</a>`);
+  }
+  return "";
+}
+async function needDo(n, act, btn) {
+  const T = { yes: "Working…", no: "Working…", retry: "Trying again…", run: "Running…", connect: "Opening…" };
+  if (n.kind === "idea" && act === "yes" && ["post_now", "approve", "set_mode"].includes(n.tool) && !(await sure(idea(n), "This publishes, or changes how films get published.", "Yes, do it"))) return;
+  await busy(btn, n.kind === "approve" && act === "yes" ? "Posting, up to 4 minutes…" : T[act] || "Saving…", async () => {
+    if (act === "connect") return connect(n.net);
+    if (act === "off") await api("dials", { patch: { nets: { [n.net]: false } } });
+    if (act === "run") { const r = await api("due"); if (r.error) throw new Error(r.error); }
+    if (n.kind === "approve") { const r = (await api(act === "yes" ? "approve" : "reject", { date: n.date, hour: n.hour })).record; toast(act === "yes" ? said(r) : "Skipped"); }
+    if (act === "retry") { let ok = 0, last = ""; for (const p of n.posts) { try { const x = ((await api("retry", { date: p.date, hour: p.hour, net: n.net })).record.results || {})[n.net] || {}; if (x.ok || x.pending) ok++; else last = x.error || ""; } catch (e) { last = e.message; } } toast(ok === n.posts.length ? NETS[n.net] + " took " + (ok === 1 ? "it" : "all " + ok) : `${NETS[n.net]} took ${ok} of ${n.posts.length}. ${last}`); }
+    if (n.kind === "idea") { await api("proposal", { id: n.id, yes: act === "yes" }); toast(act === "yes" ? "Done" : "Dropped"); }
+    if (n.kind === "request") await api("explorer_order", { id: n.id, status: act === "done" ? "done" : "dismissed" });
+    if (n.kind === "comment") await api("engage_mark", { kind: "flag", id: n.id, status: "done" });
+    await again();
+  });
+}
+const said = r => { const [k, t] = outcome(r); return k === "ok" ? "Posted. " + t + "." : k === "wait" ? "Sent. The networks are still working on it." : t + ". Today shows why."; };
+async function pageToday(force, live) {
+  const [d] = await Promise.all([load(force), loadFilms(force).catch(() => { S.films = S.films || []; })]);
+  if (!live()) return;
+  const mode = d.dials.mode, n = d.needs.length, up = mode === "off" ? [] : d.upcoming.filter(u => u.film), nx = up[0], nf = nx && (S.films.find(f => f.id === nx.film) || {});
+  const on = d.nets.filter(x => x.connected && d.dials.nets[x.net] !== false).map(x => NETS[x.net]), rw = d.runway && d.runway.shorts;
+  const days = Array.from({ length: 7 }, (_, i) => { const t = new Date(); t.setHours(12, 0, 0, 0); t.setDate(t.getDate() + i - 3); return t; });
+  const cut = S.allNeeds ? n : 4, v = d.visits, foll = followers(d), vw = views(d);
+  paint(`<section class="lead"><div>
+      <p class="muted">${esc(new Date().toLocaleDateString([], { weekday: "long", day: "numeric", month: "long" }))}</p>
+      <h1>${n ? `${COUNT[n] || n} thing${n === 1 ? " needs" : "s need"} you.` : mode === "off" ? "Posting is off." : "All running."}</h1>
+      <p class="sub">${mode === "off" ? "Nothing goes out until you turn posting on." : nx ? `The next film ${mode === "auto" ? "goes out" : "will be ready for your yes"} ${esc(dayName(nx.at).toLowerCase())} at ${clock(nx.at)}${on.length ? ", on " + list(on) : ""}.` : "No finished film is waiting to go out."}${rw && rw.days != null && mode !== "off" ? ` There are films for ${many(rw.days, "more day")}.` : ""}</p>
+      <div class="posting"><span class="muted" id="modeL">Posting</span><div class="seg" role="group" aria-labelledby="modeL">${[["off", "Off"], ["approve", "Ask me first"], ["auto", "Automatic"]].map(([k, t]) => `<button data-mode="${k}" aria-pressed="${mode === k}">${t}</button>`).join("")}</div></div>
+      ${n ? `<div class="needs">${d.needs.slice(0, cut).map(needCard).join("")}</div>${n > cut ? `<button class="btn quiet" id="moreNeeds" style="margin-top:10px">Show ${n - cut} more</button>` : ""}` : ""}
     </div>
-    <div class="card"><h2>The poster <span class="sp"></span></h2>
-      <div class="row sb"><span class="small muted">Mode</span><div class="seg" id="modeSeg">${["off", "approve", "auto"].map(m => `<button data-m="${m}" class="${o.dials.mode === m ? "on" : ""}">${{ off: "Off", approve: "Approve each", auto: "Automatic" }[m]}</button>`).join("")}</div></div>
-      <div style="height:12px"></div>
-      <div class="small muted" style="margin-bottom:6px">Posting hours (UTC · yours: ${o.dials.slots.map(h => new Date(Date.UTC(2026, 0, 1, h)).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })).join(", ") || "none"})</div>
-      <div class="hours" id="hours">${Array.from({ length: 24 }, (_, h) => `<button data-h="${h}" class="${o.dials.slots.includes(h) ? "on" : ""}">${String(h).padStart(2, "0")}</button>`).join("")}</div>
-      <div style="height:12px"></div>
-      <div class="row sb"><span class="small muted">The Explorer</span><div class="seg" id="aiSeg"><button data-a="propose" class="${o.dials.ai === "propose" ? "on" : ""}">Proposes</button><button data-a="act" class="${o.dials.ai === "act" ? "on" : ""}">Acts (not posting)</button></div></div>
-      <div style="height:10px"></div>
-      <label class="row small"><input type="checkbox" id="aiCap" style="width:auto" ${o.dials.aiCaptions ? "checked" : ""}> AI writes each network's caption before a post</label>
-    </div>
-  </div>
-  <div style="height:14px"></div>
-  <div class="grid g2"><div class="card"><h2>Networks</h2><div class="nets">${nets}</div></div>${visitorsCard(o.visitors)}</div>
-  <div style="height:14px"></div>
-  ${o.long ? `<div class="card"><h2>Long films <span class="pill tiny">${o.long.posted}/${o.long.planned} out · ${o.long.rendered} rendered · ${o.long.teasers} teasers</span></h2>
-    <p class="small muted" style="margin:0 0 8px">${o.dials.long && o.dials.long.on ? `Every ${(o.dials.long.days || []).map(x => ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][x]).join(", ")} at ${new Date(Date.UTC(2026, 0, 1, o.dials.long.hour)).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} (your time): the film to YouTube and Facebook, then its teaser to YouTube Shorts, Instagram and TikTok.` : "The long films are paused."}</p>
-    <div class="list">${(o.long.next || []).map(x => `<div class="item"><a href="#" data-film="${esc(x.id)}">${esc(x.title)}</a></div>`).join("") || `<p class="muted small">No long film is waiting.</p>`}</div></div><div style="height:14px"></div>` : ""}
-  <div class="grid g2">
-    <div class="card"><h2>Next up</h2><div class="timeline">${up.length ? up.map(u => `<div class="tl"><div class="small muted">${when(u.at)}</div><div>${u.film ? `<a href="#" data-film="${esc(u.film)}">${esc(u.title)}</a>` : `<span class="muted">${esc(u.title)}</span>`}</div></div>`).join("") : `<p class="muted small">No posting hours are set.</p>`}</div></div>
-    <div class="card"><h2>Lately</h2><div class="list">${recs.length ? recs.map(recRow).join("") : `<p class="muted small">Nothing has gone out yet.</p>`}</div></div>
-  </div>
-  <div style="height:14px"></div>
-  <div class="card"><h2>Render farm <span class="sp"></span><a class="btn" href="https://github.com/Eouchi147/rc-render/actions" target="_blank" rel="noopener">Open on GitHub</a></h2>
-    <div class="list">${runs.length ? runs.map(r => `<div class="item row sb"><span><span class="dot ${r.conclusion === "success" ? "ok" : r.status !== "completed" ? "wait" : "bad"}"></span> Run #${r.n} <span class="muted small">${esc(r.title || "")}</span></span><span class="small muted">${r.status === "completed" ? esc(r.conclusion) : esc(r.status)} · ${ago(r.at)}</span></div>`).join("") : `<p class="muted small">${esc(o.farm.error || "No runs yet.")}</p>`}</div></div>
-  ${FOOT}`;
-  $$("#modeSeg button").forEach(b => b.onclick = () => setDial({ mode: b.dataset.m }, b.dataset.m === "auto" ? "Switch the poster to automatic? Films will go out at the posting hours without asking." : null));
-  $$("#aiSeg button").forEach(b => b.onclick = () => setDial({ ai: b.dataset.a }));
-  $("#aiCap").onchange = e => setDial({ aiCaptions: e.target.checked });
-  $$("#hours button").forEach(b => b.onclick = () => { const h = +b.dataset.h; const s = new Set(o.dials.slots); s.has(h) ? s.delete(h) : s.add(h); setDial({ slots: [...s] }); });
-  wireCommon();
+    ${nx ? `<aside class="next" aria-label="Next film">${pic(nx.film, nf.series, true)}<div class="slip"><p class="muted small">${esc(dayName(nx.at))}, ${clock(nx.at)}</p><h2>${esc(nf.title || nx.title)}</h2>${nf.hook ? `<p class="muted">${esc(nf.hook)}</p>` : ""}<div class="row"><button class="btn gold" data-film="${esc(nx.film)}">Open</button><button class="btn" id="swap">Hold it back</button></div></div></aside>` : `<aside class="next">${pic("residual", "Drowned Worlds", true)}</aside>`}
+  </section>
+  <section><h2>This week</h2><div class="week">${days.map(t => { const k = dayKey(t), past = d.records.filter(r => dayKey(slotAt(r.date, r.hour)) === k).sort((a, b) => slotAt(a.date, a.hour) - slotAt(b.date, b.hour)), soon = up.filter(u => dayKey(u.at) === k), nm = dayName(t);
+      return `<div class="day ${nm === "Today" ? "now" : t > new Date() ? "later" : ""}"><h3>${esc(nm)}</h3><div>${past.map(r => { const [c, w] = outcome(r); return `<button class="slot" data-film="${esc(r.film)}"><span class="st"><i class="dot ${c}"></i>${esc(w)}</span><b>${esc(r.title || r.film)}</b></button>`; }).join("")}${soon.map(u => `<button class="slot" data-film="${esc(u.film)}"><span class="st">${clock(u.at)}</span><b>${esc(String(u.title).replace(/^Long film: /, ""))}</b></button>`).join("") || (past.length ? "" : `<p class="tiny muted" style="padding:8px 0">Nothing</p>`)}</div></div>`; }).join("")}</div></section>
+  <section class="pulse">
+    <a class="stat" href="#results"><span class="big num">${v ? fmt(v.week.visits) : "·"}</span><p class="muted">website visits in the last seven full days${v && v.week.before.visits ? `, ${Math.abs(Math.round(100 * (v.week.visits - v.week.before.visits) / v.week.before.visits))}% ${v.week.visits >= v.week.before.visits ? "up" : "down"} on the week before` : ""}</p>${v ? chart(v.series.slice(-14).map(x => ({ d: x.d, v: x.visits })), { bars: true, unit: "visits" }) : ""}</a>
+    <a class="stat" href="#results"><span class="big num">${fmt(foll)}</span><p class="muted">followers</p></a>
+    <a class="stat" href="#results"><span class="big num">${fmt(vw)}</span><p class="muted">views of the films</p></a>
+  </section>
+  <section class="disc" id="disc" hidden></section>`);
+  $$("[data-need]").forEach(el => $$("[data-a]", el).forEach(b => b.onclick = () => needDo(d.needs[+el.dataset.need], b.dataset.a, b)));
+  $$("[data-mode]").forEach(b => b.onclick = async () => { const m = b.dataset.mode; if (m === mode) return;
+    if (m === "auto" && !(await sure("Post on its own?", "Films will go out at your posting times without asking you.", "Yes, automatic"))) return;
+    await busy(b, "Saving…", async () => { await api("dials", { patch: { mode: m } }); await again(); }); });
+  if ($("#moreNeeds")) $("#moreNeeds").onclick = () => { S.allNeeds = true; show("today"); };
+  if ($("#swap")) $("#swap").onclick = e => busy(e.currentTarget, "Holding…", async () => { await api("do", { tool: "skip", args: { id: nx.film } }); toast("Held back. The next one in line takes its place."); await again(); });
+  discovery(live);
 }
-function explorerCard(e) {
-  const g = (e.goals || []).filter(x => x.value != null && x.pct < 100).slice(0, 3);
-  return `<div class="card" style="margin-bottom:14px"><div class="row" style="flex-wrap:nowrap;align-items:flex-start;gap:14px"><div class="orb ${e.lastThink && Date.now() - Date.parse(e.lastThink) < 30 * 3600e3 ? "alive" : ""}" style="width:40px;height:40px;flex:none;margin-top:4px" aria-hidden="true"></div>
-    <div style="min-width:0;flex:1"><h2 style="margin-bottom:4px">The Explorer <span class="pill tiny">v${esc(e.version)}</span><span class="sp"></span><a class="btn tiny" href="#explorer">Open its room</a></h2>
-    <p style="margin:0 0 6px">${esc(e.summary || "It has not thought yet: its first thinking comes at 07:00 UTC, or open its room and press Think now.")}</p>
-    ${e.plan ? `<p class="small muted" style="margin:0 0 8px">${esc(e.plan)}</p>` : ""}
-    ${g.length ? `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">${g.map(x => `<div><div class="tiny muted">${esc(x.label)}</div><div class="bar" style="margin-top:4px"><i style="width:${Math.max(1, x.pct)}%"></i></div><div class="tiny muted" style="margin-top:3px">${fmt(x.value)} / ${fmt(x.target)}</div></div>`).join("")}</div>` : ""}
-    ${(e.openOrders || []).length ? `<p class="small" style="margin:8px 0 0;color:var(--amber)">It asks you for ${e.openOrders.length} thing${e.openOrders.length > 1 ? "s" : ""}: see its room.</p>` : ""}</div></div></div>`;
-}
-function setupBanner(s) {
-  if (!s || (s.store && s.password)) return "";
-  return `<div class="card" style="margin-bottom:14px;border-color:rgba(240,198,116,.4)"><h2>Finish the setup</h2>${setupList(s)}</div>`;
-}
-function recRow(r) {
-  const t = slotTime(r.date, r.hour);
-  const st = { sent: "ok", partial: "wait", pending: "wait", failed: "bad", queued: "wait", rejected: "off", nothing: "off", sending: "wait" }[r.status] || "";
-  return `<div class="item"><div class="row sb"><a href="#" data-film="${esc(r.film)}">${esc(r.title || r.film)}</a><span class="small muted"><span class="dot ${st}"></span> ${esc(r.status)} · ${when(t.toISOString())}</span></div>
-  <div class="chips" style="margin-top:6px">${Object.entries(r.results || {}).map(([n, x]) => chipFor(n, x)).join("")}</div>
-  ${r.status === "queued" ? `<div class="row" style="margin-top:8px"><button class="btn gold" data-approve="${r.date}|${r.hour}">Post it now</button><button class="btn" data-reject="${r.date}|${r.hour}">Skip this slot</button><button class="btn" data-film="${esc(r.film)}">Preview</button></div>` : ""}
-  ${Object.entries(r.results || {}).filter(([, x]) => x && !x.ok && !x.pending && !x.skipped).map(([n]) => `<button class="btn tiny red" style="margin-top:6px;margin-right:6px" data-retry="${r.date}|${r.hour}|${n}">Retry ${NETS[n]}</button>`).join("")}</div>`;
-}
-function propCard(p) {
-  const label = { pin: "Put next in line", unpin: "Unpin", skip: "Hold back", unskip: "Release", caption: "Set caption", write_captions: "Write captions", set_slots: "Change posting hours", set_network: "Turn a network on/off", ai_captions: "AI captions", set_mode: "Change the poster's mode", approve: "Send a queued slot", post_now: "Post a film now", set_long: "Long films' days and hour", set_goal: "Change a goal", order: "File a work order" }[p.tool] || p.tool;
-  return `<div class="prop" style="margin-top:8px"><div class="row sb"><b>${esc(label)}</b><span class="tiny muted">${ago(p.at)}</span></div>
-  <div class="small" style="margin:4px 0">${esc(describeArgs(p.args))}</div>${p.why ? `<div class="small muted">${esc(p.why)}</div>` : ""}
-  <div class="row" style="margin-top:8px"><button class="btn gold" data-prop="${p.id}|1">Approve</button><button class="btn" data-prop="${p.id}|0">Reject</button></div></div>`;
-}
-function describeArgs(a) {
-  a = a || {}; const t = id => { const f = (S.plan || []).find(x => x.id === id); return f ? f.title : id; };
-  const parts = [];
-  if (a.id) parts.push(t(a.id)); if (a.net) parts.push(NETS[a.net] || a.net); if (a.mode) parts.push("mode: " + a.mode);
-  if (a.hours) parts.push("hours (UTC): " + a.hours.join(", ")); if ("on" in a) parts.push(a.on ? "on" : "off");
-  if (a.date) parts.push(a.date + " " + a.hour + ":00 UTC"); if (a.text) parts.push("\u201c" + a.text.slice(0, 160) + "\u201d");
-  if (a.days) parts.push("days: " + a.days.map(x => ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][x]).join(", ")); if (a.hour != null && !a.date) parts.push(a.hour + ":00 UTC");
-  if (a.label) parts.push(a.label); if (a.target) parts.push("target " + a.target); if (a.title) parts.push(a.title);
-  return parts.join(" · ") || JSON.stringify(a);
-}
-async function setDial(patch, confirmText) {
-  if (confirmText && !confirm(confirmText)) return;
-  try { await api("dials", { patch }); await load(S.room, true); toast("Saved"); } catch (e) { toast(e.message); }
-}
-function wireCommon() {
-  $$("[data-film]").forEach(a => a.onclick = e => { e.preventDefault(); openFilm(a.dataset.film); });
-  $$("[data-approve]").forEach(b => b.onclick = async () => { const [d, h] = b.dataset.approve.split("|"); b.disabled = true; b.textContent = "Sending…"; try { await api("approve", { date: d, hour: h }); toast("Sent: see the chips for each network"); } catch (e) { toast(e.message); } load(S.room, true); });
-  $$("[data-reject]").forEach(b => b.onclick = async () => { const [d, h] = b.dataset.reject.split("|"); try { await api("reject", { date: d, hour: h }); } catch (e) { toast(e.message); } load(S.room, true); });
-  $$("[data-retry]").forEach(b => b.onclick = async () => { const [d, h, n] = b.dataset.retry.split("|"); b.disabled = true; b.textContent = "Retrying…"; try { await api("retry", { date: d, hour: h, net: n }); } catch (e) { toast(e.message); } load(S.room, true); });
-  $$("[data-prop]").forEach(b => b.onclick = async () => { const [id, y] = b.dataset.prop.split("|"); b.disabled = true; try { await api("proposal", { id, yes: y === "1" }); toast(y === "1" ? "Done" : "Rejected"); } catch (e) { toast(e.message); } load(S.room, true); });
+const last = (d, k) => { for (let i = d.series.length - 1; i >= 0; i--) if (d.series[i][k] != null) return d.series[i][k]; return null; };
+const add = (d, ks) => { const v = ks.map(k => last(d, k)).filter(x => x != null); return v.length ? v.reduce((a, b) => a + b, 0) : null; };
+const followers = d => add(d, ["yt_subs", "fb_followers", "ig_followers"]), views = d => add(d, ["yt_views", "fb_views", "ig_views"]);
+async function discovery(live) {
+  let p; try { p = (await (await fetch("/blog/index.json", { cache: "no-store" })).json()).posts[0]; } catch { return; }
+  const el = $("#disc"); if (!el || !p || !live()) return;
+  const fresh = p.date === new Date().toISOString().slice(0, 10), late = !fresh && new Date().getUTCHours() >= 6;
+  el.innerHTML = `${pic("daily-" + p.id, p.title)}<div class="txt"><p class="muted small">${fresh ? "Today's discovery, published on the site" : late ? "Today's discovery has not appeared yet. The last one was " + dateOf(p.date) + "." : "The last discovery, " + dateOf(p.date) + ". Today's comes later this morning."}</p><h2>${esc(p.title.charAt(0).toUpperCase() + p.title.slice(1))}</h2><p>${esc(p.dek)}</p><div class="row" style="margin-top:18px"><a class="btn" href="/#blog" target="_blank" rel="noopener">See it on the site</a>${late ? `<button class="btn gold" id="discNow">Publish today's now</button>` : ""}</div></div>`;
+  el.hidden = false;
+  if (late) $("#discNow").onclick = e => busy(e.currentTarget, "Writing it, up to 5 minutes…", async () => { const r = await api("discovery_now", {}); if (!r.ok) throw new Error(r.error); toast(r.title ? "Published: " + r.title + ". The site shows it in a few minutes." : r.skipped === "already published today" ? "It is already published. The site shows it in a few minutes." : "Nothing new to publish today."); });
 }
 
-async function roomSchedule(force) {
-  const o = await getOv(force);
-  const recs = o.calendar.records || [], up = o.calendar.upcoming || [];
-  $("#main").innerHTML = `<div class="grid g2">
-    <div class="card"><h2>Coming</h2><div class="timeline">${up.map(u => `<div class="tl"><div class="small muted">${when(u.at)}</div><div>${u.film ? `<a href="#" data-film="${esc(u.film)}">${esc(u.title)}</a>` : `<span class="muted">${esc(u.title)}</span>`}</div></div>`).join("") || `<p class="muted small">No posting hours set.</p>`}</div>
-      <p class="tiny muted" style="margin-top:10px">The film for each slot is decided when the slot comes: pinned films first, then the plan's order, among the films the farm has finished.</p></div>
-    <div class="card"><h2>Gone out and waiting</h2><div class="list">${recs.map(recRow).join("") || `<p class="muted small">Nothing yet.</p>`}</div></div></div>
-    ${FOOT}`;
-  wireCommon();
+/* ---------------------------------------------------------------- Films */
+const FILTERS = { ready: ["Ready", f => f.made && !f.posted && !f.held], posted: ["Posted", f => f.posted], long: ["Long films", f => f.kind === "long"], held: ["Held back", f => f.held], waiting: ["Not made yet", f => !f.made && !f.posted] };
+const short = f => f.kind !== "teaser";
+async function pageFilms(force, live) {
+  await Promise.all([loadFilms(force), load(force)]); if (!live()) return;
+  paint(`<section><h1 style="font-size:clamp(40px,5vw,72px)">${many(S.films.filter(short).filter(FILTERS.ready[1]).length, "film")} ready to go</h1>
+    ${S.farmError ? `<p style="color:var(--amber);margin-top:12px">The list of finished films could not be read just now, so some may show as not made. (${esc(S.farmError)})</p>` : ""}
+    <div class="filters"><div class="seg" role="group" aria-label="Show">${Object.entries(FILTERS).map(([k, [t, fn]]) => `<button data-f="${k}" aria-pressed="${S.filter === k}">${t} <span class="num">${S.films.filter(short).filter(fn).length}</span></button>`).join("")}</div><input type="search" id="q" placeholder="Find a film" aria-label="Find a film" value="${esc(S.q)}"></div>
+    <div class="grid" id="grid"></div><div id="more"></div></section>`);
+  $$("[data-f]").forEach(b => b.onclick = () => { S.filter = b.dataset.f; S.shown = 47; $$("[data-f]").forEach(x => x.setAttribute("aria-pressed", x === b)); grid(); });
+  $("#q").oninput = e => { S.q = e.target.value; S.shown = 47; grid(); };
+  grid();
 }
-
-/* The Engage room: what the Explorer found and drafted, what it answered on its own, and the people and
-   groups to follow and join by hand (platforms do not let an app follow, join or comment on others' posts) */
-const EG_NETS = [["youtube", "YouTube channels"], ["instagram", "Instagram"], ["tiktok", "TikTok"], ["facebook_groups", "Facebook groups"], ["facebook_pages", "Facebook pages"], ["reddit", "Reddit"], ["x", "X"]];
-const egAgo = iso => { const h = Math.round((Date.now() - Date.parse(iso)) / 3600e3); return !iso ? "" : h < 1 ? "just now" : h < 48 ? h + " h ago" : Math.round(h / 24) + " days ago"; };
-async function roomEngage() {
-  const g = await api("engage");
-  const items = (g.list.items || []).filter(i => i.status === "new");
-  const done = g.done || {}, C = g.community || {};
-  const key = (n, x) => n + "|" + (x.handle || x.name);
-  $("#main").innerHTML = `
-  <div class="card"><div class="row sb"><h2 style="margin:0">Today's conversations</h2><div class="row"><span class="tiny muted">${g.list.at ? "updated " + egAgo(g.list.at) + " · " + (g.list.read || 0) + " new videos read" : "not run yet"}</span><button class="btn tiny" id="egRun">Find now</button></div></div>
-    <p class="small muted">New videos on our subjects from the channels in the community map, each with a comment drafted for you. <b>Open + copy</b> puts the comment on your clipboard and opens the video: paste it, change anything you like, post it. About 3 minutes a day.</p>
-    ${items.length ? items.map(i => `<div class="eg" data-id="${esc(i.id)}"><div class="row sb"><b class="small">${esc(i.channel)}</b><span class="tiny muted">${egAgo(i.published)}</span></div>
-      <a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
-      <textarea class="egc" rows="3">${esc(i.comment || "")}</textarea>
-      <div class="tiny muted">${i.filmTitle ? "Our related case: " + esc(i.filmTitle) + (i.sources ? " · " + esc(i.sources) : "") : "No related case of ours"}${i.comment ? "" : " · no draft yet: the free AI models were busy. The Explorer tries again every hour, or press Draft now"}</div>
-      <div class="row" style="margin-top:6px"><button class="btn gold tiny" data-eg-open="${esc(i.id)}" data-url="${esc(i.url)}">Open + copy</button>${i.comment ? "" : `<button class="btn tiny" data-eg-redraft="${esc(i.id)}">Draft now</button>`}<button class="btn tiny" data-eg-mark="done|${esc(i.id)}">Done</button><button class="btn tiny" data-eg-mark="skip|${esc(i.id)}">Skip</button></div></div>`).join("") : `<p class="muted">Nothing waiting. The Explorer looks every day at 11:00 UTC.</p>`}
-  </div>
-  <div class="card"><div class="row sb"><h2 style="margin:0">Replies on our posts</h2><label class="row small" style="gap:6px"><input type="checkbox" id="egAuto" style="width:auto" ${g.repliesOn ? "checked" : ""}> Answer on its own</label></div>
-    <p class="small muted">Every three hours the Explorer reads new comments under our Facebook and Instagram posts and answers real questions and thoughtful remarks, at most 10 a day, within the house rules. Anything about faith, politics, health, the law or a person comes to you below instead.${(g.replies.errors || []).length ? `<br><span style="color:var(--amber)">Last check: ${esc(g.replies.errors.join(" · "))}</span>` : ""}</p>
-    <div class="row" style="margin-bottom:8px"><button class="btn tiny" id="egReply">Check comments now</button><span class="tiny muted" id="egReplyOut"></span></div>
-    ${(g.flags.items || []).length ? `<h3 style="font-size:16px;margin:10px 0 6px">For you</h3>` + g.flags.items.map(f => `<div class="eg"><div class="tiny muted">${esc(f.net)} · ${esc(f.film)} · ${esc(f.why || "")}</div><div class="small">"${esc(f.comment)}"</div><div class="row" style="margin-top:4px"><button class="btn tiny" data-eg-mark="flag|${esc(f.id)}">Dealt with</button></div></div>`).join("") : ""}
-    ${(g.replies.items || []).length ? `<h3 style="font-size:16px;margin:10px 0 6px">Answered</h3>` + g.replies.items.slice(0, 12).map(r => `<div class="eg"><div class="tiny muted">${esc(r.net)} · ${egAgo(r.at)}</div><div class="small muted">"${esc(r.comment)}"</div><div class="small">We said: ${esc(r.reply)}</div></div>`).join("") : `<p class="tiny muted">No answers yet.</p>`}
-  </div>
-  <div class="card"><h2 style="margin:0 0 6px">Follow and join</h2>
-    <p class="small muted">Once, by hand: platforms do not let an app follow people or join groups. Open each one, follow or join, then tick it. Groups show their rule on sharing our own films.</p>
-    ${EG_NETS.map(([n, label]) => { const xs = C[n] || []; const k = xs.filter(x => done[key(n, x)]).length; return `<details class="egd"><summary><b>${label}</b> <span class="tiny muted">${k} of ${xs.length} done</span></summary>${xs.map(x => `<label class="row egrow"><input type="checkbox" style="width:auto" data-eg-com="${esc(key(n, x))}" ${done[key(n, x)] ? "checked" : ""}> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}${x.handle ? " " + esc(x.handle) : ""}</a> <span class="tiny muted">${esc(x.why || "")}${x.self_promo_rule ? " · Rule: " + esc(x.self_promo_rule) : ""}</span></label>`).join("")}</details>`; }).join("")}
-    ${C.hashtags ? `<p class="tiny muted" style="margin-top:10px">Hashtags: TikTok ${esc((C.hashtags.tiktok || []).join(" "))} · Instagram ${esc((C.hashtags.instagram || []).join(" "))}</p>` : ""}
-  </div>${FOOT}`;
-  $$("[data-eg-open]").forEach(b => b.onclick = async () => { const box = b.closest(".eg"); const t = $(".egc", box).value; try { await navigator.clipboard.writeText(t); toast("Comment copied: paste it under the video"); } catch { toast("Copy did not work: select the text and copy it"); } window.open(b.dataset.url, "_blank", "noopener"); });
-  $$("[data-eg-redraft]").forEach(b => b.onclick = async () => { b.disabled = true; b.textContent = "Drafting…"; try { const r = await api("engage_redraft", { id: b.dataset.egRedraft }); toast(r.ok ? "Drafted" : "Still busy: try again in a while"); } catch (e) { toast(e.message); } roomEngage(); });
-  $$("[data-eg-mark]").forEach(b => b.onclick = async () => { const [st, id] = b.dataset.egMark.split("|"); try { await api("engage_mark", { kind: st === "flag" ? "flag" : "item", id, status: st }); } catch (e) { toast(e.message); } roomEngage(); });
-  $$("[data-eg-com]").forEach(c => c.onchange = async () => { try { await api("engage_mark", { kind: "community", id: c.dataset.egCom, status: c.checked ? "done" : "undo" }); } catch (e) { toast(e.message); } });
-  $("#egAuto").onchange = async e => { try { await api("engage_dial", { on: e.target.checked }); toast(e.target.checked ? "Answers on its own" : "Stopped answering"); } catch (err) { toast(err.message); } };
-  $("#egRun").onclick = async e => { e.target.disabled = true; e.target.textContent = "Looking…"; try { const r = (await api("engage_run", { what: "list" })).result; toast("Found " + r.picked + ", drafted " + (r.drafted ?? "?") + " (read " + r.read + ")"); } catch (err) { toast(err.message); } roomEngage(); };
-  $("#egReply").onclick = async e => { e.target.disabled = true; $("#egReplyOut").textContent = "Reading comments…"; try { const r = (await api("engage_run", { what: "replies" })).result; $("#egReplyOut").textContent = r.off ? "Answering is off" : r.limit ? "Today's 10 answers are done" : `${r.read} new comments, ${r.sent} answered` + ((r.errors || []).length ? " · " + r.errors.join(" · ") : ""); } catch (err) { $("#egReplyOut").textContent = err.message; } e.target.disabled = false; };
-  wireCommon();
+function grid() {
+  const q = S.q.trim().toLowerCase(), nx = S.data.upcoming.find(u => u.film);
+  /* a search looks through everything; a filter shows its own films, the next one out first */
+  let l = S.films.filter(short).filter(f => q ? (f.title + " " + f.series + " " + f.hook).toLowerCase().includes(q) : FILTERS[S.filter][1](f));
+  if (S.filter === "posted" && !q) l = l.slice().sort((a, b) => (b.views || 0) - (a.views || 0)); else l = l.slice().sort((a, b) => (nx && b.id === nx.film) - (nx && a.id === nx.film) || (a.pin || 999) - (b.pin || 999));
+  const big = !q && S.filter === "ready" && l.length > 6;
+  $("#grid").innerHTML = l.slice(0, S.shown).map((f, i) => `<button class="film${big && !i ? " first" : ""}" data-film="${esc(f.id)}">${pic(f.id, f.series)}<b>${esc(f.title)}</b><span class="small muted">${esc(state(f, nx))}</span></button>`).join("") || `<p class="empty muted">${q ? "No film matches that." : S.filter === "held" ? "You are not holding any film back." : "Nothing here."}</p>`;
+  $("#more").innerHTML = l.length > S.shown ? `<button class="btn" style="margin-top:32px">Show more (${l.length - S.shown} left)</button>` : "";
+  if ($("#more button")) $("#more button").onclick = () => { S.shown += 48; grid(); };
+  $$("#grid [data-film]").forEach(b => b.onclick = () => openFilm(b.dataset.film));
 }
-
-async function roomFilms(force) {
-  if (!S.plan || force) S.plan = (await api("plan")).films;
-  const rows = S.plan.filter(f => (S.filter === "all" || (S.filter === "ready" && f.rendered && !f.posted) || (S.filter === "waiting" && !f.rendered) || (S.filter === "posted" && f.posted) || (S.filter === "held" && f.held))
-    && (!S.q || (f.title + " " + f.id + " " + f.series).toLowerCase().includes(S.q.toLowerCase())));
-  const cnt = k => S.plan.filter(f => k === "ready" ? f.rendered && !f.posted : k === "waiting" ? !f.rendered : k === "posted" ? f.posted : k === "held" ? f.held : true).length;
-  $("#main").innerHTML = `<div class="card"><div class="row sb" style="margin-bottom:10px"><div class="seg" id="fseg">${["all", "ready", "waiting", "posted", "held"].map(k => `<button data-f="${k}" class="${S.filter === k ? "on" : ""}">${{ all: "All", ready: "Ready to post", waiting: "Not rendered", posted: "Posted", held: "Held" }[k]} ${cnt(k)}</button>`).join("")}</div>
-    <input id="fq" placeholder="Search a film" value="${esc(S.q)}" style="max-width:260px"></div>
-    <div class="tbl"><table><thead><tr><th>#</th><th>Film</th><th class="hide-s">Verdict</th><th>State</th><th></th></tr></thead><tbody>
-    ${rows.map(f => `<tr><td class="muted">${f.order}</td><td><a href="#" data-film="${esc(f.id)}">${esc(f.title)}</a><div class="tiny muted">${esc(f.series || "")} · ${esc(f.code)}</div></td><td class="hide-s small">${esc(f.verdict)}</td>
-      <td><div class="chips">${f.rendered ? `<span class="chip ok">rendered</span>` : `<span class="chip">not rendered</span>`}${f.pinned ? `<span class="chip wait">next #${f.pinned}</span>` : ""}${f.held ? `<span class="chip bad">held</span>` : ""}${f.nets.map(n => `<span class="chip ok">${NETS[n]}</span>`).join("")}</div></td>
-      <td style="white-space:nowrap"><button class="btn tiny" data-do="${f.pinned ? "unpin" : "pin"}|${esc(f.id)}">${f.pinned ? "Unpin" : "Next"}</button> <button class="btn tiny" data-do="${f.held ? "unskip" : "skip"}|${esc(f.id)}">${f.held ? "Release" : "Hold"}</button></td></tr>`).join("")}
-    </tbody></table></div></div>${FOOT}`;
-  $$("#fseg button").forEach(b => b.onclick = () => { S.filter = b.dataset.f; roomFilms(); });
-  $("#fq").oninput = e => { S.q = e.target.value; clearTimeout(S.qt); S.qt = setTimeout(() => { roomFilms(); const i = $("#fq"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 250); };
-  $$("[data-do]").forEach(b => b.onclick = async () => { const [tool, id] = b.dataset.do.split("|"); try { await api("do", { tool, args: { id } }); } catch (e) { toast(e.message); } roomFilms(true); });
-  wireCommon();
-}
+const state = (f, nx) => f.posted ? (f.views != null ? fmt(f.views) + " views" : f.nets.length ? "On " + list(f.nets.map(n => NETS[n] || n)) : "Posted") : f.held ? "Held back" : !f.made ? "Not made yet" : nx && nx.film === f.id ? dayName(nx.at) + ", " + clock(nx.at) : f.pin ? "Playing soon" : f.kind === "long" ? "Long film" : f.series;
 
 async function openFilm(id) {
-  $("#drawer").classList.add("on"); $("#sheet").innerHTML = `<p class="muted">Loading…</p>`;
-  try {
-    const j = await api("film", null, { id });
-    const f = j.film;
-    $("#sheet").innerHTML = `<div class="row sb"><span class="pill">${esc(f.code)} · ${esc(f.verdict)}</span><button class="btn" data-close>Close</button></div>
-    <h2 style="font-size:26px;margin:12px 0 4px">${esc(f.title)}</h2><p class="muted" style="margin-top:0">${esc(f.hook)}</p>
-    <video controls preload="metadata" playsinline src="${esc(j.video)}"></video>
-    <div class="chips" style="margin:10px 0">${Object.entries(j.posted || {}).map(([n, r]) => chipFor(n, { ok: true, ...r })).join("") || `<span class="chip">not posted yet</span>`}</div>
-    <div class="row"><button class="btn gold" id="postNow">Post now to every network</button><button class="btn" id="aiCaps">AI: write captions</button></div>
-    ${f.kind ? "" : `<div class="row" style="margin-top:8px"><button class="btn" id="ytTest">YouTube API test: upload now as private</button><span class="small muted" id="ytTestOut"></span></div>`}
-    ${f.kind === "long" ? "" : `<div class="card ttbox" id="ttBox"><div class="row sb"><b>Post to TikTok</b><span class="tiny muted" id="ttWho">Asking TikTok…</span></div><div id="ttBody" class="small muted" style="margin-top:8px"></div></div>`}
-    <h3 style="margin:18px 0 8px;font-size:18px">The words, per network</h3>
-    ${Object.keys(NETS).map(n => { const w = j.words[n] || {}; const t = w.text || w.description || ""; return `<div style="margin-bottom:12px"><div class="row sb"><b class="small">${NETS[n]}</b><span class="tiny muted">${t.length} characters${w.title ? " · title: " + esc(w.title) : ""}</span></div><textarea data-cap="${n}">${esc(t)}</textarea><div class="row" style="margin-top:6px"><button class="btn tiny" data-save="${n}">Save for ${NETS[n]}</button></div></div>`; }).join("")}
-    <p class="tiny muted">Sources: ${esc(f.sources)}</p>`;
-    $$("[data-close]", $("#sheet")).forEach(b => b.onclick = closeDrawer);
-    $("#postNow").onclick = async e => { if (!confirm("Post “" + f.title + "” now to every connected network?")) return; e.target.disabled = true; e.target.textContent = "Posting… (up to 4 minutes)"; try { await api("post_now", { id }); toast("Sent: see Schedule for each network"); } catch (err) { toast(err.message); } openFilm(id); };
-    const yb = $("#ytTest");
-    if (yb) yb.onclick = async e => {
-      const b = e.target, idle = "YouTube API test: upload now as private";
-      if (b.dataset.armed !== "1") { b.dataset.armed = "1"; b.textContent = "Click again to upload it to YouTube (private)"; setTimeout(() => { if (b.dataset.armed === "1" && !b.disabled) { b.dataset.armed = ""; b.textContent = idle; } }, 8000); return; }
-      b.disabled = true; b.dataset.armed = ""; b.textContent = "Uploading through the YouTube Data API…"; $("#ytTestOut").textContent = "";
-      try {
-        const r = (await api("yt_test", { id })).result;
-        $("#ytTestOut").innerHTML = r.ok ? `Uploaded: video <b>${esc(r.id)}</b> · ${r.private ? "private" : "public"} · ${Math.round(r.ms / 1000)} s · <a href="https://studio.youtube.com/video/${encodeURIComponent(r.id)}/edit" target="_blank" rel="noopener">open it in YouTube Studio</a>` : "Not uploaded: " + esc(r.error || "no answer");
-      } catch (err) { $("#ytTestOut").textContent = err.message; }
-      b.disabled = false; b.textContent = idle;
-    };
-    ttPanel(f, j);
-    $("#aiCaps").onclick = async e => { e.target.disabled = true; e.target.textContent = "Writing…"; try { const r = await api("captions", { id }); toast("Written for " + (Object.keys(r.captions).join(", ") || "no network (the drafts broke the house rules)")); } catch (err) { toast(err.message); } openFilm(id); };
-    $$("[data-save]").forEach(b => b.onclick = async () => { const n = b.dataset.save; try { await api("do", { tool: "caption", args: { id, net: n, text: $(`[data-cap="${n}"]`).value } }); toast("Saved for " + NETS[n]); } catch (err) { toast(err.message); } });
-  } catch (e) { $("#sheet").innerHTML = `<p>${esc(e.message)}</p><button class="btn" data-close>Close</button>`; $$("[data-close]", $("#sheet")).forEach(b => b.onclick = closeDrawer); }
+  const box = $("#filmBox"); box.innerHTML = `<div class="pad"><button class="icon close" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button><p class="muted">Opening…</p></div>`;
+  if (!box.open) box.showModal();
+  let j; try { [j] = await Promise.all([api("film", null, { id }), loadFilms()]); } catch (e) { if (e.message === "locked") box.close(); else $(".pad p", box).textContent = e.message; return; }
+  const f = j.film, r = S.films.find(x => x.id === id) || { made: true, nets: [] }, on = n => !!S.data && S.data.nets.some(x => x.net === n && x.connected) && S.data.dials.nets[n] !== false, nets = Object.keys(NETS).filter(n => j.edit[n]).sort((a, b) => on(b) - on(a));
+  $(".pad", box).innerHTML = `<button class="icon close" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button>
+    <p class="muted small">${esc([f.series, f.verdict].filter(Boolean).join(", "))}</p><h2>${esc(r.title || f.title)}</h2><p class="muted">${esc(f.hook)}</p>
+    ${r.made ? `<video controls preload="metadata" playsinline src="${esc(j.video)}"></video>` : `<p style="margin:20px 0">This film has not been made yet, so it cannot be watched or posted.</p>`}
+    ${Object.keys(j.posted || {}).length ? `<div class="where">${Object.entries(j.posted).map(([n, p]) => `<span><i class="dot ok" style="display:inline-block"></i> ${/^https:\/\//.test(p.url || "") ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${NETS[n] || n}</a>` : NETS[n] || n}${p.private ? " (private)" : ""}</span>`).join("")}${r.views != null ? `<span class="muted">${fmt(r.views)} views</span>` : ""}</div>` : ""}
+    <div class="row">${r.made ? `<button class="btn gold" id="fPost">Post now</button>` : ""}${!r.posted && f.kind !== "teaser" ? `${f.kind !== "long" ? `<button class="btn" data-do="${r.pin ? "unpin" : "pin"}">${r.pin ? "Do not play next" : "Play next"}</button>` : ""}<button class="btn" data-do="${r.held ? "unskip" : "skip"}">${r.held ? "Release" : "Hold back"}</button>` : ""}</div>
+    <div class="words"><h3>The words that go with it</h3><div class="chips" style="margin-top:14px">${nets.map((n, i) => `<button class="chip" data-net="${n}" aria-pressed="${!i}">${NETS[n]}</button>`).join("")}</div>
+      <textarea id="cap" aria-label="Words"></textarea><div class="row"><button class="btn" id="capSave">Save</button><button class="btn quiet" id="capAi">Let the AI rewrite</button></div><p class="tiny muted" id="capN" style="white-space:pre-line;margin-top:14px"></p></div>
+    ${f.kind === "long" || !r.made ? "" : `<details id="ttD" style="margin-top:26px"><summary>Post to TikTok by hand</summary><p class="tiny muted" id="ttWho">Asking TikTok…</p><div id="ttBody" class="small muted" style="margin-top:10px"></div></details>`}
+    ${f.kind || !r.made ? "" : `<details><summary>Test YouTube's connection</summary><p class="small muted" style="margin-bottom:12px">Uploads this film to YouTube as private, for Google's review of the app. It does not count as posted.</p><button class="btn" id="yt">Upload as private</button><p class="small" id="ytOut" style="margin-top:10px"></p></details>`}
+    ${f.sources ? `<details><summary>Sources</summary><p class="small muted">${esc(f.sources)}</p></details>` : ""}`;
+  /* the box holds the film's own words; what each network gets after them (sources, link, hashtags) is shown under it */
+  let net = nets[0]; const cap = $("#cap"), fill = () => { const w = j.edit[net]; cap.value = w.text; cap.readOnly = !w.edit; $("#capSave").hidden = !w.edit;
+    $("#capN").textContent = (w.title ? "Title: " + w.title + "\n" : "") + (w.edit ? (w.after ? "Added after it:\n" + w.after : "") : "These words come with the film and cannot be changed here."); }; fill();
+  $$("[data-net]", box).forEach(b => b.onclick = () => { if (j.edit[net].edit) j.edit[net].text = cap.value; net = b.dataset.net; $$("[data-net]", box).forEach(x => x.setAttribute("aria-pressed", x === b)); fill(); });
+  $("#capSave").onclick = e => busy(e.currentTarget, "Saving…", async () => { await api("do", { tool: "caption", args: { id, net, text: cap.value } }); toast("Saved for " + NETS[net]); });
+  $("#capAi").onclick = e => busy(e.currentTarget, "Writing…", async () => { const w = Object.keys((await api("captions", { id })).captions || {}); toast(w.length ? "New words for " + list(w.map(n => NETS[n] || n)) : "The AI's drafts broke the house rules, so nothing changed"); await openFilm(id); });
+  $$("[data-do]", box).forEach(b => b.onclick = () => busy(b, "Saving…", async () => { await api("do", { tool: b.dataset.do, args: { id } }); toast({ pin: "It plays next", unpin: "Back in line", skip: "Held back", unskip: "Released" }[b.dataset.do]); await again(); await openFilm(id); }));
+  if ($("#fPost")) $("#fPost").onclick = async e => { const b = e.currentTarget, on = S.data ? S.data.nets.filter(x => x.connected && S.data.dials.nets[x.net] !== false).map(x => NETS[x.net]) : [];
+    if (!(await sure("Post it now?", `“${r.title || f.title}” goes to ${on.length ? list(on) : "every connected network"}, wherever it is not already.`, "Post now"))) return;
+    await busy(b, "Posting, up to 4 minutes…", async () => { toast(said((await api("post_now", { id })).record)); await again(); if (box.open) await openFilm(id); }); };
+  if ($("#yt")) $("#yt").onclick = e => busy(e.currentTarget, "Uploading to YouTube…", async () => { const x = (await api("yt_test", { id })).result; $("#ytOut").innerHTML = x.ok ? `Uploaded as ${x.private ? "private" : "public"} in ${Math.round(x.ms / 1000)} s. <a href="https://studio.youtube.com/video/${encodeURIComponent(x.id)}/edit" target="_blank" rel="noopener">Open it in YouTube Studio</a>` : "Not uploaded: " + esc(x.error || "no answer"); });
+  if ($("#ttD")) $("#ttD").addEventListener("toggle", () => { if ($("#ttD").open) ttPanel(f, j); }, { once: true });
 }
-function closeDrawer() { $("#drawer").classList.remove("on"); $$("#sheet video").forEach(v => v.pause()); }
 
 /* Post to TikTok, the way TikTok's Content Sharing Guidelines ask an app to (developers.tiktok.com/doc/content-sharing-guidelines):
    the account it goes to, a preview, an editable caption, who can watch (no default), the interactions (none ticked, greyed out
@@ -399,7 +429,7 @@ const TT_MUC = "https://www.tiktok.com/legal/page/global/music-usage-confirmatio
 async function ttPanel(f, j) {
   const box = $("#ttBody"), who = $("#ttWho"); if (!box) return;
   let c; try { c = await api("tt_creator"); } catch (e) { who.textContent = ""; box.textContent = e.message; return; }
-  if (!c.ok) { who.textContent = ""; box.innerHTML = esc(c.error || "TikTok is not connected") + ` · <a href="#networks">Networks</a>`; return; }
+  if (!c.ok) { who.textContent = ""; box.innerHTML = esc(c.error || "TikTok is not connected") + ` · <a href="#settings">Settings</a>`; return; }
   who.innerHTML = `${c.avatar ? `<img src="${esc(c.avatar)}" alt="" class="ttav">` : ""}Posting to <b>${esc(c.nickname || c.username)}</b>${c.username ? " (@" + esc(c.username) + ")" : ""}`;
   const cap = (j.words.tiktok && j.words.tiktok.text) || "";
   box.classList.remove("muted");
@@ -421,7 +451,7 @@ async function ttPanel(f, j) {
       <p class="tiny muted" id="ttDecl" style="margin:12px 0 8px"></p>
       <div class="row"><button class="btn gold" id="ttGo" disabled>Post to TikTok</button><span class="small muted" id="ttOut"></span></div>
       <p class="tiny muted" id="ttLen" style="margin:6px 0 0"></p>
-      ${c.auditPassed ? `<div class="row" style="margin-top:8px"><button class="btn tiny" id="ttStand">Use these choices for scheduled TikTok posts</button><span class="tiny muted" id="ttStandOut">${c.standing ? "Saved for scheduled posts: " + esc(TT_LABEL[c.standing.privacy] || c.standing.privacy) + (["comment", "duet", "stitch"].filter(k => c.standing[k]).length ? ", allows " + ["comment", "duet", "stitch"].filter(k => c.standing[k]).join(", ") : "") : "Scheduled TikTok posts wait until you save choices here."}</span></div>`
+      ${c.auditPassed ? `<div class="row" style="margin-top:8px"><button class="btn" id="ttStand">Use these choices for scheduled TikTok posts</button><span class="tiny muted" id="ttStandOut">${c.standing ? "Saved for scheduled posts: " + esc(TT_LABEL[c.standing.privacy] || c.standing.privacy) + (["comment", "duet", "stitch"].filter(k => c.standing[k]).length ? ", allows " + ["comment", "duet", "stitch"].filter(k => c.standing[k]).join(", ") : "") : "Scheduled TikTok posts wait until you save choices here."}</span></div>`
         : `<p class="tiny muted" style="margin:10px 0 0">Until TikTok audits this app, TikTok shows its posts to the account owner only (Only me), and the account must be set to private. Scheduled TikTok posts wait for the audit.</p>`}
     </div></div>`;
   const q = id => $("#" + id, box), out = q("ttOut"), go = q("ttGo");
@@ -463,312 +493,126 @@ async function ttPanel(f, j) {
   if (sb) sb.onclick = async () => { const ch = choices(); if (!ch.privacy) { q("ttStandOut").textContent = "Choose who can watch first."; return; } try { const r = await api("tt_standing", ch); q("ttStandOut").textContent = "Saved for scheduled posts: " + (TT_LABEL[r.standing.privacy] || r.standing.privacy); } catch (err) { q("ttStandOut").textContent = err.message; } };
 }
 
-async function roomDirector(force) {
-  if (!S.chat || force) S.chat = (await api("chat_history")).chat;
-  const o = await getOv(force);
-  const props = o.proposals || [];
-  $("#main").innerHTML = `<div class="grid g2" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr)">
-  <div class="card"><h2>The Explorer <span class="pill tiny">free models, via OpenRouter</span></h2>
-    <div class="chat" id="chat">${S.chat.length ? S.chat.map(m => `<div class="msg ${m.role}">${esc(m.content)}${m.role === "assistant" ? `<div class="meta">${esc(m.model || "")}${(m.done || []).length ? " · did: " + m.done.map(d => d.tool + (d.error ? " (" + d.error + ")" : "")).join(", ") : ""}${(m.props || []).length ? " · " + m.props.length + " proposal(s)" : ""}</div>` : ""}</div>`).join("") : `<p class="muted">Ask anything about the studio: what goes out next, why a network failed, how to plan the week. It can also act: reorder, hold, write captions, change the hours. Anything that publishes waits for your yes.</p>`}</div>
-    <div class="chips" style="margin:12px 0 8px">${["What is going out next, and is everything ready?", "Plan the next 7 days for the most reach", "Why did the last post fail anywhere?", "Write fresh captions for the next film", "What do I still need to connect?"].map(s => `<button class="chip" data-ask="${esc(s)}">${esc(s)}</button>`).join("")}</div>
-    <form id="cf" class="row" style="flex-wrap:nowrap"><textarea id="cm" placeholder="Talk to The Explorer…" style="min-height:48px;height:48px"></textarea><button class="btn gold">Send</button></form></div>
-  <div class="card"><h2>Waiting for you <span class="pill">${props.length}</span></h2>${props.length ? props.map(propCard).join("") : `<p class="muted small">No proposals.</p>`}</div></div>`;
-  const box = $("#chat"); box.scrollTop = box.scrollHeight;
-  const send = async text => {
-    if (!text.trim()) return;
-    S.chat.push({ role: "user", content: text });
-    box.insertAdjacentHTML("beforeend", `<div class="msg user">${esc(text)}</div><div class="msg assistant" id="thinking"><span class="muted">Thinking…</span></div>`); box.scrollTop = box.scrollHeight;
-    try { await api("chat", { message: text }); } catch (e) { toast(e.message); }
-    S.ov = null; roomDirector(true);
+/* ---------------------------------------------------------------- Results */
+async function pageResults(force, live) {
+  const [d] = await Promise.all([load(force), loadFilms().catch(() => { S.films = S.films || []; })]); if (!live()) return;
+  const v = d.visits, top = d.top.filter(f => f.total > 0).slice(0, 8), best = top.length ? top[0].total : 1;
+  const SRC = { direct: "Direct, or from an app", other: "Other websites", ai: "AI assistants", instagram: "Instagram", facebook: "Facebook", youtube: "YouTube", tiktok: "TikTok", google: "Google" };
+  const L = [["yt_subs", "YouTube"], ["fb_followers", "Facebook"], ["ig_followers", "Instagram"]];
+  const bars = l => { const m = Math.max(1, ...l.map(x => x[1])); return `<div class="bars">${l.map(([k, n]) => `<div><span>${esc(k)}</span><span class="num">${fmt(n)}</span><i style="width:${Math.max(1.5, 100 * n / m)}%"></i></div>`).join("")}</div>`; };
+  const G = d.goals.filter(g => g.value != null);
+  paint(`<section class="reach"><div><h1 style="font-size:clamp(28px,3vw,42px)">People who follow the project</h1><p class="huge num">${fmt(followers(d))}</p><p class="muted">${fmt(views(d))} views of the films so far${d.readAt ? ". Read " + ago(d.readAt) : ""}. <button class="link" id="read">Read the numbers again</button></p></div>
+    <div class="lines">${L.map(([k, t]) => `<div class="l"><span>${t}</span>${chart(d.series.map(p => ({ d: p.d, v: p[k] })), { unit: "followers" })}<span class="num">${fmt(last(d, k))}</span></div>`).join("")}</div></section>
+  <section class="two"><div><h2>What is working</h2>${d.summary ? `<p class="said" style="margin-top:16px">${esc(d.summary)}</p>` : `<p class="muted" style="margin-top:14px">The AI reads the numbers once a day. Its first reading will appear here.</p>`}
+      ${d.wins.length || d.problems.length ? `<ul class="plain">${d.wins.slice(0, 3).map(w => `<li>${esc(w)}</li>`).join("")}${d.problems.slice(0, 3).map(w => `<li><span style="color:var(--amber)">Not working:</span> ${esc(w)}</li>`).join("")}</ul>` : ""}</div>
+    <div><h2>Films people watch most</h2>${top.length ? `<ol class="rank">${top.map(f => `<li><button data-film="${esc(f.film)}">${pic(f.film, (S.films.find(x => x.id === f.film) || {}).series)}<span><b style="font-weight:500">${esc(f.title)}</b><i style="width:${Math.max(1.5, 100 * f.total / best)}%"></i></span><span class="num">${fmt(f.total)}</span></button></li>`).join("")}</ol>` : `<p class="muted" style="margin-top:14px">No views counted yet.</p>`}</div></section>
+  ${v ? `<section class="two flip"><div><h2>The website</h2><p class="muted" style="margin:8px 0 22px">${fmt(v.week.visits)} visits in the last seven full days, ${Math.floor(v.avgSecs / 60)} min ${v.avgSecs % 60} s each on average. ${v.live ? many(v.live, "person is", "people are") + " on it now." : ""}</p>${chart(v.series.map(x => ({ d: x.d, v: x.visits })), { bars: true, tall: true, unit: "visits" })}<div class="axis tiny muted"><span>${dateOf(v.series[0].d)}</span><span>Today</span></div></div>
+    <div><h3>Where they come from</h3>${v.sources.length ? bars(v.sources.map(([k, n]) => [SRC[k] || k, n])) : `<p class="muted">Nothing counted yet.</p>`}</div></section>` : ""}
+  ${G.length ? `<section class="two"><div><h2>Goals</h2><p class="muted" style="margin-top:12px;max-width:34ch">What the AI works towards when it plans.</p><button class="btn" id="goals" style="margin-top:18px">Change them</button></div><div id="goalList">${G.map(g => `<div class="goal"><div class="row sb"><span>${esc(g.label)}</span><span class="num">${fmt(g.value)} of ${fmt(g.target)}</span></div><div class="track"><i style="width:${Math.max(.6, Math.min(100, g.pct || 0))}%"></i></div><p class="tiny muted">${esc([g.status && g.status !== "no date" ? g.status.charAt(0).toUpperCase() + g.status.slice(1) : "", g.by ? "due " + new Date(g.by + "T12:00:00Z").toLocaleDateString([], { day: "numeric", month: "short", year: "numeric" }) : ""].filter(Boolean).join(", "))}</p></div>`).join("")}</div></section>` : ""}`);
+  $("#read").onclick = e => busy(e.currentTarget, "Reading, up to a minute…", async () => { await api("explorer_sense", {}); await show("results", true); });
+  if ($("#goals")) $("#goals").onclick = e => busy(e.currentTarget, "Opening…", async () => {
+    const g = (await api("explorer_goals")).goals;
+    $("#goalList").innerHTML = g.goals.map((x, i) => `<div class="goal" data-g="${i}"><p>${esc(x.label)}</p><div class="row" style="margin-top:10px;flex-wrap:nowrap"><input type="text" inputmode="numeric" aria-label="Target" value="${esc(x.target)}"><input type="date" aria-label="Due" value="${esc(x.by || "")}"><button class="btn quiet" data-rm>Remove</button></div></div>`).join("") + `<div class="row" style="margin-top:14px"><button class="btn gold" id="gSave">Save the goals</button><button class="btn quiet" id="gNo">Cancel</button></div><p class="small muted" style="margin-top:12px">To add a new one, ask for it in Ask.</p>`;
+    $$("[data-rm]").forEach(b => b.onclick = () => b.closest("[data-g]").remove());
+    $("#gNo").onclick = () => show("results");
+    /* the label carries the target in words, so a new target rewrites the number inside it */
+    $("#gSave").onclick = ev => busy(ev.currentTarget, "Saving…", async () => { await api("explorer_goals", { goals: { north: g.north, goals: $$("[data-g]").map(el => { const x = g.goals[+el.dataset.g], [t, by] = $$("input", el), target = Number(t.value.replace(/[^\d.]/g, "")); return { ...x, target, by: by.value, label: target === x.target ? x.label : x.label.replace(/\d[\d,]*( million)?/, target.toLocaleString("en-GB")) }; }) } }); toast("Goals saved"); await show("results", true); });
+  });
+}
+
+/* ---------------------------------------------------------------- Settings */
+const longDay = (d, h) => new Date(Date.UTC(2026, 0, 4 + d, h)).toLocaleDateString([], { weekday: "long" });
+const HELP = {
+  youtube: "In the Google Cloud console, open the project, then Credentials, then the OAuth client, and add the return address below. YouTube Data API v3 must be on. Until Google has reviewed the app, uploads stay private.",
+  facebook: "In Meta for Developers, open the app, then Facebook Login, then Settings, and add the return address below. You must be an admin of the app and of the Page. This also connects the Instagram account linked to the Page.",
+  instagram: "Instagram comes with Facebook: make it a professional account, link it to the Page, then connect Facebook.",
+  x: "In developer.x.com, open your app's sign-in settings: OAuth 2.0, Web App, read and write, with the return address below.",
+  tiktok: "In developers.tiktok.com, open the app: Login Kit with the return address below, and the Content Posting API with Direct Post. Until TikTok has reviewed the app its posts are private, so scheduled ones wait. You can post by hand from any film.",
+};
+async function connect(net) { const via = { instagram: "facebook" }[net] || net; location.href = (await api("connect", { net: via })).url; }
+async function pageSettings(force, live) {
+  const [d, notes] = await Promise.all([load(force), api("explorer_notes").then(r => r.notes)]); if (!live()) return;
+  const D = d.dials, L = D.long, flash = new URLSearchParams(location.hash.split("?")[1] || ""), save = (patch, el) => busy(el, "Saving…", async () => { await api("dials", { patch }); await show("settings", true); toast("Saved"); });
+  const byClock = Array.from({ length: 24 }, (_, h) => h).sort((a, b) => new Date(Date.UTC(2026, 0, 4, a)).getHours() - new Date(Date.UTC(2026, 0, 4, b)).getHours());
+  const opts = (sel, skip = []) => byClock.filter(h => !skip.includes(h)).map(h => `<option value="${h}" ${h === sel ? "selected" : ""}>${hourName(h)}</option>`).join("");
+  const T = (id, on, label) => `<input type="checkbox" class="toggle" role="switch" id="${id}" ${on ? "checked" : ""} aria-label="${esc(label)}">`;
+  paint(`${flash.get("msg") ? `<div class="flash">${esc(NETS[flash.get("net")] || "")}: ${esc(flash.get("msg"))}</div>` : ""}<section><h1 style="font-size:clamp(40px,5vw,72px);margin-bottom:34px">Settings</h1>
+  <div class="set"><h2>When films go out</h2><div>
+    <div class="opt" style="grid-template-columns:1fr"><div><b>Every day at</b><p class="small muted">In your time. One film each time, six times at most.</p></div><div class="chips" style="margin-top:8px">${D.slots.slice().sort((a, b) => byClock.indexOf(a) - byClock.indexOf(b)).map(h => `<button class="chip" data-hour="${h}" aria-label="Remove ${hourName(h)}">${hourName(h)} <svg class="ic" style="width:15px;height:15px"><use href="#i-x"/></svg></button>`).join("")}${D.slots.length < 6 ? `<select id="addHour" aria-label="Add a time"><option value="">Add a time</option>${opts(null, D.slots)}</select>` : ""}</div></div>
+    <div class="opt"><div><b>Long films</b><p class="small muted">Each is followed an hour later by a short teaser that points to it.</p></div>${T("longOn", L.on, "Long films")}</div>
+    ${L.on ? `<div class="opt" style="grid-template-columns:1fr;border:0;padding-top:0"><div class="chips">${[1, 2, 3, 4, 5, 6, 0].map(x => `<button class="chip" data-day="${x}" aria-pressed="${L.days.includes(x)}">${longDay(x, L.hour).slice(0, 3)}</button>`).join("")}<select id="longHour" aria-label="Time for long films">${opts(L.hour)}</select></div></div>` : ""}</div></div>
+  <div class="set"><h2>Where they go</h2><div>${d.nets.map(n => `<div class="opt"><div><b>${NETS[n.net]}</b><p class="small muted">${n.connected ? "Signed in" + (n.who ? " as " + esc(n.who) : "") + ". " + many(n.posted, "film") + " posted." : n.ready ? "Not signed in." : "Its app keys are not in Vercel yet."}</p></div>${T("net-" + n.net, D.nets[n.net] !== false, "Post to " + NETS[n.net])}
+      <details style="grid-column:1/-1"><summary class="small">${n.connected ? "Connection" : "Connect it"}</summary><p class="small muted">${esc(HELP[n.net] || "")}</p>${n.callback ? `<p class="small" style="margin-top:10px">Return address: <span class="code">${esc(n.callback)}</span></p>` : ""}${!n.ready && (n.vars || []).length ? `<p class="small" style="margin-top:8px">Keys to add in Vercel: ${n.vars.map(v => `<span class="code">${esc(v)}</span>`).join(" ")}</p>` : ""}
+      <div class="row" style="margin:14px 0 6px">${n.ready || n.via ? `<button class="btn ${n.connected ? "" : "gold"}" data-conn="${n.net}">${n.connected ? "Reconnect" : "Connect"}</button>` : ""}${n.connected && !n.via ? `<button class="btn quiet" data-disc="${n.net}">Disconnect</button>` : ""}</div></details></div>`).join("")}</div></div>
+  <div class="set"><h2>What the AI may do</h2><div>
+    <div class="opt"><div><b>Make small changes on its own</b><p class="small muted">The order of films, their words, the posting times. Off, it asks you first. Publishing always follows your posting switch.</p></div>${T("aiAct", D.ai === "act", "Make small changes on its own")}</div>
+    <div class="opt"><div><b>Write each network's words</b><p class="small muted">Off, films go out with the words they were made with.</p></div>${T("aiCap", D.aiCaptions, "Write each network's words")}</div>
+    <div class="opt"><div><b>Answer comments</b><p class="small muted">On Facebook and Instagram, ten a day at most. Anything about faith, politics or a person comes to you.</p></div>${T("aiRep", d.repliesOn, "Answer comments")}</div>
+    <div class="opt" style="grid-template-columns:1fr"><div><label for="notes"><b>What it should always know</b></label><p class="small muted">It reads this before every decision.</p></div><textarea id="notes" style="min-height:190px;margin-top:8px">${esc(notes.text)}</textarea><div><button class="btn" id="saveNotes" style="margin-top:6px">Save</button></div></div></div></div>
+  <div class="set"><h2>What happened</h2><div><details id="logD"><summary>Everything the studio did lately</summary><div class="log" id="log"><p class="muted small">Reading…</p></div></details><button class="btn" id="lock" style="margin-top:20px">Lock the studio</button></div></div></section>`);
+  if (flash.get("msg")) history.replaceState(null, "", "#settings");
+  $$("[data-hour]").forEach(b => b.onclick = () => save({ slots: D.slots.filter(h => h !== +b.dataset.hour) }, b));
+  if ($("#addHour")) $("#addHour").onchange = async e => { const h = +e.target.value; try { await api("dials", { patch: { slots: [...D.slots, h] } }); await show("settings", true); toast("Saved"); } catch (x) { toast(x.message); } };
+  const flip = (id, fn) => { const c = $("#" + id); c.onchange = async () => { c.disabled = true; try { await fn(c.checked); await show("settings", true); toast("Saved"); } catch (x) { c.checked = !c.checked; c.disabled = false; toast(x.message); } }; };
+  flip("longOn", on => api("dials", { patch: { long: { on } } })); flip("aiAct", on => api("dials", { patch: { ai: on ? "act" : "propose" } })); flip("aiCap", on => api("dials", { patch: { aiCaptions: on } })); flip("aiRep", on => api("engage_dial", { on }));
+  d.nets.forEach(n => flip("net-" + n.net, on => api("dials", { patch: { nets: { [n.net]: on } } })));
+  $$("[data-day]").forEach(b => b.onclick = () => { const x = +b.dataset.day; save({ long: { days: L.days.includes(x) ? L.days.filter(y => y !== x) : [...L.days, x] } }, b); });
+  if ($("#longHour")) $("#longHour").onchange = async e => { try { await api("dials", { patch: { long: { hour: +e.target.value } } }); await show("settings", true); toast("Saved"); } catch (x) { toast(x.message); } };
+  $$("[data-conn]").forEach(b => b.onclick = () => busy(b, "Opening…", () => connect(b.dataset.conn)));
+  $$("[data-disc]").forEach(b => b.onclick = async () => { const nm = NETS[b.dataset.disc]; if (await sure("Disconnect " + nm + "?", "No film goes there until you sign in again.", "Disconnect")) busy(b, "Disconnecting…", async () => { await api("disconnect", { net: b.dataset.disc }); await show("settings", true); }); });
+  $("#saveNotes").onclick = e => busy(e.currentTarget, "Saving…", async () => { await api("explorer_notes", { text: $("#notes").value }); toast("Saved"); });
+  $("#logD").ontoggle = async () => { if (!$("#logD").open || S.log) return; const W = { posted: "Posted", failed: "Failed", pending: "On its way", queued: "Lined up", empty: "Nothing to post", ai: "The AI" };
+    try { const [o] = await Promise.all([api("log", null, { n: 80 }), loadFilms().catch(() => 0)]); $("#log").innerHTML = o.log.map(l => `<div><b>${esc(W[l.what] || l.what)}</b> ${l.film ? esc(titleOf(l.film)) : ""}${l.net ? " on " + esc(NETS[l.net] || l.net) : ""}${/^https:\/\//.test(l.url || "") ? ` <a href="${esc(l.url)}" target="_blank" rel="noopener">see it</a>` : ""}<br><span class="muted">${esc([l.error || l.note || "", ago(l.at)].filter(Boolean).join(" · "))}</span></div>`).join("") || `<p class="muted small">Nothing yet.</p>`; } catch (x) { $("#log").textContent = x.message; } };
+  $("#lock").onclick = async () => { await api("logout"); location.reload(); };
+}
+
+/* ---------------------------------------------------------------- Ask */
+async function openAsk() {
+  const box = $("#askBox"); box.innerHTML = `<div class="pad"><div><button class="icon close" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button><h2>Ask, or say what you want</h2></div><div class="chat" id="chat"><p class="muted">Opening…</p></div><form><textarea id="say" rows="1" placeholder="Post three films a day" aria-label="Your message"></textarea><button class="btn gold">Send</button></form></div>`;
+  box.showModal(); let h = []; try { h = (await api("chat_history")).chat; } catch (e) { toast(e.message); if (e.message === "locked") return box.close(); }
+  const chat = $("#chat"), end = () => { box.scrollTop = box.scrollHeight; };
+  const bub = m => `<div class="msg ${m.role === "user" ? "user" : ""}">${esc(m.content)}</div>`;
+  chat.innerHTML = h.length ? h.slice(-12).map(bub).join("") : `<p class="muted">It knows the films, the schedule and the numbers. Whatever publishes waits for your yes.</p><div class="chips">${["What goes out this week?", "Why did a post fail?", "Which films should go next, and why?"].map(t => `<button class="chip" type="button">${t}</button>`).join("")}</div>`;
+  const send = async t => {
+    t = t.trim(); if (!t || send.on) return; send.on = true; if (!h.length) chat.innerHTML = ""; h.push(t);
+    chat.insertAdjacentHTML("beforeend", bub({ role: "user", content: t }) + `<div class="msg muted" id="think">Thinking…</div>`); end();
+    try {
+      const r = await api("chat", { message: t }), did = (r.done || []).filter(x => !x.error).length; $("#think").remove();
+      chat.insertAdjacentHTML("beforeend", bub({ content: r.reply }) + (did ? `<p class="small muted">${many(did, "change")} made.</p>` : ""));
+      for (const p of r.proposals || []) {
+        const n = { kind: "idea", ...p, args: p.args || {} }, el = document.createElement("div"); el.innerHTML = needCard(n, 0).replace('class="need"', 'class="need" style="background:var(--panel2);border-radius:8px 26px 26px 26px"'); chat.append(el);
+        $$("[data-a]", el).forEach(b => b.onclick = async () => { const yes = b.dataset.a === "yes"; if (yes && ["post_now", "approve", "set_mode"].includes(p.tool) && !(await sure(idea(n), "This publishes, or changes how films get published.", "Yes, do it"))) return;
+          await busy(b, "Working…", async () => { await api("proposal", { id: p.id, yes }); $(".row", el).innerHTML = `<span class="muted">${yes ? "Done" : "Dropped"}</span>`; }); });
+      }
+      S.stale = true;
+    } catch (e) { if ($("#think")) $("#think").textContent = "It could not answer: " + e.message; }
+    send.on = false; end();
   };
-  $("#cf").onsubmit = e => { e.preventDefault(); const t = $("#cm").value; $("#cm").value = ""; send(t); };
-  $("#cm").onkeydown = e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("#cf").requestSubmit(); } };
-  $$("[data-ask]").forEach(b => b.onclick = () => send(b.dataset.ask));
-  wireCommon();
+  $$(".chip", chat).forEach(b => b.onclick = () => send(b.textContent));
+  $("form", box).onsubmit = e => { e.preventDefault(); const v = $("#say").value; if (send.on) return; $("#say").value = ""; send(v); };
+  $("#say").onkeydown = e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); $("form", box).requestSubmit(); } };
+  end(); $("#say").focus();
 }
 
-/* ------------------------------------------------- The Explorer's room */
-const fmt = n => n == null ? "·" : Math.abs(n) >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + "M" : Math.abs(n) >= 1e4 ? (n / 1e3).toFixed(n >= 1e5 ? 0 : 1) + "k" : Number(n).toLocaleString();
-const KIND = { think: "thought", sense: "senses", learn: "learned", milestone: "milestone", trouble: "trouble", order: "work order", experiment: "experiment", playbook: "playbook", version: "upgrade", goal: "goals", note: "your notes" };
-const OUTCOME = { done: "ok", proposed: "wait", stopped: "bad", "already waiting": "", failed: "bad", filed: "wait", "already open": "", started: "ok", revised: "ok" };
-function spark(series, key) {
-  const pts = series.filter(p => p[key] != null);
-  if (pts.length < 2) return `<svg viewBox="0 0 200 54" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="44" x2="200" y2="44" stroke="rgba(245,241,235,.12)" stroke-dasharray="3 4"/></svg>`;
-  const v = pts.map(p => p[key]), lo = Math.min(...v), hi = Math.max(...v), span = hi - lo || 1;
-  const xy = v.map((y, i) => [(i / (v.length - 1)) * 196 + 2, 48 - ((y - lo) / span) * 40]);
-  const line = xy.map(([x, y], i) => (i ? "L" : "M") + x.toFixed(1) + " " + y.toFixed(1)).join(" ");
-  const [lx, ly] = xy[xy.length - 1];
-  return `<svg viewBox="0 0 200 54" preserveAspectRatio="none" role="img" aria-label="${esc(key)} over ${v.length} days"><defs><linearGradient id="g${key}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e8b87a" stop-opacity=".35"/><stop offset="1" stop-color="#e8b87a" stop-opacity="0"/></linearGradient></defs>
-    <path d="${line} L${lx.toFixed(1)} 54 L2 54 Z" fill="url(#g${key})"/><path d="${line}" fill="none" stroke="#e8b87a" stroke-width="1.8" vector-effect="non-scaling-stroke" stroke-linejoin="round"/><circle cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="2.6" fill="#f5f1eb"/></svg>`;
+/* ---------------------------------------------------------------- the door */
+function login(setup) {
+  $$("dialog[open]").forEach(d => d.close()); $("#tabs").hidden = $("#askBtn").hidden = $("#setBtn").hidden = true; S.page = ""; S.token = {}; S.data = S.films = null;
+  const lack = setup ? [["password", "ADMIN_PASSWORD"], ["store", "a store (Upstash Redis)"], ["cron", "CRON_SECRET"], ["ai", "OPENROUTER_API_KEY"]].filter(([k]) => setup[k] === false).map(x => x[1]) : [];
+  paint(`<section class="login"><div><h1>Studio</h1><p class="muted">The films, the website and the people who follow them, in one place.</p><form><input type="password" id="pw" aria-label="Password" placeholder="Password" autocomplete="current-password" autofocus><button class="btn gold">Unlock</button></form>${lack.length ? `<p class="small" style="color:var(--amber)">Still to add in Vercel: ${esc(list(lack))}. Then redeploy.</p>` : ""}</div>${pic("residual", "Drowned Worlds", true)}</section>`);
+  $("#main form").onsubmit = e => { e.preventDefault(); busy($("#main form button"), "Unlocking…", async () => { await api("login", { password: $("#pw").value }); await boot(); }); };
 }
-function delta(series, key) {
-  const pts = series.filter(p => p[key] != null); if (pts.length < 2) return "";
-  const last = pts[pts.length - 1], ref = pts.filter(p => p.d <= new Date(Date.parse(last.d) - 7 * 864e5).toISOString().slice(0, 10)).pop() || pts[0];
-  const dv = last[key] - ref[key]; if (!dv) return `<span class="muted">no change since ${esc(ref.d.slice(5))}</span>`;
-  return `<span class="${dv > 0 ? "up" : "down"}">${dv > 0 ? "+" : ""}${fmt(dv)}</span> <span class="muted">since ${esc(ref.d.slice(5))}</span>`;
-}
-function hbars(obj, label) {
-  const e = Object.entries(obj || {}); if (!e.length) return `<p class="muted small">Not enough posts measured yet.</p>`;
-  const max = Math.max(1, ...e.map(([, x]) => x.avgViews));
-  return e.slice(0, 8).map(([k, x]) => `<div class="hbar"><span class="muted" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(label ? label(k) : k)}</span><div class="bar"><i style="width:${Math.max(2, Math.round(100 * x.avgViews / max))}%"></i></div><span style="text-align:right;font-variant-numeric:tabular-nums">${fmt(x.avgViews)} <span class="tiny muted">×${x.films}</span></span></div>`).join("");
-}
-const localHour = h => h === "?" ? "?" : new Date(Date.UTC(2026, 0, 1, +h)).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) + " (" + String(h).padStart(2, "0") + " UTC)";
-function life(beat) {
-  const last = [beat && beat.run, beat && beat.sensed, beat && beat.thought].filter(Boolean).sort().pop();
-  const t = last ? Date.now() - Date.parse(last) : Infinity;
-  return t < 2.2 * 3600e3 ? ["alive", "ok", "Awake: last heartbeat " + ago(last)] : t < 26 * 3600e3 ? ["", "wait", "Heartbeat late: last one " + ago(last)] : ["sleep", "bad", last ? "Asleep since " + ago(last) + ": check the Vercel crons" : "Not started: it wakes on the next hourly run"];
-}
-
-async function roomExplorer(force) {
-  if (!S.x || force) S.x = await api("explorer");
-  const x = S.x, b = x.beat || {}, t = x.think, r = x.reading;
-  const [orb, dot, lifeText] = life(b);
-  const M = [["yt_subs", "YouTube subscribers"], ["yt_views", "YouTube views"], ["fb_followers", "Facebook followers"], ["fb_views", "Facebook video views"], ["ig_followers", "Instagram followers"], ["ig_views", "Instagram reel views"]];
-  const latest = x.series[x.series.length - 1] || {};
-  const open = (x.orders || []).filter(o => o.status === "open"), closed = (x.orders || []).filter(o => o.status !== "open").slice(0, 8);
-  const running = (x.experiments || []).filter(e => e.status === "running"), judged = (x.experiments || []).filter(e => e.status !== "running").slice(0, 6);
-  const J = (x.journal || []).filter(j => !S.xk || j.kind === S.xk);
-  $("#main").innerHTML = `
-  <div class="card" style="margin-bottom:14px"><div class="xhero">
-    <div class="orb ${orb}" aria-hidden="true"></div>
-    <div><h2 style="font-size:28px;margin:0">The Explorer <span class="pill tiny">v${esc(x.version)}</span></h2>
-      <div class="north" style="margin:4px 0 6px">${esc(x.north)}</div>
-      <div class="small muted"><span class="dot ${dot}"></span> ${esc(lifeText)}${b.sensed ? " · read the numbers " + ago(b.sensed) : ""}${b.thought ? " · thought " + ago(b.thought) : ""}${b.thinking && Date.now() - Date.parse(b.thinking) < 6e5 ? " · <b style='color:var(--gold)'>thinking now…</b>" : ""}</div></div>
-    <div class="row acts"><button class="btn" id="xSense">Read the numbers</button><button class="btn gold" id="xThink">Think now</button></div></div></div>
-
-  ${courseCard(x)}
-
-  ${open.length ? `<div class="card" style="margin-bottom:14px;border-color:rgba(240,198,116,.35)"><h2>It asks <span class="pill">${open.length}</span></h2>${open.map(o => `<div class="act"><span class="chip ${o.for === "sam" ? "wait" : "priv"}">${o.for === "sam" ? "for you" : "for the builders"}</span><div><b>${esc(o.title)}</b><div class="small muted">${esc(o.why)}</div><div class="row" style="margin-top:6px"><button class="btn tiny green" data-ord="${o.id}|done">Done</button><button class="btn tiny" data-ord="${o.id}|dismissed">Dismiss</button><span class="tiny muted">${ago(o.at)} · by ${esc(o.by)}</span></div></div></div>`).join("")}</div>` : ""}
-
-  <div class="grid g2" style="margin-bottom:14px">
-    <div class="card"><h2>Goals <span class="sp"></span><button class="btn tiny" id="xGoals">Edit</button></h2>
-      ${x.goals.map(g => `<div class="goal"><div class="t"><span>${esc(g.label)}</span><span class="v">${g.value == null ? `<span class="muted small">not readable yet</span>` : `<b>${fmt(g.value)}</b> <span class="muted">/ ${fmt(g.target)}</span>`}</span></div>
-        <div class="bar ${g.pct >= 100 ? "green" : ""}" style="margin-top:6px"><i style="width:${Math.max(g.pct || 0, g.value ? 1 : 0)}%"></i></div>
-        <div class="tiny muted" style="margin-top:4px">${stChip(g.status)} ${g.pct != null ? g.pct + " %" : ""}${g.perDay != null ? " · " + (g.perDay > 0 ? "+" : "") + fmt(g.perDay) + " a day" : ""}${g.need != null && g.status !== "reached" ? " · needs +" + fmt(g.need) + " a day" : ""}${g.by ? " · by " + dfmt(g.by) : ""}${g.eta ? " · at this pace: " + dfmt(g.eta) : ""}${g.note ? `<br>${esc(g.note)}` : ""}</div></div>`).join("")}</div>
-    <div class="card"><h2>Today's thinking ${t ? `<span class="pill tiny">${ago(t.at)} · ${Math.round((t.ms || 0) / 1000)} s · ${t.calls || 0} model calls</span>` : ""}</h2>
-      ${t ? `${t.analysis && t.analysis.summary ? `<p style="margin:0 0 8px">${esc(t.analysis.summary)}</p>` : ""}
-      ${t.plan ? `<p class="small" style="margin:0 0 10px"><b>The plan.</b> ${esc(t.plan)}</p>` : ""}
-      ${(t.analysis && (t.analysis.wins || []).length) ? `<div class="small" style="margin:6px 0"><b class="up">Working</b><ul style="margin:4px 0 0 18px;padding:0">${t.analysis.wins.map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>` : ""}
-      ${(t.analysis && (t.analysis.problems || []).length) ? `<div class="small" style="margin:6px 0"><b class="down">Not working</b><ul style="margin:4px 0 0 18px;padding:0">${t.analysis.problems.map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>` : ""}
-      <div class="list" style="margin-top:8px">${[...(t.actions || []).map(a => ({ k: a.tool, o: a.outcome, why: a.why, audit: a.audit, args: a.args })), ...(t.orders || []).map(o => ({ k: "work order", o: o.outcome, why: o.title + (o.why ? ": " + o.why : ""), audit: o.audit })),
-        ...(t.experiment ? [{ k: "experiment", o: t.experiment.outcome, why: t.experiment.name + ": " + t.experiment.change }] : []), ...(t.playbook ? [{ k: "playbook", o: t.playbook.outcome, why: t.playbook.v ? "version " + t.playbook.v : "" }] : [])]
-        .map(a => `<div class="act"><span class="chip ${OUTCOME[a.o] || ""}">${esc(a.o || "")}</span><div class="small"><b>${esc(a.k)}</b>${a.args ? " " + esc(describeArgs(a.args)) : ""}<div class="muted">${esc(a.why || "")}</div>${a.audit ? `<div class="tiny muted">Audit: ${esc(a.audit)}</div>` : ""}</div></div>`).join("") || `<p class="small muted">No move needed today.</p>`}</div>
-      <details style="margin-top:10px"><summary>Who thought</summary><div class="small muted">${Object.entries(t.models || {}).map(([k, m]) => `<div><b>${esc(k)}</b>: ${esc(m)}</div>`).join("")}${(t.auditors || []).map(a => `<div>${esc(a.who)} says: ${esc(a.note || a.error || "")}</div>`).join("")}${(t.errors || []).length ? `<div style="color:var(--red)">${esc(t.errors.join("; "))}</div>` : ""}</div></details>`
-      : `<p class="muted small">It has not thought yet. It thinks every day from 07:00 UTC, or now with "Think now" (up to three minutes).</p>`}</div>
-  </div>
-
-  <div class="card" style="margin-bottom:14px"><h2>Numbers <span class="sp"></span><span class="tiny muted">${r ? "read " + ago(r.at) : ""}</span></h2>
-    <div class="mx">${M.map(([k, l]) => `<div class="m"><div class="tiny muted" style="text-transform:uppercase;letter-spacing:.07em">${l}</div><div class="n">${fmt(latest[k])}</div><div class="d">${delta(x.series, k)}</div>${spark(x.series, k)}</div>`).join("")}</div>
-    ${r && (r.trouble || []).length ? `<p class="tiny" style="color:var(--amber);margin:10px 0 0">Not readable: ${r.trouble.map(z => esc(NETS[z.net] + ": " + z.text)).join(" · ")}</p>` : ""}
-    <p class="tiny muted" style="margin:8px 0 0">Watch hours are not readable with the YouTube access the studio has (YouTube Studio shows them).</p></div>
-
-  <div class="grid g2" style="margin-bottom:14px">
-    <div class="card"><h2>Films that travel</h2>
-      ${r && (r.films || []).length ? `<div class="tbl" style="max-height:420px"><table><thead><tr><th>Film</th><th style="text-align:right">YT</th><th style="text-align:right">FB</th><th style="text-align:right">IG</th></tr></thead><tbody>${r.films.slice(0, 25).map(f => `<tr><td><a href="#" data-film="${esc(f.film)}">${esc(f.title)}</a><div class="tiny muted">${esc(f.kind)} · ${esc(f.series || "")}${f.first ? " · " + ago(f.first) : ""}</div></td>${["youtube", "facebook", "instagram"].map(n => `<td style="text-align:right;font-variant-numeric:tabular-nums">${f.nets[n] ? (f.nets[n].url ? `<a href="${esc(f.nets[n].url)}" target="_blank" rel="noopener">${fmt(f.nets[n].views)}</a>` : fmt(f.nets[n].views)) : `<span class="muted">·</span>`}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : `<p class="muted small">No film measured yet.</p>`}</div>
-    <div class="card"><h2>What works</h2>
-      <div class="small muted" style="margin:2px 0 4px">Average views per film, by File</div>${hbars(r && r.bySeries)}
-      <div class="small muted" style="margin:12px 0 4px">By posting hour (your time)</div>${hbars(r && r.byHour, localHour)}
-      <div class="small muted" style="margin:12px 0 4px">By verdict</div>${hbars(r && r.byVerdict)}</div>
-  </div>
-
-  <div class="grid g2" style="margin-bottom:14px">${runwayCard(x.watch)}${trendCard(x.trends)}</div>
-  ${voiceCard(x.voice, t)}
-  ${reviewsCard(x.reviews, x.focus)}
-
-  <div class="grid g2" style="margin-bottom:14px">
-    <div class="card"><h2>What it has learned <span class="pill tiny">${(x.insights || []).length}</span></h2>
-      ${(x.insights || []).length ? x.insights.map(i => `<div class="act"><span class="chip ${i.confidence === "high" ? "ok" : i.confidence === "medium" ? "wait" : ""}">${esc(i.confidence)}</span><div class="small">${esc(i.text)}<div class="tiny muted">${esc(i.evidence || "")} · ${ago(i.updated || i.at)} · <a href="#" data-forget="insight|${esc(i.id)}">remove</a></div></div></div>`).join("") : `<p class="muted small">Nothing yet: it learns only what the numbers support, and it needs a few days of them.</p>`}
-      ${running.length || judged.length ? `<h3 style="font-size:16px;margin:14px 0 6px">Experiments</h3>${[...running, ...judged].map(e => `<div class="act"><span class="chip ${e.status === "running" ? "wait" : e.result === "worked" ? "ok" : e.result === "did not work" ? "bad" : ""}">${esc(e.status === "running" ? "running" : e.result)}</span><div class="small"><b>${esc(e.name)}</b><div class="muted">${esc(e.change)} · measure: ${esc(e.measure)} · judged ${esc(e.judge_on)}</div>${e.note ? `<div class="tiny muted">${esc(e.note)}</div>` : ""}${e.status === "running" ? `<div class="tiny"><a href="#" data-forget="experiment|${esc(e.id)}">stop it</a></div>` : ""}</div></div>`).join("")}` : ""}</div>
-    <div class="card"><h2>Its playbook ${x.playbook && x.playbook.v ? `<span class="pill tiny">v${x.playbook.v} · ${ago(x.playbook.at)}</span>` : ""}</h2>
-      ${x.playbook && x.playbook.text ? `<div class="small" style="white-space:pre-wrap;line-height:1.6">${esc(x.playbook.text)}</div>${x.playbook.why ? `<p class="tiny muted">Why this version: ${esc(x.playbook.why)}</p>` : ""}` : `<p class="muted small">It writes its first playbook at its first thinking.</p>`}
-      ${(x.playbooks || []).length ? `<details style="margin-top:10px"><summary>Earlier versions (${x.playbooks.length})</summary>${x.playbooks.map(p => `<div class="item small"><b>v${p.v}</b> <span class="tiny muted">${ago(p.at)}</span><div class="muted" style="white-space:pre-wrap">${esc(p.text)}</div></div>`).join("")}</details>` : ""}</div>
-  </div>
-
-  <div class="card" style="margin-bottom:14px"><h2>What you have told it <span class="sp"></span><span class="tiny muted">${x.notes && x.notes.at ? "saved " + ago(x.notes.at) : "the starting facts"}</span></h2>
-    <p class="small muted" style="margin:0 0 8px">Standing facts every role reads before it thinks, and the chat too: what the numbers cannot tell it. True until you change them.</p>
-    <textarea id="xNotes" style="min-height:150px">${esc(x.notes ? x.notes.text : "")}</textarea>
-    <div class="row" style="margin-top:8px"><button class="btn gold" id="xNotesSave">Save</button></div></div>
-
-  <div class="card" style="margin-bottom:14px"><h2>Journal <span class="sp"></span></h2>
-    <div class="chips" style="margin-bottom:8px"><button class="chip ${!S.xk ? "ok" : ""}" data-xk="">all</button>${Object.entries(KIND).map(([k, l]) => `<button class="chip ${S.xk === k ? "ok" : ""}" data-xk="${k}">${l}</button>`).join("")}</div>
-    <div class="list">${J.length ? J.slice(0, 60).map(j => `<div class="item"><div class="row sb"><span><span class="kind ${esc(j.kind)}">${esc(KIND[j.kind] || j.kind)}</span> <b class="small">${esc(j.title)}</b></span><span class="tiny muted">${ago(j.at)}</span></div>${j.body ? `<div class="small muted" style="white-space:pre-wrap;margin-top:4px">${esc(j.body)}</div>` : ""}</div>`).join("") : `<p class="muted small">Empty.</p>`}</div></div>
-
-  <div class="card" style="margin-bottom:14px"><details><summary>Its constitution: the soul it reads before every thought</summary><div class="soul">${esc(x.constitution)}</div></details>
-    ${closed.length ? `<details style="margin-top:10px"><summary>Closed work orders (${closed.length})</summary>${closed.map(o => `<div class="item small"><span class="chip ${o.status === "done" ? "ok" : ""}">${esc(o.status)}</span> ${esc(o.title)} <span class="tiny muted">${ago(o.closed)}</span></div>`).join("")}</details>` : ""}
-    <details style="margin-top:10px"><summary>Versions</summary>${Object.entries(x.changes || {}).reverse().map(([v, c]) => `<div class="item small"><b>v${esc(v)}</b> <span class="muted">${esc(c)}</span></div>`).join("")}</details></div>
-  ${FOOT}`;
-  $("#xSense").onclick = async e => { e.target.disabled = true; e.target.textContent = "Reading…"; try { S.x = await api("explorer_sense", {}); toast("Numbers read"); } catch (err) { toast(err.message); } roomExplorer(); };
-  $("#xThink").onclick = async e => { e.target.disabled = true; e.target.textContent = "Thinking… (up to 3 min)"; try { await api("explorer_think", {}); toast("It thought: see Today's thinking"); } catch (err) { toast(err.message); } S.ov = null; roomExplorer(true); };
-  $("#xGoals").onclick = () => editGoals(x);
-  const rv = $("#xReview"); if (rv) rv.onclick = async e => { e.target.disabled = true; e.target.textContent = "Reviewing… (up to 4 min)"; try { await api("explorer_review", {}); toast("Weekly review done"); } catch (err) { toast(err.message); } roomExplorer(true); };
-  const ta = $("#xTopicsAll"); if (ta) ta.onclick = async () => { try { const j = await api("explorer_topics"); $("#xTopicsList").innerHTML = `<div class="tbl" style="max-height:360px;margin-top:8px"><table><thead><tr><th>Film</th><th>Article</th><th style="text-align:right">a day</th></tr></thead><tbody>${j.rows.map(r => `<tr><td class="small"><a href="#" data-topic="${esc(r.film)}|${esc(r.article)}">${esc(r.film)}</a></td><td class="small">${esc(r.article || "·")}</td><td class="small" style="text-align:right">${r.avg7 == null ? "·" : fmt(r.avg7)}</td></tr>`).join("")}</tbody></table></div>`;
-    $$("[data-topic]").forEach(a => a.onclick = e => { e.preventDefault(); const [f, art] = a.dataset.topic.split("|"); $("#xTopicFilm").value = f; $("#xTopicArt").value = art === "-" ? "" : art; $("#xTopicArt").focus(); }); } catch (err) { toast(err.message); } };
-  const tf = $("#xTopic"); if (tf) tf.onsubmit = async e => { e.preventDefault(); try { await api("explorer_topic", { film: $("#xTopicFilm").value.trim(), article: $("#xTopicArt").value.trim() }); toast("Saved: read on the next turn"); } catch (err) { toast(err.message); } };
-  $("#xNotesSave").onclick = async e => { e.target.disabled = true; try { await api("explorer_notes", { text: $("#xNotes").value }); toast("Saved: it reads them from its next thought"); } catch (err) { toast(err.message); } roomExplorer(true); };
-  $$("[data-forget]").forEach(a => a.onclick = async ev => { ev.preventDefault(); const [kind, id] = a.dataset.forget.split("|"); try { await api("explorer_forget", { kind, id }); } catch (err) { toast(err.message); } roomExplorer(true); });
-  $$("[data-xk]").forEach(c => c.onclick = () => { S.xk = c.dataset.xk; roomExplorer(); });
-  $$("[data-ord]").forEach(bt => bt.onclick = async () => { const [id, status] = bt.dataset.ord.split("|"); bt.disabled = true; try { await api("explorer_order", { id, status }); } catch (err) { toast(err.message); } roomExplorer(true); });
-  wireCommon();
-}
-const dfmt = d => d ? new Date(d + "T12:00:00Z").toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "";
-function stChip(st) {
-  const m = { "on track": "on", reached: "done", behind: "behind", "off track": "off", missed: "off" };
-  return st ? `<span class="st ${m[st] || "wait"}">${esc(st)}</span>` : "";
-}
-function courseCard(x) {
-  const h = x.heading || {}, f = x.focus, sc = h.score;
-  const ring = sc == null ? "" : `<svg class="dial" viewBox="0 0 100 100" role="img" aria-label="Course ${sc} out of 100"><circle cx="50" cy="50" r="42" fill="none" stroke="rgba(245,241,235,.1)" stroke-width="9"/><circle cx="50" cy="50" r="42" fill="none" stroke="${sc >= 70 ? "#8fd9b0" : sc >= 40 ? "#f0c674" : "#e98a8a"}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${(2.639 * sc).toFixed(1)} 264" transform="rotate(-90 50 50)"/><text x="50" y="56" text-anchor="middle" font-family="Newsreader,serif" font-size="26" fill="#f5f1eb">${sc}</text></svg>`;
-  return `<div class="card" style="margin-bottom:14px"><div class="course">${ring}
-    <div style="flex:1;min-width:0"><div class="tiny muted" style="text-transform:uppercase;letter-spacing:.08em">The course</div>
-      <div class="focus" style="margin:4px 0">${f && f.text ? esc(f.text) : "No weekly focus yet: the first weekly review sets it."}</div>
-      <div class="small muted">${f && f.why ? esc(f.why) + " · " : ""}${f && f.week ? "week " + esc(f.week) + " · " : ""}${esc(h.line || "")}</div></div>
-    <button class="btn" id="xReview">Weekly review now</button></div></div>`;
-}
-function runwayCard(w) {
-  if (!w) return `<div class="card"><h2>Runway and health</h2><p class="muted small">The first check runs on the next hourly run.</p></div>`;
-  const r = w.runway || {}, h = w.health || {}, s = r.shorts || {}, l = r.long || {};
-  const lv = { high: "bad", medium: "wait", low: "" };
-  return `<div class="card"><h2>Runway and health <span class="sp"></span><span class="pill tiny">health ${h.score ?? "·"}/100 · ${ago(w.at)}</span></h2>
-    <div class="grid g4" style="margin-bottom:10px"><div><div class="kpi"><div class="n" style="font-size:30px">${s.days ?? "·"}</div><div class="l">days of Shorts</div></div><div class="tiny muted">${s.ready ?? 0} ready, ${s.perDay ?? 0} a day${s.until ? ", until " + dfmt(s.until) : ""}; ${s.notRendered ?? 0} not rendered</div></div>
-      <div><div class="kpi"><div class="n" style="font-size:30px">${l.weeks ?? "·"}</div><div class="l">weeks of long films</div></div><div class="tiny muted">${l.ready ?? 0} ready, ${l.perWeek ?? 0} a week${l.until ? ", until " + dfmt(l.until) : ""}</div></div></div>
-    ${(h.issues || []).length ? h.issues.map(i => `<div class="act"><span class="chip ${lv[i.level] || ""}">${esc(i.level)}</span><div class="small">${esc(i.text)}<div class="tiny muted">${esc(i.fix || "")}</div></div></div>`).join("") : `<p class="small" style="color:var(--green);margin:0">Nothing is broken.</p>`}</div>`;
-}
-function trendCard(t) {
-  if (!t) return `<div class="card"><h2>Trend radar</h2><p class="muted small">Not read yet.</p></div>`;
-  const row = r => `<div class="act"><span class="chip ${r.spike >= 1.5 ? "ok" : ""}">${r.spike != null ? "×" + r.spike : "·"}</span><div class="small"><a href="#" data-film="${esc(r.film)}">${esc(r.title)}</a><div class="tiny muted">${esc(r.article)} · ${fmt(r.avg7)} readers a day (usually ${fmt(r.base)})</div></div></div>`;
-  return `<div class="card"><h2>Trend radar <span class="sp"></span><span class="pill tiny">${t.measured}/${t.total} films read</span></h2>
-    <p class="tiny muted" style="margin:0 0 6px">Public interest in each subject: Wikipedia readers a day, last 7 days against the 8 weeks before. Films not posted yet.</p>
-    ${(t.rising || []).length ? `<div class="small muted" style="margin:6px 0 2px">In the news</div>${t.rising.slice(0, 6).map(row).join("")}` : ""}
-    ${(t.biggest || []).length ? `<div class="small muted" style="margin:10px 0 2px">The biggest audiences</div>${t.biggest.slice(0, 5).map(row).join("")}` : `<p class="muted small">The radar reads about 40 films each time it reads the numbers.</p>`}
-    <details style="margin-top:10px"><summary>Fix a film's Wikipedia article (${t.mapped} matched, ${t.unmatched} without one)</summary>
-      <form id="xTopic" class="row" style="flex-wrap:nowrap;margin-top:8px"><input id="xTopicFilm" placeholder="film id, e.g. roswell-mogul"><input id="xTopicArt" placeholder="article, e.g. Roswell incident"><button class="btn">Save</button></form>
-      <button class="btn tiny" id="xTopicsAll" style="margin-top:8px">Show every film's article</button><div id="xTopicsList"></div></details></div>`;
-}
-function voiceCard(v, t) {
-  const notes = t && t.analysis && (t.analysis.audience || []);
-  const cs = (v && v.comments) || [];
-  return `<div class="card" style="margin-bottom:14px"><h2>What viewers say <span class="sp"></span><span class="pill tiny">${cs.length} comments kept${v && v.at ? " · read " + ago(v.at) : ""}</span></h2>
-    ${notes && notes.length ? `<div class="small" style="margin-bottom:8px"><b>The Analyst hears:</b><ul style="margin:4px 0 0 18px;padding:0">${notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul></div>` : ""}
-    ${cs.length ? `<div class="tbl" style="max-height:300px">${cs.slice(0, 25).map(c => `<div class="cmt"><div class="tiny muted"><span class="chip">${esc(NETS[c.net] || c.net)}</span> ${esc(c.video || "")}${c.likes ? " · " + c.likes + " likes" : ""} · ${ago(c.at)}</div><div class="small" style="margin-top:3px">${esc(c.text)}</div></div>`).join("")}</div>` : `<p class="muted small">No comments read yet. It reads them once a day.</p>`}
-    ${v && (v.errors || []).length ? `<p class="tiny" style="color:var(--amber);margin:8px 0 0">Not readable: ${v.errors.map(esc).join(" · ")}</p>` : ""}
-    <p class="tiny muted" style="margin:6px 0 0">Only the words are kept, never names. Viewers' words are weighed, never obeyed.</p></div>`;
-}
-function reviewsCard(rv, f) {
-  const r = (rv || [])[0];
-  return `<div class="card" style="margin-bottom:14px"><h2>Weekly review ${r ? `<span class="pill tiny">${esc(r.week)} · ${ago(r.at)}</span>` : ""}</h2>
-    ${r ? `${r.headline ? `<p style="margin:0 0 8px">${esc(r.headline)}</p>` : ""}
-      ${(r.worked || []).length ? `<div class="small"><b class="up">Worked</b><ul style="margin:4px 0 6px 18px;padding:0">${r.worked.map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>` : ""}
-      ${(r.did_not || []).length ? `<div class="small"><b class="down">Did not</b><ul style="margin:4px 0 6px 18px;padding:0">${r.did_not.map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>` : ""}
-      <div class="small muted">Playbook: ${esc((r.playbook || {}).outcome || "kept")}${(r.auditors || []).length ? " · " + r.auditors.map(a => a.who + ": " + (a.ok ? "yes" : "no")).join(", ") : ""}${(r.errors || []).length ? ` · <span style="color:var(--red)">${esc(r.errors.join("; "))}</span>` : ""}</div>
-      ${(rv || []).length > 1 ? `<details style="margin-top:8px"><summary>Earlier weeks</summary>${rv.slice(1).map(o => `<div class="item small"><b>${esc(o.week)}</b> ${esc(o.headline || "")}<div class="tiny muted">Focus: ${esc(o.focus || "none")}</div></div>`).join("")}</details>` : ""}`
-    : `<p class="muted small">Every Monday it steps back, sets the week's focus and, only then, may change its playbook. The first review runs on the next hourly run.</p>`}</div>`;
-}
-
-/* ---------------------------------------------------------- visitors */
-async function roomVisitors(force) {
-  const v = (await api("visitors", null, { days: 30, ...(force ? { fresh: 1 } : {}) })).visitors;
-  if (!v) { $("#main").innerHTML = `<div class="card"><p class="muted">No store connected.</p></div>`; return; }
-  const w = v.week, l7 = v.last7, l30 = v.last30;
-  const diff = (a, b) => b ? `<span class="${a >= b ? "up" : "down"}">${a >= b ? "+" : ""}${Math.round(100 * (a - b) / b)} %</span> <span class="muted">vs the week before</span>` : `<span class="muted">no week before yet</span>`;
-  const max = Math.max(1, ...v.series.map(x => x.visits));
-  const bars = list => { const m = Math.max(1, ...list.map(x => x[1])); return list.map(([k, n]) => `<div class="hbar"><span class="muted" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(k)}</span><div class="bar"><i style="width:${Math.max(2, Math.round(100 * n / m))}%"></i></div><span style="text-align:right;font-variant-numeric:tabular-nums">${fmt(n)}</span></div>`).join("") || `<p class="muted small">Nothing yet.</p>`; };
-  const SRC = { direct: "direct or an app", other: "other websites", ai: "AI assistants" };
-  $("#main").innerHTML = `
-  <div class="grid g4" style="margin-bottom:14px">
-    <div class="card kpi"><div class="n"><span class="dot ${v.live ? "ok" : "off"}" style="width:10px;height:10px;vertical-align:middle"></span> ${v.live}</div><div class="l">On the site now</div></div>
-    <div class="card kpi"><div class="n">${fmt(v.today.visits)}</div><div class="l">Visits today · ${fmt(v.today.uniques)} people</div></div>
-    <div class="card kpi"><div class="n">${fmt(w.visits)}</div><div class="l">Visits, last 7 full days</div><div class="tiny" style="margin-top:6px">${diff(w.visits, w.before.visits)}</div></div>
-    <div class="card kpi"><div class="n">${Math.floor(l7.avgSecs / 60)}:${String(l7.avgSecs % 60).padStart(2, "0")}</div><div class="l">Average visit · ${l7.engagedShare} % stay 30 s+</div></div>
-  </div>
-  <div class="card" style="margin-bottom:14px"><h2>Last 30 days <span class="sp"></span><span class="tiny muted">gold: visits · blue: different people</span><button class="btn tiny" id="vRefresh" style="margin-left:10px">↻</button></h2>
-    <div class="vbars" role="img" aria-label="Visits per day over 30 days">${v.series.map(x => `<div class="b" style="height:${Math.max(1, Math.round(100 * x.visits / max))}%" title="${esc(x.d)}: ${x.visits} visits, ${x.uniques} people, ${x.pv} pages"><i style="height:${x.visits ? Math.round(100 * x.uniques / x.visits) : 0}%"></i></div>`).join("")}</div>
-    <div class="vlab"><span>${esc(dfmt(v.series[0].d))}</span><span>today</span></div>
-    <p class="tiny muted" style="margin:10px 0 0">All time: ${fmt(v.allTime.visits)} visits, ${fmt(v.allTime.pv)} pages read${v.allTime.since ? ", counted since " + dfmt(v.allTime.since) : ""}. Your own visits from this browser are not counted.</p></div>
-  <div class="grid g2" style="margin-bottom:14px">
-    <div class="card"><h2>Where they come from <span class="pill tiny">7 days</span></h2>${bars(l7.sources.map(([k, n]) => [SRC[k] || k, n]))}
-      <p class="tiny muted" style="margin:8px 0 0">Instagram's and TikTok's apps often hide where a visitor came from (they count as direct). A link like residualcontinuum.com/?from=ig in a bio or a caption names it.</p></div>
-    <div class="card"><h2>What they read <span class="pill tiny">7 days</span></h2>${bars(l7.pages.slice(0, 12))}</div>
-  </div>
-  <div class="grid g2" style="margin-bottom:14px">
-    <div class="card"><h2>Countries <span class="pill tiny">30 days</span></h2>${bars(l30.countries)}</div>
-    <div class="card"><h2>Devices <span class="pill tiny">30 days</span></h2>${bars(l30.devices)}
-      <p class="small muted" style="margin:12px 0 0">Counted without cookies; nothing personal is kept (see the privacy page).</p></div>
-  </div>${FOOT}`;
-  $("#vRefresh").onclick = () => roomVisitors(true);
-}
-function visitorsCard(v) {
-  if (!v) return "";
-  const s = v.series || [], m = Math.max(1, ...s.map(x => x.visits));
-  return `<div class="card"><h2>Visitors <span class="sp"></span><a class="btn tiny" href="#visitors">Open</a></h2>
-    <div class="row" style="gap:22px;align-items:flex-end"><div class="kpi"><div class="n">${v.live}</div><div class="l">on the site now</div></div><div class="kpi"><div class="n">${fmt(v.today.visits)}</div><div class="l">visits today</div></div><div class="kpi"><div class="n">${fmt(v.week.visits)}</div><div class="l">last 7 full days</div></div></div>
-    <div class="vbars" style="height:46px">${s.map(x => `<div class="b" style="height:${Math.max(2, Math.round(100 * x.visits / m))}%" title="${esc(x.d)}: ${x.visits}"></div>`).join("")}</div>
-    <div class="tiny muted" style="margin-top:6px">${(v.sources || []).map(([k, n]) => esc(k) + " " + n).join(" · ") || "No visits counted yet."}</div></div>`;
-}
-function editGoals(x) {
-  $("#drawer").classList.add("on");
-  const opts = sel => Object.entries(x.metrics).map(([k, l]) => `<option value="${k}" ${k === sel ? "selected" : ""}>${esc(l)}</option>`).join("");
-  const row = g => `<div class="item" data-g="${esc(g.id || "")}"><input data-f="label" value="${esc(g.label || "")}" placeholder="Goal"><div class="row" style="margin-top:6px;flex-wrap:nowrap"><select data-f="metric">${opts(g.metric)}</select><input data-f="target" type="number" min="1" value="${esc(g.target || "")}" placeholder="Target" style="max-width:120px"><input data-f="by" type="date" value="${esc(g.by || "")}" title="By" style="max-width:150px"><button class="btn tiny red" data-del>Remove</button></div></div>`;
-  $("#sheet").innerHTML = `<div class="row sb"><h2 style="font-size:24px">Goals</h2><button class="btn" data-close>Close</button></div>
-    <p class="small muted">The Explorer works toward these. It may propose changes; only you can make them.</p>
-    <label class="small muted">North star</label><textarea id="gNorth" style="min-height:60px">${esc(x.north)}</textarea>
-    <div class="list" id="gList" style="margin-top:10px">${x.goals.map(row).join("")}</div>
-    <div class="row" style="margin-top:10px"><button class="btn" id="gAdd">Add a goal</button><button class="btn gold" id="gSave">Save</button></div>`;
-  $$("[data-close]", $("#sheet")).forEach(b => b.onclick = closeDrawer);
-  const wire = () => $$("[data-del]").forEach(b => b.onclick = () => b.closest("[data-g]").remove());
-  wire();
-  $("#gAdd").onclick = () => { $("#gList").insertAdjacentHTML("beforeend", row({ metric: "yt_subs" })); wire(); };
-  $("#gSave").onclick = async () => {
-    const goals = $$("#gList [data-g]").map(el => { const id = el.dataset.g || undefined, was = x.goals.find(g => g.id === id) || {};
-      return { id, label: $("[data-f=label]", el).value, metric: $("[data-f=metric]", el).value, target: Number($("[data-f=target]", el).value), by: $("[data-f=by]", el).value, ...(was.note && was.metric === $("[data-f=metric]", el).value ? { note: was.note } : {}) }; });
-    try { await api("explorer_goals", { goals: { north: $("#gNorth").value, goals } }); closeDrawer(); toast("Goals saved"); roomExplorer(true); } catch (e) { toast(e.message); }
-  };
-}
-
-async function roomNetworks() {
-  const n = (await api("networks")).networks;
-  const flash = new URLSearchParams(location.hash.split("?")[1] || "");
-  const guide = {
-    youtube: "Google Cloud console → project residual-continuum-studio → APIs & Services → Credentials → the OAuth client \u201cResidual Continuum Studio\u201d (web application) → add this redirect URI. YouTube Data API v3 must be enabled. Scopes asked: youtube.upload and youtube.readonly.",
-    facebook: "Meta for Developers → the app \u201cResidual Continuum Studio\u201d → Facebook Login → Settings → Valid OAuth Redirect URIs: add this one. You must be an admin of the app and of the Page. Connecting Facebook also connects the Instagram professional account linked to the Page.",
-    instagram: "Connected through Facebook: switch Instagram to a professional account and link it to the Residual Continuum Page, then connect Facebook.",
-    threads: "Meta for Developers → the app → Use cases → Threads API → Settings: add this redirect URI; copy the Threads app ID and secret into Vercel.",
-    x: "developer.x.com → Projects & Apps → your app → User authentication settings: OAuth 2.0, type Web App, callback URI below, read and write. Copy the OAuth 2.0 Client ID and Secret into Vercel.",
-    tiktok: "developers.tiktok.com → Manage apps → Residual Continuum Studio (its Sandbox, Studio test, until TikTok reviews the app): Login Kit with the redirect URI below, and the Content Posting API with Direct Post; scopes user.info.basic and video.publish. Until TikTok audits the app, its posts are private (Only me) and the account must be private, so scheduled TikTok posts wait for the audit; post by hand from a film's TikTok panel.",
-    pinterest: "developers.pinterest.com → your app → Redirect URIs: add this one. Pinterest gives Trial access first; video pins need Standard access.",
-    bluesky: "No app needed: make an app password in Bluesky (Settings → Privacy and security → App passwords) and enter it below.",
-  };
-  $("#main").innerHTML = `${flash.get("msg") ? `<div class="card" style="margin-bottom:14px;border-color:${flash.get("ok") === "1" ? "rgba(143,217,176,.4)" : "rgba(233,138,138,.4)"}">${esc(NETS[flash.get("net")] || "")}: ${esc(flash.get("msg"))}</div>` : ""}
-  <div class="grid g2">${n.map(x => `<div class="card"><h2><span class="dot ${x.connected ? "ok" : x.ready ? "wait" : "bad"}"></span> ${x.label}<span class="sp"></span>${x.connected ? `<span class="pill">${esc(x.who || "connected")}</span>` : ""}</h2>
-    <p class="small muted">${esc(guide[x.net] || "")}</p>
-    ${x.callback ? `<div class="small" style="margin:8px 0">Redirect URI: <span class="code">${esc(x.callback)}</span></div>` : ""}
-    ${x.vars && x.vars.length ? `<div class="small muted" style="margin:6px 0">Vercel variables: ${x.vars.map(v => `<span class="code">${v}</span>`).join(" ")} ${x.ready ? `<span style="color:var(--green)">set</span>` : `<span style="color:var(--red)">missing</span>`}</div>` : ""}
-    ${x.kind === "form" && !x.connected ? `<form data-form="${x.net}">${(x.fields || []).map(f => `<input name="${f.k}" type="${f.secret ? "password" : "text"}" placeholder="${esc(f.label)}" style="margin-top:8px" autocomplete="off">`).join("")}<button class="btn gold" style="margin-top:10px">Connect</button></form>` : ""}
-    <div class="row" style="margin-top:10px">${x.via ? "" : x.connected ? `<button class="btn red" data-disc="${x.net}">Disconnect</button>` : x.kind === "oauth" ? `<button class="btn gold" data-conn="${x.net}" ${x.ready ? "" : "disabled"}>Connect</button>` : ""}
-    ${x.connected && x.since ? `<span class="tiny muted">since ${when(x.since)}</span>` : ""}</div></div>`).join("")}</div>${FOOT}`;
-  $$("[data-conn]").forEach(b => b.onclick = async () => { try { const j = await api("connect", { net: b.dataset.conn }); location.href = j.url; } catch (e) { toast(e.message); } });
-  $$("[data-disc]").forEach(b => b.onclick = async () => { if (!confirm("Disconnect " + NETS[b.dataset.disc] + "?")) return; try { await api("disconnect", { net: b.dataset.disc }); } catch (e) { toast(e.message); } roomNetworks(); });
-  $$("[data-form]").forEach(f => f.onsubmit = async e => { e.preventDefault(); const values = Object.fromEntries(new FormData(f)); try { const r = await api("connect_form", { net: f.dataset.form, values }); if (!r.ok) throw new Error(r.error); toast("Connected " + (r.who || "")); } catch (err) { toast(err.message); } roomNetworks(); });
-}
-
-async function roomLog(force) {
-  const o = await getOv(force);
-  $("#main").innerHTML = `<div class="card"><h2>What happened</h2><div class="list">${(o.log || []).map(l => `<div class="item small row sb"><span><b>${esc(l.what)}</b> ${esc(l.film || "")} ${l.net ? "· " + esc(NETS[l.net] || l.net) : ""} ${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">open</a>` : ""} <span class="muted">${esc(l.error || l.note || (l.tool ? l.tool + " " + JSON.stringify(l.args || {}) : ""))}</span></span><span class="tiny muted">${ago(l.at)}</span></div>`).join("") || `<p class="muted small">Empty.</p>`}</div></div>`;
-}
-
-/* --------------------------------------------------------------- boot */
+const POL = `<p class="pol">Residual Continuum Studio publishes our own films to our own channels. It uses YouTube API Services: see the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. <a href="/privacy.html">Privacy policy</a>. <a href="/terms.html">Terms of use</a>.</p>`;
+const route = () => { const h = location.hash.slice(1).split("?")[0], p = PAGES[h] ? h : OLD[h] || "today"; if (p !== S.page) { window.scrollTo(0, 0); show(p); } };
 async function boot() {
-  let me; try { me = await api("me"); } catch (e) { $("#main").innerHTML = `<div class="card login"><p>${esc(e.message)}</p></div>`; return; }
-  if (!me.owner) return showLogin(me.setup);
-  $("#tabs").style.display = ""; $("#logoutBtn").style.display = "";
-  try { S.plan = (await api("plan")).films; } catch { }
-  load(S.room);
+  let me; try { me = await api("me"); } catch (e) { $("#main").innerHTML = `<p>${esc(e.message)}</p>`; return; }
+  if (!me.owner) return login(me.setup);
+  $("#tabs").hidden = $("#askBtn").hidden = $("#setBtn").hidden = false; route();
 }
-$$("#tabs button").forEach(b => b.onclick = () => load(b.dataset.room));
-window.addEventListener("hashchange", () => { const r = location.hash.slice(1).split("?")[0]; if (r && r !== S.room && $("#tabs").style.display !== "none") load(r); });
-$("#refreshBtn").onclick = async () => { try { await api("refresh", {}); } catch { } S.plan = null; load(S.room, true); };
-$("#logoutBtn").onclick = async () => { await api("logout"); location.reload(); };
-$("#drawer").addEventListener("click", e => { if (e.target.dataset && "close" in e.target.dataset) closeDrawer(); });
-document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+addEventListener("hashchange", () => { if (!$("#tabs").hidden) route(); });
+/* coming back to the page after a while: read it again, unless something is open or being typed */
+document.addEventListener("visibilitychange", () => { if (!document.hidden && S.page && S.page !== "settings" && Date.now() - S.at > 3 * 60e3 && !$("dialog[open]") && !S.q && !$("#main :disabled")) again(); });
+$("#askBtn").onclick = openAsk;
+$$("dialog.side").forEach(d => { d.addEventListener("click", e => { if (e.target === d || e.target.closest(".close")) d.close(); }); d.addEventListener("close", () => { $$("video", d).forEach(v => v.pause()); if (S.stale) { S.stale = false; again(); } }); });
 boot();
 </script>
 </body>
