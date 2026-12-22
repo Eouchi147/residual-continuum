@@ -71,7 +71,7 @@ section+section{margin-top:clamp(48px,6vw,88px)}
 .slot{display:block;width:100%;text-align:left;border:0;background:none;padding:8px 0;font-size:14px;line-height:1.35}.slot:hover b{text-decoration:underline;text-underline-offset:3px}
 .slot b{font-weight:500;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.slot .st{color:var(--muted);font-size:13px;display:flex;align-items:center;gap:6px;margin-bottom:2px}.day.later .slot b{color:#cfc6b9}
 .dot{flex:none;width:8px;height:8px;border-radius:50%;background:#6a6157}.dot.ok{background:var(--green)}.dot.bad{background:var(--red)}.dot.wait{background:var(--amber)}
-.pulse{display:grid;grid-template-columns:5fr 3fr 4fr;gap:clamp(24px,4vw,64px);align-items:end}
+.pulse{display:grid;grid-template-columns:6fr 3fr 3fr 3fr;gap:clamp(24px,3.4vw,56px);align-items:end}
 .stat{color:inherit;text-decoration:none;display:block;min-width:0}.stat .big{font-family:var(--serif);font-size:clamp(38px,4vw,58px);line-height:1;letter-spacing:-.02em}.stat:first-child .big{font-size:clamp(60px,9vw,132px)}
 .stat .chart{margin-top:14px}
 .disc{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px);align-items:start}.disc h2{margin:8px 0 10px}.disc .txt{max-width:62ch}
@@ -93,6 +93,8 @@ section+section{margin-top:clamp(48px,6vw,88px)}
 
 /* Results */
 .reach{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,88px);align-items:end}.reach .huge{font-family:var(--serif);font-size:clamp(88px,17vw,250px);line-height:.9;letter-spacing:-.05em;margin:.14em 0 .04em -.04em}
+.mid{font-family:var(--serif);font-size:clamp(52px,6vw,88px);line-height:1;letter-spacing:-.02em}
+.pair{display:flex;flex-wrap:wrap;gap:18px 44px;margin-top:26px}.pair b{display:block;font-family:var(--serif);font-weight:500;font-size:34px;line-height:1.1}
 .lines{display:grid;gap:24px}.lines .l{display:grid;grid-template-columns:112px minmax(0,1fr) 72px;gap:18px;align-items:center}.lines .chart{height:46px}.lines .l>:last-child{text-align:right;font-family:var(--serif);font-size:26px}
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,88px)}.two.flip{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
 .rank{list-style:none;margin:20px 0 0;padding:0}.rank li{padding:0}.rank button{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:16px;align-items:center;width:100%;border:0;background:none;text-align:left;padding:9px 0;min-height:44px}
@@ -132,12 +134,12 @@ dialog{border:0;padding:0;color:inherit;background:none;max-width:none;max-heigh
 
 @media (max-width:1000px){.lead,.reach,.two,.two.flip,.login{grid-template-columns:minmax(0,1fr)}.next .cover{height:min(110vw,560px)}.next{position:relative;top:0;margin-left:12vw}.next .slip{margin-left:-12vw;margin-right:var(--pad);max-width:520px}
   .week{grid-template-columns:minmax(0,1fr);border:0}.day{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0 14px;padding:12px 0;border-top:1px solid var(--line)}.day h3{padding-top:8px;margin:0}.day>div{min-width:0}
-  .pulse{grid-template-columns:1fr 1fr}.stat:first-child{grid-column:1/-1}.set{grid-template-columns:minmax(0,1fr)}.login .cover{height:34vh;order:-1}}
+  .pulse{grid-template-columns:1fr 1fr;align-items:start}.stat:first-child{grid-column:1/-1}.set{grid-template-columns:minmax(0,1fr)}.login .cover{height:34vh;order:-1}}
 @media (max-width:700px){.tabs{--glass:rgba(28,25,22,.88);position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:30;padding:6px;border-radius:30px;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--hi),var(--drop)}
   .tabs a{flex:1;flex-direction:column;justify-content:center;gap:2px;min-height:54px;padding:4px;font-size:13px;border-radius:24px;position:relative}.tabs a svg{display:block}.tabs .badge{position:absolute;top:2px;left:calc(50% + 8px)}
   .bar{position:relative;top:0;-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--panel)}.toast{bottom:96px}main{padding-bottom:130px}
   .grid{grid-template-columns:1fr 1fr;gap:24px 14px}.film.first .cover{height:92vw}.filters input{max-width:none;margin:0}.filters .seg{width:100%}
-  .disc{grid-template-columns:minmax(0,1fr)}.disc .cover{height:160px;margin-right:22vw;width:auto}.lines .l{grid-template-columns:84px minmax(0,1fr) 58px;gap:12px}.ttgrid{grid-template-columns:1fr}.side .ttgrid video{max-width:180px}.side{border-radius:0}
+  .disc{grid-template-columns:minmax(0,1fr)}.disc .cover{height:160px;margin-right:22vw;width:auto}.lines .l{grid-template-columns:84px minmax(0,1fr) 68px;gap:12px}.pair{margin-bottom:14px}.ttgrid{grid-template-columns:1fr}.side .ttgrid video{max-width:180px}.side{border-radius:0}
   .posting .seg{width:100%}.posting .seg button{flex:1;padding-inline:8px}.need .btn:not(.quiet){flex:1 1 auto}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -328,7 +330,7 @@ async function pageToday(force, live) {
   const mode = d.dials.mode, n = d.needs.length, up = mode === "off" ? [] : d.upcoming.filter(u => u.film), nx = up[0], nf = nx && (S.films.find(f => f.id === nx.film) || {});
   const on = d.nets.filter(x => x.connected && d.dials.nets[x.net] !== false).map(x => NETS[x.net]), rw = d.runway && d.runway.shorts;
   const days = Array.from({ length: 7 }, (_, i) => { const t = new Date(); t.setHours(12, 0, 0, 0); t.setDate(t.getDate() + i - 3); return t; });
-  const cut = S.allNeeds ? n : 4, v = d.visits, foll = followers(d), vw = views(d);
+  const cut = S.allNeeds ? n : 4, v = d.visits, w = v && span(v, 7), foll = followers(d), vw = views(d);
   paint(`<section class="lead"><div>
       <p class="muted">${esc(new Date().toLocaleDateString([], { weekday: "long", day: "numeric", month: "long" }))}</p>
       <h1>${n ? `${COUNT[n] || n} thing${n === 1 ? " needs" : "s need"} you.` : mode === "off" ? "Posting is off." : "All running."}</h1>
@@ -341,9 +343,10 @@ async function pageToday(force, live) {
   <section><h2>This week</h2><div class="week">${days.map(t => { const k = dayKey(t), past = d.records.filter(r => dayKey(slotAt(r.date, r.hour)) === k).sort((a, b) => slotAt(a.date, a.hour) - slotAt(b.date, b.hour)), soon = up.filter(u => dayKey(u.at) === k), nm = dayName(t);
       return `<div class="day ${nm === "Today" ? "now" : t > new Date() ? "later" : ""}"><h3>${esc(nm)}</h3><div>${past.map(r => { const [c, w] = outcome(r); return `<button class="slot" data-film="${esc(r.film)}"><span class="st"><i class="dot ${c}"></i>${esc(w)}</span><b>${esc(r.title || r.film)}</b></button>`; }).join("")}${soon.map(u => `<button class="slot" data-film="${esc(u.film)}"><span class="st">${clock(u.at)}</span><b>${esc(String(u.title).replace(/^Long film: /, ""))}</b></button>`).join("") || (past.length ? "" : `<p class="tiny muted" style="padding:8px 0">Nothing</p>`)}</div></div>`; }).join("")}</div></section>
   <section class="pulse">
-    <a class="stat" href="#results"><span class="big num">${v ? fmt(v.week.visits) : "·"}</span><p class="muted">website visits in the last seven full days${v && v.week.before.visits ? `, ${Math.abs(Math.round(100 * (v.week.visits - v.week.before.visits) / v.week.before.visits))}% ${v.week.visits >= v.week.before.visits ? "up" : "down"} on the week before` : ""}</p>${v ? chart(v.series.slice(-14).map(x => ({ d: x.d, v: x.visits })), { bars: true, unit: "visits" }) : ""}</a>
+    <a class="stat" href="#results"><span class="big num">${w ? fmt(w.uniques) : "·"}</span><p class="muted">website visitors in the last seven full days${w && w.was.uniques ? ", " + trend(w.uniques, w.was.uniques) : ""}</p>${v ? chart(v.series.slice(-14).map(x => ({ d: x.d, v: x.uniques })), { bars: true, unit: "visitors" }) : ""}</a>
+    <a class="stat" href="#results"><span class="big num">${w ? fmt(w.pv) : "·"}</span><p class="muted">page views in the same week</p></a>
+    <a class="stat" href="#results"><span class="big num">${fmt(vw)}</span><p class="muted">${viewsLabel(d)}</p></a>
     <a class="stat" href="#results"><span class="big num">${fmt(foll)}</span><p class="muted">followers</p></a>
-    <a class="stat" href="#results"><span class="big num">${fmt(vw)}</span><p class="muted">views of the films</p></a>
   </section>
   <section class="disc" id="disc" hidden></section>`);
   $$("[data-need]").forEach(el => $$("[data-a]", el).forEach(b => b.onclick = () => needDo(d.needs[+el.dataset.need], b.dataset.a, b)));
@@ -356,7 +359,17 @@ async function pageToday(force, live) {
 }
 const last = (d, k) => { for (let i = d.series.length - 1; i >= 0; i--) if (d.series[i][k] != null) return d.series[i][k]; return null; };
 const add = (d, ks) => { const v = ks.map(k => last(d, k)).filter(x => x != null); return v.length ? v.reduce((a, b) => a + b, 0) : null; };
-const followers = d => add(d, ["yt_subs", "fb_followers", "ig_followers"]), views = d => add(d, ["yt_views", "fb_views", "ig_views"]);
+const followers = d => add(d, ["yt_subs", "fb_followers", "ig_followers"]);
+const VIEWS = [["yt_views", "YouTube", "youtube"], ["fb_views", "Facebook", "facebook"], ["ig_views", "Instagram", "instagram"]];
+const viewsOf = (d, k, n) => { const x = last(d, k); return !x && (d.unread || {})[n] ? null : x; };
+const views = d => { const v = VIEWS.map(([k, , n]) => viewsOf(d, k, n)).filter(x => x != null); return v.length ? v.reduce((a, b) => a + b, 0) : null; };
+const viewsLabel = d => { const out = VIEWS.filter(([k, , n]) => viewsOf(d, k, n) == null).map(x => x[1]); return "video views" + (out.length && out.length < 3 ? ", without " + list(out) : ""); };
+/* the website over a stretch of days: 1 is today so far, 7 is the last seven full days (so a morning never looks like a drop), 30 is the month up to now */
+function span(v, n) {
+  const s = v.series, cut = n === 7 ? s.slice(-8, -1) : s.slice(-n), was = n === 7 ? s.slice(-15, -8) : [], sum = (l, k) => l.reduce((a, x) => a + (x[k] || 0), 0);
+  return { visits: sum(cut, "visits"), uniques: sum(cut, "uniques"), pv: sum(cut, "pv"), was: { uniques: sum(was, "uniques") } };
+}
+const trend = (a, b) => a === b ? "the same as the week before" : `${Math.abs(Math.round(100 * (a - b) / b))}% ${a > b ? "up" : "down"} on the week before`;
 async function discovery(live) {
   let p; try { p = (await (await fetch("/blog/index.json", { cache: "no-store" })).json()).posts[0]; } catch { return; }
   const el = $("#disc"); if (!el || !p || !live()) return;
@@ -501,14 +514,22 @@ async function pageResults(force, live) {
   const L = [["yt_subs", "YouTube"], ["fb_followers", "Facebook"], ["ig_followers", "Instagram"]];
   const bars = l => { const m = Math.max(1, ...l.map(x => x[1])); return `<div class="bars">${l.map(([k, n]) => `<div><span>${esc(k)}</span><span class="num">${fmt(n)}</span><i style="width:${Math.max(1.5, 100 * n / m)}%"></i></div>`).join("")}</div>`; };
   const G = d.goals.filter(g => g.value != null);
-  paint(`<section class="reach"><div><h1 style="font-size:clamp(28px,3vw,42px)">People who follow the project</h1><p class="huge num">${fmt(followers(d))}</p><p class="muted">${fmt(views(d))} views of the films so far${d.readAt ? ". Read " + ago(d.readAt) : ""}. <button class="link" id="read">Read the numbers again</button></p></div>
+  const P = S.span || 7, w = v && span(v, P), M = S.metric || "uniques", when = { 1: "today so far", 7: "in the last seven full days", 30: "in the last 30 days" }[P];
+  paint(`<section><div class="row sb"><h1 style="font-size:clamp(28px,3vw,42px)">Visitors and views</h1>${v ? `<div class="seg" role="group" aria-label="Period for the website">${[[1, "Today"], [7, "7 days"], [30, "30 days"]].map(([n, t]) => `<button data-span="${n}" aria-pressed="${P === n}">${t}</button>`).join("")}</div>` : ""}</div>
+    <div class="reach" style="margin-top:12px"><div>${v ? `<p class="huge num">${fmt(w.uniques)}</p><p class="muted">website visitors ${when}${P === 7 && w.was.uniques ? ", " + trend(w.uniques, w.was.uniques) : ""}${v.live ? `. ${many(v.live, "person is", "people are")} there now` : ""}.${P > 1 ? " Someone who comes back another day counts again." : ""}</p>
+      <div class="pair"><div><b class="num">${fmt(w.pv)}</b><span class="muted">page views</span></div><div><b class="num">${fmt(w.visits)}</b><span class="muted">visits</span></div>${v.allTime && v.allTime.pv ? `<div><b class="num">${fmt(v.allTime.pv)}</b><span class="muted">page views${v.allTime.since ? " since " + dateOf(v.allTime.since) : " in all"}</span></div>` : ""}</div>` : `<p class="muted">The website's visits could not be read.</p>`}</div>
+    <div><p class="num mid">${fmt(views(d))}</p><p class="muted" style="margin:6px 0 24px">${viewsLabel(d)}</p><div class="lines">${VIEWS.map(([k, t, n]) => { const x = viewsOf(d, k, n); return `<div class="l"><span>${t}</span>${x == null ? `<span class="small muted">Could not be read</span>` : chart(d.series.map(p => ({ d: p.d, v: p[k] })), { unit: "views" })}<span class="num">${fmt(x)}</span></div>`; }).join("")}</div>
+      <p class="small muted" style="margin-top:20px">YouTube counts every video. Facebook and Instagram count the newest 40. TikTok and X are not counted.${d.readAt ? " Read " + ago(d.readAt) + "." : ""} <button class="link" id="read">Read again</button></p></div></div></section>
+  ${v ? `<section class="two flip"><div><div class="row sb"><h2>Day by day</h2><div class="seg" role="group" aria-label="Show">${[["uniques", "Visitors"], ["pv", "Page views"]].map(([k, t]) => `<button data-metric="${k}" aria-pressed="${M === k}">${t}</button>`).join("")}</div></div><p class="muted" style="margin:8px 0 22px">The website, last 30 days. A visit lasts ${Math.floor(v.avgSecs / 60)} min ${v.avgSecs % 60} s on average.</p>${chart(v.series.map(x => ({ d: x.d, v: x[M] })), { bars: true, tall: true, unit: M === "pv" ? "page views" : "visitors" })}<div class="axis tiny muted"><span>${dateOf(v.series[0].d)}</span><span>Today</span></div></div>
+    <div><h3>Where they come from</h3><p class="small muted">Visits, last 7 days</p>${v.sources.length ? bars(v.sources.map(([k, n]) => [SRC[k] || k, n])) : `<p class="muted">Nothing counted yet.</p>`}</div></section>` : ""}
+  <section class="two"><div><h2>Followers</h2><p class="num mid" style="margin-top:12px">${fmt(followers(d))}</p></div>
     <div class="lines">${L.map(([k, t]) => `<div class="l"><span>${t}</span>${chart(d.series.map(p => ({ d: p.d, v: p[k] })), { unit: "followers" })}<span class="num">${fmt(last(d, k))}</span></div>`).join("")}</div></section>
   <section class="two"><div><h2>What is working</h2>${d.summary ? `<p class="said" style="margin-top:16px">${esc(d.summary)}</p>` : `<p class="muted" style="margin-top:14px">The AI reads the numbers once a day. Its first reading will appear here.</p>`}
       ${d.wins.length || d.problems.length ? `<ul class="plain">${d.wins.slice(0, 3).map(w => `<li>${esc(w)}</li>`).join("")}${d.problems.slice(0, 3).map(w => `<li><span style="color:var(--amber)">Not working:</span> ${esc(w)}</li>`).join("")}</ul>` : ""}</div>
     <div><h2>Films people watch most</h2>${top.length ? `<ol class="rank">${top.map(f => `<li><button data-film="${esc(f.film)}">${pic(f.film, (S.films.find(x => x.id === f.film) || {}).series)}<span><b style="font-weight:500">${esc(f.title)}</b><i style="width:${Math.max(1.5, 100 * f.total / best)}%"></i></span><span class="num">${fmt(f.total)}</span></button></li>`).join("")}</ol>` : `<p class="muted" style="margin-top:14px">No views counted yet.</p>`}</div></section>
-  ${v ? `<section class="two flip"><div><h2>The website</h2><p class="muted" style="margin:8px 0 22px">${fmt(v.week.visits)} visits in the last seven full days, ${Math.floor(v.avgSecs / 60)} min ${v.avgSecs % 60} s each on average. ${v.live ? many(v.live, "person is", "people are") + " on it now." : ""}</p>${chart(v.series.map(x => ({ d: x.d, v: x.visits })), { bars: true, tall: true, unit: "visits" })}<div class="axis tiny muted"><span>${dateOf(v.series[0].d)}</span><span>Today</span></div></div>
-    <div><h3>Where they come from</h3>${v.sources.length ? bars(v.sources.map(([k, n]) => [SRC[k] || k, n])) : `<p class="muted">Nothing counted yet.</p>`}</div></section>` : ""}
   ${G.length ? `<section class="two"><div><h2>Goals</h2><p class="muted" style="margin-top:12px;max-width:34ch">What the AI works towards when it plans.</p><button class="btn" id="goals" style="margin-top:18px">Change them</button></div><div id="goalList">${G.map(g => `<div class="goal"><div class="row sb"><span>${esc(g.label)}</span><span class="num">${fmt(g.value)} of ${fmt(g.target)}</span></div><div class="track"><i style="width:${Math.max(.6, Math.min(100, g.pct || 0))}%"></i></div><p class="tiny muted">${esc([g.status && g.status !== "no date" ? g.status.charAt(0).toUpperCase() + g.status.slice(1) : "", g.by ? "due " + new Date(g.by + "T12:00:00Z").toLocaleDateString([], { day: "numeric", month: "short", year: "numeric" }) : ""].filter(Boolean).join(", "))}</p></div>`).join("")}</div></section>` : ""}`);
+  $$("[data-span]").forEach(b => b.onclick = () => { S.span = +b.dataset.span; show("results"); });
+  $$("[data-metric]").forEach(b => b.onclick = () => { S.metric = b.dataset.metric; show("results"); });
   $("#read").onclick = e => busy(e.currentTarget, "Reading, up to a minute…", async () => { await api("explorer_sense", {}); await show("results", true); });
   if ($("#goals")) $("#goals").onclick = e => busy(e.currentTarget, "Opening…", async () => {
     const g = (await api("explorer_goals")).goals;

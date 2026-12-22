@@ -83,7 +83,9 @@ export async function pilot(setup) {
     summary: an.summary || "", wins: an.wins || [], problems: an.problems || [], thoughtAt: (thought && thought.at) || "",
     top: ((reading && reading.films) || []).slice(0, 12).map(f => ({ film: f.film, title: f.title, kind: f.kind, total: f.total, nets: f.nets })),
     byHour: (reading && reading.byHour) || {}, readAt: (reading && reading.at) || "",
-    visits: visits ? { live: visits.live, today: visits.today.visits, week: visits.week, series: visits.series, sources: visits.last7.sources.slice(0, 6), pages: visits.last7.pages.slice(0, 6), avgSecs: visits.last7.avgSecs } : null,
+    visits: visits ? { live: visits.live, today: visits.today.visits, week: visits.week, series: visits.series, sources: visits.last7.sources.slice(0, 6), pages: visits.last7.pages.slice(0, 6), avgSecs: visits.last7.avgSecs, allTime: visits.allTime } : null,
+    /* a network that would not give its view counts reads as 0 in the series: say so instead of showing the 0 */
+    unread: Object.fromEntries(["youtube", "facebook", "instagram"].map(n => [n, (reading && reading[n] && (reading[n].error || reading[n].insights)) || ""]).filter(([, t]) => t)),
   };
 }
 

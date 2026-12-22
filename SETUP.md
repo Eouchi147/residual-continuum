@@ -46,7 +46,7 @@ Every entry says it was written with a free AI model from the linked source. To 
 |---|---|
 | Today | What needs the owner (posts to approve, a network that refused a film, the AI's ideas and requests, comments left to the owner), the next film, the posting switch (Off, Ask me first, Automatic), the week, and the daily discovery |
 | Films | Every film: watch it, post it, play it next, hold it back, edit its words. TikTok's by-hand panel and YouTube's private test upload are inside each film |
-| Results | Followers, the most watched films, what is working, the website's visits, the goals |
+| Results | Website visitors and page views (today, 7 days, 30 days), video views by network, followers, the most watched films, what is working, the goals |
 | Settings | Posting times (shown in the owner's own time, kept in UTC), networks, what the AI may do, what it should know, the log |
 
 **Ask** opens the AI from any page.

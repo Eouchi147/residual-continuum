@@ -35,3 +35,6 @@ The nine-room console became three pages (Today, Films, Results) plus Settings a
 
 ## D13 · 22 Dec 2026 · None of the old admin tools come back
 Asked which of the tools left off the dashboard to restore, the owner chose "None, keep it simple". This confirms the set in D12. Source: the owner's answer of 22 Dec 2026.
+
+## D14 · 22 Dec 2026 · Visitors and views lead the Results page
+The owner asked for the numbers, visitors and views, in the admin. Results now opens with website visitors, page views and visits (today, 7 days, 30 days) and video views by network; Today shows the same week in short. Limits, written on the page: YouTube counts every video, Facebook and Instagram count the newest 40, TikTok and X are not counted. A network that could not be read says so instead of showing 0.
