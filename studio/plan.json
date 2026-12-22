@@ -4,6 +4,162 @@
  "films": [
   {
    "order": 1,
+   "id": "sahura-chamber",
+   "code": "17.01",
+   "title": "The Pyramid Room Everyone Mislabelled",
+   "hook": "The wrong room, for almost 200 years.",
+   "verdict": "Established",
+   "caption": "John Perring drew the inside of Sahura's pyramid in 1837 and took the middle room for the burial chamber. A team clearing the rubble has now found the real one behind its western wall, with a fallen beam of about 80 tonnes and a sarcophagus smashed to pieces.\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Egypt #Pyramids #Archaeology #AncientEgypt #WeighItYourself",
+   "sources": "Abusir Project 2026 (doi:10.1177/03075133261496303) · HeritageDaily, 4 Dec 2026",
+   "series": "New Evidence",
+   "claim": "Where was King Sahura actually buried inside his pyramid?"
+  },
+  {
+   "order": 2,
+   "id": "cave-dna",
+   "code": "17.02",
+   "title": "They Left DNA on the Cave Wall",
+   "hook": "The bare rock was the surprise.",
+   "verdict": "Strong evidence",
+   "caption": "54 samples from 11 caves in Spain and Portugal. Five held ancient human DNA, and four of those came from bare rock that was only sampled as a blank. What the walls of the painted caves may have kept.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#CaveArt #AncientDNA #IceAge #Archaeology #WeighItYourself",
+   "sources": "Bossoms Mesa et al. 2026, Nature Communications (doi:10.1038/s41467-026-74234-2)",
+   "series": "New Evidence",
+   "claim": "Can the DNA of Ice Age people survive on a cave wall?"
+  },
+  {
+   "order": 3,
+   "id": "oldest-wreck",
+   "code": "17.03",
+   "title": "The Ship That Sank When Giza Was New",
+   "hook": "The ship is gone. Its cargo isn't.",
+   "verdict": "Plausible",
+   "caption": "Local sailors gave the clue. On the sea floor off Kekova, Turkey: no ship at all, only its cargo of clay jars, stuck to the rock for perhaps 4,500 years. Is it the oldest shipwreck ever found?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Shipwreck #Turkey #BronzeAge #Archaeology #WeighItYourself",
+   "sources": "Öniz & Öztosun 2026, Journal of Maritime Archaeology (doi:10.1007/s11457-026-09532-3) · Sowada 2026, The Conversation · ScienceDaily, 26 Oct 2026",
+   "series": "New Evidence",
+   "claim": "Is the wreck off Kekova, Turkey, the oldest shipwreck ever found?"
+  },
+  {
+   "order": 4,
+   "id": "first-feast",
+   "code": "17.04",
+   "title": "Four Scratches on an Elephant",
+   "hook": "2.6 million years old. Four cuts.",
+   "verdict": "Strong evidence",
+   "caption": "Four cut marks on one rib, 513 pieces of flaked stone and the droppings of the competition. In Ethiopia, 2.6 million years ago, somebody took a stone knife to a ten-tonne elephant.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#HumanEvolution #Ethiopia #StoneAge #Archaeology #WeighItYourself",
+   "sources": "Ledi-Geraru Research Project 2026, Nature (doi:10.1038/s41586-026-11386-7) · HeritageDaily, 10 Dec 2026",
+   "series": "New Evidence",
+   "claim": "Did our ancestors butcher an elephant 2.6 million years ago?"
+  },
+  {
+   "order": 5,
+   "id": "roman-concrete",
+   "code": "17.05",
+   "title": "The Concrete That Heals Itself",
+   "hook": "Crack it. Add water. Wait.",
+   "verdict": "Strong evidence",
+   "caption": "Little white lumps in Roman concrete used to be blamed on bad mixing. They may be the reason it lasts. The lab test, and the building site at Pompeii that backed it up.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Rome #Pantheon #Pompeii #AncientEngineering #WeighItYourself",
+   "sources": "Seymour et al. 2023, Science Advances (doi:10.1126/sciadv.add1602) · Vaserman et al. 2025, Nature Communications (doi:10.1038/s41467-025-66634-7)",
+   "series": "New Evidence",
+   "claim": "Could Roman concrete repair its own cracks?"
+  },
+  {
+   "order": 6,
+   "id": "dodecahedron",
+   "code": "17.06",
+   "title": "Rome's Strangest Object",
+   "hook": "130 of them. No instructions.",
+   "verdict": "Open question",
+   "caption": "Twelve faces, a hole in each, a knob on every corner. About 130 Roman dodecahedra are known, none from Italy, and no Roman text we have mentions them. What is your guess?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#RomanEmpire #Dodecahedron #AncientMysteries #Archaeology #WeighItYourself",
+   "sources": "Norton Disney History and Archaeology Group 2024 · Current Archaeology 429 (2025)",
+   "series": "New Evidence",
+   "claim": "What were the Roman dodecahedra for?"
+  },
+  {
+   "order": 7,
+   "id": "roanoke",
+   "code": "17.07",
+   "title": "Roanoke: The Clue Was the Address",
+   "hook": "One word on a post.",
+   "verdict": "Plausible",
+   "caption": "More than a hundred English colonists vanished from Roanoke and left one word: Croatoan. It was not a curse. It was the name of the next island. What the iron flakes on Hatteras can and cannot tell us.\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Roanoke #LostColony #AmericanHistory #Archaeology #WeighItYourself",
+   "sources": "Horton, reported in Live Science 2025 · History.com 2025 · Ewen & Shields 2024, Becoming the Lost Colony",
+   "series": "New Evidence",
+   "claim": "What happened to the lost colony of Roanoke?"
+  },
+  {
+   "order": 8,
+   "id": "otzi",
+   "code": "17.08",
+   "title": "The Oldest Cold Case in Europe",
+   "hook": "Shot in the back.",
+   "verdict": "Established",
+   "caption": "Shot from behind, with a cut on his hand that came first. Ötzi the Iceman is Europe's oldest cold case, and in 2023 his DNA changed the face we had been drawing for 30 years.\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Otzi #Iceman #ColdCase #AncientDNA #WeighItYourself",
+   "sources": "Wang et al. 2023, Cell Genomics (doi:10.1016/j.xgen.2023.100377) · Smithsonian Magazine 2023 · South Tyrol Museum of Archaeology",
+   "series": "New Evidence",
+   "claim": "How did Ötzi the Iceman die, and who was he?"
+  },
+  {
+   "order": 9,
+   "id": "nazca-ai",
+   "code": "17.09",
+   "title": "The Nazca Drawings You Walk Past",
+   "hook": "303 new ones. In six months.",
+   "verdict": "Plausible",
+   "caption": "AI helped find 303 new Nazca drawings in six months. They are small, they show people and llamas instead of giant birds, and they sit beside old footpaths. Were they pictures for travellers?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Nazca #Peru #AI #Archaeology #WeighItYourself",
+   "sources": "Sakai et al. 2024, PNAS (doi:10.1073/pnas.2407652121)",
+   "series": "New Evidence",
+   "claim": "What did AI find in the Nazca desert, and what were the drawings for?"
+  },
+  {
+   "order": 10,
+   "id": "emperor-mercury",
+   "code": "17.10",
+   "title": "The Tomb That Is Leaking Mercury",
+   "hook": "Nobody has opened it.",
+   "verdict": "Plausible",
+   "caption": "An ancient historian wrote that China's first emperor was buried with rivers of mercury. In 2016 scientists fired a laser over the unopened tomb, and found mercury in the air.\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#China #TerracottaArmy #QinShiHuang #Archaeology #WeighItYourself",
+   "sources": "Zhao et al. 2020, Scientific Reports (doi:10.1038/s41598-020-67305-x) · Sima Qian, Shiji 6",
+   "series": "New Evidence",
+   "claim": "Are there really rivers of mercury in the First Emperor's tomb?"
+  },
+  {
+   "order": 11,
+   "id": "karahan-face",
+   "code": "17.11",
+   "title": "The Pillar Finally Has a Face",
+   "hook": "11,000 years old. Looking back.",
+   "verdict": "Strong evidence",
+   "caption": "The T-shaped pillars of Göbekli Tepe's world have arms, hands and clothing, but never a face. In 2025, at Karahan Tepe, one turned up. What it settles, and what it doesn't.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#KarahanTepe #GobekliTepe #Neolithic #Archaeology #WeighItYourself",
+   "sources": "Republic of Türkiye, Ministry of Culture 2025 · Karul, in Smithsonian Magazine, 10 Oct 2025",
+   "series": "New Evidence",
+   "claim": "Do the T-shaped pillars of Göbekli Tepe's world stand for people?"
+  },
+  {
+   "order": 12,
+   "id": "sanxingdui",
+   "code": "17.12",
+   "title": "Who Broke the Bronze Faces?",
+   "hook": "Smashed. Burned. Buried with care.",
+   "verdict": "Open question",
+   "caption": "Eight pits of smashed bronze faces, gold and elephant tusks, and pieces from different pits that fit together. Who broke the treasures of Sanxingdui, and why bury them so carefully?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Sanxingdui #China #BronzeAge #AncientMysteries #WeighItYourself",
+   "sources": "Archaeology Magazine, Nov/Dec 2024 · Smithsonian Magazine 2022 · Sichuan Provincial Institute of Cultural Relics and Archaeology",
+   "series": "New Evidence",
+   "claim": "Why were the treasures of Sanxingdui broken and buried?"
+  },
+  {
+   "order": 13,
    "id": "roswell-mogul",
    "code": "13.04",
    "title": "Roswell: A Balloon, a Secret and a Legend",
@@ -16,7 +172,7 @@
    "claim": "Was a craft of non-human origin recovered at Roswell in 1947 and hidden?"
   },
   {
-   "order": 2,
+   "order": 14,
    "id": "uap-disclosure",
    "code": "13.05",
    "title": "UAP Disclosure: What the Government Has Admitted",
@@ -29,7 +185,7 @@
    "claim": "Does the US government hold recovered craft of non-human origin?"
   },
   {
-   "order": 3,
+   "order": 15,
    "id": "carthage-salt",
    "code": "15.02",
    "title": "Carthage: The Salt That Never Was",
@@ -42,7 +198,7 @@
    "claim": "Did Rome salt the earth of Carthage in 146 BCE?"
   },
   {
-   "order": 4,
+   "order": 16,
    "id": "troy",
    "code": "11.01",
    "title": "Troy: The Myth the Experts Wrote Off",
@@ -55,7 +211,7 @@
    "claim": "Was Homer's Troy a real city, and did it fall in a real war?"
   },
   {
-   "order": 5,
+   "order": 17,
    "id": "baalbek",
    "code": "06.01",
    "title": "Baalbek: The Heaviest Stones Ever Moved",
@@ -68,7 +224,7 @@
    "claim": "Did Roman builders move Baalbek's giant blocks, or did they inherit them?"
   },
   {
-   "order": 6,
+   "order": 18,
    "id": "mustatils",
    "code": "14.01",
    "title": "The Rectangles: Arabia's Oldest Monuments",
@@ -81,7 +237,7 @@
    "claim": "Who built Arabia's giant stone rectangles, and what were they for?"
   },
   {
-   "order": 7,
+   "order": 19,
    "id": "atlantis",
    "code": "04.02",
    "title": "Atlantis: Plato's Island and the 9600 BCE Coincidence",
@@ -94,7 +250,7 @@
    "claim": "Was Atlantis a real drowned civilisation?"
   },
   {
-   "order": 8,
+   "order": 20,
    "id": "gobekli",
    "code": "01.07",
    "title": "Stone giants before farming",
@@ -107,7 +263,7 @@
    "claim": "Göbekli Tepe's dig is being slowed to hide what's buried?"
   },
   {
-   "order": 9,
+   "order": 21,
    "id": "desert-glass",
    "code": "16.02",
    "title": "Tutankhamun's Sky-Glass",
@@ -120,7 +276,7 @@
    "claim": "Is the scarab on Tutankhamun's pectoral made of glass melted by a cosmic impact?"
   },
   {
-   "order": 10,
+   "order": 22,
    "id": "puma-punku",
    "code": "06.02",
    "title": "Puma Punku: The Lego Temple of the Andes",
@@ -133,7 +289,7 @@
    "claim": "Is Puma Punku a Tiwanaku temple, or the ruin of something far older?"
   },
   {
-   "order": 11,
+   "order": 23,
    "id": "derinkuyu",
    "code": "07.01",
    "title": "Derinkuyu: The City Beneath Cappadocia",
@@ -146,7 +302,7 @@
    "claim": "How old are the deepest levels of Cappadocia's underground cities?"
   },
   {
-   "order": 12,
+   "order": 24,
    "id": "tophet",
    "code": "15.01",
    "title": "Carthage: Sacrifice or Cemetery?",
@@ -159,7 +315,7 @@
    "claim": "Did Carthage sacrifice its children, or is the tophet a cemetery for infants who died naturally?"
   },
   {
-   "order": 13,
+   "order": 25,
    "id": "sphinx-erosion",
    "code": "05.05",
    "title": "The Sphinx and the Rain",
@@ -172,7 +328,7 @@
    "claim": "Older than Khafre, carved by rain?"
   },
   {
-   "order": 14,
+   "order": 26,
    "id": "richat",
    "code": "04.01",
    "title": "The Eye of the Sahara: Atlantis in the Desert?",
@@ -185,7 +341,7 @@
    "claim": "Is the Richat Structure Plato's Atlantis?"
   },
   {
-   "order": 15,
+   "order": 27,
    "id": "tassili",
    "code": "16.04",
    "title": "Tassili: The Great Martian God",
@@ -198,7 +354,7 @@
    "claim": "Do the Round Head paintings of Tassili n'Ajjer show ancient astronauts?"
   },
   {
-   "order": 16,
+   "order": 28,
    "id": "gunung-padang",
    "code": "06.04",
    "title": "Gunung Padang: The Pyramid That Was Retracted",
@@ -211,7 +367,7 @@
    "claim": "Is there a human-made structure tens of thousands of years old inside Gunung Padang?"
   },
   {
-   "order": 17,
+   "order": 29,
    "id": "voynich",
    "code": "12.02",
    "title": "The Voynich Manuscript: Language or Beautiful Nonsense?",
@@ -224,7 +380,7 @@
    "claim": "Does the Voynich script hide a real language, or nothing at all?"
   },
   {
-   "order": 18,
+   "order": 30,
    "id": "ea-nasir",
    "code": "14.07",
    "title": "The First Complaint Letter",
@@ -237,7 +393,7 @@
    "claim": "Where did the Bronze Age copper of Mesopotamia, and of Ea-nasir's bad deal, come from?"
   },
   {
-   "order": 19,
+   "order": 31,
    "id": "piri-reis",
    "code": "12.06",
    "title": "The Piri Reis Map: Antarctica Before the Ice?",
@@ -250,7 +406,7 @@
    "claim": "Does a map from 1513 show Antarctica's coast free of ice?"
   },
   {
-   "order": 20,
+   "order": 32,
    "id": "mkultra",
    "code": "13.01",
    "title": "MKUltra: the files that survived",
@@ -263,7 +419,7 @@
    "claim": "The CIA ran illegal drug experiments on unwitting people?"
   },
   {
-   "order": 21,
+   "order": 33,
    "id": "jebel-irhoud",
    "code": "15.08",
    "title": "Morocco's Two Dawns",
@@ -276,7 +432,7 @@
    "claim": "Did our species emerge across Africa, Morocco included, far earlier than once thought?"
   },
   {
-   "order": 22,
+   "order": 34,
    "id": "stargate-psychic",
    "code": "13.03",
    "title": "Stargate: The Pentagon's Psychic Spies",
@@ -289,7 +445,7 @@
    "claim": "Did government-funded remote viewing ever produce reliable intelligence?"
   },
   {
-   "order": 23,
+   "order": 35,
    "id": "shroud",
    "code": "11.07",
    "title": "The Shroud of Turin: The Most Tested Cloth on Earth",
@@ -302,7 +458,7 @@
    "claim": "Is the Shroud's linen ancient, and how did its image form?"
   },
   {
-   "order": 24,
+   "order": 36,
    "id": "nabonidus-tayma",
    "code": "14.05",
    "title": "The King Who Moved to Arabia",
@@ -315,7 +471,7 @@
    "claim": "Why did Nabonidus, the last king of Babylon, spend ten years at the Arabian oasis of Tayma?"
   },
   {
-   "order": 25,
+   "order": 37,
    "id": "yonaguni",
    "code": "04.04",
    "title": "Yonaguni: A Drowned Staircase Off Japan",
@@ -328,7 +484,7 @@
    "claim": "Is the Yonaguni formation a drowned monument?"
   },
   {
-   "order": 26,
+   "order": 38,
    "id": "bimini",
    "code": "04.03",
    "title": "The Bimini Road: Atlantis Pavement or Beachrock?",
@@ -341,7 +497,7 @@
    "claim": "Did people build the Bimini Road before the end of the Ice Age?"
   },
   {
-   "order": 27,
+   "order": 39,
    "id": "wabar",
    "code": "14.08",
    "title": "Wabar: The Meteorite That Was Not a City",
@@ -354,7 +510,7 @@
    "claim": "Are the Wabar craters in the Empty Quarter the ruins of a city destroyed from the sky?"
   },
   {
-   "order": 28,
+   "order": 40,
    "id": "sacsayhuaman",
    "code": "06.03",
    "title": "Sacsayhuamán: Walls That Fit Like a Jigsaw",
@@ -367,7 +523,7 @@
    "claim": "Did the Incas build Sacsayhuamán's giant walls, or inherit them?"
   },
   {
-   "order": 29,
+   "order": 41,
    "id": "ancient-astronauts",
    "code": "00.06",
    "title": "Ancient Astronauts: Credit Where Credit Is Due",
@@ -380,7 +536,7 @@
    "claim": "Did ancient monuments need help from visitors from space?"
   },
   {
-   "order": 30,
+   "order": 42,
    "id": "camel-cliffs",
    "code": "14.03",
    "title": "Giant Camels on the Cliffs",
@@ -393,7 +549,7 @@
    "claim": "Were Arabia's life-size cliff engravings carved about 12,000 years ago?"
   },
   {
-   "order": 31,
+   "order": 43,
    "id": "power-plant",
    "code": "05.15",
    "title": "The Giza Power Plant",
@@ -406,7 +562,7 @@
    "claim": "A machine, not a tomb?"
   },
   {
-   "order": 32,
+   "order": 44,
    "id": "stone-vases",
    "code": "05.13",
    "title": "The Stone Vases",
@@ -419,7 +575,7 @@
    "claim": "Too perfect for human hands?"
   },
   {
-   "order": 33,
+   "order": 45,
    "id": "nabta-playa",
    "code": "16.01",
    "title": "Nabta Playa: The Stones That Watched the Sky",
@@ -432,7 +588,7 @@
    "claim": "Was Nabta Playa's stone circle an astronomical observatory, 7,000 years ago?"
   },
   {
-   "order": 34,
+   "order": 46,
    "id": "drill-cores",
    "code": "05.12",
    "title": "Granite Drill Cores",
@@ -445,7 +601,7 @@
    "claim": "Lost machines, or copper and sand?"
   },
   {
-   "order": 35,
+   "order": 47,
    "id": "serapeum",
    "code": "05.14",
    "title": "The Serapeum Boxes",
@@ -458,7 +614,7 @@
    "claim": "Tombs for bulls, or something older?"
   },
   {
-   "order": 36,
+   "order": 48,
    "id": "desert-kites",
    "code": "14.04",
    "title": "Stone Age Blueprints",
@@ -471,7 +627,7 @@
    "claim": "Did Stone Age hunters draw scale plans of their giant desert traps?"
   },
   {
-   "order": 37,
+   "order": 49,
    "id": "big-void",
    "code": "05.03",
    "title": "The Big Void",
@@ -484,7 +640,7 @@
    "claim": "A hidden space above the Grand Gallery?"
   },
   {
-   "order": 38,
+   "order": 50,
    "id": "oklo",
    "code": "00.04",
    "title": "Oklo: The Two-Billion-Year-Old Nuclear Reactors",
@@ -497,7 +653,7 @@
    "claim": "Who, or what, ran nuclear reactors in Gabon two billion years ago?"
   },
   {
-   "order": 39,
+   "order": 51,
    "id": "takarkori",
    "code": "16.03",
    "title": "The Ghost Lineage of the Green Sahara",
@@ -510,7 +666,7 @@
    "claim": "Do the first Green Sahara genomes reveal a North African lineage that stayed apart for tens of thousands of years?"
   },
   {
-   "order": 40,
+   "order": 52,
    "id": "nan-madol",
    "code": "06.05",
    "title": "Nan Madol: The Basalt City on the Reef",
@@ -523,7 +679,7 @@
    "claim": "Who stacked a city of basalt logs on a Pacific reef, and when?"
   },
   {
-   "order": 41,
+   "order": 53,
    "id": "dwarka",
    "code": "04.08",
    "title": "Dwarka: Krishna's City Under the Sea?",
@@ -536,7 +692,7 @@
    "claim": "Does a city from the age of the Mahabharata lie under the sea off Gujarat?"
   },
   {
-   "order": 42,
+   "order": 54,
    "id": "dilmun-mounds",
    "code": "14.06",
    "title": "Bahrain: Island of the Dead?",
@@ -549,7 +705,7 @@
    "claim": "Was Bahrain a sacred burial island for the whole region, as once proposed?"
   },
   {
-   "order": 43,
+   "order": 55,
    "id": "sealed-door",
    "code": "05.02",
    "title": "The door inside the Great Pyramid",
@@ -562,7 +718,7 @@
    "claim": "Egypt hid what lies behind the Great Pyramid's doors?"
   },
   {
-   "order": 44,
+   "order": 56,
    "id": "osiris-shaft",
    "code": "05.08",
    "title": "The Osiris Shaft",
@@ -575,7 +731,7 @@
    "claim": "Older than its dates?"
   },
   {
-   "order": 45,
+   "order": 57,
    "id": "kerkouane",
    "code": "15.07",
    "title": "Kerkouane: The Town Nobody Rebuilt",
@@ -588,7 +744,7 @@
    "claim": "Why was the Punic town of Kerkouane abandoned around 250 BCE and never reoccupied?"
   },
   {
-   "order": 46,
+   "order": 58,
    "id": "orion",
    "code": "05.10",
    "title": "The Orion Correlation",
@@ -601,7 +757,7 @@
    "claim": "A map of the sky in 10,500 BCE?"
   },
   {
-   "order": 47,
+   "order": 59,
    "id": "vinland",
    "code": "11.02",
    "title": "Vinland: The Sagas Were Right",
@@ -614,7 +770,7 @@
    "claim": "Did Norse Greenlanders really reach America five centuries before Columbus?"
   },
   {
-   "order": 48,
+   "order": 60,
    "id": "gobero",
    "code": "16.06",
    "title": "The Embrace at Gobero",
@@ -627,7 +783,7 @@
    "claim": "Were Gobero's two phases of burials made by two different peoples, or one?"
   },
   {
-   "order": 49,
+   "order": 61,
    "id": "sea-peoples",
    "code": "11.04",
    "title": "The Sea Peoples and the End of the Bronze Age",
@@ -640,7 +796,7 @@
    "claim": "Did the invading Sea Peoples bring down the Bronze Age world?"
   },
   {
-   "order": 50,
+   "order": 62,
    "id": "knossos",
    "code": "11.03",
    "title": "Knossos: Inside the Minotaur's Labyrinth",
@@ -653,7 +809,7 @@
    "claim": "Does the Minotaur legend remember a real palace and a real sea power?"
   },
   {
-   "order": 51,
+   "order": 63,
    "id": "nefud-footprints",
    "code": "14.02",
    "title": "Footprints by a Vanished Lake",
@@ -666,7 +822,7 @@
    "claim": "Did our species walk through a green Arabia about 120,000 years ago?"
   },
   {
-   "order": 52,
+   "order": 64,
    "id": "arabia-ledger",
    "code": "14.09",
    "title": "Arabia Unearthed · The Ledger",
@@ -679,7 +835,7 @@
    "claim": "What held up, and what didn't, across ancient Arabia."
   },
   {
-   "order": 53,
+   "order": 65,
    "id": "amazon-cities",
    "code": "11.05",
    "title": "Amazon Garden Cities: Lost Knowledge or Local Genius?",
@@ -692,7 +848,7 @@
    "claim": "Were the Amazon's earthworks and dark earths inherited from a lost Ice Age civilisation?"
   },
   {
-   "order": 54,
+   "order": 66,
    "id": "arthur",
    "code": "11.06",
    "title": "King Arthur: A Real Hero in Britain's Dark Age?",
@@ -705,7 +861,7 @@
    "claim": "Did a real war-leader called Arthur fight the Saxons around 500 CE?"
   },
   {
-   "order": 55,
+   "order": 67,
    "id": "el-guettar",
    "code": "15.05",
    "title": "El Guettar: The Oldest Shrine?",
@@ -718,7 +874,7 @@
    "claim": "Is the cone of stone balls at El Guettar a Stone Age offering, and the oldest ritual structure known?"
   },
   {
-   "order": 56,
+   "order": 68,
    "id": "tuskegee",
    "code": "13.02",
    "title": "Tuskegee: Forty Years Without Treatment",
@@ -731,7 +887,7 @@
    "claim": "Did the US government deliberately leave Black men with syphilis untreated for decades?"
   },
   {
-   "order": 57,
+   "order": 69,
    "id": "herculaneum-scrolls",
    "code": "12.03",
    "title": "The Herculaneum Scrolls: Reading a Burned Library",
@@ -744,7 +900,7 @@
    "claim": "Can we read ancient books that would crumble if anyone tried to open them?"
   },
   {
-   "order": 58,
+   "order": 70,
    "id": "wadi-sura",
    "code": "16.07",
    "title": "Swimmers in the Sand",
@@ -757,7 +913,7 @@
    "claim": "Do the painted 'swimmers' of Wadi Sura show real swimming, or the dead in a watery afterworld?"
   },
   {
-   "order": 59,
+   "order": 71,
    "id": "nebra-disc",
    "code": "08.01",
    "title": "The Nebra Sky Disc: A Bronze Age Map of Heaven?",
@@ -770,7 +926,7 @@
    "claim": "Is the Nebra sky disc really 3,600 years old, and what did it know?"
   },
   {
-   "order": 60,
+   "order": 72,
    "id": "longyou-caves",
    "code": "07.02",
    "title": "The Longyou Caves: Halls Carved in Silence",
@@ -783,7 +939,7 @@
    "claim": "Who dug the Longyou caverns, and what were they for?"
   },
   {
-   "order": 61,
+   "order": 73,
    "id": "dougga-bilingual",
    "code": "15.04",
    "title": "Dougga: The Stone That Spoke Two Languages",
@@ -796,7 +952,7 @@
    "claim": "How was the Libyco-Berber script deciphered, and how much of it can we really read?"
   },
   {
-   "order": 62,
+   "order": 74,
    "id": "unpublished-finds",
    "code": "13.06",
    "title": "The Unpublished Past: Finds That Never Left the Storeroom",
@@ -809,7 +965,7 @@
    "claim": "How much excavated evidence has never been published, and why?"
   },
   {
-   "order": 63,
+   "order": 75,
    "id": "plain-of-jars",
    "code": "06.06",
    "title": "The Plain of Jars: Stone Vessels of the Dead?",
@@ -822,7 +978,7 @@
    "claim": "Were the giant stone jars of Laos made to hold the dead?"
   },
   {
-   "order": 64,
+   "order": 76,
    "id": "green-sahara",
    "code": "16.05",
    "title": "The Day the Sahara Switched Off",
@@ -835,7 +991,7 @@
    "claim": "Did the Green Sahara end abruptly, within a few generations?"
   },
   {
-   "order": 65,
+   "order": 77,
    "id": "diquis-spheres",
    "code": "06.07",
    "title": "The Stone Spheres of Costa Rica: Round on Purpose",
@@ -848,7 +1004,7 @@
    "claim": "Were the Diquís spheres lined up to point at the sky or the sea?"
   },
   {
-   "order": 66,
+   "order": 78,
    "id": "cart-ruts",
    "code": "06.08",
    "title": "The Cart Ruts of Malta: Railway Lines Cut in Stone",
@@ -861,7 +1017,7 @@
    "claim": "How old are the cart ruts, and could they be older than any known civilisation?"
   },
   {
-   "order": 67,
+   "order": 79,
    "id": "capsian",
    "code": "15.03",
    "title": "Snails, Ash and a Sicilian Ancestor",
@@ -874,7 +1030,7 @@
    "claim": "Were Tunisia's Stone Age foragers cut off from Europe?"
   },
   {
-   "order": 68,
+   "order": 80,
    "id": "lost-scripts",
    "code": "12.01",
    "title": "Lost Scripts: The Writing Nobody Can Read",
@@ -887,7 +1043,7 @@
    "claim": "Do the Indus signs write a language, and could we ever read them?"
   },
   {
-   "order": 69,
+   "order": 81,
    "id": "alexandria-library",
    "code": "12.04",
    "title": "The Library of Alexandria Did Not Burn in a Day",
@@ -900,7 +1056,7 @@
    "claim": "Was the Library destroyed in one catastrophe, and what did we really lose?"
   },
   {
-   "order": 70,
+   "order": 82,
    "id": "garamantes",
    "code": "16.08",
    "title": "The Kingdom That Drank Its Fossil Water",
@@ -913,7 +1069,7 @@
    "claim": "Did the Garamantes' desert state fade when its ancient groundwater ran out?"
   },
   {
-   "order": 71,
+   "order": 83,
    "id": "sahara-ledger",
    "code": "16.09",
    "title": "When the Sahara Was Green · The Ledger",
@@ -926,7 +1082,7 @@
    "claim": "What held up, and what didn't, across the Sahara."
   },
   {
-   "order": 72,
+   "order": 84,
    "id": "scrolls-monopoly",
    "code": "12.05",
    "title": "The Dead Sea Scrolls: Forty Years Behind Closed Doors",
@@ -939,7 +1095,7 @@
    "claim": "Was access to the Dead Sea Scrolls restricted for decades by a small group?"
   },
   {
-   "order": 73,
+   "order": 85,
    "id": "khafre-pillars",
    "code": "05.01",
    "title": "Pillars under Khafre?",
@@ -952,7 +1108,7 @@
    "claim": "A vast structure 648 metres under Khafre's pyramid?"
   },
   {
-   "order": 74,
+   "order": 86,
    "id": "tritonis",
    "code": "15.06",
    "title": "Lake Tritonis: The Lake That Moved",
@@ -965,7 +1121,7 @@
    "claim": "Was the Greek Lake Tritonis the Chott el Djerid of southern Tunisia?"
   },
   {
-   "order": 75,
+   "order": 87,
    "id": "maghreb-ledger",
    "code": "15.09",
    "title": "Carthage and Before · The Ledger",
@@ -978,7 +1134,7 @@
    "claim": "What held up, and what didn't, in Tunisia and the Maghreb."
   },
   {
-   "order": 76,
+   "order": 88,
    "id": "sphinx-chambers",
    "code": "05.04",
    "title": "Under the Sphinx",
@@ -991,7 +1147,7 @@
    "claim": "A Hall of Records under the Sphinx?"
   },
   {
-   "order": 77,
+   "order": 89,
    "id": "merer",
    "code": "05.06",
    "title": "The Diary of Merer",
@@ -1004,7 +1160,7 @@
    "claim": "What did the work crews write down?"
   },
   {
-   "order": 78,
+   "order": 90,
    "id": "sphinx-surveys",
    "code": "05.07",
    "title": "The Sphinx Surveys",
@@ -1017,7 +1173,7 @@
    "claim": "Was research shut down?"
   },
   {
-   "order": 79,
+   "order": 91,
    "id": "builders-town",
    "code": "05.09",
    "title": "The Builders' Town",
@@ -1030,7 +1186,7 @@
    "claim": "Who worked at Giza?"
   },
   {
-   "order": 80,
+   "order": 92,
    "id": "sacred-measures",
    "code": "05.11",
    "title": "Sacred Measures",
@@ -1043,7 +1199,7 @@
    "claim": "Is the Earth built into the pyramid?"
   },
   {
-   "order": 81,
+   "order": 93,
    "id": "lost-civilization",
    "code": "04.05",
    "title": "Was There a Lost Ice Age Civilisation?",
@@ -1056,7 +1212,7 @@
    "claim": "Did an advanced civilisation flourish in the Ice Age, then vanish?"
   },
   {
-   "order": 82,
+   "order": 94,
    "id": "drowned-coasts",
    "code": "04.06",
    "title": "The Drowned Coasts: A Continent's Worth of Lost Land",
@@ -1069,7 +1225,7 @@
    "claim": "What human history lies on the drowned Ice Age coasts?"
   },
   {
-   "order": 83,
+   "order": 95,
    "id": "aboriginal-sea",
    "code": "04.07",
    "title": "Stories Older Than the Sea: Australia's Drowned Coasts",
@@ -1082,7 +1238,7 @@
    "claim": "Can a spoken story remember a coastline that drowned 10,000 years ago?"
   },
   {
-   "order": 84,
+   "order": 96,
    "id": "rama-setu",
    "code": "04.09",
    "title": "Rama Setu: A Bridge Built by an Army or by the Sea?",
@@ -1095,7 +1251,7 @@
    "claim": "Is Adam's Bridge a human-made causeway?"
   },
   {
-   "order": 85,
+   "order": 97,
    "id": "kalambo",
    "code": "01.01",
    "title": "Carpentry before our species",
@@ -1108,7 +1264,7 @@
    "claim": "Human relatives built with wood before our species existed?"
   },
   {
-   "order": 86,
+   "order": 98,
    "id": "other-humans",
    "code": "01.02",
    "title": "The Other Humans",
@@ -1121,7 +1277,7 @@
    "claim": "How many kinds of human shared the Earth with us?"
   },
   {
-   "order": 87,
+   "order": 99,
    "id": "first-sailors",
    "code": "01.03",
    "title": "The First Sailors",
@@ -1134,7 +1290,7 @@
    "claim": "Did human relatives cross the sea on purpose?"
   },
   {
-   "order": 88,
+   "order": 100,
    "id": "denisovan-giants",
    "code": "01.04",
    "title": "Denisovan Giants",
@@ -1147,7 +1303,7 @@
    "claim": "Were the Denisovans giants?"
   },
   {
-   "order": 89,
+   "order": 101,
    "id": "ice-age-surgeons",
    "code": "01.05",
    "title": "The Ice Age Surgeons",
@@ -1160,7 +1316,7 @@
    "claim": "Surgery 31,000 years ago?"
   },
   {
-   "order": 90,
+   "order": 102,
    "id": "shigir-idol",
    "code": "01.06",
    "title": "The Shigir Idol",
@@ -1173,7 +1329,7 @@
    "claim": "A wooden giant from the end of the Ice Age?"
   },
   {
-   "order": 91,
+   "order": 103,
    "id": "first-americans",
    "code": "01.08",
    "title": "The First Americans",
@@ -1186,7 +1342,7 @@
    "claim": "When did people reach the Americas?"
   },
   {
-   "order": 92,
+   "order": 104,
    "id": "old-copper",
    "code": "01.09",
    "title": "Old Copper",
@@ -1199,7 +1355,7 @@
    "claim": "Did a billion pounds of copper vanish?"
   },
   {
-   "order": 93,
+   "order": 105,
    "id": "sky-fell",
    "code": "03.01",
    "title": "Did a comet end the Ice Age world?",
@@ -1212,7 +1368,7 @@
    "claim": "A comet triggered the Younger Dryas cold?"
   },
   {
-   "order": 94,
+   "order": 106,
    "id": "scablands",
    "code": "03.02",
    "title": "The Flood Geologists Laughed At",
@@ -1225,7 +1381,7 @@
    "claim": "Did catastrophic floods carve the Scablands?"
   },
   {
-   "order": 95,
+   "order": 107,
    "id": "carolina-bays",
    "code": "03.03",
    "title": "Half a Million Ovals",
@@ -1238,7 +1394,7 @@
    "claim": "Were the Carolina Bays made by one cosmic impact?"
   },
   {
-   "order": 96,
+   "order": 108,
    "id": "taurids",
    "code": "03.04",
    "title": "The Comet That Keeps Coming Back",
@@ -1251,7 +1407,7 @@
    "claim": "Is a giant comet still breaking up over our heads?"
   },
   {
-   "order": 97,
+   "order": 109,
    "id": "mammoths",
    "code": "03.05",
    "title": "The Mammoth Mystery",
@@ -1264,7 +1420,7 @@
    "claim": "Did one cataclysm kill the Ice Age giants?"
   },
   {
-   "order": 98,
+   "order": 110,
    "id": "malta-temples",
    "code": "07.03",
    "title": "Malta's Temples: Older Than the Pyramids, but Ice Age?",
@@ -1277,7 +1433,7 @@
    "claim": "Were Malta's megalithic temples built in the Ice Age by a people now lost beneath the sea?"
   },
   {
-   "order": 99,
+   "order": 111,
    "id": "temple-acoustics",
    "code": "07.04",
    "title": "Temples That Sing: Sound and Ancient Stone",
@@ -1290,7 +1446,7 @@
    "claim": "Did ancient builders design their sacred spaces for sound?"
   },
   {
-   "order": 100,
+   "order": 112,
    "id": "cymatic-temples",
    "code": "07.05",
    "title": "Cymatic Temples: Did Sound Shape the Stones?",
@@ -1303,7 +1459,7 @@
    "claim": "Was sound a working technology for designing or building ancient monuments?"
   },
   {
-   "order": 101,
+   "order": 113,
    "id": "delphi",
    "code": "07.06",
    "title": "The Oracle of Delphi: Did the Earth Speak Through Her?",
@@ -1316,7 +1472,7 @@
    "claim": "Did gas from faults under the temple put the Pythia into her trance?"
   },
   {
-   "order": 102,
+   "order": 114,
    "id": "great-year",
    "code": "08.02",
    "title": "The Great Year: Did Myths Remember the Turning Sky?",
@@ -1329,7 +1485,7 @@
    "claim": "Do ancient myths encode knowledge of precession far older than Hipparchus?"
   },
   {
-   "order": 103,
+   "order": 115,
    "id": "serpent-mound",
    "code": "08.03",
    "title": "Serpent Mound: How Old Is the Great Snake?",
@@ -1342,7 +1498,7 @@
    "claim": "Was Serpent Mound first laid out in the Ice Age, as its sunset alignment is said to show?"
   },
   {
-   "order": 104,
+   "order": 116,
    "id": "edfu-texts",
    "code": "08.04",
    "title": "The Edfu Texts: A Lost Homeland on a Temple Wall?",
@@ -1355,7 +1511,7 @@
    "claim": "Do the Edfu texts remember a real civilisation older than Egypt?"
   },
   {
-   "order": 105,
+   "order": 117,
    "id": "plasma-petroglyphs",
    "code": "08.05",
    "title": "Thunder Beings: Did Rock Art Record a Plasma Sky?",
@@ -1368,7 +1524,7 @@
    "claim": "Do prehistoric petroglyphs record a real, extreme plasma display in the sky?"
   },
   {
-   "order": 106,
+   "order": 118,
    "id": "flood",
    "code": "09.01",
    "title": "The Flood: One Story, Many Waters",
@@ -1381,7 +1537,7 @@
    "claim": "Do the world's flood stories remember real floods?"
   },
   {
-   "order": 107,
+   "order": 119,
    "id": "yu-flood",
    "code": "09.02",
    "title": "Yu the Great and the Flood That Made a Dynasty",
@@ -1394,7 +1550,7 @@
    "claim": "Did a real megaflood lie behind Yu's flood and the Xia?"
   },
   {
-   "order": 108,
+   "order": 120,
    "id": "gilgamesh",
    "code": "09.03",
    "title": "Gilgamesh: Was the First Epic Hero a Real King?",
@@ -1407,7 +1563,7 @@
    "claim": "Was Gilgamesh a real king of Uruk?"
   },
   {
-   "order": 109,
+   "order": 121,
    "id": "ark-rest",
    "code": "09.04",
    "title": "Where the Ark Came to Rest: Ararat, Judi, Durupınar",
@@ -1420,7 +1576,7 @@
    "claim": "Is the Durupınar formation the Ark?"
   },
   {
-   "order": 110,
+   "order": 122,
    "id": "babel",
    "code": "09.05",
    "title": "The Tower of Babel Stood in Babylon",
@@ -1433,7 +1589,7 @@
    "claim": "Was the Tower of Babel a real building?"
   },
   {
-   "order": 111,
+   "order": 123,
    "id": "iram",
    "code": "09.06",
    "title": "ʿĀd and Iram of the Pillars",
@@ -1446,7 +1602,7 @@
    "claim": "Is the fort at Shisr the lost Iram?"
   },
   {
-   "order": 112,
+   "order": 124,
    "id": "thamud",
    "code": "09.07",
    "title": "Thamud, Salih and the Houses Carved in Mountains",
@@ -1459,7 +1615,7 @@
    "claim": "Were Thamud a real people, and are Hegra's facades theirs?"
   },
   {
-   "order": 113,
+   "order": 125,
    "id": "sodom",
    "code": "09.08",
    "title": "Sodom, the People of Lut, and a Comet Paper That Fell",
@@ -1472,7 +1628,7 @@
    "claim": "Did an airburst destroy a real Sodom?"
   },
   {
-   "order": 114,
+   "order": 126,
    "id": "exodus",
    "code": "10.01",
    "title": "Moses, Pharaoh and the Sea That Stepped Back",
@@ -1485,7 +1641,7 @@
    "claim": "Did an exodus from Egypt happen on the scale the text gives?"
   },
   {
-   "order": 115,
+   "order": 127,
    "id": "jericho",
    "code": "10.02",
    "title": "Jericho: The Walls That Fell Too Early",
@@ -1498,7 +1654,7 @@
    "claim": "Did Jericho's walls fall when the Book of Joshua says they did?"
   },
   {
-   "order": 116,
+   "order": 128,
    "id": "joshua-sun",
    "code": "10.03",
    "title": "Joshua's Long Day: The Oldest Eclipse on Record?",
@@ -1511,7 +1667,7 @@
    "claim": "Did Joshua's poet see an annular eclipse?"
   },
   {
-   "order": 117,
+   "order": 129,
    "id": "solomon-mines",
    "code": "10.04",
    "title": "King Solomon's Mines: Right Century, Whose Kingdom?",
@@ -1524,7 +1680,7 @@
    "claim": "Were the Arabah mines booming in Solomon's day, and whose were they?"
   },
   {
-   "order": 118,
+   "order": 130,
    "id": "sheba",
    "code": "10.05",
    "title": "The Queen of Sheba and the Flood of the Dam",
@@ -1537,7 +1693,7 @@
    "claim": "Did a queen of Saba visit Solomon, and does the dam story fit Marib?"
   },
   {
-   "order": 119,
+   "order": 131,
    "id": "dhul-qarnayn",
    "code": "10.06",
    "title": "Dhul-Qarnayn and the Wall Against Gog and Magog",
@@ -1550,7 +1706,7 @@
    "claim": "Can archaeology find the barrier of Dhul-Qarnayn?"
   },
   {
-   "order": 120,
+   "order": 132,
    "id": "ark-covenant",
    "code": "10.07",
    "title": "The Ark of the Covenant: Lost, Hidden or Guarded?",
@@ -1563,7 +1719,7 @@
    "claim": "What happened to the Ark, and could the Aksum tradition ever be tested?"
   },
   {
-   "order": 121,
+   "order": 133,
    "id": "star-bethlehem",
    "code": "10.08",
    "title": "The Star of Bethlehem: A Sky Worth Reading",
@@ -1576,7 +1732,7 @@
    "claim": "Was Matthew's star a real event in the sky?"
   },
   {
-   "order": 122,
+   "order": 134,
    "id": "moon-split",
    "code": "10.09",
    "title": "The Splitting of the Moon: What a Rille Can't Tell Us",
@@ -1589,7 +1745,7 @@
    "claim": "Are lunar rilles the scar of the Moon's splitting?"
   },
   {
-   "order": 123,
+   "order": 135,
    "id": "oldest-marks",
    "code": "02.01",
    "title": "Older Than Us: The First Deliberate Marks",
@@ -1602,7 +1758,7 @@
    "claim": "Did humans before our own species make deliberate marks and symbols?"
   },
   {
-   "order": 124,
+   "order": 136,
    "id": "ice-age-signs",
    "code": "02.02",
    "title": "The same signs, everywhere",
@@ -1615,7 +1771,7 @@
    "claim": "One lost culture taught the world the same signs?"
   },
   {
-   "order": 125,
+   "order": 137,
    "id": "ice-age-writing",
    "code": "02.03",
    "title": "Ice Age Notation: Records Before Writing?",
@@ -1628,7 +1784,7 @@
    "claim": "Did Ice Age people record information in signs, long before writing?"
   },
   {
-   "order": 126,
+   "order": 138,
    "id": "shared-symbols",
    "code": "02.04",
    "title": "The Same Signs Everywhere: One Source or One Brain?",
@@ -1641,7 +1797,7 @@
    "claim": "Why do the same symbols appear in cultures that never met?"
   },
   {
-   "order": 127,
+   "order": 139,
    "id": "band-of-holes",
    "code": "02.05",
    "title": "The Band of Holes: A Spreadsheet Dug Into a Mountain?",
@@ -1654,7 +1810,7 @@
    "claim": "Who dug thousands of holes in rows on a Peruvian ridge, and why?"
   },
   {
-   "order": 128,
+   "order": 140,
    "id": "dating-methods",
    "code": "00.02",
    "title": "How We Date the Past",
@@ -1667,7 +1823,7 @@
    "claim": null
   },
   {
-   "order": 129,
+   "order": 141,
    "id": "ooparts",
    "code": "00.05",
    "title": "Out-of-Place Artefacts: Impossible Objects on Trial",
@@ -1680,7 +1836,7 @@
    "claim": "Are there manufactured objects older than humankind?"
   },
   {
-   "order": 130,
+   "order": 142,
    "id": "files-ledger",
    "code": "13.08",
    "title": "The Files · The Ledger",
@@ -1693,7 +1849,7 @@
    "claim": "What institutions hid, and what they only claimed to hide."
   },
   {
-   "order": 131,
+   "order": 143,
    "id": "stones-ledger",
    "code": "06.09",
    "title": "Impossible Stones · The Ledger",
@@ -1706,7 +1862,7 @@
    "claim": "What stands, what waits, and what the stones never said."
   },
   {
-   "order": 132,
+   "order": 144,
    "id": "myths-ledger",
    "code": "11.08",
    "title": "Myths That Came True · The Ledger",
@@ -1719,7 +1875,7 @@
    "claim": "Which legends held up, and which didn't."
   },
   {
-   "order": 133,
+   "order": 145,
    "id": "unreadable-ledger",
    "code": "12.07",
    "title": "Unreadable · The Ledger",
@@ -1732,7 +1888,7 @@
    "claim": "What we can read, what we can't, and what was never there."
   },
   {
-   "order": 134,
+   "order": 146,
    "id": "giza-ledger",
    "code": "05.16",
    "title": "The Ledger: Under Giza",
@@ -1745,7 +1901,7 @@
    "claim": "What is known under Giza?"
   },
   {
-   "order": 135,
+   "order": 147,
    "id": "drowned-ledger",
    "code": "04.10",
    "title": "Drowned Worlds · The Ledger",
@@ -1758,7 +1914,7 @@
    "claim": "What stands, what waits, and what the sea never hid."
   },
   {
-   "order": 136,
+   "order": 148,
    "id": "before-us-ledger",
    "code": "01.10",
    "title": "The Ledger: Before Us",
@@ -1771,7 +1927,7 @@
    "claim": "What do we know about the people before history?"
   },
   {
-   "order": 137,
+   "order": 149,
    "id": "sky-fell-ledger",
    "code": "03.06",
    "title": "The Sky Fell? · The Ledger",
@@ -1784,7 +1940,7 @@
    "claim": "What do we know about the end of the Ice Age?"
   },
   {
-   "order": 138,
+   "order": 150,
    "id": "underworlds-ledger",
    "code": "07.07",
    "title": "Underworlds · The Ledger",
@@ -1797,7 +1953,7 @@
    "claim": "What the underground and the singing stones really tell us."
   },
   {
-   "order": 139,
+   "order": 151,
    "id": "sky-ledger",
    "code": "08.06",
    "title": "Sky Watchers · The Ledger",
@@ -1810,7 +1966,7 @@
    "claim": "What the ancients saw overhead, weighed."
   },
   {
-   "order": 140,
+   "order": 152,
    "id": "scripture-ledger",
    "code": "09.09",
    "title": "Scripture and Stone I · The Ledger",
@@ -1823,7 +1979,7 @@
    "claim": "Where do sacred texts meet the ground?"
   },
   {
-   "order": 141,
+   "order": 153,
    "id": "scripture-ledger-2",
    "code": "10.10",
    "title": "Scripture and Stone II · The Ledger",
@@ -1836,7 +1992,7 @@
    "claim": "What stands, what waits, and what is never rated."
   },
   {
-   "order": 142,
+   "order": 154,
    "id": "signs-ledger",
    "code": "02.06",
    "title": "The First Signs · The Ledger",
@@ -1849,7 +2005,7 @@
    "claim": "Marks, codes and records before writing, weighed."
   },
   {
-   "order": 143,
+   "order": 155,
    "id": "where-we-stand",
    "code": "00.01",
    "title": "Where is the rock going?",
@@ -1862,7 +2018,7 @@
    "claim": "A calculable road, and a question physics can't answer."
   },
   {
-   "order": 144,
+   "order": 156,
    "id": "evidence-grades",
    "code": "00.03",
    "title": "Seven Grades of Evidence",
@@ -1875,7 +2031,7 @@
    "claim": null
   },
   {
-   "order": 145,
+   "order": 157,
    "id": "lf-under-giza-c1",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -1892,7 +2048,7 @@
    "dur": 129.7
   },
   {
-   "order": 146,
+   "order": 158,
    "id": "lf-ufo-files-c1",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -1909,7 +2065,7 @@
    "dur": 128.2
   },
   {
-   "order": 147,
+   "order": 159,
    "id": "lf-under-giza-c2",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -1926,7 +2082,7 @@
    "dur": 139.7
   },
   {
-   "order": 148,
+   "order": 160,
    "id": "lf-ufo-files-c2",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -1943,7 +2099,7 @@
    "dur": 137.3
   },
   {
-   "order": 149,
+   "order": 161,
    "id": "lf-under-giza-c3",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -1960,7 +2116,7 @@
    "dur": 108.6
   },
   {
-   "order": 150,
+   "order": 162,
    "id": "lf-ufo-files-c3",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -1977,7 +2133,7 @@
    "dur": 115.7
   },
   {
-   "order": 151,
+   "order": 163,
    "id": "lf-under-giza-c4",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -1994,7 +2150,7 @@
    "dur": 149.3
   },
   {
-   "order": 152,
+   "order": 164,
    "id": "lf-ufo-files-c4",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -2011,7 +2167,7 @@
    "dur": 112.0
   },
   {
-   "order": 153,
+   "order": 165,
    "id": "lf-atlantis-c1",
    "kind": "clip",
    "long": "lf-atlantis",
@@ -2028,7 +2184,7 @@
    "dur": 100.4
   },
   {
-   "order": 154,
+   "order": 166,
    "id": "lf-ancient-astronauts-c1",
    "kind": "clip",
    "long": "lf-ancient-astronauts",
@@ -2045,7 +2201,7 @@
    "dur": 97.2
   },
   {
-   "order": 155,
+   "order": 167,
    "id": "lf-atlantis-c2",
    "kind": "clip",
    "long": "lf-atlantis",
@@ -2062,7 +2218,7 @@
    "dur": 90.7
   },
   {
-   "order": 156,
+   "order": 168,
    "id": "lf-ancient-astronauts-c2",
    "kind": "clip",
    "long": "lf-ancient-astronauts",
@@ -2079,7 +2235,7 @@
    "dur": 142.1
   },
   {
-   "order": 157,
+   "order": 169,
    "id": "lf-atlantis-c3",
    "kind": "clip",
    "long": "lf-atlantis",
@@ -2096,7 +2252,7 @@
    "dur": 129.2
   },
   {
-   "order": 158,
+   "order": 170,
    "id": "lf-ancient-astronauts-c3",
    "kind": "clip",
    "long": "lf-ancient-astronauts",
@@ -2113,7 +2269,7 @@
    "dur": 86.6
   },
   {
-   "order": 159,
+   "order": 171,
    "id": "lf-atlantis-c4",
    "kind": "clip",
    "long": "lf-atlantis",
@@ -2130,7 +2286,7 @@
    "dur": 131.9
   },
   {
-   "order": 160,
+   "order": 172,
    "id": "lf-ancient-astronauts-c4",
    "kind": "clip",
    "long": "lf-ancient-astronauts",
@@ -2147,7 +2303,7 @@
    "dur": 84.8
   },
   {
-   "order": 161,
+   "order": 173,
    "id": "lf-atlantis-c5",
    "kind": "clip",
    "long": "lf-atlantis",
@@ -2164,7 +2320,7 @@
    "dur": 82.4
   },
   {
-   "order": 162,
+   "order": 174,
    "id": "lf-impossible-stones-c1",
    "kind": "clip",
    "long": "lf-impossible-stones",
@@ -2181,7 +2337,7 @@
    "dur": 124.3
   },
   {
-   "order": 163,
+   "order": 175,
    "id": "lf-gobekli-c1",
    "kind": "clip",
    "long": "lf-gobekli",
@@ -2198,7 +2354,7 @@
    "dur": 128.4
   },
   {
-   "order": 164,
+   "order": 176,
    "id": "lf-impossible-stones-c2",
    "kind": "clip",
    "long": "lf-impossible-stones",
@@ -2215,7 +2371,7 @@
    "dur": 133.9
   },
   {
-   "order": 165,
+   "order": 177,
    "id": "lf-gobekli-c2",
    "kind": "clip",
    "long": "lf-gobekli",
@@ -2232,7 +2388,7 @@
    "dur": 107.5
   },
   {
-   "order": 166,
+   "order": 178,
    "id": "lf-impossible-stones-c3",
    "kind": "clip",
    "long": "lf-impossible-stones",
@@ -2249,7 +2405,7 @@
    "dur": 116.3
   },
   {
-   "order": 167,
+   "order": 179,
    "id": "lf-gobekli-c3",
    "kind": "clip",
    "long": "lf-gobekli",
@@ -2266,7 +2422,7 @@
    "dur": 132.5
   },
   {
-   "order": 168,
+   "order": 180,
    "id": "lf-impossible-stones-c4",
    "kind": "clip",
    "long": "lf-impossible-stones",
@@ -2283,7 +2439,7 @@
    "dur": 99.8
   },
   {
-   "order": 169,
+   "order": 181,
    "id": "lf-gobekli-c4",
    "kind": "clip",
    "long": "lf-gobekli",
@@ -2300,7 +2456,7 @@
    "dur": 141.8
   },
   {
-   "order": 170,
+   "order": 182,
    "id": "lf-gunung-padang-c1",
    "kind": "clip",
    "long": "lf-gunung-padang",
@@ -2317,7 +2473,7 @@
    "dur": 89.6
   },
   {
-   "order": 171,
+   "order": 183,
    "id": "lf-derinkuyu-c1",
    "kind": "clip",
    "long": "lf-derinkuyu",
@@ -2334,7 +2490,7 @@
    "dur": 115.8
   },
   {
-   "order": 172,
+   "order": 184,
    "id": "lf-gunung-padang-c2",
    "kind": "clip",
    "long": "lf-gunung-padang",
@@ -2351,7 +2507,7 @@
    "dur": 81.1
   },
   {
-   "order": 173,
+   "order": 185,
    "id": "lf-derinkuyu-c2",
    "kind": "clip",
    "long": "lf-derinkuyu",
@@ -2368,7 +2524,7 @@
    "dur": 93.4
   },
   {
-   "order": 174,
+   "order": 186,
    "id": "lf-gunung-padang-c3",
    "kind": "clip",
    "long": "lf-gunung-padang",
@@ -2385,7 +2541,7 @@
    "dur": 145.5
   },
   {
-   "order": 175,
+   "order": 187,
    "id": "lf-derinkuyu-c3",
    "kind": "clip",
    "long": "lf-derinkuyu",
@@ -2402,7 +2558,7 @@
    "dur": 140.3
   },
   {
-   "order": 176,
+   "order": 188,
    "id": "lf-gunung-padang-c4",
    "kind": "clip",
    "long": "lf-gunung-padang",
@@ -2419,7 +2575,7 @@
    "dur": 125.1
   },
   {
-   "order": 177,
+   "order": 189,
    "id": "lf-derinkuyu-c4",
    "kind": "clip",
    "long": "lf-derinkuyu",
@@ -2436,7 +2592,7 @@
    "dur": 114.8
   },
   {
-   "order": 178,
+   "order": 190,
    "id": "lf-sky-fell-c1",
    "kind": "clip",
    "long": "lf-sky-fell",
@@ -2453,7 +2609,7 @@
    "dur": 70.6
   },
   {
-   "order": 179,
+   "order": 191,
    "id": "lf-voynich-c1",
    "kind": "clip",
    "long": "lf-voynich",
@@ -2470,7 +2626,7 @@
    "dur": 125.8
   },
   {
-   "order": 180,
+   "order": 192,
    "id": "lf-sky-fell-c2",
    "kind": "clip",
    "long": "lf-sky-fell",
@@ -2487,7 +2643,7 @@
    "dur": 122.9
   },
   {
-   "order": 181,
+   "order": 193,
    "id": "lf-voynich-c2",
    "kind": "clip",
    "long": "lf-voynich",
@@ -2504,7 +2660,7 @@
    "dur": 97.4
   },
   {
-   "order": 182,
+   "order": 194,
    "id": "lf-sky-fell-c3",
    "kind": "clip",
    "long": "lf-sky-fell",
@@ -2521,7 +2677,7 @@
    "dur": 138.5
   },
   {
-   "order": 183,
+   "order": 195,
    "id": "lf-voynich-c3",
    "kind": "clip",
    "long": "lf-voynich",
@@ -2538,7 +2694,7 @@
    "dur": 126.1
   },
   {
-   "order": 184,
+   "order": 196,
    "id": "lf-sky-fell-c4",
    "kind": "clip",
    "long": "lf-sky-fell",
@@ -2555,7 +2711,7 @@
    "dur": 98.1
   },
   {
-   "order": 185,
+   "order": 197,
    "id": "lf-voynich-c4",
    "kind": "clip",
    "long": "lf-voynich",
@@ -2572,7 +2728,7 @@
    "dur": 123.8
   },
   {
-   "order": 186,
+   "order": 198,
    "id": "lf-sky-fell-c5",
    "kind": "clip",
    "long": "lf-sky-fell",
@@ -2589,7 +2745,7 @@
    "dur": 83.1
   },
   {
-   "order": 187,
+   "order": 199,
    "id": "lf-troy-c1",
    "kind": "clip",
    "long": "lf-troy",
@@ -2606,7 +2762,7 @@
    "dur": 86.4
   },
   {
-   "order": 188,
+   "order": 200,
    "id": "lf-sea-peoples-c1",
    "kind": "clip",
    "long": "lf-sea-peoples",
@@ -2623,7 +2779,7 @@
    "dur": 129.5
   },
   {
-   "order": 189,
+   "order": 201,
    "id": "lf-troy-c2",
    "kind": "clip",
    "long": "lf-troy",
@@ -2640,7 +2796,7 @@
    "dur": 95.6
   },
   {
-   "order": 190,
+   "order": 202,
    "id": "lf-sea-peoples-c2",
    "kind": "clip",
    "long": "lf-sea-peoples",
@@ -2657,7 +2813,7 @@
    "dur": 116.0
   },
   {
-   "order": 191,
+   "order": 203,
    "id": "lf-troy-c3",
    "kind": "clip",
    "long": "lf-troy",
@@ -2674,7 +2830,7 @@
    "dur": 109.2
   },
   {
-   "order": 192,
+   "order": 204,
    "id": "lf-sea-peoples-c3",
    "kind": "clip",
    "long": "lf-sea-peoples",
@@ -2691,7 +2847,7 @@
    "dur": 126.0
   },
   {
-   "order": 193,
+   "order": 205,
    "id": "lf-troy-c4",
    "kind": "clip",
    "long": "lf-troy",
@@ -2708,7 +2864,7 @@
    "dur": 83.7
   },
   {
-   "order": 194,
+   "order": 206,
    "id": "lf-sea-peoples-c4",
    "kind": "clip",
    "long": "lf-sea-peoples",
@@ -2725,7 +2881,7 @@
    "dur": 91.4
   },
   {
-   "order": 195,
+   "order": 207,
    "id": "lf-troy-c5",
    "kind": "clip",
    "long": "lf-troy",
@@ -2742,7 +2898,7 @@
    "dur": 118.0
   },
   {
-   "order": 196,
+   "order": 208,
    "id": "lf-alexandria-c1",
    "kind": "clip",
    "long": "lf-alexandria",
@@ -2759,7 +2915,7 @@
    "dur": 113.8
   },
   {
-   "order": 197,
+   "order": 209,
    "id": "lf-mkultra-c1",
    "kind": "clip",
    "long": "lf-mkultra",
@@ -2776,7 +2932,7 @@
    "dur": 125.0
   },
   {
-   "order": 198,
+   "order": 210,
    "id": "lf-alexandria-c2",
    "kind": "clip",
    "long": "lf-alexandria",
@@ -2793,7 +2949,7 @@
    "dur": 134.7
   },
   {
-   "order": 199,
+   "order": 211,
    "id": "lf-mkultra-c2",
    "kind": "clip",
    "long": "lf-mkultra",
@@ -2810,7 +2966,7 @@
    "dur": 93.9
   },
   {
-   "order": 200,
+   "order": 212,
    "id": "lf-alexandria-c3",
    "kind": "clip",
    "long": "lf-alexandria",
@@ -2827,7 +2983,7 @@
    "dur": 91.2
   },
   {
-   "order": 201,
+   "order": 213,
    "id": "lf-mkultra-c3",
    "kind": "clip",
    "long": "lf-mkultra",
@@ -2844,7 +3000,7 @@
    "dur": 93.4
   },
   {
-   "order": 202,
+   "order": 214,
    "id": "lf-alexandria-c4",
    "kind": "clip",
    "long": "lf-alexandria",
@@ -2861,7 +3017,7 @@
    "dur": 133.9
   },
   {
-   "order": 203,
+   "order": 215,
    "id": "lf-mkultra-c4",
    "kind": "clip",
    "long": "lf-mkultra",
@@ -2878,7 +3034,7 @@
    "dur": 93.8
   },
   {
-   "order": 204,
+   "order": 216,
    "id": "lf-mkultra-c5",
    "kind": "clip",
    "long": "lf-mkultra",
@@ -2895,7 +3051,7 @@
    "dur": 101.4
   },
   {
-   "order": 205,
+   "order": 217,
    "id": "lf-first-americans-c1",
    "kind": "clip",
    "long": "lf-first-americans",
@@ -2912,7 +3068,7 @@
    "dur": 83.9
   },
   {
-   "order": 206,
+   "order": 218,
    "id": "lf-arthur-c1",
    "kind": "clip",
    "long": "lf-arthur",
@@ -2929,7 +3085,7 @@
    "dur": 84.5
   },
   {
-   "order": 207,
+   "order": 219,
    "id": "lf-first-americans-c2",
    "kind": "clip",
    "long": "lf-first-americans",
@@ -2946,7 +3102,7 @@
    "dur": 111.0
   },
   {
-   "order": 208,
+   "order": 220,
    "id": "lf-arthur-c2",
    "kind": "clip",
    "long": "lf-arthur",
@@ -2963,7 +3119,7 @@
    "dur": 98.8
   },
   {
-   "order": 209,
+   "order": 221,
    "id": "lf-first-americans-c3",
    "kind": "clip",
    "long": "lf-first-americans",
@@ -2980,7 +3136,7 @@
    "dur": 131.4
   },
   {
-   "order": 210,
+   "order": 222,
    "id": "lf-arthur-c3",
    "kind": "clip",
    "long": "lf-arthur",
@@ -2997,7 +3153,7 @@
    "dur": 100.7
   },
   {
-   "order": 211,
+   "order": 223,
    "id": "lf-first-americans-c4",
    "kind": "clip",
    "long": "lf-first-americans",
@@ -3014,7 +3170,7 @@
    "dur": 78.6
   },
   {
-   "order": 212,
+   "order": 224,
    "id": "lf-arthur-c4",
    "kind": "clip",
    "long": "lf-arthur",
@@ -3031,7 +3187,7 @@
    "dur": 101.0
   },
   {
-   "order": 213,
+   "order": 225,
    "id": "lf-first-americans-c5",
    "kind": "clip",
    "long": "lf-first-americans",
@@ -3048,7 +3204,7 @@
    "dur": 98.9
   },
   {
-   "order": 214,
+   "order": 226,
    "id": "lf-arthur-c5",
    "kind": "clip",
    "long": "lf-arthur",
@@ -3065,7 +3221,7 @@
    "dur": 101.1
   },
   {
-   "order": 215,
+   "order": 227,
    "id": "lf-vinland-c1",
    "kind": "clip",
    "long": "lf-vinland",
@@ -3082,7 +3238,7 @@
    "dur": 111.1
   },
   {
-   "order": 216,
+   "order": 228,
    "id": "lf-knossos-c1",
    "kind": "clip",
    "long": "lf-knossos",
@@ -3099,7 +3255,7 @@
    "dur": 112.6
   },
   {
-   "order": 217,
+   "order": 229,
    "id": "lf-vinland-c2",
    "kind": "clip",
    "long": "lf-vinland",
@@ -3116,7 +3272,7 @@
    "dur": 96.6
   },
   {
-   "order": 218,
+   "order": 230,
    "id": "lf-knossos-c2",
    "kind": "clip",
    "long": "lf-knossos",
@@ -3133,7 +3289,7 @@
    "dur": 118.4
   },
   {
-   "order": 219,
+   "order": 231,
    "id": "lf-vinland-c3",
    "kind": "clip",
    "long": "lf-vinland",
@@ -3150,7 +3306,7 @@
    "dur": 96.4
   },
   {
-   "order": 220,
+   "order": 232,
    "id": "lf-knossos-c3",
    "kind": "clip",
    "long": "lf-knossos",
@@ -3167,7 +3323,7 @@
    "dur": 85.3
   },
   {
-   "order": 221,
+   "order": 233,
    "id": "lf-vinland-c4",
    "kind": "clip",
    "long": "lf-vinland",
@@ -3184,7 +3340,7 @@
    "dur": 85.9
   },
   {
-   "order": 222,
+   "order": 234,
    "id": "lf-knossos-c4",
    "kind": "clip",
    "long": "lf-knossos",
@@ -3201,7 +3357,7 @@
    "dur": 95.1
   },
   {
-   "order": 223,
+   "order": 235,
    "id": "lf-vinland-c5",
    "kind": "clip",
    "long": "lf-vinland",
@@ -3218,7 +3374,7 @@
    "dur": 105.2
   },
   {
-   "order": 224,
+   "order": 236,
    "id": "lf-knossos-c5",
    "kind": "clip",
    "long": "lf-knossos",
@@ -3235,7 +3391,7 @@
    "dur": 95.8
   },
   {
-   "order": 225,
+   "order": 237,
    "id": "lf-stargate-c1",
    "kind": "clip",
    "long": "lf-stargate",
@@ -3252,7 +3408,7 @@
    "dur": 98.3
   },
   {
-   "order": 226,
+   "order": 238,
    "id": "lf-piri-reis-c1",
    "kind": "clip",
    "long": "lf-piri-reis",
@@ -3269,7 +3425,7 @@
    "dur": 77.1
   },
   {
-   "order": 227,
+   "order": 239,
    "id": "lf-stargate-c2",
    "kind": "clip",
    "long": "lf-stargate",
@@ -3286,7 +3442,7 @@
    "dur": 93.4
   },
   {
-   "order": 228,
+   "order": 240,
    "id": "lf-piri-reis-c2",
    "kind": "clip",
    "long": "lf-piri-reis",
@@ -3303,7 +3459,7 @@
    "dur": 105.4
   },
   {
-   "order": 229,
+   "order": 241,
    "id": "lf-stargate-c3",
    "kind": "clip",
    "long": "lf-stargate",
@@ -3320,7 +3476,7 @@
    "dur": 130.7
   },
   {
-   "order": 230,
+   "order": 242,
    "id": "lf-piri-reis-c3",
    "kind": "clip",
    "long": "lf-piri-reis",
@@ -3337,7 +3493,7 @@
    "dur": 99.6
   },
   {
-   "order": 231,
+   "order": 243,
    "id": "lf-stargate-c4",
    "kind": "clip",
    "long": "lf-stargate",
@@ -3354,7 +3510,7 @@
    "dur": 141.2
   },
   {
-   "order": 232,
+   "order": 244,
    "id": "lf-piri-reis-c4",
    "kind": "clip",
    "long": "lf-piri-reis",
@@ -3371,7 +3527,7 @@
    "dur": 86.2
   },
   {
-   "order": 233,
+   "order": 245,
    "id": "lf-piri-reis-c5",
    "kind": "clip",
    "long": "lf-piri-reis",
@@ -3388,7 +3544,7 @@
    "dur": 106.3
   },
   {
-   "order": 234,
+   "order": 246,
    "id": "lf-roswell-c1",
    "kind": "clip",
    "long": "lf-roswell",
@@ -3405,7 +3561,7 @@
    "dur": 120.4
   },
   {
-   "order": 235,
+   "order": 247,
    "id": "lf-sphinx-c1",
    "kind": "clip",
    "long": "lf-sphinx",
@@ -3422,7 +3578,7 @@
    "dur": 81.4
   },
   {
-   "order": 236,
+   "order": 248,
    "id": "lf-roswell-c2",
    "kind": "clip",
    "long": "lf-roswell",
@@ -3439,7 +3595,7 @@
    "dur": 112.1
   },
   {
-   "order": 237,
+   "order": 249,
    "id": "lf-sphinx-c2",
    "kind": "clip",
    "long": "lf-sphinx",
@@ -3456,7 +3612,7 @@
    "dur": 93.0
   },
   {
-   "order": 238,
+   "order": 250,
    "id": "lf-roswell-c3",
    "kind": "clip",
    "long": "lf-roswell",
@@ -3473,7 +3629,7 @@
    "dur": 115.5
   },
   {
-   "order": 239,
+   "order": 251,
    "id": "lf-sphinx-c3",
    "kind": "clip",
    "long": "lf-sphinx",
@@ -3490,7 +3646,7 @@
    "dur": 106.3
   },
   {
-   "order": 240,
+   "order": 252,
    "id": "lf-roswell-c4",
    "kind": "clip",
    "long": "lf-roswell",
@@ -3507,7 +3663,7 @@
    "dur": 117.5
   },
   {
-   "order": 241,
+   "order": 253,
    "id": "lf-sphinx-c4",
    "kind": "clip",
    "long": "lf-sphinx",
@@ -3524,7 +3680,7 @@
    "dur": 147.1
   },
   {
-   "order": 242,
+   "order": 254,
    "id": "lf-sphinx-c5",
    "kind": "clip",
    "long": "lf-sphinx",
@@ -3541,7 +3697,7 @@
    "dur": 82.5
   },
   {
-   "order": 243,
+   "order": 255,
    "id": "lf-herculaneum-c1",
    "kind": "clip",
    "long": "lf-herculaneum",
@@ -3558,7 +3714,7 @@
    "dur": 92.9
   },
   {
-   "order": 244,
+   "order": 256,
    "id": "lf-yonaguni-c1",
    "kind": "clip",
    "long": "lf-yonaguni",
@@ -3575,7 +3731,7 @@
    "dur": 79.4
   },
   {
-   "order": 245,
+   "order": 257,
    "id": "lf-herculaneum-c2",
    "kind": "clip",
    "long": "lf-herculaneum",
@@ -3592,7 +3748,7 @@
    "dur": 99.5
   },
   {
-   "order": 246,
+   "order": 258,
    "id": "lf-yonaguni-c2",
    "kind": "clip",
    "long": "lf-yonaguni",
@@ -3609,7 +3765,7 @@
    "dur": 80.5
   },
   {
-   "order": 247,
+   "order": 259,
    "id": "lf-herculaneum-c3",
    "kind": "clip",
    "long": "lf-herculaneum",
@@ -3626,7 +3782,7 @@
    "dur": 101.4
   },
   {
-   "order": 248,
+   "order": 260,
    "id": "lf-yonaguni-c3",
    "kind": "clip",
    "long": "lf-yonaguni",
@@ -3643,7 +3799,7 @@
    "dur": 104.7
   },
   {
-   "order": 249,
+   "order": 261,
    "id": "lf-herculaneum-c4",
    "kind": "clip",
    "long": "lf-herculaneum",
@@ -3660,7 +3816,7 @@
    "dur": 86.8
   },
   {
-   "order": 250,
+   "order": 262,
    "id": "lf-yonaguni-c4",
    "kind": "clip",
    "long": "lf-yonaguni",
@@ -3677,7 +3833,7 @@
    "dur": 112.4
   },
   {
-   "order": 251,
+   "order": 263,
    "id": "lf-herculaneum-c5",
    "kind": "clip",
    "long": "lf-herculaneum",
@@ -3694,7 +3850,7 @@
    "dur": 104.6
   },
   {
-   "order": 252,
+   "order": 264,
    "id": "lf-yonaguni-c5",
    "kind": "clip",
    "long": "lf-yonaguni",
@@ -3711,7 +3867,7 @@
    "dur": 107.6
   },
   {
-   "order": 253,
+   "order": 265,
    "id": "lf-antikythera-c1",
    "kind": "clip",
    "long": "lf-antikythera",
@@ -3728,7 +3884,7 @@
    "dur": 82.1
   },
   {
-   "order": 254,
+   "order": 266,
    "id": "lf-antikythera-c2",
    "kind": "clip",
    "long": "lf-antikythera",
@@ -3745,7 +3901,7 @@
    "dur": 89.7
   },
   {
-   "order": 255,
+   "order": 267,
    "id": "lf-antikythera-c3",
    "kind": "clip",
    "long": "lf-antikythera",
@@ -3762,7 +3918,7 @@
    "dur": 138.7
   },
   {
-   "order": 256,
+   "order": 268,
    "id": "lf-antikythera-c4",
    "kind": "clip",
    "long": "lf-antikythera",
@@ -3779,7 +3935,7 @@
    "dur": 81.8
   },
   {
-   "order": 257,
+   "order": 269,
    "id": "lf-antikythera-c5",
    "kind": "clip",
    "long": "lf-antikythera",
@@ -3796,7 +3952,7 @@
    "dur": 138.6
   },
   {
-   "order": 258,
+   "order": 270,
    "id": "lf-stonehenge-c1",
    "kind": "clip",
    "long": "lf-stonehenge",
@@ -3813,7 +3969,7 @@
    "dur": 110.23
   },
   {
-   "order": 259,
+   "order": 271,
    "id": "lf-rapa-nui-c1",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -3830,7 +3986,7 @@
    "dur": 77.5
   },
   {
-   "order": 260,
+   "order": 272,
    "id": "lf-stonehenge-c2",
    "kind": "clip",
    "long": "lf-stonehenge",
@@ -3847,7 +4003,7 @@
    "dur": 112.53
   },
   {
-   "order": 261,
+   "order": 273,
    "id": "lf-rapa-nui-c2",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -3864,7 +4020,7 @@
    "dur": 89.97
   },
   {
-   "order": 262,
+   "order": 274,
    "id": "lf-stonehenge-c3",
    "kind": "clip",
    "long": "lf-stonehenge",
@@ -3881,7 +4037,7 @@
    "dur": 100.13
   },
   {
-   "order": 263,
+   "order": 275,
    "id": "lf-rapa-nui-c3",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -3898,7 +4054,7 @@
    "dur": 94.27
   },
   {
-   "order": 264,
+   "order": 276,
    "id": "lf-stonehenge-c4",
    "kind": "clip",
    "long": "lf-stonehenge",
@@ -3915,7 +4071,7 @@
    "dur": 106.0
   },
   {
-   "order": 265,
+   "order": 277,
    "id": "lf-rapa-nui-c4",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -3932,7 +4088,7 @@
    "dur": 72.47
   },
   {
-   "order": 266,
+   "order": 278,
    "id": "lf-stonehenge-c5",
    "kind": "clip",
    "long": "lf-stonehenge",
@@ -3949,7 +4105,7 @@
    "dur": 119.2
   },
   {
-   "order": 267,
+   "order": 279,
    "id": "lf-rapa-nui-c5",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -3966,7 +4122,7 @@
    "dur": 72.67
   },
   {
-   "order": 268,
+   "order": 280,
    "id": "lf-rapa-nui-c6",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -3983,7 +4139,7 @@
    "dur": 80.87
   },
   {
-   "order": 269,
+   "order": 281,
    "id": "lf-orion-c1",
    "kind": "clip",
    "long": "lf-orion",
@@ -4000,7 +4156,7 @@
    "dur": 100.2
   },
   {
-   "order": 270,
+   "order": 282,
    "id": "lf-amazon-cities-c1",
    "kind": "clip",
    "long": "lf-amazon-cities",
@@ -4017,7 +4173,7 @@
    "dur": 87.8
   },
   {
-   "order": 271,
+   "order": 283,
    "id": "lf-orion-c2",
    "kind": "clip",
    "long": "lf-orion",
@@ -4034,7 +4190,7 @@
    "dur": 113.1
   },
   {
-   "order": 272,
+   "order": 284,
    "id": "lf-amazon-cities-c2",
    "kind": "clip",
    "long": "lf-amazon-cities",
@@ -4051,7 +4207,7 @@
    "dur": 79.9
   },
   {
-   "order": 273,
+   "order": 285,
    "id": "lf-orion-c3",
    "kind": "clip",
    "long": "lf-orion",
@@ -4068,7 +4224,7 @@
    "dur": 109.73
   },
   {
-   "order": 274,
+   "order": 286,
    "id": "lf-amazon-cities-c3",
    "kind": "clip",
    "long": "lf-amazon-cities",
@@ -4085,7 +4241,7 @@
    "dur": 96.3
   },
   {
-   "order": 275,
+   "order": 287,
    "id": "lf-orion-c4",
    "kind": "clip",
    "long": "lf-orion",
@@ -4102,7 +4258,7 @@
    "dur": 94.0
   },
   {
-   "order": 276,
+   "order": 288,
    "id": "lf-amazon-cities-c4",
    "kind": "clip",
    "long": "lf-amazon-cities",
@@ -4119,7 +4275,7 @@
    "dur": 101.6
   },
   {
-   "order": 277,
+   "order": 289,
    "id": "lf-orion-c5",
    "kind": "clip",
    "long": "lf-orion",
@@ -4136,7 +4292,7 @@
    "dur": 65.57
   },
   {
-   "order": 278,
+   "order": 290,
    "id": "lf-amazon-cities-c5",
    "kind": "clip",
    "long": "lf-amazon-cities",
@@ -4153,7 +4309,7 @@
    "dur": 112.13
   },
   {
-   "order": 279,
+   "order": 291,
    "id": "lf-denisovans-c1",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -4170,7 +4326,7 @@
    "dur": 101.33
   },
   {
-   "order": 280,
+   "order": 292,
    "id": "lf-denisovans-c2",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -4187,7 +4343,7 @@
    "dur": 74.13
   },
   {
-   "order": 281,
+   "order": 293,
    "id": "lf-denisovans-c3",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -4204,7 +4360,7 @@
    "dur": 79.43
   },
   {
-   "order": 282,
+   "order": 294,
    "id": "lf-denisovans-c4",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -4221,7 +4377,7 @@
    "dur": 73.9
   },
   {
-   "order": 283,
+   "order": 295,
    "id": "lf-denisovans-c5",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -4238,7 +4394,7 @@
    "dur": 75.93
   },
   {
-   "order": 284,
+   "order": 296,
    "id": "lf-denisovans-c6",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -4255,7 +4411,7 @@
    "dur": 77.37
   },
   {
-   "order": 285,
+   "order": 297,
    "id": "lf-egypt-tech-c1",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -4272,7 +4428,7 @@
    "dur": 110.87
   },
   {
-   "order": 286,
+   "order": 298,
    "id": "lf-nuclear-war-c1",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -4289,7 +4445,7 @@
    "dur": 124.3
   },
   {
-   "order": 287,
+   "order": 299,
    "id": "lf-egypt-tech-c2",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -4306,7 +4462,7 @@
    "dur": 77.17
   },
   {
-   "order": 288,
+   "order": 300,
    "id": "lf-nuclear-war-c2",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -4323,7 +4479,7 @@
    "dur": 83.8
   },
   {
-   "order": 289,
+   "order": 301,
    "id": "lf-egypt-tech-c3",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -4340,7 +4496,7 @@
    "dur": 85.97
   },
   {
-   "order": 290,
+   "order": 302,
    "id": "lf-nuclear-war-c3",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -4357,7 +4513,7 @@
    "dur": 106.2
   },
   {
-   "order": 291,
+   "order": 303,
    "id": "lf-egypt-tech-c4",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -4374,7 +4530,7 @@
    "dur": 122.2
   },
   {
-   "order": 292,
+   "order": 304,
    "id": "lf-nuclear-war-c4",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -4391,7 +4547,7 @@
    "dur": 72.33
   },
   {
-   "order": 293,
+   "order": 305,
    "id": "lf-egypt-tech-c5",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -4408,7 +4564,7 @@
    "dur": 101.4
   },
   {
-   "order": 294,
+   "order": 306,
    "id": "lf-nuclear-war-c5",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -4425,7 +4581,7 @@
    "dur": 114.97
   },
   {
-   "order": 295,
+   "order": 307,
    "id": "lf-green-sahara-c1",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4442,7 +4598,7 @@
    "dur": 97.67
   },
   {
-   "order": 296,
+   "order": 308,
    "id": "lf-malta-temples-c1",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -4459,7 +4615,7 @@
    "dur": 71.17
   },
   {
-   "order": 297,
+   "order": 309,
    "id": "lf-green-sahara-c2",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4476,7 +4632,7 @@
    "dur": 89.9
   },
   {
-   "order": 298,
+   "order": 310,
    "id": "lf-malta-temples-c2",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -4493,7 +4649,7 @@
    "dur": 86.27
   },
   {
-   "order": 299,
+   "order": 311,
    "id": "lf-green-sahara-c3",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4510,7 +4666,7 @@
    "dur": 93.93
   },
   {
-   "order": 300,
+   "order": 312,
    "id": "lf-malta-temples-c3",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -4527,7 +4683,7 @@
    "dur": 107.77
   },
   {
-   "order": 301,
+   "order": 313,
    "id": "lf-green-sahara-c4",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4544,7 +4700,7 @@
    "dur": 82.2
   },
   {
-   "order": 302,
+   "order": 314,
    "id": "lf-malta-temples-c4",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -4561,7 +4717,7 @@
    "dur": 74.53
   },
   {
-   "order": 303,
+   "order": 315,
    "id": "lf-green-sahara-c5",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4578,7 +4734,7 @@
    "dur": 74.87
   },
   {
-   "order": 304,
+   "order": 316,
    "id": "lf-malta-temples-c5",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -4595,7 +4751,7 @@
    "dur": 102.2
   },
   {
-   "order": 305,
+   "order": 317,
    "id": "lf-green-sahara-c6",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4612,7 +4768,7 @@
    "dur": 108.9
   },
   {
-   "order": 306,
+   "order": 318,
    "id": "lf-malta-temples-c6",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -4629,7 +4785,7 @@
    "dur": 75.0
   },
   {
-   "order": 307,
+   "order": 319,
    "id": "lf-carthage-c1",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4646,7 +4802,7 @@
    "dur": 103.27
   },
   {
-   "order": 308,
+   "order": 320,
    "id": "lf-carthage-c2",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4663,7 +4819,7 @@
    "dur": 82.8
   },
   {
-   "order": 309,
+   "order": 321,
    "id": "lf-carthage-c3",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4680,7 +4836,7 @@
    "dur": 71.97
   },
   {
-   "order": 310,
+   "order": 322,
    "id": "lf-carthage-c4",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4697,7 +4853,7 @@
    "dur": 95.23
   },
   {
-   "order": 311,
+   "order": 323,
    "id": "lf-carthage-c5",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4714,7 +4870,7 @@
    "dur": 96.8
   },
   {
-   "order": 312,
+   "order": 324,
    "id": "lf-carthage-c6",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4731,7 +4887,7 @@
    "dur": 91.4
   },
   {
-   "order": 313,
+   "order": 325,
    "id": "dc-bamberg",
    "code": "DC.01",
    "title": "The Mayor Who Was Called a Witch",
@@ -4790,7 +4946,7 @@
    "verdict": "Ruled out",
    "series": "Drowned Worlds",
    "caption": "One island empire, one ancient source. We follow Atlantis from Plato's Timaeus and Critias, written around 360 BCE, to the end of the Ice Age, the floor of the Atlantic, four places where people have looked for it, and a Greek city that really did sink in Plato's own lifetime.\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
-   "description": "One island empire, one ancient source. We follow Atlantis from Plato's Timaeus and Critias, written around 360 BCE, to the end of the Ice Age, the floor of the Atlantic, four places where people have looked for it, and a Greek city that really did sink in Plato's own lifetime.\n\nVerdict: Ruled out, for a real Atlantis as Plato describes it, with its date and its place. What is real, and still almost unsearched: the coasts the sea drowned as the ice melted, where people really lived. Weigh it yourself.\n\nChapters\n0:00 Introduction\n0:31 The only witness\n2:12 A date at the end of the ice\n3:43 No room on the sea floor\n5:52 Three places on the map\n8:04 The city that really sank\n9:26 The weighing\n\nSources\nPlato, Timaeus 17a-27b (esp. 19b-c, 20d-25d, 26c-e) and Critias 108e-121c, trans. B. Jowett (Oxford, 1892)\nWalker et al. 2009, Journal of Quaternary Science 24(1): 3-17, doi:10.1002/jqs.1227\nLambeck, Rouby, Purcell, Sun & Sambridge 2014, Sea level and global ice volumes from the Last Glacial Maximum to the Holocene, PNAS 111, doi:10.1073/pnas.1411762111\nDeschamps et al. 2012, Ice-sheet collapse and sea-level rise at the Bølling warming 14,600 years ago, Nature 483, doi:10.1038/nature10902\nGalili et al. 1993, Atlit-Yam, a prehistoric site on the sea floor off the Israeli coast (as cited in the drowned-coasts Short)\nLarson et al. 2014, Current perspectives and the future of domestication studies, PNAS 111, doi:10.1073/pnas.1323964111\nMorrison, Coates & Rankov 2000, The Athenian Trireme, 2nd ed., Cambridge University Press\nDonnelly 1882, Atlantis: The Antediluvian World, Harper & Brothers (Part I, 'The Testimony of the Sea')\nKious & Tilling 1996, This Dynamic Earth: The Story of Plate Tectonics, US Geological Survey\nMaxwell et al. 1970, Deep sea drilling in the South Atlantic (DSDP Leg 3, Glomar Challenger), Science 168\nWhite, McKenzie & O'Nions 1992, Journal of Geophysical Research 97(B13): 19683-19715, doi:10.1029/92JB01749\nChristensen & Mooney 1995, Seismic velocity structure and composition of the continental crust: a global view, Journal of Geophysical Research 100, doi:10.1029/95JB00259\nYaemsiri, Hou, Slining & He 2010, Journal of the European Academy of Dermatology and Venereology 24(4): 420-423, doi:10.1111/j.1468-3083.2009.03426.x\nCollina-Girard 2001, L'Atlantide devant le détroit de Gibraltar? Mythe et géologie, Comptes Rendus de l'Académie des Sciences, Série IIa, 333\nGutscher 2005, Destruction of Atlantis by a great earthquake and tsunami? A geological analysis of the Spartel Bank hypothesis, Geology 33(8): 685-688, doi:10.1130/G21597AR.1\nNature News, 18 July 2005, Seafloor survey buoys Atlantis claim\nMatton, Jébrak & Lee 2005, Resolving the Richat enigma, Geology 33(8): 665-668, doi:10.1130/G21542AR.1\nMatton & Jébrak 2014, The 'eye of Africa' (Richat dome, Mauritania), Journal of African Earth Sciences 97: 109-124, doi:10.1016/j.jafrearsci.2014.04.006\nAbdeina et al. 2024, How old is the Eye of Africa? Lithos, doi:10.1016/j.lithos.2024.107698\nMcKusick & Shinn 1980, Bahamian Atlantis reconsidered, Nature 287: 11-12, doi:10.1038/287011a0\nShinn 2004, A geologist's adventures with Bimini beachrock and Atlantis true believers, Skeptical Inquirer 28(1)\nShinn 2009, The mystique of beachrock, in Swart, Eberli & McKenzie (eds), Perspectives in Carbonate Geology, IAS Special Publication 41, Wiley-Blackwell\nBronk Ramsey et al. 2010, Radiocarbon-based chronology for dynastic Egypt, Science 328, doi:10.1126/science.1189395\nFriedrich et al. 2006, Santorini eruption radiocarbon dated to 1627-1600 B.C., Science 312: 548, doi:10.1126/science.1125087\nPearson et al. 2018, Annual radiocarbon record indicates 16th century BCE date for the Thera eruption, Science Advances 4(8): eaar8241, doi:10.1126/sciadv.aar8241\nDoumas 1983, Thera: Pompeii of the Ancient Aegean, Thames & Hudson; Hellenic Ministry of Culture, site description of Akrotiri\nFrost 1913, The Critias and Minoan Crete, Journal of Hellenic Studies 33\nGalanopoulos & Bacon 1969, Atlantis: The Truth Behind the Legend, Nelson; Finley 1969, review in The New York Review of Books, 22 May 1969\nStrabo, Geography 8.7.2, trans. H. L. Jones (Loeb)\nSoter & Katsonopoulou 2011, Submergence and uplift of settlements in the area of Helike, Greece, Geoarchaeology 26(4): 584-610, doi:10.1002/gea.20366\nGiovannini 1985, Peut-on démythifier l'Atlantide? Museum Helveticum\nO'Connor & Robertson, Heraclides of Pontus, MacTutor History of Mathematics (University of St Andrews)\nKraut, Plato, Stanford Encyclopedia of Philosophy (Plato c. 428/427 to 348/347 BCE); Encyclopaedia Britannica, Solon (c. 630 to c. 560 BCE)",
+   "description": "One island empire, one ancient source. We follow Atlantis from Plato's Timaeus and Critias, written around 360 BCE, to the end of the Ice Age, the floor of the Atlantic, four places where people have looked for it, and a Greek city that really did sink in Plato's own lifetime.\n\nVerdict: Ruled out, for a real Atlantis as Plato describes it, with its date and its place. What is real, and still almost unsearched: the coasts the sea drowned as the ice melted, where people really lived. Weigh it yourself.\n\nChapters\n0:00 Introduction\n0:31 The only witness\n2:12 A date at the end of the ice\n3:43 No room on the sea floor\n5:52 Three places on the map\n8:04 The city that really sank\n9:26 The weighing\n\nSources\nPlato, Timaeus 17a-27b (esp. 19b-c, 20d-25d, 26c-e) and Critias 108e-121c, trans. B. Jowett (Oxford, 1892)\nWalker et al. 2009, Journal of Quaternary Science 24(1): 3-17, doi:10.1002/jqs.1227\nLambeck, Rouby, Purcell, Sun & Sambridge 2014, Sea level and global ice volumes from the Last Glacial Maximum to the Holocene, PNAS 111, doi:10.1073/pnas.1411762111\nDeschamps et al. 2012, Ice-sheet collapse and sea-level rise at the Bølling warming 14,600 years ago, Nature 483, doi:10.1038/nature10902\nGalili et al. 1993, Atlit-Yam, a prehistoric site on the sea floor off the coast of Palestine (as cited in the drowned-coasts Short)\nLarson et al. 2014, Current perspectives and the future of domestication studies, PNAS 111, doi:10.1073/pnas.1323964111\nMorrison, Coates & Rankov 2000, The Athenian Trireme, 2nd ed., Cambridge University Press\nDonnelly 1882, Atlantis: The Antediluvian World, Harper & Brothers (Part I, 'The Testimony of the Sea')\nKious & Tilling 1996, This Dynamic Earth: The Story of Plate Tectonics, US Geological Survey\nMaxwell et al. 1970, Deep sea drilling in the South Atlantic (DSDP Leg 3, Glomar Challenger), Science 168\nWhite, McKenzie & O'Nions 1992, Journal of Geophysical Research 97(B13): 19683-19715, doi:10.1029/92JB01749\nChristensen & Mooney 1995, Seismic velocity structure and composition of the continental crust: a global view, Journal of Geophysical Research 100, doi:10.1029/95JB00259\nYaemsiri, Hou, Slining & He 2010, Journal of the European Academy of Dermatology and Venereology 24(4): 420-423, doi:10.1111/j.1468-3083.2009.03426.x\nCollina-Girard 2001, L'Atlantide devant le détroit de Gibraltar? Mythe et géologie, Comptes Rendus de l'Académie des Sciences, Série IIa, 333\nGutscher 2005, Destruction of Atlantis by a great earthquake and tsunami? A geological analysis of the Spartel Bank hypothesis, Geology 33(8): 685-688, doi:10.1130/G21597AR.1\nNature News, 18 July 2005, Seafloor survey buoys Atlantis claim\nMatton, Jébrak & Lee 2005, Resolving the Richat enigma, Geology 33(8): 665-668, doi:10.1130/G21542AR.1\nMatton & Jébrak 2014, The 'eye of Africa' (Richat dome, Mauritania), Journal of African Earth Sciences 97: 109-124, doi:10.1016/j.jafrearsci.2014.04.006\nAbdeina et al. 2024, How old is the Eye of Africa? Lithos, doi:10.1016/j.lithos.2024.107698\nMcKusick & Shinn 1980, Bahamian Atlantis reconsidered, Nature 287: 11-12, doi:10.1038/287011a0\nShinn 2004, A geologist's adventures with Bimini beachrock and Atlantis true believers, Skeptical Inquirer 28(1)\nShinn 2009, The mystique of beachrock, in Swart, Eberli & McKenzie (eds), Perspectives in Carbonate Geology, IAS Special Publication 41, Wiley-Blackwell\nBronk Ramsey et al. 2010, Radiocarbon-based chronology for dynastic Egypt, Science 328, doi:10.1126/science.1189395\nFriedrich et al. 2006, Santorini eruption radiocarbon dated to 1627-1600 B.C., Science 312: 548, doi:10.1126/science.1125087\nPearson et al. 2018, Annual radiocarbon record indicates 16th century BCE date for the Thera eruption, Science Advances 4(8): eaar8241, doi:10.1126/sciadv.aar8241\nDoumas 1983, Thera: Pompeii of the Ancient Aegean, Thames & Hudson; Hellenic Ministry of Culture, site description of Akrotiri\nFrost 1913, The Critias and Minoan Crete, Journal of Hellenic Studies 33\nGalanopoulos & Bacon 1969, Atlantis: The Truth Behind the Legend, Nelson; Finley 1969, review in The New York Review of Books, 22 May 1969\nStrabo, Geography 8.7.2, trans. H. L. Jones (Loeb)\nSoter & Katsonopoulou 2011, Submergence and uplift of settlements in the area of Helike, Greece, Geoarchaeology 26(4): 584-610, doi:10.1002/gea.20366\nGiovannini 1985, Peut-on démythifier l'Atlantide? Museum Helveticum\nO'Connor & Robertson, Heraclides of Pontus, MacTutor History of Mathematics (University of St Andrews)\nKraut, Plato, Stanford Encyclopedia of Philosophy (Plato c. 428/427 to 348/347 BCE); Encyclopaedia Britannica, Solon (c. 630 to c. 560 BCE)",
    "hashtags": "#Atlantis #Plato #IceAge #LostCity #WeighItYourself",
    "sources": "",
    "teaser": "lf-atlantis-teaser",
