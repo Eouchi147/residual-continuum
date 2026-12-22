@@ -111,6 +111,10 @@ function bodyOf(id) {
   return t.slice(a + open.length, b < 0 ? undefined : b);
 }
 
+/* the full title, as the story itself gives it (a card may shorten it) */
+const TITLES = {};
+const titleOf = id => TITLES[id] || (TITLES[id] = text((/<h2 class="sh-t"[^>]*>([\s\S]*?)<\/h2>/.exec(bodyOf(id)) || [])[1]) || site().cards[id].t);
+
 /* ----------------------------------------------------- the daily discovery */
 let BLOG = null;
 function blog() {
@@ -183,6 +187,16 @@ function ogImage(id, sig) {
   return "";
 }
 export const cardSig = (title, verdict) => sha(title + "|" + (verdict || "")).slice(0, 10);
+/* everything a share picture is drawn for, for tools/share-cards.mjs */
+export function shareList() {
+  const S = site(), out = [{ id: "default", kind: "home", kicker: "A reference on the deep human past", title: "History is older and stranger than you were taught", plate: "start" }];
+  for (const [k, K] of Object.entries(KINDS)) out.push({ id: "room-" + K.room, kind: "room", kicker: S.byKind[k].length + " " + K.many.toLowerCase(), title: (S.views[K.view] || {}).title || K.many, plate: K.view });
+  out.push({ id: "room-daily", kind: "room", kicker: "Every morning", title: (S.views.dispatches || {}).title || "The daily discovery", plate: "dispatches" });
+  out.push({ id: "room-films", kind: "room", kicker: "Short films and deep dives", title: "Every mystery, weighed on the evidence", plate: "films", play: true });
+  for (const id of S.order) { const c = S.cards[id], v = c.verdict ? S.verd[c.verdict] || "" : ""; out.push({ id, kind: c.kind, kicker: KINDS[c.kind].one + (c.k ? " · " + c.k : ""), title: titleOf(id), sub: v ? "" : c.s, v: c.verdict, verdict: v, verd: S.verd, sig: cardSig(titleOf(id), v) }); }
+  for (const f of films().long) { const t = f.yt_title || f.title, v = Object.keys(S.verd).find(k => S.verd[k] === f.verdict) || (/^Awaiting/.test(f.verdict || "") ? "unsupported" : ""); out.push({ id: "film-" + f.id, kind: "film", kicker: "The film · " + f.series, title: t, v, verdict: f.verdict || "", verd: S.verd, story: (storyOfFilm(f) || {}).id || "", play: true, sig: cardSig(t, f.verdict) }); }
+  return out;
+}
 const roomCard = room => ogImage("room-" + room) || ogImage("default") || ORIGIN + "/og/default.jpg";
 
 /* ============================================================== the shell */
@@ -265,6 +279,13 @@ body.rd{margin:0;padding:0 0 calc(40px + env(safe-area-inset-bottom));background
 .rd-film-pic--mark::after{content:"";position:absolute;left:50%;bottom:-46%;width:88%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;border:1px solid rgba(243,211,164,.35);box-shadow:0 0 0 34px rgba(243,211,164,.05),0 0 0 80px rgba(243,211,164,.035)}
 .rd-film--short.is-playing{grid-template-columns:minmax(0,1fr)}
 .rd-film--short.is-playing .rd-film-pic{aspect-ratio:9/16;width:min(100%,calc(82vh * .5625));margin:0 auto}
+.rd-films{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;align-items:stretch}
+.rd-films .rd-film{grid-template-columns:minmax(0,1fr)!important;align-content:start}
+.rd-films .rd-film .rd-film-tx{padding:16px 18px 20px}
+.rd-films .rd-film-t{font-size:20px}
+.rd .rd-sec{margin-top:clamp(38px,6vw,60px)}
+.rd .rd-post .sh-v{margin:14px 0 20px}
+.rd .rd-post a{color:var(--accent-ink,var(--c));text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
 .rd-on{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
 .rd-on>span{flex-basis:100%;font:500 13px/1.4 Inter,system-ui,sans-serif;color:var(--d-muted,#b0a595)}
 [data-theme="light"] .rd-on>span{color:var(--muted)}
@@ -489,7 +510,7 @@ function storyPage(kind, slug) {
   if (!c) return null;
   let b = bodyOf(id); if (!b) return null;
   const url = ORIGIN + c.path, view = S.views[K.view] || {};
-  const title = text((/<h2 class="sh-t"[^>]*>([\s\S]*?)<\/h2>/.exec(b) || [])[1]) || c.t;
+  const title = titleOf(id);
   const sum = text((/<p class="sh-s">([\s\S]*?)<\/p>/.exec(b) || [])[1]) || c.s;
   const claim = text((/<p class="sh-claim">([\s\S]*?)<\/p>/.exec(b) || [])[1]).replace(/^What the stamp rates:\s*/i, "");
   const q = text((/<p class="v4-q">([\s\S]*?)<\/p>/.exec(b) || [])[1]);
@@ -651,8 +672,7 @@ function filmPage(id) {
     (siblings.length ? '<section class="rd-sec rd-wrap" aria-labelledby="rd-sb-h"><p class="rd-k">' + esc(f.series || "More") + '</p><h2 class="rd-h" id="rd-sb-h">' + (f.kind === "long" ? "Chapters as short films" : "More from this series") + '</h2><div class="rd-more">' + siblings.map(x => '<a href="' + filmPath(x) + '"><span class="rd-pl">' + PLAY + "</span><b>" + esc(x.title) + "</b><small>" + esc(x.verdict || "") + "</small></a>").join("") + "</div></section>" : "") +
     '<section class="rd-sec rd-wrap" aria-labelledby="rd-fo-h"><p class="rd-k">Follow</p><h2 class="rd-h" id="rd-fo-h">Where the films come out</h2>' + followRow("", "film") +
     '<div class="rd-act"><a class="u-cta" href="/films">Every film</a><a class="u-chip" href="/">Explore the guide</a><button type="button" class="u-chip" data-share="' + esc(title + (f.verdict ? " Verdict: " + f.verdict + "." : "")) + '">Share this page</button></div></section>';
-  const pic = (f.kind === "long" ? f : long) && has("images/watch/" + (f.kind === "long" ? f.id : long.id) + ".webp") ? ORIGIN + "/og/film-" + (f.kind === "long" ? f.id : long.id) + ".jpg" : "";
-  const image = (pic && ogImage("film-" + (f.kind === "long" ? f.id : long.id))) || (story && ogImage(story.id, cardSig(story.t, story.verdict ? S.verd[story.verdict] : ""))) || roomCard("films");
+  const image = (f.kind === "long" && ogImage("film-" + f.id, cardSig(title, f.verdict))) || (story && ogImage(story.id, cardSig(titleOf(story.id), story.verdict ? S.verd[story.verdict] : ""))) || roomCard("films");
   const desc = clip(text(parts[0] || f.hook || ""), 300);
   const ld = [{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: NAME, item: ORIGIN + "/" }, { "@type": "ListItem", position: 2, name: "Films", item: ORIGIN + "/films" }, { "@type": "ListItem", position: 3, name: title, item: url }] }];
   if (w) ld.push(videoLd(f, w));
@@ -666,7 +686,7 @@ function filmsPage() {
   const series = {}; const outShorts = F.shorts.filter(isOut), own = outShorts.filter(f => f.kind !== "clip"); for (const f of own) (series[f.series] = series[f.series] || []).push(f);
   const body = '<header class="rd-hero"><p class="rd-k">' + live.length + " films · " + outShorts.length + ' shorts</p><h1>Films</h1><p class="rd-p">One mystery at a time. Every claim is weighed on the evidence, every source is named, and the verdict says how sure anyone can be. Each film has a page with its sources and the full story behind it.</p>' +
     '<div class="rd-act"><a class="u-cta" href="/watch.html">Watch the long films</a><button type="button" class="u-chip" data-share="Residual Continuum: the films">Share</button></div>' + followRow("", "films") + "</header>" +
-    (live.length ? '<section class="rd-sec rd-wide" aria-labelledby="rd-lf-h"><p class="rd-k">Deep dives</p><h2 class="rd-h" id="rd-lf-h">The long films</h2><div class="rd-pair">' + live.map(f => filmCard(f, { c: (storyOfFilm(f) || {}).c })).join("") + "</div>" +
+    (live.length ? '<section class="rd-sec rd-wide" aria-labelledby="rd-lf-h"><p class="rd-k">Deep dives</p><h2 class="rd-h" id="rd-lf-h">The long films</h2><div class="rd-films" style="margin-top:14px">' + live.map(f => filmCard(f, { c: (storyOfFilm(f) || {}).c })).join("") + "</div>" +
       (soon.length ? '<div class="rd-more">' + soon.map(f => '<a href="' + filmPath(f) + '"><span class="rd-pl">' + PLAY + "</span><b>" + esc(f.yt_title || f.title) + "</b><small>Coming</small></a>").join("") + "</div>" : "") + "</section>" : "") +
     Object.keys(series).map((s, i) => '<section class="rd-sec rd-wide" aria-labelledby="rd-se-' + i + '"><p class="rd-k">' + series[s].length + ' shorts</p><h2 class="rd-h" id="rd-se-' + i + '">' + esc(s) + '</h2><div class="rd-more" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))">' +
       series[s].map(f => '<a href="' + filmPath(f) + '"><span class="rd-pl">' + PLAY + "</span><b>" + esc(f.title) + "</b><small>" + esc(f.verdict || "") + "</small></a>").join("") + "</div></section>").join("");
