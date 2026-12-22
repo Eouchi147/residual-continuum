@@ -17,6 +17,7 @@
    server, never sent to a page.
 --------------------------------------------------------------------------- */
 import crypto from "node:crypto";
+import { LAND_RULE } from "./_land.js";
 import { chatFree, extractJSON } from "./_models.js";
 import { kv, kvReady, K, kget, kset, dials, setDials, plan, film, nextFilms, nextLong, longFilms, available, farmRuns, readLog, shape, NETS, clip, log, errText, siteUrl } from "./_studio.js";
 
@@ -27,6 +28,7 @@ export const RULES = `House rules for every word you write for Residual Continuu
 - The challenger is presented at their strongest; the mainstream view too. No mockery of anyone.
 - Religions are treated with respect; faith is never rated. Only stones, dates, layers and skies are weighed.
 - Never invent a fact, a number, a name or a source: use only what the film's own data says.
+- ${LAND_RULE}
 - Never mention any email address.
 - Keep each film's verdict in its exact words (Established, Strong evidence, Plausible, Mixed record, Open question, Awaiting evidence, Ruled out).`;
 

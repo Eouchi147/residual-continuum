@@ -33,6 +33,7 @@
  */
 
 import { chatFree, extractJSON } from "./_models.js";
+import { LAND_RULE, landWords } from "./_land.js";
 import { linkKey, seenKeys, isSeen, recoverSources } from "./_seen.js";
 import { checkArticle, capital, imageFits } from "./_check.js";
 import cases from "./cases.json" with { type: "json" };
@@ -171,6 +172,7 @@ A short accurate article is better than a long one. Attribute claims ("the team 
 language: no "proves", "proof", "undeniable", "definitely", "irrefutable". No em dashes. Treat
 every religion and culture with respect and never rate matters of faith. Plain text only, no
 HTML, no markdown. Never write any email address or personal contact detail.
+${LAND_RULE}
 If a detail is not in the material, simply leave it out: do not write about what the source
 fails to say. Keep all caveats for the "doesnt_show" field and at most one paragraph of the body.
 Write for a curious reader on a phone: every paragraph should make them want the next one.`;
@@ -284,6 +286,9 @@ ${plain ? PLAIN_SHAPE : JSON_SHAPE}` }],
     json: !plain,
     parse: (t) => checkArticle(shapeArticle(plain ? parseLabelled(t) : extractJSON(t), story.text.length), material(item, story, refs)),
   });
+  /* the land's name, whatever the model or its source called it (api/_land.js) */
+  for (const k of ["title", "kicker", "dek", "doesnt_show", "settle"]) value[k] = landWords(value[k]);
+  value.body = value.body.map(landWords);
   return value;
 }
 

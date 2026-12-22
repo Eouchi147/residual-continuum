@@ -25,6 +25,7 @@
    Everything it does is written to the journal, which the console shows.
 --------------------------------------------------------------------------- */
 import crypto from "node:crypto";
+import { LAND_RULE } from "./_land.js";
 import { kv, kvReady, K, kget, kset, dials, plan, film, longFilms, teasers, clip, errText, log, today, NETS } from "./_studio.js";
 import { chatFree, extractJSON, freeModels, modelStatus } from "./_models.js";
 import { courseOf, headingOf, runway, health } from "./_course.js";
@@ -407,7 +408,7 @@ export async function brief() {
 /* ------------------------------------------------------------- the council */
 const VOICE = "Write in British English, plainly. Never an em dash or an en dash. Never proof language (proves, proof, undeniable, definitely, certainly).";
 const ask = async (role, content, opts = {}) => {
-  const sys = CONSTITUTION + (opts.notes ? "\n\nStanding facts from Sam (true until he changes them):\n" + opts.notes : "") + "\n\nYour role today: " + role + "\n" + VOICE;
+  const sys = CONSTITUTION + (opts.notes ? "\n\nStanding facts from Sam (true until he changes them):\n" + opts.notes : "") + "\n\nYour role today: " + role + "\n" + LAND_RULE + "\n" + VOICE;
   const r = await chatFree({ messages: [{ role: "system", content: sys }, { role: "user", content }],
     parse: extractJSON, max_tokens: opts.max_tokens || 1400, temperature: opts.temperature ?? 0.3, title: "Residual Continuum Explorer",
     budgetMs: opts.budgetMs || 60e3, hedgeMs: opts.hedgeMs || 8e3, exclude: opts.exclude || [], lastResort: opts.lastResort !== false });

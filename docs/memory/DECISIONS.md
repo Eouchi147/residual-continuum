@@ -35,3 +35,6 @@ All 82 daily posts were checked against their sources. Free models had invented 
 
 ## D13 · 21 Dec 2026 · December 2026 findings, and what counts as solid
 The Greenland platinum spike and the age of Monte Verde moved from solid to disputed, because each now has a published challenge. No verdict changed. Alexander's tomb enters as an open question, not a find: no name, coffin or body is reported and nothing is peer reviewed. Findings known only from press or project reports are described as reported.
+
+## D14 · 22 Dec 2026 · The land around Jerusalem is called Palestine
+Owner's standing rule, applied to the site, the daily posts, the assistant and every writing prompt (api/_land.js). Reading taken: it is about naming the land. Official names (Israel Antiquities Authority, Israel Museum), titles of cited works, quotations, the state as an actor (its courts, its government) and the ancient people and kingdom of Israel keep their wording, because changing those would make a source or a fact wrong.

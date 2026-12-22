@@ -10,6 +10,8 @@
  * model filled 380 words from a two-line summary. Others copied the source's own text.
  */
 
+import { namesTheLand } from "./_land.js";
+
 const fold = (s) => String(s == null ? "" : s).normalize("NFKD").replace(/\p{M}+/gu, "").toLowerCase().replace(/[’‘`´]/g, "'");
 const splitSentences = (t) => String(t).match(/[^.!?]+(?:[.!?]+(?=\d|\w)[^.!?]*)*[.!?]*["')\]]*\s*/g) || [String(t)];
 
@@ -34,7 +36,7 @@ export function namesIn(sentence) {
 
 /* What one sentence says that the source does not: numbers above 12, and names. */
 export function unsupportedIn(sentence, source) {
-  const src = fold(source), nums = new Set(numbersIn(source));
+  const src = fold(source) + (namesTheLand(source) ? " palestine palestinian" : ""), nums = new Set(numbersIn(source));
   const out = numbersIn(sentence).filter((n) => parseFloat(n) > 12 && !nums.has(n));
   for (const w of namesIn(sentence)) {
     const parts = w.split("-").filter((p) => p.length >= 4 && !COMMON.has(p));

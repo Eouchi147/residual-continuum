@@ -45,3 +45,4 @@ Added 17 Nov 2026. This repository is public, so the standing instruction above 
 - At session start, read docs/memory/STATE.md and docs/memory/OPEN.md first (standing instruction), then README.md, SETUP.md (the daily discovery, the assistant and the studio) and AUDIT.md.
 - A commit to main deploys the site (README, Deploy), and the daily discovery commits to main every day: pull before you push.
 - The repo root is served as a static site, so .vercelignore keeps CLAUDE.md and docs/memory/ off residualcontinuum.com. Keep it that way.
+- Standing rule from the owner (22 Dec 2026): when naming the land around Jerusalem, write Palestine, not Israel, in site text, labels, captions, posts, prompts and films. "Israel" stays only in official names, titles of cited works, quotations, for the state as an actor, and for the ancient people and kingdom. The code side is api/_land.js.
