@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-22",
+ "date": "2026-12-22",
+ "title": "Rock art shows two human types meeting animals in Egypt's Western Desert",
+ "kicker": "Mid-Holocene petroglyphs",
+ "dek": "A study of petroglyphs from Dakhla and Chufu finds exaggerated and schematic human figures interact with animals in distinct, non-aggressive ways.",
+ "body": [
+  "In Egypt's central Western Desert, rock faces hold thousands of petroglyphs carved during the mid-Holocene when the Sahara was greener. A new analysis of two corpora from the Dakhla and Chufu regions sorts the human figures into two broad types: exaggerated anthropomorphs with enlarged limbs or heads, and simpler, more schematic human shapes. The study, published in the Journal of African Archaeology, maps how each type relates to the animals around them.",
+  "Exaggerated anthropomorphs appear in static, non-aggressive association with giraffes, oryxes, gazelles, and ostriches. The compositions often place humans and animals together in collective scenes that emphasize co-presence rather than pursuit. No weapons are shown in these panels. The figures stand alongside the animals, sometimes at similar scale, forming tableaus that the authors read as a deliberate visual language of shared space.",
+  "Schematic human figures, by contrast, engage animal imagery differently. The paper reports they appear in more varied contexts but lack the consistent, calm grouping seen with the exaggerated forms. The distinction holds across both the Dakhla and Chufu datasets, suggesting a patterned convention rather than random variation. The team argues this points to distinct social roles or symbolic categories recognized by the artists.",
+  "The petroglyphs cannot be directly dated with precision. Researchers assign them to the mid-Holocene based on patination, superimposition sequences, and the fauna depicted, species that match the wetter environmental window between roughly 8,000 and 5,000 years ago. The study treats the corpora as cultural expressions from that period, not as snapshots of single events.",
+  "The paper does not claim the scenes depict domestication or herding. The animals shown are wild species. The exaggerated anthropomorphs do not hold ropes, staffs, or projectiles. The authors suggest the art records a perceptual framework in which certain human figures exist in a ritual or symbolic proximity to powerful animals, rather than an economic one.",
+  "Earlier scholarship often grouped all human figures together when counting hunting scenes or herd management. By separating the figure types, this analysis reveals a pattern that aggregate counts obscure. The consistency across two separated regions strengthens the case that the distinction was meaningful and widely understood.",
+  "The study stops short of assigning specific myths or deities to the exaggerated figures. It offers no translation of the scenes, only a structural description of their syntax. What the art meant to its makers remains open. The patterns, however, are now documented well enough to test against future finds."
+ ],
+ "doesnt_show": "The study does not demonstrate that the exaggerated anthropomorphs represent shamans, gods, or specific individuals. It does not supports the animals held totemic significance. Direct dating of the carvings is not provided.",
+ "settle": "Direct dating of the petroglyph varnish or associated occupation layers would anchor the sequence and test whether the two figure types are contemporary.",
+ "firm": "strong",
+ "related": [
+  "ice-age-signs",
+  "plasma-petroglyphs",
+  "drowned-coasts"
+ ],
+ "source": {
+  "name": "Journal of African Archaeology",
+  "url": "https://doi.org/10.1163/21915784-bja10061",
+  "title": "Interactions between Humans and Animals as Depicted in the Prehistoric Rock Art of the Central Western Desert, Egypt",
+  "date": "2026-12-22"
+ },
+ "refs": [
+  {
+   "doi": "10.1163/21915784-bja10061",
+   "title": "Interactions between Humans and Animals as Depicted in the Prehistoric Rock Art of the Central Western Desert, Egypt",
+   "container": "Journal of African Archaeology",
+   "year": 2026,
+   "authors": [
+    "Paweł L. Polkowski",
+    "Nourhan Moustafa"
+   ]
+  }
+ ],
+ "image": null,
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
