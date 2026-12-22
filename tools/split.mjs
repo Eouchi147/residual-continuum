@@ -164,8 +164,9 @@ if(R.v[h[0]]){get("r/"+h[0]+".html?v="+R.v[h[0]]);if(h[1]&&h[0]!=="reads"&&/^[\\
 const hidden=['.git','.github','.vercel','.vercelignore','.gitignore','.claude','node_modules','api','tools','vercel.json']
   .concat(fs.existsSync(path.join(ROOT,'.vercelignore'))?read('.vercelignore').split('\n').map(l=>l.trim().replace(/^\/|\/$/g,'')).filter(l=>l&&l[0]!=='#'):[]);
 fs.rmSync(OUT,{recursive:true,force:true}); fs.mkdirSync(OUT,{recursive:true});
-fs.cpSync(ROOT,OUT,{recursive:true,filter:from=>{ const rel=path.relative(ROOT,from).split(path.sep).join('/');
-  return from!==OUT&&!hidden.some(h=>rel===h||rel.startsWith(h+'/')); }});
+/* one entry at a time, because dist/ sits inside the folder being copied */
+const served=from=>{ const rel=path.relative(ROOT,from).split(path.sep).join('/'); return from!==OUT&&!hidden.some(h=>rel===h||rel.startsWith(h+'/')); };
+for(const f of fs.readdirSync(ROOT)) if(served(path.join(ROOT,f))) fs.cpSync(path.join(ROOT,f),path.join(OUT,f),{recursive:true,filter:served});
 try{
   const r=split();
   for(const f in r.files){ const to=path.join(OUT,f); fs.mkdirSync(path.dirname(to),{recursive:true}); fs.writeFileSync(to,r.files[f]); }
