@@ -6400,7 +6400,7 @@ document.addEventListener('click',function(ev){
     var g=document.getElementById('case-cats'); if(g){ try{g.scrollIntoView({behavior:RM.matches?'auto':'smooth',block:'center'});}catch(e){} } });
     return; }
   var a=ev.target.closest&&ev.target.closest('[data-age]');
-  if(a){ window.openItem('timeline',a.getAttribute('data-age')); }
+  if(a&&/^age-/.test(a.getAttribute('data-age'))) window.openItem('timeline',a.getAttribute('data-age'));   /* the ages, not the years on the Faiths record */
 });
 /* ------------------------------------------- wonders: drawings and data */
 (function(){
