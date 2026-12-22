@@ -29,3 +29,6 @@ The 1,700-entry bibliography moved to t/sources.html and loads when the method r
 
 ## D11 · 17 Dec 2026 · Footer credit for Busier.ca
 The owner asked for a "Website by Busier.ca" link on all his websites. It is the last small link in each room footer of index.html (26 footers, class ft-fix) and in the nav of watch.html, a normal link to https://busier.ca. Nothing else changed.
+
+## D20 · 22 Dec 2026 · Twelve New Evidence shorts go first in the posting queue
+The owner approved the twelve films with the new narrators and their captions. They sit at the front of studio/plan.json (codes 17.01 to 17.12); everything else moved down by twelve, in the same order. The films are in rc-render's films release. How they are made: rc-render, shorts/HOWTO.md.
