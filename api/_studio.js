@@ -256,18 +256,26 @@ export function baseText(f) {
 }
 /* Each network gets its own words. The plan's caption already carries the
    verdict; the sources and the link are added where a network can hold them. */
+/* A film's own address: its story when the site has one, else its own page (api/page.js, /v/<code>).
+   ?from= lets the visit counter say which network sent the reader. */
+const codeOf = f => String((f && f.kind === "teaser" ? (longFilms().find(l => l.id === f.long) || {}).code : f && f.code) || "").trim();
+const pageOf = (f, from) => { const c = codeOf(f); return c ? siteUrl() + "/v/" + encodeURIComponent(c) + (from ? "?from=" + from : "") : siteUrl(); };
+/* the caption's own "residualcontinuum.com" becomes that address too, short enough to type */
+const ownSite = (s, f) => { const c = codeOf(f); return String(s).replace(/\bresidualcontinuum\.com\b(?!\/)/g, SITE() + (c ? "/v/" + c : "")); };
+const FROM = { youtube: "yt", facebook: "fb", threads: "threads", bluesky: "bluesky", pinterest: "pinterest" };
+
 export function shape(f, net, custom) {
   if (f && (f.kind === "long" || f.kind === "teaser" || f.kind === "clip")) return shapeLong(f, net, custom);
-  const link = siteUrl();
+  const link = pageOf(f, FROM[net]);
   const tags = tagsOf(f);
-  const cap = String(custom || baseText(f)).replace(/\bresidualcontinuum\.com\b/g, SITE());
+  const cap = ownSite(custom || baseText(f), f);
   const src = f.sources ? "Sources: " + f.sources : "";
   switch (net) {
     case "youtube": {
       let t = String(f.title || f.hook).replace(/\s+/g, " ").trim();
       const tail = " #Shorts";
       if (t.length + tail.length > 100) t = clip(t, 100 - tail.length);
-      return { title: t + tail, description: [cap, src, "Every case, with its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900),
+      return { title: t + tail, description: [cap, src, "The story and its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900),
                tags: [...new Set(["Residual Continuum", "history", "archaeology", ...tags.map(x => x.slice(1))])].slice(0, 15) };
     }
     case "facebook": return { text: [cap, src, link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 5000) };
@@ -302,14 +310,14 @@ export function shape(f, net, custom) {
    filled in when the teaser or clip is sent, from wherever the long film went
    out on YouTube. */
 function shapeLong(f, net, custom) {
-  const link = siteUrl(), tags = tagsOf(f);
-  const cap = String(custom || f.caption || "").replace(/\bresidualcontinuum\.com\b/g, SITE());
+  const link = pageOf(f, FROM[net]), tags = tagsOf(f);
+  const cap = ownSite(custom || f.caption || "", f);
   const src = f.kind === "clip" && f.sources ? "Sources (the full film): " + f.sources : "";
   const ytTags = [...new Set(["Residual Continuum", "history", "archaeology", "documentary", ...tags.map(x => x.slice(1))])].slice(0, 15);
   if (f.kind === "long") {
     switch (net) {
       case "youtube": return { title: clip(String(f.yt_title || f.title).replace(/\s+/g, " ").trim(), 100),
-                               description: [String(f.description || cap).trim(), tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900), tags: ytTags };
+                               description: [String(f.description || cap).trim(), "The story and its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900), tags: ytTags };
       case "facebook": return { title: clip(String(f.yt_title || f.title), 250), text: [String(f.description || cap).trim(), link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 5000) };
       case "x": return { text: clip(String(f.yt_title || f.title) + ". Verdict: " + f.verdict + ".", 240) };
       default: return { text: [cap, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };
@@ -319,7 +327,7 @@ function shapeLong(f, net, custom) {
     case "youtube": {
       let t = String(f.title || f.hook).replace(/\s+/g, " ").trim(); const tail = " #Shorts";
       if (t.length + tail.length > 100) t = clip(t, 100 - tail.length);
-      return { title: t + tail, description: [cap, "Watch the full deep dive: {long_url}", src, "Every case, with its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900), tags: ytTags };
+      return { title: t + tail, description: [cap, "Watch the full deep dive: {long_url}", src, "The story and its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900), tags: ytTags };
     }
     case "instagram": return { text: [cap, "The full deep dive is on our YouTube channel: link in bio.", tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };
     case "tiktok": return { text: [f.kind === "clip" ? cap : String(f.title), "The full deep dive is on our YouTube channel, Residual Continuum.", tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };
