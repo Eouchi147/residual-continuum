@@ -32,3 +32,6 @@ The owner asked for a "Website by Busier.ca" link on all his websites. It is the
 
 ## D12 · 21 Dec 2026 · The admin is one simple dashboard
 The nine-room console became three pages (Today, Films, Results) plus Settings and an Ask panel. Today leads with one list of everything that waits for the owner, built in api/_pilot.js (needsYou). Nothing records which old tools were used, so the kept set is a judgement: posting, approving, fixing, films, results, connections. Left off the pages, with their code still running: the AI's journal, playbook, experiments, trend radar, weekly review, the daily comment drafts and the follow-and-join list. The poster (api/_poster.js, api/_nets.js) is untouched. TikTok's by-hand panel, the YouTube test upload and the policy line stay, because the platforms' reviews of the app rely on them. Reason: the owner found the console very complicated and asked for a renewal, not a reskin. Source: the owner's message of 21 Dec 2026.
+
+## D13 · 22 Dec 2026 · None of the old admin tools come back
+Asked which of the tools left off the dashboard to restore, the owner chose "None, keep it simple". This confirms the set in D12. Source: the owner's answer of 22 Dec 2026.
