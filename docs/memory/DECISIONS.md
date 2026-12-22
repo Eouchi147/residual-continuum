@@ -38,3 +38,6 @@ The Greenland platinum spike and the age of Monte Verde moved from solid to disp
 
 ## D14 · 22 Dec 2026 · The land around Jerusalem is called Palestine
 Owner's standing rule, applied to the site, the daily posts, the assistant and every writing prompt (api/_land.js). Reading taken: it is about naming the land. Official names (Israel Antiquities Authority, Israel Museum), titles of cited works, quotations, the state as an actor (its courts, its government) and the ancient people and kingdom of Israel keep their wording, because changing those would make a source or a fact wrong.
+
+## D20 · 22 Dec 2026 · Twelve New Evidence shorts go first in the posting queue
+The owner approved the twelve films with the new narrators and their captions. They sit at the front of studio/plan.json (codes 17.01 to 17.12); everything else moved down by twelve, in the same order. The films are in rc-render's films release. How they are made: rc-render, shorts/HOWTO.md.
