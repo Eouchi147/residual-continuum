@@ -310,6 +310,14 @@ body.rd{margin:0;padding:0 0 calc(40px + env(safe-area-inset-bottom));background
 .rd-film--short.is-playing .rd-film-pic{aspect-ratio:9/16;width:min(100%,calc(82vh * .5625));margin:0 auto}
 .rd-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .rd-room .page{animation:none;padding-top:8px}
+/* the scroll stories keep their text here; the moving scene stays in the guide */
+.rd-room .sy-stage,.rd-room .gz-cue{display:none}
+.rd-room .sy-in{display:block;max-width:760px;margin:0 auto;padding:0 20px}
+.rd-room .sy-intro{min-height:0;padding:36px 0 12px;display:block}
+.rd-room .sy-steps .sy-st,.rd-room .sy-steps .sy-st:last-child{min-height:0;padding:26px 0}
+.rd-room .sy-st .gz-card>*{opacity:1!important;transform:none!important}
+.rd-room a:has(>*),.rd-room a:has(>*) *{text-decoration:none}
+.rd-room .gl-e[hidden]{display:none}
 .rd-films{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;align-items:stretch}
 .rd-films .rd-film{grid-template-columns:minmax(0,1fr)!important;align-content:start}
 .rd-films .rd-film .rd-film-tx{padding:16px 18px 20px}
@@ -430,7 +438,16 @@ if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es
 /* the guide's own buttons, inside a room drawn as a page */
 var GO=__GO__,KP={"case":"case",marvel:"wonder",person:"person",age:"age",le:"earth",book:"witness",faith:"faith"};
 window.go=function(v){location.href=GO[v]||"/#"+v};window.openItem=function(v,id){var m=/^([a-z]+)-(.+)$/.exec(id);location.href=m&&KP[m[1]]?"/"+KP[m[1]]+"/"+m[2]:"/#"+v+"/"+id};
-window.gdThread=function(){location.href="/#threads"};window.gdJump=function(id){var e=d.getElementById(id);if(e)e.scrollIntoView({behavior:RM?"auto":"smooth"})};
+function jump(e){if(e)e.scrollIntoView({behavior:RM?"auto":"smooth",block:"start"});return !!e}
+window.gdThread=function(t){if(!jump(d.getElementById("thread-"+t)))location.href="/read/threads#thread-"+t};window.gdJump=function(id){jump(d.getElementById(id))};
+var RD=$(".rd-room");if(RD){
+ RD.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest(".gd-sp,[data-gd-open],[data-read],[data-fix]");if(!t)return;
+  if(t.classList.contains("gd-sp"))jump($$(".gd-ch",RD)[$$(".gd-sp",RD).indexOf(t)]);
+  else if(t.hasAttribute("data-gd-open")){var o=t.getAttribute("data-gd-open").split("|");openItem(o[0],o[1])}
+  else if(t.hasAttribute("data-read"))location.href=t.getAttribute("data-read")==="read-1"?"/read/the-deluge-horizon":"/read/monumental-aftermath";
+  else location.href="/#corrections"});
+ RD.addEventListener("keydown",function(e){var t=e.target;if((e.key==="Enter"||e.key===" ")&&t.classList&&t.classList.contains("gd-dot")){e.preventDefault();t.dispatchEvent(new MouseEvent("click",{bubbles:true}))}});
+ var gq=$("#gl-q");if(gq)gq.addEventListener("input",function(){var q=gq.value.trim().toLowerCase();$$(".gl-e",RD).forEach(function(x){x.hidden=!!q&&x.textContent.toLowerCase().indexOf(q)<0})})}
 window.flip=function(id,b){var f=d.getElementById(id);if(!f)return;var on=!f.classList.contains("flipped");f.classList.toggle("flipped",on);b.setAttribute("aria-pressed",String(on));b.textContent=on?"Flip back":"Flip it"};
 function copy(t,done){function fb(){var a=d.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.position="fixed";a.style.opacity="0";d.body.appendChild(a);a.select();try{d.execCommand("copy")}catch(e){}d.body.removeChild(a);done()}
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(done,fb);else fb()}
@@ -641,6 +658,8 @@ function readPage(slug) {
   const S = site(), r = readOf(slug); if (!r) return null;
   const url = ORIGIN + "/read/" + slug;
   const html = r.html.replace(/<button type="button"([^>]*?) onclick="openItem\('([a-z]+)','([a-z0-9-]+)'\)"([^>]*)>([\s\S]*?)<\/button>/g, (m, a, v, id, b, inner) => S.cards[id] && !/<(button|a)\b/.test(inner) ? "<a" + a + ' href="' + S.cards[id].path + '"' + b + ">" + inner + "</a>" : m)
+    .replace(/href="#bib-/g, 'href="/#bib-')
+    .replace(/<label class="src-find">[\s\S]*?<\/label>\s*<div class="src-groups"[\s\S]*?<p class="src-wait">[\s\S]*?<\/p><\/div>/, '<p><a class="u-chip" href="/#method">Search every source in the guide</a></p>')
     .replace(/<a([^>]*?) href="#([a-z]+)" onclick="go\('[a-z]+'\);return false;"/g, (m, a, v) => "<a" + a + ' href="' + viewPath(v) + '"');
   const body = '<div class="rd-room">' + (r.long ? '<h1 class="rd-only">' + esc(r.title) + "</h1>" : "") + html + "</div>" +
     '<section class="rd-sec rd-wrap" aria-labelledby="rd-mo-h"><p class="rd-k">Keep reading</p><h2 class="rd-h" id="rd-mo-h">More from the guide</h2><div class="rd-act">' +
