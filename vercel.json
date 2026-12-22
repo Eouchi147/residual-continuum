@@ -1,5 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node tools/split.mjs",
+  "outputDirectory": "dist",
   "crons": [
     {
       "path": "/api/draft",
@@ -150,7 +152,7 @@
       ]
     },
     {
-      "source": "/t/(.*)",
+      "source": "/(t|r)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
