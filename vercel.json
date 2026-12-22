@@ -185,9 +185,6 @@
     "api/page.js": {
       "maxDuration": 15,
       "includeFiles": "{index.html,index.full.html,watch.html,t/*.html,blog/**,studio/plan.json,og/cards.json}"
-    },
-    "api/follow.js": {
-      "maxDuration": 10
     }
   },
   "fluid": true,

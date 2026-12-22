@@ -1,7 +1,7 @@
 /* Residual Continuum · where to follow, and which story a film belongs to
    ===========================================================================
-   Shared by api/page.js (the pages with their own address) and
-   api/follow.js (the list the main site reads).
+   Used by api/page.js, for the pages with their own address and for the list
+   the main site reads (paths.js, /api/page?k=ways).
 
    THE ACCOUNTS. A network is shown on the site only when it has a public
    address here. Two ways to give one:

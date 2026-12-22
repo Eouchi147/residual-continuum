@@ -84,7 +84,7 @@ function site() {
       k: pick("card-k"), t: pick("xp-t"), s: pick("xp-s"),
       img: unesc((/data-img="([^"]*)"/.exec(inner) || [])[1] || ""),
       /* a rating is shown only where the site itself rates: never on a faith, a person or an age */
-      verdict: vd && kind !== "faith" ? vd[1] : "",
+      verdict: vd && kind !== "faith" ? vd[1] : "", on: stamp ? text((/<span class="vs-on">([\s\S]*?)<\/span>/.exec(stamp[2]) || [])[1]) : "",
       stamp: stamp ? text(stamp[2].replace(/<span class="vs-on">[\s\S]*?<\/span>/, "")) : "",
     };
     order.push(id);
@@ -114,6 +114,12 @@ function bodyOf(id) {
 /* the full title, as the story itself gives it (a card may shorten it) */
 const TITLES = {};
 const titleOf = id => TITLES[id] || (TITLES[id] = text((/<h2 class="sh-t"[^>]*>([\s\S]*?)<\/h2>/.exec(bodyOf(id)) || [])[1]) || site().cards[id].t);
+
+/* A stamp on this site rates one stated claim, never a text, a faith or a person. So a verdict leaves the story
+   (in a list, a share picture, a link preview) only when the story states the claim it rates, and with that claim. */
+const CLAIMS = {};
+const claimOf = id => id in CLAIMS ? CLAIMS[id] : (CLAIMS[id] = text((/<p class="sh-claim">([\s\S]*?)<\/p>/.exec(bodyOf(id)) || [])[1]).replace(/^What the stamp rates:\s*/i, ""));
+const ratedOf = id => { const c = site().cards[id]; return c && c.verdict && claimOf(id) ? site().verd[c.verdict] || "" : ""; };
 
 /* ----------------------------------------------------- the daily discovery */
 let BLOG = null;
@@ -177,23 +183,33 @@ const ytOf = f => {
 /* out anywhere yet? Unknown (no store) counts as out, so nothing disappears when the store is away */
 const isOut = f => f.kind === "long" ? !!ytOf(f) : (outNow() ? !!outOf(f) : true);
 
+/* the film a story leads with: the long one, else one that plays here */
+const mainFilm = id => { const l = filmsOfStory(id).filter(isOut); return l.find(f => f.kind === "long") || l.find(ytOf) || l[0] || null; };
+/* what the main site asks for once: where to follow, and each story's film */
+function ways() {
+  const out = {};
+  for (const id of site().order) { const f = mainFilm(id), w = ytOf(f); if (f) out[id] = { i: f.id, t: f.yt_title || f.title, k: f.kind || "short", ...(w ? { v: w.vid } : {}), ...(w && w.len ? { l: w.len } : {}) }; }
+  return { line: FOLLOW_LINE, nets: SOCIAL.filter(s => s.url).map(s => ({ net: s.net, label: s.label, url: s.url, icon: NET_ICON[s.net] })), films: out };
+}
+
 /* ----------------------------------------------------------- share pictures */
 let CARDS = null;
 function ogImage(id, sig) {
   if (!CARDS) { try { CARDS = JSON.parse(read("og/cards.json")); } catch { CARDS = {}; } }
-  /* a card carries the title and the verdict as a picture: it is used only while both still match the site */
+  /* a card carries the title and the verdict as a picture: it is used only while its words still match the site */
   const c = CARDS[id];
   if (c && (!sig || c.sig === sig)) return ORIGIN + "/og/" + c.file;
   return "";
 }
-export const cardSig = (title, verdict) => sha(title + "|" + (verdict || "")).slice(0, 10);
+const cardSig = (...words) => sha(words.map(w => w || "").join("|")).slice(0, 10);
+const storySig = id => { const c = site().cards[id]; const v = ratedOf(id); return cardSig(titleOf(id), v, v && claimOf(id), c.k); };
 /* everything a share picture is drawn for, for tools/share-cards.mjs */
 export function shareList() {
   const S = site(), out = [{ id: "default", kind: "home", kicker: "A reference on the deep human past", title: "History is older and stranger than you were taught", plate: "start" }];
-  for (const [k, K] of Object.entries(KINDS)) out.push({ id: "room-" + K.room, kind: "room", kicker: S.byKind[k].length + " " + K.many.toLowerCase(), title: (S.views[K.view] || {}).title || K.many, plate: K.view });
+  for (const [k, K] of Object.entries(KINDS)) out.push({ id: "room-" + K.room, kind: "room", kicker: "A room of the guide", title: (S.views[K.view] || {}).title || K.many, plate: K.view });
   out.push({ id: "room-daily", kind: "room", kicker: "Every morning", title: (S.views.dispatches || {}).title || "The daily discovery", plate: "dispatches" });
   out.push({ id: "room-films", kind: "room", kicker: "Short films and deep dives", title: "Every mystery, weighed on the evidence", plate: "films", play: true });
-  for (const id of S.order) { const c = S.cards[id], v = c.verdict ? S.verd[c.verdict] || "" : ""; out.push({ id, kind: c.kind, kicker: KINDS[c.kind].one + (c.k ? " · " + c.k : ""), title: titleOf(id), sub: v ? "" : c.s, v: c.verdict, verdict: v, verd: S.verd, sig: cardSig(titleOf(id), v) }); }
+  for (const id of S.order) { const c = S.cards[id], v = ratedOf(id); out.push({ id, kind: c.kind, kicker: KINDS[c.kind].one + (c.k ? " · " + c.k : ""), title: titleOf(id), sub: v ? "" : c.s, claim: v ? claimOf(id) : "", v: v ? c.verdict : "", verdict: v, verd: S.verd, sig: storySig(id) }); }
   for (const f of films().long) { const t = f.yt_title || f.title, v = Object.keys(S.verd).find(k => S.verd[k] === f.verdict) || (/^Awaiting/.test(f.verdict || "") ? "unsupported" : ""); out.push({ id: "film-" + f.id, kind: "film", kicker: "The film · " + f.series, title: t, v, verdict: f.verdict || "", verd: S.verd, story: (storyOfFilm(f) || {}).id || "", play: true, sig: cardSig(t, f.verdict) }); }
   return out;
 }
@@ -478,7 +494,7 @@ function shell(o) {
 /* --------------------------------------------------------------- one card */
 function cardHtml(c, big) {
   const S = site(), K = KINDS[c.kind];
-  const v = c.verdict ? (S.verd[c.verdict] || c.stamp) : "";
+  const v = ratedOf(c.id) ? (c.on || "The claim:") + " " + ratedOf(c.id) : "";
   return '<a class="rd-card' + (big ? " rd-card--big" : "") + '" href="' + c.path + '" style="--c:var(' + c.c + ')">' +
     (c.img ? '<i class="rd-card-bg" data-bg-img="' + esc(c.img) + '" aria-hidden="true"></i>' : "") +
     (v ? "<em>" + esc(v) + "</em>" : "") + "<small>" + esc(K.one + (c.k ? " · " + c.k : "")) + "</small><b>" + esc(c.t) + "</b>" +
@@ -512,9 +528,9 @@ function storyPage(kind, slug) {
   const url = ORIGIN + c.path, view = S.views[K.view] || {};
   const title = titleOf(id);
   const sum = text((/<p class="sh-s">([\s\S]*?)<\/p>/.exec(b) || [])[1]) || c.s;
-  const claim = text((/<p class="sh-claim">([\s\S]*?)<\/p>/.exec(b) || [])[1]).replace(/^What the stamp rates:\s*/i, "");
+  const claim = claimOf(id);
   const q = text((/<p class="v4-q">([\s\S]*?)<\/p>/.exec(b) || [])[1]);
-  const verdict = c.verdict ? (S.verd[c.verdict] || "") : "";
+  const verdict = ratedOf(id);
   const upd = /\(updated (\d{1,2}) ([A-Z][a-z]+) (\d{4})\)/.exec(b);
   const modified = upd && MONTHS.indexOf(upd[2]) >= 0 ? upd[3] + "-" + String(MONTHS.indexOf(upd[2]) + 1).padStart(2, "0") + "-" + upd[1].padStart(2, "0") : "";
   /* the same body the story sheet shows, with its links turned into addresses */
@@ -523,11 +539,11 @@ function storyPage(kind, slug) {
     .replace(/<a href="#([a-z]+)" onclick="go\('[a-z]+'\);return false;">/g, '<a href="/#$1">')
     .replace(/<span class="cite-u">[^<]*<\/span>/g, '<span class="cite-u">' + esc(url) + "</span>")
     .replace(/<button type="button" class="chip" data-fix>[^<]*<\/button>/g, '<a class="chip" href="/#' + K.view + "/" + id + '">Report an error</a>');
-  const fl = filmsOfStory(id).filter(isOut), main = fl.find(f => f.kind === "long") || fl.find(ytOf) || fl[0];
+  const fl = filmsOfStory(id).filter(isOut), main = mainFilm(id);
   const peers = S.byKind[kind], i = peers.indexOf(id), prev = S.cards[peers[i - 1]], next = S.cards[peers[i + 1]] || S.cards[peers[0]];
   /* three more from the same room, spread out so the links between stories reach every one of them */
   const more = []; for (let k = 1; more.length < 3 && k < peers.length; k++) { const x = S.cards[peers[(i + k * 7 + 3) % peers.length]]; if (x && x !== c && x !== next && x !== prev && !more.includes(x)) more.push(x); }
-  const shareText = verdict ? title + " Verdict: " + verdict + "." : title;
+  const shareText = verdict ? title + ". " + (c.on || "The claim:") + " " + verdict.toLowerCase() + "." : title;
   const filmSec = main ? '<section class="rd-sec rd-wrap" id="film" aria-labelledby="rd-film-h"><p class="rd-k">Watch</p><h2 class="rd-h" id="rd-film-h">' + (main.kind === "long" ? "The film of this story" : "This story on film") + "</h2>" +
     filmCard(main, { c: c.c, play: true }) + onNets(main) +
     (fl.length > 1 ? '<div class="rd-more">' + fl.filter(f => f !== main).slice(0, 4).map(f => '<a href="' + filmPath(f) + '"><span class="rd-pl">' + PLAY + "</span><b>" + esc(f.title) + "</b><small>" + (f.kind === "long" ? "Film" : "Short") + "</small></a>").join("") + "</div>" : "") + "</section>" : "";
@@ -539,8 +555,7 @@ function storyPage(kind, slug) {
     '<div class="rd-act"><a class="u-cta" href="/#' + K.view + "/" + id + '">Open this in the full guide</a><a class="u-chip" href="/' + K.room + '">All ' + esc(K.many.toLowerCase()) + '</a><button type="button" class="u-chip" data-share="' + esc(shareText) + '">Share this page</button></div></section>' +
     '<section class="rd-sec rd-wrap" aria-labelledby="rd-fo-h"><p class="rd-k">Follow</p><h2 class="rd-h" id="rd-fo-h">A new find every day</h2>' + followRow("", "story") + "</section>";
   const desc = sum || claim || view.desc || "";
-  const sig = cardSig(title, verdict);
-  const image = ogImage(id, sig) || roomCard(K.room);
+  const image = ogImage(id, storySig(id)) || roomCard(K.room);
   const ld = [{
     "@context": "https://schema.org", "@type": "Article", "@id": url + "#article", mainEntityOfPage: url, url,
     headline: clip(title, 110), description: desc, image: [image], inLanguage: "en",
@@ -557,8 +572,8 @@ function storyPage(kind, slug) {
   const w = main && ytOf(main);
   if (w) ld.push(videoLd(main, w));
   return shell({
-    path: c.path, title: clip(title, 70) + " · " + NAME, ogTitle: title, desc, ogDesc: verdict ? "Verdict: " + verdict + ". " + desc : desc,
-    image, imageAlt: title + (verdict ? ". Verdict: " + verdict : ""), type: "article", ld, shareText,
+    path: c.path, title: clip(title, 70) + " · " + NAME, ogTitle: title, desc, ogDesc: verdict ? "The claim: " + claim + " Verdict: " + verdict + "." : desc,
+    image, imageAlt: title + (verdict ? ". The claim: " + claim + " Verdict: " + verdict + "." : ""), type: "article", ld, shareText,
     crumbs: [[view.label || K.many, "/" + K.room], [clip(title, 60)]], guide: "/#" + K.view + "/" + id, guideLabel: "Open in the guide", body,
     head: modified ? '<meta property="article:modified_time" content="' + modified + '"><meta property="article:section" content="' + esc(K.many) + '">' : '<meta property="article:section" content="' + esc(K.many) + '">',
   });
@@ -672,7 +687,7 @@ function filmPage(id) {
     (siblings.length ? '<section class="rd-sec rd-wrap" aria-labelledby="rd-sb-h"><p class="rd-k">' + esc(f.series || "More") + '</p><h2 class="rd-h" id="rd-sb-h">' + (f.kind === "long" ? "Chapters as short films" : "More from this series") + '</h2><div class="rd-more">' + siblings.map(x => '<a href="' + filmPath(x) + '"><span class="rd-pl">' + PLAY + "</span><b>" + esc(x.title) + "</b><small>" + esc(x.verdict || "") + "</small></a>").join("") + "</div></section>" : "") +
     '<section class="rd-sec rd-wrap" aria-labelledby="rd-fo-h"><p class="rd-k">Follow</p><h2 class="rd-h" id="rd-fo-h">Where the films come out</h2>' + followRow("", "film") +
     '<div class="rd-act"><a class="u-cta" href="/films">Every film</a><a class="u-chip" href="/">Explore the guide</a><button type="button" class="u-chip" data-share="' + esc(title + (f.verdict ? " Verdict: " + f.verdict + "." : "")) + '">Share this page</button></div></section>';
-  const image = (f.kind === "long" && ogImage("film-" + f.id, cardSig(title, f.verdict))) || (story && ogImage(story.id, cardSig(titleOf(story.id), story.verdict ? S.verd[story.verdict] : ""))) || roomCard("films");
+  const image = (f.kind === "long" && ogImage("film-" + f.id, cardSig(title, f.verdict))) || (story && ogImage(story.id, storySig(story.id))) || roomCard("films");
   const desc = clip(text(parts[0] || f.hook || ""), 300);
   const ld = [{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: NAME, item: ORIGIN + "/" }, { "@type": "ListItem", position: 2, name: "Films", item: ORIGIN + "/films" }, { "@type": "ListItem", position: 3, name: title, item: url }] }];
   if (w) ld.push(videoLd(f, w));
@@ -750,6 +765,7 @@ export default async function handler(req, res) {
     const host = String(req.headers["x-forwarded-host"] || req.headers.host || "").toLowerCase();
     if (host && host !== HOST && host !== "www." + HOST) res.setHeader("X-Robots-Tag", "noindex");
     if (k === "css") return send(res, 200, "text/css; charset=utf-8", site().css, s === site().cssHash ? "public, max-age=31536000, immutable" : "public, max-age=300, s-maxage=300");
+    if (k === "ways") return send(res, 200, "application/json; charset=utf-8", JSON.stringify(ways()), "public, max-age=600, s-maxage=3600, stale-while-revalidate=86400");
     if (k === "sitemap") return send(res, 200, "application/xml; charset=utf-8", sitemap(), "public, max-age=600, s-maxage=3600, stale-while-revalidate=86400");
     if (k === "feed") return send(res, 200, "application/rss+xml; charset=utf-8", feed(), "public, max-age=600, s-maxage=3600, stale-while-revalidate=86400");
     if (k === "v") {

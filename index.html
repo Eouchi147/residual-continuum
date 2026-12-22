@@ -9,7 +9,19 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Residual Continuum: history is older and stranger than you were taught">
 <meta property="og:description" content="Floods, lost cities, miracles and marvels, weighed against the evidence. Real people, real ruins, real data, and an honest verdict on every legend.">
-<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://residualcontinuum.com/">
+<meta property="og:url" content="https://residualcontinuum.com/">
+<meta property="og:site_name" content="Residual Continuum">
+<meta property="og:image" content="https://residualcontinuum.com/og/default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Residual Continuum: history is older and stranger than you were taught">
+<meta name="robots" content="max-image-preview:large">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://residualcontinuum.com/og/default.jpg">
+<link rel="alternate" type="application/rss+xml" title="The daily discovery" href="/daily/feed.xml">
+<link rel="stylesheet" href="/paths.css?v=1">
+<script src="/paths.js?v=1" defer></script>
 <meta name="twitter:title" content="Residual Continuum">
 <meta name="twitter:description" content="History · Mysteries · Investigation · Exploration. Weigh it yourself.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -6480,7 +6492,8 @@ drawPassport();
 /* -------------------------------------------------------- cite this page, report an error */
 (function(){
   var base=(location.protocol==='http:'||location.protocol==='https:')?location.origin+location.pathname:'https://residualcontinuum.com/';
-  function urlOf(a){ return base+'#'+a.getAttribute('data-v')+'/'+a.getAttribute('data-id'); }
+  var KP={'case':'case',marvel:'wonder',person:'person',age:'age',le:'earth',book:'witness',faith:'faith'};   /* each story has a page of its own: api/page.js */
+  function urlOf(a){ var id=a.getAttribute('data-id'), m=/^([a-z]+)-(.+)$/.exec(id||''); return m&&KP[m[1]]?new URL('/'+KP[m[1]]+'/'+m[2],base).href:base+'#'+a.getAttribute('data-v')+'/'+id; }
   function fill(root){ [].forEach.call((root||document).querySelectorAll('.rc-cite .cite-u'),function(u){ var a=u.closest('.rc-cite'); if(a) u.textContent=urlOf(a); }); }
   function copy(txt,btn){ var done=function(){ var t=btn.textContent; btn.textContent='Copied'; setTimeout(function(){ btn.textContent=t; },1500); };
     if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done,function(){ fallback(txt); done(); }); } else { fallback(txt); done(); } }
@@ -10812,6 +10825,7 @@ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded'
 })();
 
 </script>
+<nav class="pw-idx" id="pw-idx" aria-label="Every story as a page"><b>Every story also has a page of its own</b><a href="/cases">Open cases</a><a href="/wonders">Wonders</a><a href="/people">People</a><a href="/ages">Cycles</a><a href="/living-earth">Living Earth</a><a href="/witnesses">Witnesses</a><a href="/faiths">Faiths</a><a href="/daily">Daily discovery</a><a href="/films">Films</a></nav>
 <script>
 /* Visit counter: no cookies, nothing stored on this device, nothing personal kept (see /privacy.html) */
 (function(){try{
