@@ -28,6 +28,27 @@ Navigation: Home, Guide, Cases, Wonders, Explore. On large screens they sit insi
 
 Story bodies travel as inert text and are only built when opened, so a phone lays out about 14,000 elements instead of about 59,000, and switching to Cases takes about a quarter of a second instead of four seconds on a throttled phone. Motion uses a small bundle of Anime.js v4 (MIT, licence included in the page): a field of time on the home page that ripples from the centre and from your touch, headlines that rise word by word, springy navigation and cards that glide when you filter. Everything is transform and opacity only, pauses when out of sight, and switches off for people who ask their device for reduced motion.
 
+## Every story has a page of its own
+
+The guide is one page, so every story, room, daily post and film also has its own address, title, description and share picture. `api/page.js` draws them when they are asked for, from the same files the guide uses, so nothing is built and a correction to the guide is a correction there too.
+
+| Address | What it is |
+|---|---|
+| `/case/atlantis`, `/wonder/…`, `/person/…`, `/age/…`, `/earth/…`, `/witness/…`, `/faith/…` | One story, with the text its sheet shows, its film, and what to read next |
+| `/cases`, `/wonders`, `/people`, `/ages`, `/living-earth`, `/witnesses`, `/faiths` | A room, with every story in it as a link |
+| `/read/method`, `/read/corrections`, `/read/the-deluge-horizon`, … | The rooms that are read rather than browsed, and the two long reads |
+| `/daily`, `/daily/2026-12-22`, `/daily/feed.xml` | The daily discovery and its feed |
+| `/films`, `/film/otzi` | The films, each with its sources and its story |
+| `/v/17.08` | The short link in a film's caption: goes to its story, or to its film page |
+| `/links` | The page to put behind "link in bio" |
+| `/sitemap.xml` | All of it, for search engines |
+
+- **A film's story.** A film finds its story by id (`sea-peoples` and `case-sea-peoples`), by `"story": "case-…"` in `studio/plan.json`, or by the hand-checked list in `api/_social.js`.
+- **Where to follow.** The accounts connected in the console are shown on the site by themselves. To fix one or hide one, edit `PINNED` in `api/_social.js`.
+- **Share pictures.** `og/` holds one card per story, room and long film, drawn by `tools/share-cards.mjs` with the engraved plates. Run it after a title, a claim or a verdict changes, or a story is added. A card that no longer matches the site is never used: the room's card stands in.
+- **Verdicts.** A verdict leaves a story only beside the claim it rates. Texts, faiths and people carry none in lists, share pictures or previews.
+- `paths.js` and `paths.css` add the Share button, the film and the follow links inside the guide.
+
 ## Deploy
 
 Single file, no build step. Replace `index.html` (and `api/` when the assistant changes), commit to `main`, and Vercel deploys automatically. Photographs load at runtime from Wikimedia Commons with their licence checked and credited.

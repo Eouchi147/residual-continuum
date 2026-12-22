@@ -32,3 +32,12 @@ The owner asked for a "Website by Busier.ca" link on all his websites. It is the
 
 ## D20 · 22 Dec 2026 · Twelve New Evidence shorts go first in the posting queue
 The owner approved the twelve films with the new narrators and their captions. They sit at the front of studio/plan.json (codes 17.01 to 17.12); everything else moved down by twelve, in the same order. The films are in rc-render's films release. How they are made: rc-render, shorts/HOWTO.md.
+
+## D30 · 22 Dec 2026 · Every story gets its own address
+Until now the whole site was one address to a search engine, and every shared link showed the same title with no picture. api/page.js now draws a page for each story, room, text room, daily post and film on request, from the site's own files (no build step, nothing generated to go stale). Decided with it:
+- A verdict appears in lists, share pictures and link previews only beside the claim it rates. The first draft of the share cards read "Quran: Mixed record"; texts, faiths and people now carry no verdict outside their own story.
+- Film to story pairs are matched by hand (api/_social.js). A film whose subject no page covers has no pair and keeps its own page.
+- Follow links come from the accounts connected in the console; only YouTube is pinned, because only that address was checked.
+- Search engines are asked to keep a film's page only when the film plays there, or when no story covers it. Chapter clips are left out of the index.
+- Captions link to the film's own short address, /v/<code>, with ?from= so the visit counter can say which network sent the reader.
+- The browser files are named paths.js and paths.css: ad blockers hide files and classes called social or share.

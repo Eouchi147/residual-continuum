@@ -210,7 +210,7 @@
       "destination": "/api/page?k=feed"
     },
     {
-      "source": "/:kind(case|wonder|person|age|earth|witness|faith|daily|film|v)/:slug",
+      "source": "/:kind(case|wonder|person|age|earth|witness|faith|read|daily|film|v)/:slug",
       "destination": "/api/page?k=:kind&s=:slug"
     },
     {

@@ -12,6 +12,8 @@
                          one story, the same text the story sheet shows
      /cases /wonders /people /ages /living-earth /witnesses /faiths
                          a room: every story in it, as links
+     /read/<x>           the rooms that are read rather than browsed: how we weigh,
+                         corrections, the glossary, the two long investigations...
      /daily, /daily/<date>   the daily discovery
      /films, /film/<id>      the films, each with its sources and its story
      /v/<code>               a short link printed in a film's caption
@@ -19,7 +21,8 @@
      /sitemap.xml            every address above
      /rc-<hash>.css          the site's own stylesheet, cut out of index.html
 
-   No dependencies, no secrets, no store. Read only.
+   No dependencies, nothing written. From the store it reads only what is already
+   public: which account each network uses and where each film was posted.
 --------------------------------------------------------------------------- */
 import fs from "node:fs";
 import path from "node:path";
@@ -56,6 +59,12 @@ const KINDS = {
   faith:   { pre: "faith-",  view: "faiths",   room: "faiths",       one: "Tradition",     many: "Faiths" },
 };
 const ROOMS = Object.fromEntries(Object.entries(KINDS).map(([k, v]) => [v.room, k]));
+/* the rooms that are text: address, the room's name in index.html, and for a long read the article inside it */
+const READS = {
+  guide: ["start"], method: ["method"], "where-we-stand": ["stand"], "why-mysteries-persist": ["persistence"], "who-holds-the-evidence": ["power"],
+  signs: ["signs"], "older-skills": ["dig"], threads: ["threads"], "our-purpose": ["why"], credits: ["voices"], glossary: ["glossary"], corrections: ["corrections"],
+  "the-deluge-horizon": ["reads", "read-1"], "monumental-aftermath": ["reads", "read-2"],
+};
 const kindOf = id => Object.keys(KINDS).find(k => id.startsWith(KINDS[k].pre)) || null;
 export const pathOf = id => { const k = kindOf(id); return k ? "/" + k + "/" + id.slice(KINDS[k].pre.length) : "/"; };
 
@@ -89,9 +98,12 @@ function site() {
     };
     order.push(id);
   }
+  /* a room is everything from its own <div id="page-x"> to the next one */
+  const rooms = {}, marks = [...html.matchAll(/<div id="page-([a-z]+)" class="page/g)];
+  marks.forEach((m, i) => { const end = marks[i + 1] ? marks[i + 1].index : -1; if (end > 0) rooms[m[1]] = html.slice(m.index, end); });
   const byKind = {};
   for (const id of order) (byKind[cards[id].kind] = byKind[cards[id].kind] || []).push(id);
-  SITE = { tm, views: rc.views || {}, verd: rc.verd || {}, css, cssHash: sha(css).slice(0, 12), sprite, cards, order, byKind };
+  SITE = { tm, views: rc.views || {}, verd: rc.verd || {}, css, cssHash: sha(css).slice(0, 12), sprite, cards, order, byKind, rooms };
   return SITE;
 }
 
@@ -209,6 +221,7 @@ export function shareList() {
   for (const [k, K] of Object.entries(KINDS)) out.push({ id: "room-" + K.room, kind: "room", kicker: "A room of the guide", title: (S.views[K.view] || {}).title || K.many, plate: K.view });
   out.push({ id: "room-daily", kind: "room", kicker: "Every morning", title: (S.views.dispatches || {}).title || "The daily discovery", plate: "dispatches" });
   out.push({ id: "room-films", kind: "room", kicker: "Short films and deep dives", title: "Every mystery, weighed on the evidence", plate: "films", play: true });
+  for (const r of Object.keys(READS)) { const x = readOf(r); if (x) out.push({ id: "read-" + r, kind: "room", kicker: x.long ? "Long read" : "A room of the guide", title: x.title, plate: x.long ? (r === "the-deluge-horizon" ? "passages" : "reads") : x.view, sig: cardSig(x.title) }); }
   for (const id of S.order) { const c = S.cards[id], v = ratedOf(id); out.push({ id, kind: c.kind, kicker: KINDS[c.kind].one + (c.k ? " · " + c.k : ""), title: titleOf(id), sub: v ? "" : c.s, claim: v ? claimOf(id) : "", v: v ? c.verdict : "", verdict: v, verd: S.verd, sig: storySig(id) }); }
   for (const f of films().long) { const t = f.yt_title || f.title, v = Object.keys(S.verd).find(k => S.verd[k] === f.verdict) || (/^Awaiting/.test(f.verdict || "") ? "unsupported" : ""); out.push({ id: "film-" + f.id, kind: "film", kicker: "The film · " + f.series, title: t, v, verdict: f.verdict || "", verd: S.verd, story: (storyOfFilm(f) || {}).id || "", play: true, sig: cardSig(t, f.verdict) }); }
   return out;
@@ -295,6 +308,8 @@ body.rd{margin:0;padding:0 0 calc(40px + env(safe-area-inset-bottom));background
 .rd-film-pic--mark::after{content:"";position:absolute;left:50%;bottom:-46%;width:88%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;border:1px solid rgba(243,211,164,.35);box-shadow:0 0 0 34px rgba(243,211,164,.05),0 0 0 80px rgba(243,211,164,.035)}
 .rd-film--short.is-playing{grid-template-columns:minmax(0,1fr)}
 .rd-film--short.is-playing .rd-film-pic{aspect-ratio:9/16;width:min(100%,calc(82vh * .5625));margin:0 auto}
+.rd-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.rd-room .page{animation:none;padding-top:8px}
 .rd-films{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;align-items:stretch}
 .rd-films .rd-film{grid-template-columns:minmax(0,1fr)!important;align-content:start}
 .rd-films .rd-film .rd-film-tx{padding:16px 18px 20px}
@@ -412,6 +427,10 @@ $$(".wx--steps").forEach(function(f){setStep(f,1)});
 function reveal(e){e.classList.add("is-in");if(e.classList.contains("wx--steps")&&!e.__played&&!RM){e.__played=1;setTimeout(function(){if(!e.__t&&e.__k===1)play(e)},700)}}
 var SEL=".wx,.ctrs,.wtl,.wbars,.wverd,.wstand,.meter,.lab-card";
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){reveal(en.target);io.unobserve(en.target)}})},{rootMargin:"0px 0px -10% 0px",threshold:.15});$$(SEL).forEach(function(e){io.observe(e)})}else $$(SEL).forEach(reveal);
+/* the guide's own buttons, inside a room drawn as a page */
+var GO=__GO__,KP={"case":"case",marvel:"wonder",person:"person",age:"age",le:"earth",book:"witness",faith:"faith"};
+window.go=function(v){location.href=GO[v]||"/#"+v};window.openItem=function(v,id){var m=/^([a-z]+)-(.+)$/.exec(id);location.href=m&&KP[m[1]]?"/"+KP[m[1]]+"/"+m[2]:"/#"+v+"/"+id};
+window.gdThread=function(){location.href="/#threads"};window.gdJump=function(id){var e=d.getElementById(id);if(e)e.scrollIntoView({behavior:RM?"auto":"smooth"})};
 window.flip=function(id,b){var f=d.getElementById(id);if(!f)return;var on=!f.classList.contains("flipped");f.classList.toggle("flipped",on);b.setAttribute("aria-pressed",String(on));b.textContent=on?"Flip back":"Flip it"};
 function copy(t,done){function fb(){var a=d.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.position="fixed";a.style.opacity="0";d.body.appendChild(a);a.select();try{d.execCommand("copy")}catch(e){}d.body.removeChild(a);done()}
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(done,fb);else fb()}
@@ -488,7 +507,7 @@ function shell(o) {
     '<main id="main" tabindex="-1">' + crumbs + o.body + "</main>\n" +
     '<div class="rd-foot"><div class="footer"><a class="ft-brand" href="/">' + MARK("rcm-f").replace('class="rc-mark"', 'class="rc-mark ft-mark"') + "<span>" + NAME + "</span></a>Coherence is the measure, not final demonstration.<span class=\"ft-tag\">Weigh it yourself.</span>" +
     '<a class="ft-fix" href="/">The full guide</a><a class="ft-fix" href="/films">Films</a><a class="ft-fix" href="/daily">Daily discovery</a><a class="ft-fix" href="/#corrections">Corrections</a><a class="ft-fix" href="/privacy.html">Privacy</a><a class="ft-fix" href="/terms.html">Terms</a><a class="ft-fix" href="https://busier.ca">Website by Busier.ca</a></div></div>\n' +
-    '<div class="rd-toast" id="rd-toast" role="status" aria-live="polite"></div>\n<script>' + SHELL_JS + "</script>\n</body>\n</html>\n";
+    '<div class="rd-toast" id="rd-toast" role="status" aria-live="polite"></div>\n<script>' + SHELL_JS.replace("__GO__", () => JSON.stringify(Object.fromEntries(Object.keys(site().views).map(v => [v, viewPath(v)])))) + "</script>\n</body>\n</html>\n";
 }
 
 /* --------------------------------------------------------------- one card */
@@ -604,6 +623,35 @@ function roomPage(room) {
   return shell({ path: "/" + room, title: (v.title || K.many) + " · " + NAME, ogTitle: v.title || K.many, desc: v.desc || "", type: "website", image: roomCard(room), ld,
     crumbs: [[v.label || K.many]], guide: "/#" + K.view, guideLabel: "Open in the guide", body });
 }
+
+/* =============================================================== a text room */
+function readOf(slug) {
+  const r = Object.hasOwn(READS, slug) && READS[slug], S = site(); if (!r || !S.rooms[r[0]]) return null;
+  const v = S.views[r[0]] || {}; let h = S.rooms[r[0]];
+  if (r[1]) {
+    const a = h.indexOf('<article class="lr-read" id="' + r[1] + '"'), b = h.indexOf("</article>", a); if (a < 0 || b < 0) return null;
+    const cov = (h.split('data-read="' + r[1] + '"')[1] || "").split("</button>")[0], g = c => text((new RegExp('<span class="' + c + '">([\\s\\S]*?)</span>').exec(cov) || [])[1]);
+    h = h.slice(a, b + 10).replace(/<article class="lr-read"([^>]*?) hidden/, '<article class="lr-read"$1').replace(/<div class="lr-bar">[\s\S]*?<\/div>/, "");
+    return { view: r[0], html: h, label: g("lr-t"), title: g("lr-t") + ": " + g("lr-s"), desc: g("lr-d"), hash: "reads/" + r[1], long: true };
+  }
+  h = h.replace(/<div id="page-[a-z]+" class="page([^"]*)"/, '<div class="page$1 active"').replace(/<div class="footer">[\s\S]*$/, "</div>").replace(/<script[\s\S]*?<\/script>/g, "");
+  return { view: r[0], html: h, label: v.label || slug, title: v.title || v.label, desc: v.desc || "", hash: r[0] };
+}
+function readPage(slug) {
+  const S = site(), r = readOf(slug); if (!r) return null;
+  const url = ORIGIN + "/read/" + slug;
+  const html = r.html.replace(/<button type="button"([^>]*?) onclick="openItem\('([a-z]+)','([a-z0-9-]+)'\)"([^>]*)>([\s\S]*?)<\/button>/g, (m, a, v, id, b, inner) => S.cards[id] && !/<(button|a)\b/.test(inner) ? "<a" + a + ' href="' + S.cards[id].path + '"' + b + ">" + inner + "</a>" : m)
+    .replace(/<a([^>]*?) href="#([a-z]+)" onclick="go\('[a-z]+'\);return false;"/g, (m, a, v) => "<a" + a + ' href="' + viewPath(v) + '"');
+  const body = '<div class="rd-room">' + (r.long ? '<h1 class="rd-only">' + esc(r.title) + "</h1>" : "") + html + "</div>" +
+    '<section class="rd-sec rd-wrap" aria-labelledby="rd-mo-h"><p class="rd-k">Keep reading</p><h2 class="rd-h" id="rd-mo-h">More from the guide</h2><div class="rd-act">' +
+    '<a class="u-cta" href="/#' + r.hash + '">Open this in the full guide</a>' + Object.keys(READS).filter(k => k !== slug).map(k => { const x = readOf(k); return x ? '<a class="u-chip" href="/read/' + k + '">' + esc(x.label) + "</a>" : ""; }).join("") + "</div></section>" +
+    '<section class="rd-sec rd-wrap" aria-labelledby="rd-fo-h"><p class="rd-k">Follow</p><h2 class="rd-h" id="rd-fo-h">A new find every day</h2>' + followRow("", "read") + "</section>";
+  const image = ogImage("read-" + slug, cardSig(r.title)) || ogImage("default") || ORIGIN + "/og/default.jpg";
+  const ld = [{ "@context": "https://schema.org", "@type": r.long ? "Article" : "WebPage", "@id": url, url, ...(r.long ? { headline: clip(r.title, 110), image: [image], author: { "@type": "Organization", name: NAME, url: ORIGIN + "/" }, publisher: { "@type": "Organization", name: NAME, url: ORIGIN + "/" } } : { name: r.title }), description: r.desc, isPartOf: { "@type": "WebSite", name: NAME, url: ORIGIN + "/" } }];
+  return shell({ path: "/read/" + slug, title: clip(r.title, 70) + " · " + NAME, ogTitle: r.title, desc: r.desc, type: r.long ? "article" : "website", image, imageAlt: r.title, ld, crumbs: [[r.label]], guide: "/#" + r.hash, guideLabel: "Open in the guide", body, wide: true });
+}
+/* where a room of the guide lives as a page: its own address when it has one, else the guide itself */
+const viewPath = v => { const k = Object.values(KINDS).find(x => x.view === v), r = Object.keys(READS).find(x => READS[x][0] === v && !READS[x][1]); return k ? "/" + k.room : r ? "/read/" + r : v === "dispatches" ? "/daily" : v === "home" ? "/" : "/#" + v; };
 
 /* ====================================================== the daily discovery */
 const FIRM = { solid: "Established", strong: "Strong evidence", plausible: "Plausible", mixed: "Mixed record", contested: "Open question", unsupported: "Awaiting discovery", debunked: "Ruled out" };
@@ -730,6 +778,7 @@ function sitemap() {
   const u = (p, pr, lm, extra) => "<url><loc>" + ORIGIN + p + "</loc>" + (lm ? "<lastmod>" + lm + "</lastmod>" : "") + (extra || "") + "</url>";
   const out = [u("/", 1, list[0] ? list[0].date : today), u("/daily", .9, list[0] ? list[0].date : today), u("/films"), u("/watch.html"), u("/links")];
   for (const k of Object.values(KINDS)) out.push(u("/" + k.room));
+  for (const r of Object.keys(READS)) if (readOf(r)) out.push(u("/read/" + r));
   for (const id of S.order) out.push(u(S.cards[id].path));
   for (const p of list) out.push(u("/daily/" + p.id, .6, p.date));
   for (const f of F.all) {
@@ -782,6 +831,7 @@ export default async function handler(req, res) {
     else if (k === "room") html = s === "daily" ? dailyPage("") : s === "films" ? filmsPage() : roomPage(s);
     else if (k === "daily") html = dailyPage(s);
     else if (k === "film") html = filmPage(s);
+    else if (k === "read") html = readPage(s);
     else if (k === "links") html = linksPage();
     else if (k === "check") return send(res, 200, "application/json; charset=utf-8", JSON.stringify({ ok: true, stories: site().order.length, rooms: Object.keys(ROOMS).length, posts: blog().length, films: films().all.length, css: site().cssHash, cards: (ogImage("default"), Object.keys(CARDS || {}).length) }), "no-store");
     if (!html) return notFound(res);
