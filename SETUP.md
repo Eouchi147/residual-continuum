@@ -48,7 +48,7 @@ How the pages work is in README.md, "Every story has a page of its own". What ne
 4. **Share pictures.** After a new story, or a changed title, claim or verdict: `node tools/share-cards.mjs` (it needs Playwright's Chromium), then commit `og/`. It draws only what changed.
 5. **A new film.** If its id does not match a story's id, add `"story": "case-…"` to its entry in `studio/plan.json`, so its caption link and its page lead to that story.
 
-`https://residualcontinuum.com/api/page?k=check` counts what the pages can see: stories, posts, films and share pictures.
+`https://residualcontinuum.com/api/page?k=check` counts what the pages can see: stories, posts, films, share pictures and the long films' stills. A file the pages read must be in `includeFiles` in `vercel.json`, or it is missing on the live site only.
 
 # The Studio: the console and the AI social poster
 

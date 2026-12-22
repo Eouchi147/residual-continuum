@@ -861,7 +861,7 @@ export default async function handler(req, res) {
     else if (k === "film") html = filmPage(s);
     else if (k === "read") html = readPage(s);
     else if (k === "links") html = linksPage();
-    else if (k === "check") return send(res, 200, "application/json; charset=utf-8", JSON.stringify({ ok: true, stories: site().order.length, rooms: Object.keys(ROOMS).length, posts: blog().length, films: films().all.length, css: site().cssHash, cards: (ogImage("default"), Object.keys(CARDS || {}).length) }), "no-store");
+    else if (k === "check") return send(res, 200, "application/json; charset=utf-8", JSON.stringify({ ok: true, stories: site().order.length, rooms: Object.keys(ROOMS).length, posts: blog().length, films: films().all.length, css: site().cssHash, cards: (ogImage("default"), Object.keys(CARDS || {}).length), stills: films().long.filter(f => has("images/watch/" + f.id + ".webp")).length }), "no-store");
     if (!html) return notFound(res);
     return send(res, 200, "text/html; charset=utf-8", html);
   } catch (e) {

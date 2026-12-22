@@ -15,3 +15,5 @@ L4 · 17 Nov 2026 · The duplicate check read a field the writer never stored: i
 L30 · 22 Dec 2026 · A label that is fair next to its explanation can be false on its own: "Mixed record" rates a claim about dating, but alone on a share card it reads as rating the Quran. Rule: before a label leaves its page, ask what it says to someone who sees nothing else. Source: tools/share-cards.mjs, first contact sheet.
 
 L31 · 22 Dec 2026 · A branch cut from a local origin/main that had not been fetched missed a merge and gave wrong counts and false 404s. Rule: git fetch before branching and again before pushing; the daily discovery moves main every day.
+
+L32 · 22 Dec 2026 · Every film card lost its picture on the Vercel preview while it looked right locally: the page function only sees the files listed in vercel.json includeFiles, and images/watch was not listed. Rule: a file a function reads goes in includeFiles, and the preview is checked before calling a page done. Source: /api/page?k=check, field stills.
