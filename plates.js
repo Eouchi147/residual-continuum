@@ -46,8 +46,10 @@ var ROOMS={
 };
 var FREE={atlas:'atlas',passages:'passages',persistence:'persistence',dispatches:'dispatches',support:'support'};
 var PC={corrections:'rose'};
+/* run over the whole page at load, and over each room that arrives later (the page fires rc:room with the room) */
+function place(root){
 Object.keys(ROOMS).forEach(function(p,k){
-  var ph=doc.querySelector('#page-'+p+'>.ph'); if(!ph) return;
+  var ph=root.querySelector('#page-'+p+'>.ph'); if(!ph||ph.querySelector('.pt-cap')) return;
   if(!ph.classList.contains('ph--cine')){ ph.classList.add('ph--cine'); ph.style.setProperty('--pc','var(--'+(PC[p]||'ochre')+')'); }
   hang(ph,ROOMS[p][0],'hero','has-pt');
   $$('.ph-bg',ph).forEach(function(b){ b.__asked=true; });   /* the header photo gives way to the plate: do not fetch it */
@@ -56,27 +58,27 @@ Object.keys(ROOMS).forEach(function(p,k){
   var c=doc.createElement('p'); c.className='pt-cap'; c.setAttribute('aria-hidden','true');
   c.innerHTML='<b>Plate '+(k<9?'0':'')+(k+1)+'</b>'; c.appendChild(doc.createTextNode(ROOMS[p][1])); ph.appendChild(c);
 });
-Object.keys(FREE).forEach(function(p){ hang(doc.getElementById('page-'+p),FREE[p],'free','has-ptf'); });
+Object.keys(FREE).forEach(function(p){ var pg=doc.getElementById('page-'+p); if(pg&&!pg.hasAttribute('data-room')&&(root===doc||root===pg)) hang(pg,FREE[p],'free','has-ptf'); });
 
 /* cards */
 var CATS={signs:'signs',older:'dig',cataclysm:'comet',sky:'stand',chambers:'marvels',control:'power',gov:'persistence',lost:'passages',earth:'earth',megaliths:'articles',sacred:'library',legends:'mythread'};
 var BYNAME=[[/sky watch/i,'stand'],[/chamber/i,'marvels'],[/controls/i,'power'],[/governments/i,'films'],[/lost ice/i,'passages'],[/mysteries of/i,'earth'],[/megalith/i,'reads'],[/sacred/i,'library'],[/legends/i,'play'],[/signs/i,'signs'],[/skills/i,'why'],[/floods/i,'comet']];
-$$('.cat4s .cat4').forEach(function(c){
+$$('.cat4s .cat4',root).forEach(function(c){
   var t=(c.querySelector('b')||c).textContent, m=BYNAME.filter(function(r){ return r[0].test(t); })[0];
   hang(c,m?m[1]:(CATS[c.getAttribute('data-cat')]||'articles'),'c','has-ptc');
 });
-$$('.adv-card[onclick^="go("]').forEach(function(c){
+$$('.adv-card[onclick^="go("]',root).forEach(function(c){
   var p=(c.getAttribute('onclick').match(/go\('(\w+)'/)||[])[1], n=ROOMS[p]?ROOMS[p][0]:FREE[p]; if(n) hang(c,n,'c','has-ptc');
 });
-$$('.gd-big').forEach(function(c){ hang(c,c.classList.contains('gd-mission')?'core':'start','c','has-ptc'); });
+$$('.gd-big',root).forEach(function(c){ hang(c,c.classList.contains('gd-mission')?'core':'start','c','has-ptc'); });
 
 /* the guide: a plate for each step, on alternating sides */
 var STEPS=['people','signs','passages','comet','reads','library','timeline','data','power','stand','articles'];
-$$('#page-start .gd-ch').forEach(function(s,i){ if(!STEPS[i]) return; hang(s,STEPS[i],'s','has-pts'); if(i%2) s.classList.add('has-pts--l'); });
+$$('#page-start .gd-ch',root).forEach(function(s,i){ if(!STEPS[i]) return; hang(s,STEPS[i],'s','has-pts'); if(i%2) s.classList.add('has-pts--l'); });
 
 /* the ten threads: a smaller plate in the empty corner of each */
 var THREADS=['people','passages','comet','reads','library','timeline','data','earth','glossary','power'];
-$$('#page-threads .gd-thread').forEach(function(s,i){ if(THREADS[i]) hang(s,THREADS[i],'t','has-ptt'); });
+$$('#page-threads .gd-thread',root).forEach(function(s,i){ if(THREADS[i]) hang(s,THREADS[i],'t','has-ptt'); });
 
 /* uneven grids: rows of three and two, no two rows alike */
 var R3=[[5,4,3],[3,4,5],[4,5,3],[3,5,4]], R2=[[7,5],[5,7]], T2=[[4,2],[2,4],[3,3]];
@@ -89,7 +91,9 @@ function uneven(g){
   i=0; k=0; var odd=n%2; while(i<n){ if(odd&&n-i===3){ c[i++].style.setProperty('--s6',2); c[i++].style.setProperty('--s6',2); c[i++].style.setProperty('--s6',2); } else { T2[k%2].forEach(function(w){ if(c[i]) c[i++].style.setProperty('--s6',w); }); k++; } }
   g.classList.add('as-grid');
 }
-$$('.doors,.dir,.ways.nws,.cat4s,.advs').forEach(uneven);
+$$('.doors,.dir,.ways.nws,.cat4s,.advs',root).forEach(uneven);
+['daily','daily-teaser'].forEach(function(id){ var e=root.querySelector('#'+id); if(e) new MutationObserver(daily).observe(e,{childList:true}); });
+}
 
 /* home: headings step right on every other section, goals step down, the skyline */
 var home=doc.getElementById('page-home');
@@ -121,8 +125,8 @@ function daily(){
     hang(c,m?m[1]:'dispatches','c','has-ptc');
   });
 }
-['daily','daily-teaser'].forEach(function(id){ var e=doc.getElementById(id); if(e) new MutationObserver(daily).observe(e,{childList:true}); });
-daily();
+place(doc); daily();
+doc.addEventListener('rc:room',function(e){ var r=e.detail; place(r); daily(); onView(String(r.id).replace('page-','')); });
 
 /* the next stop: the card is built by the journey script, so wait for it */
 function next(page){
