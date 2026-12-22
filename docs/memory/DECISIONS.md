@@ -30,5 +30,8 @@ The 1,700-entry bibliography moved to t/sources.html and loads when the method r
 ## D11 · 17 Dec 2026 · Footer credit for Busier.ca
 The owner asked for a "Website by Busier.ca" link on all his websites. It is the last small link in each room footer of index.html (26 footers, class ft-fix) and in the nav of watch.html, a normal link to https://busier.ca. Nothing else changed.
 
-## D12 · 21 Dec 2026 · Engraved plates and off-centre layouts
+## D40 · 21 Dec 2026 · Engraved plates and off-centre layouts
 Every room gets one drawing of its own (a "plate"): a real object modelled in 3D or measured from published figures, redrawn as banknote-style lines, set off centre and running off the edge. 33 drawings, each in a dark and a light version, in images/plates, made by tools/plates.py (tools/engrave.py is the toolkit; tools/ is not deployed). plates.css and plates.js are separate files loaded after the main style, so they do not collide with edits to index.html. The plate replaces the faded photo behind the room title; photos stay on every card. Card grids use uneven column widths. Measured plates (Great Pyramid section, Stonehenge plan, the skyline, gear teeth) use figures already on the site; the clay tablet and papyrus marks are patterns and are captioned as such. Reason: the owner asked for many more really well made asymmetric visuals throughout the project (21 Dec 2026).
+
+## D20 · 22 Dec 2026 · Twelve New Evidence shorts go first in the posting queue
+The owner approved the twelve films with the new narrators and their captions. They sit at the front of studio/plan.json (codes 17.01 to 17.12); everything else moved down by twelve, in the same order. The films are in rc-render's films release. How they are made: rc-render, shorts/HOWTO.md.
