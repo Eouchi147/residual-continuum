@@ -46,7 +46,7 @@ The guide is one page, so every story, room, daily post and film also has its ow
 - **A film's story.** A film finds its story by id (`sea-peoples` and `case-sea-peoples`), by `"story": "case-…"` in `studio/plan.json`, or by the hand-checked list in `api/_social.js`.
 - **Where to follow.** The accounts connected in the console are shown on the site by themselves. To fix one or hide one, edit `PINNED` in `api/_social.js`.
 - **Share pictures.** `og/` holds one card per story, room and long film, drawn by `tools/share-cards.mjs` with the engraved plates. Run it after a title, a claim or a verdict changes, or a story is added. A card that no longer matches the site is never used: the room's card stands in.
-- **Verdicts.** A verdict leaves a story only beside the claim it rates. Texts, faiths and people carry none in lists, share pictures or previews.
+- **Verdicts.** A verdict leaves a story only when the story states the claim it rates. Share pictures and link previews print that claim beside it; lists show the guide's own "The claim: ..." label. Texts, faiths and people carry none outside their own story.
 - `paths.js` and `paths.css` add the Share button, the film and the follow links inside the guide.
 
 ## Deploy

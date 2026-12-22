@@ -42,6 +42,8 @@ const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", middo
 const unesc = s => String(s == null ? "" : s).replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
   .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d)).replace(/&([a-z]+);/gi, (m, n) => ENT[n] || m);
 const text = h => unesc(String(h || "").replace(/<svg[\s\S]*?<\/svg>/g, " ").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+/* ranges in words, for places the reader sees out of context: "4.1 to 3.8 billion years ago" */
+const noDash = s => String(s || "").replace(/(\d|CE)\s*[\u2013\u2014-]\s*(?=(?:c\. )?\d|today)/g, "$1 to ").replace(/\s*[\u2013\u2014]\s*/g, ", ");
 const clip = (s, n) => { s = String(s || ""); if (s.length <= n) return s; const c = s.slice(0, n - 1).replace(/\s+\S*$/, "").replace(/[,;:.\s]+$/, ""); return c + "…"; };
 const jsonld = o => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, "\\u003c") + "</script>";
 const sha = s => crypto.createHash("sha1").update(s).digest("hex");
@@ -340,7 +342,12 @@ button.rd-film{width:100%;text-align:left;cursor:pointer;font:inherit;padding:0}
 [data-theme="light"] .rd-more a{color:var(--text)}
 .rd-more b{font:500 15px/1.3 var(--display,Newsreader,Georgia,serif);flex:1;min-width:0}
 .rd-more small{font:500 11.5px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--d-muted,#b0a595);white-space:nowrap}
+[data-theme="light"] .rd-more small{color:var(--muted)}
 .rd-more .rd-pl{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--lg-tint-hover);color:var(--gold,#e8b87a)}
+[data-theme="light"] .rd-more .rd-pl{color:var(--accent-ink,var(--accent))}
+[data-theme="light"] .inshort-h{color:var(--accent-ink,var(--accent))}
+[data-theme="light"] .wx-src{opacity:1}
+.wcall b{color:color-mix(in srgb,var(--teal) 86%,var(--text))}
 .rd-more .rd-pl svg{width:11px;height:11px;margin-left:2px}
 .rd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px;margin-top:16px}
 .rd-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:150px;padding:16px 16px 15px;border-radius:20px;overflow:hidden;isolation:isolate;text-decoration:none;color:#fff;
@@ -590,7 +597,9 @@ function storyPage(kind, slug) {
     '<div class="rd-grid">' + more.map(x => cardHtml(x)).join("") + "</div>" +
     '<div class="rd-act"><a class="u-cta" href="/#' + K.view + "/" + id + '">Open this in the full guide</a><a class="u-chip" href="/' + K.room + '">All ' + esc(K.many.toLowerCase()) + '</a><button type="button" class="u-chip" data-share="' + esc(shareText) + '">Share this page</button></div></section>' +
     '<section class="rd-sec rd-wrap" aria-labelledby="rd-fo-h"><p class="rd-k">Follow</p><h2 class="rd-h" id="rd-fo-h">A new find every day</h2>' + followRow("", "story") + "</section>";
-  const desc = sum || claim || view.desc || "";
+  /* a date alone says little in a search result: the story's question, or its first line, goes with it */
+  const lead = q || text((/<h3 class="sub-h"[^>]*>[\s\S]*?<\/h3>\s*<p>([\s\S]*?)<\/p>/.exec(b) || [])[1]);
+  const desc = noDash(sum && sum.length < 80 && lead ? clip(sum.replace(/[.\s]+$/, "") + ". " + lead, 200) : sum || claim || view.desc || "");
   const image = ogImage(id, storySig(id)) || roomCard(K.room);
   const ld = [{
     "@context": "https://schema.org", "@type": "Article", "@id": url + "#article", mainEntityOfPage: url, url,

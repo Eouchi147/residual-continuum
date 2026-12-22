@@ -35,7 +35,7 @@ The owner approved the twelve films with the new narrators and their captions. T
 
 ## D30 · 22 Dec 2026 · Every story gets its own address
 Until now the whole site was one address to a search engine, and every shared link showed the same title with no picture. api/page.js now draws a page for each story, room, text room, daily post and film on request, from the site's own files (no build step, nothing generated to go stale). Decided with it:
-- A verdict appears in lists, share pictures and link previews only beside the claim it rates. The first draft of the share cards read "Quran: Mixed record"; texts, faiths and people now carry no verdict outside their own story.
+- A verdict leaves a story only when the story states the claim it rates. Share pictures and link previews print the claim beside it; lists use the guide's own "The claim: ..." label. The first draft of the share cards read "Quran: Mixed record"; texts, faiths and people now carry no verdict outside their own story.
 - Film to story pairs are matched by hand (api/_social.js). A film whose subject no page covers has no pair and keeps its own page.
 - Follow links come from the accounts connected in the console; only YouTube is pinned, because only that address was checked.
 - Search engines are asked to keep a film's page only when the film plays there, or when no story covers it. Chapter clips are left out of the index.
