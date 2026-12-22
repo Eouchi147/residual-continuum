@@ -161,7 +161,7 @@ if(R.v[h[0]]){get("r/"+h[0]+".html?v="+R.v[h[0]]);if(h[1]&&h[0]!=="reads"&&/^[\\
 `;
 
 /* ---------------------------------------------------------------- the folder that is served */
-const hidden=['.git','.github','.vercel','.vercelignore','.gitignore','.claude','node_modules','api','tools','vercel.json']
+const hidden=['.git','.github','.vercel','.vercelignore','.gitignore','.claude','node_modules','dist','api','tools','vercel.json']
   .concat(fs.existsSync(path.join(ROOT,'.vercelignore'))?read('.vercelignore').split('\n').map(l=>l.trim().replace(/^\/|\/$/g,'')).filter(l=>l&&l[0]!=='#'):[]);
 fs.rmSync(OUT,{recursive:true,force:true}); fs.mkdirSync(OUT,{recursive:true});
 /* one entry at a time, because dist/ sits inside the folder being copied */
