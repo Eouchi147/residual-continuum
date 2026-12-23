@@ -13,9 +13,10 @@
 import { Readable } from "node:stream";
 import { env, kv, kvReady, K, kget, kset, json, readBody, isOwner, isCron, passwordOk, makeSession, dials, setDials, plan, film,
          available, farmRuns, readLog, nextFilms, nextLong, longFilms, videoUrl, randomState, pkce, siteUrl, errText, NETS, shape } from "./_studio.js";
-import { NETWORKS, netStatus, ttPassed, TT_AUDIT, TT_STANDING } from "./_nets.js";
+import { NETWORKS, netStatus, TT_AUDIT, TT_STANDING } from "./_nets.js";
 import { runDue, calendar, approve, reject, retry, postNow, readSlot, postedTo, compose } from "./_poster.js";
 import { chat, chatHistory, proposals, decide, doAction, captionsFor, snapshot } from "./_director.js";
+import { ttPassed } from "./_nets.js";
 
 const COOKIE = (v, maxAge) => `rcs=${v}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${maxAge}`;
 const RELEASE = /^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/download\//;
