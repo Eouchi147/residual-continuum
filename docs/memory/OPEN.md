@@ -14,4 +14,4 @@ Seeded on 17 Nov 2026.
 3. **The content update waits for review.** PR #8. Next: the owner reads the Vercel preview and merges (a merge to main deploys). Whose move: the owner.
 4. **Four finds still moving.** Alexander's tomb (publication of the coins, more digging), Monte Verde (independent dating), the Greenland platinum (a third laboratory), the Big Void (acoustic results). Next: look for news on each in January 2027 and change the verdicts if the evidence does. Whose move: Claude.
 5. **The daily writer's new check has not met the live models.** It passed mocked runs. Next: read the first posts published after PR #8 merges. Whose move: Claude.
-6. **Old uploads that call the land Israel.** PR #14 put corrected versions of the seven films in the posting queue. The old uploads on YouTube are still public. Next: the owner decides whether to take them down. Whose move: the owner.
+6. **Old uploads that call the land Israel.** PR #14 put corrected versions of the seven films in the posting queue. Whether the old YouTube uploads are still public was not checked on 23 Dec. Next: check, then the owner decides whether to take them down. Whose move: the owner.
