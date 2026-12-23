@@ -46,6 +46,8 @@ Every entry says it was written with a free AI model from the linked source. To 
 
 Every hour Vercel Cron calls `/api/studio?action=due`. At each posting hour (UTC, set in the console) the next film is chosen: films you pinned first, then the plan's order, among the films the render farm (`Eouchi147/rc-render`, release `films`) has finished. In **Approve each** mode the post waits for your yes in the console; in **Automatic** it goes to every connected network on its own. A network still processing a video is finished on the next run, never uploaded twice. A film already on a network is never sent there again.
 
+**Catching up.** A film counts as done once one network has it, so a network that was down used to miss it for good. Twice a day (`catchup.hours`, 01:00 and 17:00 UTC unless changed) `api/_reach.js` takes one film that already went out somewhere and sends it to those of Instagram, Facebook and YouTube that lack it, the most watched first. In Approve each mode it waits for your yes like any other post. A film with `"hold": true` in `studio/plan.json` is never picked, here or in the main queue. The short teasers of the long films are off (`long.teaser`), and the ledger films go last (DECISIONS, D50).
+
 ## What you set up once (Vercel → residual-continuum → Settings)
 
 | What | Where |

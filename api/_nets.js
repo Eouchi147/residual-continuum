@@ -296,6 +296,9 @@ async function fbLong(f, w, t, ctx, state) {
     return done.pending ? { ...done, pending: { fb: s.vid } } : done;
   } catch (e) { return s ? { ok: false, pending: { fbv: s }, error: errText(e) } : { ok: false, error: errText(e) }; }
 }
+/* Instagram takes a reel's first frame as its cover, and the films open on an
+   empty or black one: two seconds in, the hook and the object are on screen. */
+const IG_COVER_MS = 2000;
 async function igPublish(t, cid) {
   for (let i = 0; i < 4; i++) {
     if (i) await sleep(4000);
@@ -320,7 +323,7 @@ const instagram = {
   async send(f, w, ctx) {
     const t = await getTok("instagram"); if (!t) return { ok: false, skipped: "Instagram is not connected (connect Facebook with an Instagram professional account linked to the Page)" };
     const c = await jfetch(`${GRAPH}/${t.igId}/media`, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + t.token },
-      body: JSON.stringify({ media_type: "REELS", video_url: doorUrl(f.id), caption: w.text, share_to_feed: true }) });
+      body: JSON.stringify({ media_type: "REELS", video_url: doorUrl(f.id), caption: w.text, share_to_feed: true, thumb_offset: IG_COVER_MS }) });
     if (!c.ok || !c.j || !c.j.id) return { ok: false, error: "Instagram container: " + said(c.j, c.t, "http " + c.r.status) };
     const cid = c.j.id, t0 = Date.now();
     while (Date.now() - t0 < 45e3 && (!ctx || ctx.left() > 25e3)) {

@@ -35,3 +35,10 @@ The owner asked for a "Website by Busier.ca" link on all his websites. It is the
 
 ## D20 · 22 Dec 2026 · Twelve New Evidence shorts go first in the posting queue
 The owner approved the twelve films with the new narrators and their captions. They sit at the front of studio/plan.json (codes 17.01 to 17.12); everything else moved down by twelve, in the same order. The films are in rc-render's films release. How they are made: rc-render, shorts/HOWTO.md.
+
+## D50 · 23 Dec 2026 · The poster works for reach: catch-up on, teasers off, ledgers last
+The owner asked for as many views as possible. Read that day in YouTube Studio (1 Oct to 22 Dec) and on the Instagram profile (all 130 reels):
+- Instagram: 57,151 views from 130 reels. YouTube: 23,674 views. Instagram had posted nothing since 2 Dec.
+- The roughly 30-second teasers of the long films: 12 of them in YouTube's top 50, a median 25% stayed to watch. The other 35 Shorts in the top 50: median 67%. On Instagram none of about 30 teasers reached 1,000 views; 29 of about 98 other films did.
+- Ledger films on Instagram: 9 to 14 views each.
+So: teasers stop (long.teaser false; the chapter clips stay, they hold viewers), ledgers go to the end of the queue, and a film one network missed is sent there later (api/_reach.js). Instagram covers are taken at 2 seconds, because the films open on an empty or black frame. AI captions with an unfilled "[YouTube link]" are dropped. The pace of new films and the posting hours did not change.
