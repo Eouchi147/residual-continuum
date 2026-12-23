@@ -160,6 +160,97 @@
   },
   {
    "order": 13,
+   "id": "drowned-coasts-v2",
+   "code": "04.06",
+   "title": "The Drowned Coasts: A Continent's Worth of Lost Land",
+   "hook": "A continent's worth of land you've never seen.",
+   "verdict": "Plausible",
+   "caption": "When the ice melted, the sea rose more than 120 metres and took the coasts where Ice Age people lived: a drowned village off Palestine, a Stone Age wall under the Baltic, and almost everything else still unsearched.\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#IceAge #Underwater #Archaeology #Doggerland #WeighItYourself",
+   "sources": "Lambeck et al. 2014, PNAS (doi:10.1073/pnas.1411762111) · Deschamps et al. 2012, Nature (doi:10.1038/nature10902) · Galili et al. 1993, Journal of Field Archaeology · Geersen et al. 2024, PNAS (doi:10.1073/pnas.2312008121)",
+   "series": "Drowned Worlds",
+   "claim": "What human history lies on the drowned Ice Age coasts?",
+   "replaces": "drowned-coasts",
+   "story": "case-drowned-coasts"
+  },
+  {
+   "order": 14,
+   "id": "sea-peoples-v2",
+   "code": "11.04",
+   "title": "The Sea Peoples and the End of the Bronze Age",
+   "hook": "Egypt blamed raiders from the sea.",
+   "verdict": "Mixed record",
+   "caption": "Around 1200 BCE, palaces from Greece to Syria burned or emptied. Egypt blamed the Sea Peoples. Tree rings and ancient DNA tell a bigger story.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#SeaPeoples #BronzeAge #AncientEgypt #History #WeighItYourself",
+   "sources": "Cline 2014, 1177 B.C. · Manning et al. 2023, Nature (doi:10.1038/s41586-022-05693-y) · Feldman et al. 2019, Science Advances (doi:10.1126/sciadv.aax0061) · Knapp & Manning 2016, American Journal of Archaeology",
+   "series": "Myths That Came True",
+   "claim": "Did the invading Sea Peoples bring down the Bronze Age world?",
+   "replaces": "sea-peoples",
+   "story": "case-sea-peoples"
+  },
+  {
+   "order": 15,
+   "id": "unpublished-finds-v2",
+   "code": "13.06",
+   "title": "The Unpublished Past: Finds That Never Left the Storeroom",
+   "hook": "Hidden on purpose?",
+   "verdict": "Strong evidence",
+   "caption": "Half a million papyrus scraps, and about one in a hundred in print. A Jerusalem dig still being written up fifty years on. Why so much of the dug-up past never reaches print.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Archaeology #History #Egypt #Papyrus #WeighItYourself",
+   "sources": "Parsons, in Press 2020 · Kletter & De-Groot 2001, Journal of Mediterranean Archaeology · Maeir 2022 · Childs 2004 · Kersel 2015, Journal of Eastern Mediterranean Archaeology and Heritage Studies",
+   "series": "The Files",
+   "claim": "How much excavated evidence has never been published, and why?",
+   "replaces": "unpublished-finds",
+   "story": "case-unpublished-finds"
+  },
+  {
+   "order": 16,
+   "id": "drowned-ledger-v2",
+   "code": "04.10",
+   "title": "Drowned Worlds · The Ledger",
+   "hook": "Nine places under the sea. Nine verdicts.",
+   "verdict": "Mixed record",
+   "caption": "Nine places under the sea, nine verdicts: what is plausible, what is still open, and what is ruled out, from the drowned coasts to Atlantis.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Atlantis #Underwater #Yonaguni #Archaeology #WeighItYourself",
+   "sources": "Geersen et al. 2024, PNAS (doi:10.1073/pnas.2312008121) · Nunn & Reid 2016, Australian Geographer (doi:10.1080/00049182.2015.1077539) · Matton & Jébrak 2014, Journal of African Earth Sciences · Every source in the nine case files of Drowned Worlds",
+   "series": "Drowned Worlds",
+   "claim": "What stands, what waits, and what the sea never hid.",
+   "replaces": "drowned-ledger"
+  },
+  {
+   "order": 17,
+   "id": "files-ledger-v2",
+   "code": "13.08",
+   "title": "The Files · The Ledger",
+   "hook": "What was really hidden?",
+   "verdict": "Mixed record",
+   "caption": "MKUltra, Tuskegee, Roswell, the Pentagon's UFO study, psychic spies: what is on the record, what is still only said, and what is ruled out.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#MKUltra #Roswell #ColdWar #History #WeighItYourself",
+   "sources": "US Senate 1977, Project MKULTRA · CDC, The Untreated Syphilis Study at Tuskegee · GAO 1995 · US Air Force 1994, Roswell Report · AARO 2024 · Mumford, Rose & Goslin 1995, American Institutes for Research",
+   "series": "The Files",
+   "claim": "What institutions hid, and what they only claimed to hide.",
+   "replaces": "files-ledger"
+  },
+  {
+   "order": 18,
+   "id": "lf-atlantis-c2-v2",
+   "kind": "clip",
+   "long": "lf-atlantis-v2",
+   "code": "LF.02.2",
+   "title": "Plato's Atlantis date and the end of the Ice Age: clue or coincidence?",
+   "hook": "Plato's date, an Ice Age clue?",
+   "verdict": "Open question",
+   "caption": "Plato's story sets Atlantis about 9600 BCE, and Greenland's ice dates the end of the last Ice Age cold snap to about 9700 BCE, give or take a century. Seas were rising then and drowning coasts where people lived, but people worked stone, not metal. The rising sea is real; the triremes in Atlantis's docks are the warships of Plato's own day.\n\nIs it more than coincidence that Plato's date for Atlantis falls at the end of the Ice Age? Verdict: Open question.\n\nPart 2 of 5 from our deep dive \"Atlantis: The Whole File, Weighed\". Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#IceAge #SeaLevelRise #IceCores #WeighItYourself",
+   "sources": "Plato, Timaeus and Critias (trans. Jowett 1892) · Walker et al. 2009 (doi:10.1002/jqs.1227) · Lambeck et al. 2014 (doi:10.1073/pnas.1411762111) · Gutscher 2005 (doi:10.1130/G21597AR.1) · McKusick & Shinn 1980 (doi:10.1038/287011a0) · Friedrich et al. 2006 (doi:10.1126/science.1125087) · Soter & Katsonopoulou 2011 (doi:10.1002/gea.20366)",
+   "series": "Drowned Worlds",
+   "claim": "Is it more than coincidence that Plato's date for Atlantis falls at the end of the Ice Age?",
+   "part": "2/5",
+   "dur": 90.7,
+   "replaces": "lf-atlantis-c2"
+  },
+  {
+   "order": 19,
    "id": "roswell-mogul",
    "code": "13.04",
    "title": "Roswell: A Balloon, a Secret and a Legend",
@@ -172,7 +263,7 @@
    "claim": "Was a craft of non-human origin recovered at Roswell in 1947 and hidden?"
   },
   {
-   "order": 14,
+   "order": 20,
    "id": "uap-disclosure",
    "code": "13.05",
    "title": "UAP Disclosure: What the Government Has Admitted",
@@ -185,7 +276,7 @@
    "claim": "Does the US government hold recovered craft of non-human origin?"
   },
   {
-   "order": 15,
+   "order": 21,
    "id": "carthage-salt",
    "code": "15.02",
    "title": "Carthage: The Salt That Never Was",
@@ -198,7 +289,7 @@
    "claim": "Did Rome salt the earth of Carthage in 146 BCE?"
   },
   {
-   "order": 16,
+   "order": 22,
    "id": "troy",
    "code": "11.01",
    "title": "Troy: The Myth the Experts Wrote Off",
@@ -211,7 +302,7 @@
    "claim": "Was Homer's Troy a real city, and did it fall in a real war?"
   },
   {
-   "order": 17,
+   "order": 23,
    "id": "baalbek",
    "code": "06.01",
    "title": "Baalbek: The Heaviest Stones Ever Moved",
@@ -224,7 +315,7 @@
    "claim": "Did Roman builders move Baalbek's giant blocks, or did they inherit them?"
   },
   {
-   "order": 18,
+   "order": 24,
    "id": "mustatils",
    "code": "14.01",
    "title": "The Rectangles: Arabia's Oldest Monuments",
@@ -237,7 +328,7 @@
    "claim": "Who built Arabia's giant stone rectangles, and what were they for?"
   },
   {
-   "order": 19,
+   "order": 25,
    "id": "atlantis",
    "code": "04.02",
    "title": "Atlantis: Plato's Island and the 9600 BCE Coincidence",
@@ -250,7 +341,7 @@
    "claim": "Was Atlantis a real drowned civilisation?"
   },
   {
-   "order": 20,
+   "order": 26,
    "id": "gobekli",
    "code": "01.07",
    "title": "Stone giants before farming",
@@ -263,7 +354,7 @@
    "claim": "Göbekli Tepe's dig is being slowed to hide what's buried?"
   },
   {
-   "order": 21,
+   "order": 27,
    "id": "desert-glass",
    "code": "16.02",
    "title": "Tutankhamun's Sky-Glass",
@@ -276,7 +367,7 @@
    "claim": "Is the scarab on Tutankhamun's pectoral made of glass melted by a cosmic impact?"
   },
   {
-   "order": 22,
+   "order": 28,
    "id": "puma-punku",
    "code": "06.02",
    "title": "Puma Punku: The Lego Temple of the Andes",
@@ -289,7 +380,7 @@
    "claim": "Is Puma Punku a Tiwanaku temple, or the ruin of something far older?"
   },
   {
-   "order": 23,
+   "order": 29,
    "id": "derinkuyu",
    "code": "07.01",
    "title": "Derinkuyu: The City Beneath Cappadocia",
@@ -302,7 +393,7 @@
    "claim": "How old are the deepest levels of Cappadocia's underground cities?"
   },
   {
-   "order": 24,
+   "order": 30,
    "id": "tophet",
    "code": "15.01",
    "title": "Carthage: Sacrifice or Cemetery?",
@@ -315,7 +406,7 @@
    "claim": "Did Carthage sacrifice its children, or is the tophet a cemetery for infants who died naturally?"
   },
   {
-   "order": 25,
+   "order": 31,
    "id": "sphinx-erosion",
    "code": "05.05",
    "title": "The Sphinx and the Rain",
@@ -328,7 +419,7 @@
    "claim": "Older than Khafre, carved by rain?"
   },
   {
-   "order": 26,
+   "order": 32,
    "id": "richat",
    "code": "04.01",
    "title": "The Eye of the Sahara: Atlantis in the Desert?",
@@ -341,7 +432,7 @@
    "claim": "Is the Richat Structure Plato's Atlantis?"
   },
   {
-   "order": 27,
+   "order": 33,
    "id": "tassili",
    "code": "16.04",
    "title": "Tassili: The Great Martian God",
@@ -354,7 +445,7 @@
    "claim": "Do the Round Head paintings of Tassili n'Ajjer show ancient astronauts?"
   },
   {
-   "order": 28,
+   "order": 34,
    "id": "gunung-padang",
    "code": "06.04",
    "title": "Gunung Padang: The Pyramid That Was Retracted",
@@ -367,7 +458,7 @@
    "claim": "Is there a human-made structure tens of thousands of years old inside Gunung Padang?"
   },
   {
-   "order": 29,
+   "order": 35,
    "id": "voynich",
    "code": "12.02",
    "title": "The Voynich Manuscript: Language or Beautiful Nonsense?",
@@ -380,7 +471,7 @@
    "claim": "Does the Voynich script hide a real language, or nothing at all?"
   },
   {
-   "order": 30,
+   "order": 36,
    "id": "ea-nasir",
    "code": "14.07",
    "title": "The First Complaint Letter",
@@ -393,7 +484,7 @@
    "claim": "Where did the Bronze Age copper of Mesopotamia, and of Ea-nasir's bad deal, come from?"
   },
   {
-   "order": 31,
+   "order": 37,
    "id": "piri-reis",
    "code": "12.06",
    "title": "The Piri Reis Map: Antarctica Before the Ice?",
@@ -406,7 +497,7 @@
    "claim": "Does a map from 1513 show Antarctica's coast free of ice?"
   },
   {
-   "order": 32,
+   "order": 38,
    "id": "mkultra",
    "code": "13.01",
    "title": "MKUltra: the files that survived",
@@ -419,7 +510,7 @@
    "claim": "The CIA ran illegal drug experiments on unwitting people?"
   },
   {
-   "order": 33,
+   "order": 39,
    "id": "jebel-irhoud",
    "code": "15.08",
    "title": "Morocco's Two Dawns",
@@ -432,7 +523,7 @@
    "claim": "Did our species emerge across Africa, Morocco included, far earlier than once thought?"
   },
   {
-   "order": 34,
+   "order": 40,
    "id": "stargate-psychic",
    "code": "13.03",
    "title": "Stargate: The Pentagon's Psychic Spies",
@@ -445,7 +536,7 @@
    "claim": "Did government-funded remote viewing ever produce reliable intelligence?"
   },
   {
-   "order": 35,
+   "order": 41,
    "id": "shroud",
    "code": "11.07",
    "title": "The Shroud of Turin: The Most Tested Cloth on Earth",
@@ -458,7 +549,7 @@
    "claim": "Is the Shroud's linen ancient, and how did its image form?"
   },
   {
-   "order": 36,
+   "order": 42,
    "id": "nabonidus-tayma",
    "code": "14.05",
    "title": "The King Who Moved to Arabia",
@@ -471,7 +562,7 @@
    "claim": "Why did Nabonidus, the last king of Babylon, spend ten years at the Arabian oasis of Tayma?"
   },
   {
-   "order": 37,
+   "order": 43,
    "id": "yonaguni",
    "code": "04.04",
    "title": "Yonaguni: A Drowned Staircase Off Japan",
@@ -484,7 +575,7 @@
    "claim": "Is the Yonaguni formation a drowned monument?"
   },
   {
-   "order": 38,
+   "order": 44,
    "id": "bimini",
    "code": "04.03",
    "title": "The Bimini Road: Atlantis Pavement or Beachrock?",
@@ -497,7 +588,7 @@
    "claim": "Did people build the Bimini Road before the end of the Ice Age?"
   },
   {
-   "order": 39,
+   "order": 45,
    "id": "wabar",
    "code": "14.08",
    "title": "Wabar: The Meteorite That Was Not a City",
@@ -510,7 +601,7 @@
    "claim": "Are the Wabar craters in the Empty Quarter the ruins of a city destroyed from the sky?"
   },
   {
-   "order": 40,
+   "order": 46,
    "id": "sacsayhuaman",
    "code": "06.03",
    "title": "Sacsayhuamán: Walls That Fit Like a Jigsaw",
@@ -523,7 +614,7 @@
    "claim": "Did the Incas build Sacsayhuamán's giant walls, or inherit them?"
   },
   {
-   "order": 41,
+   "order": 47,
    "id": "ancient-astronauts",
    "code": "00.06",
    "title": "Ancient Astronauts: Credit Where Credit Is Due",
@@ -536,7 +627,7 @@
    "claim": "Did ancient monuments need help from visitors from space?"
   },
   {
-   "order": 42,
+   "order": 48,
    "id": "camel-cliffs",
    "code": "14.03",
    "title": "Giant Camels on the Cliffs",
@@ -549,7 +640,7 @@
    "claim": "Were Arabia's life-size cliff engravings carved about 12,000 years ago?"
   },
   {
-   "order": 43,
+   "order": 49,
    "id": "power-plant",
    "code": "05.15",
    "title": "The Giza Power Plant",
@@ -562,7 +653,7 @@
    "claim": "A machine, not a tomb?"
   },
   {
-   "order": 44,
+   "order": 50,
    "id": "stone-vases",
    "code": "05.13",
    "title": "The Stone Vases",
@@ -575,7 +666,7 @@
    "claim": "Too perfect for human hands?"
   },
   {
-   "order": 45,
+   "order": 51,
    "id": "nabta-playa",
    "code": "16.01",
    "title": "Nabta Playa: The Stones That Watched the Sky",
@@ -588,7 +679,7 @@
    "claim": "Was Nabta Playa's stone circle an astronomical observatory, 7,000 years ago?"
   },
   {
-   "order": 46,
+   "order": 52,
    "id": "drill-cores",
    "code": "05.12",
    "title": "Granite Drill Cores",
@@ -601,7 +692,7 @@
    "claim": "Lost machines, or copper and sand?"
   },
   {
-   "order": 47,
+   "order": 53,
    "id": "serapeum",
    "code": "05.14",
    "title": "The Serapeum Boxes",
@@ -614,7 +705,7 @@
    "claim": "Tombs for bulls, or something older?"
   },
   {
-   "order": 48,
+   "order": 54,
    "id": "desert-kites",
    "code": "14.04",
    "title": "Stone Age Blueprints",
@@ -627,7 +718,7 @@
    "claim": "Did Stone Age hunters draw scale plans of their giant desert traps?"
   },
   {
-   "order": 49,
+   "order": 55,
    "id": "big-void",
    "code": "05.03",
    "title": "The Big Void",
@@ -640,7 +731,7 @@
    "claim": "A hidden space above the Grand Gallery?"
   },
   {
-   "order": 50,
+   "order": 56,
    "id": "oklo",
    "code": "00.04",
    "title": "Oklo: The Two-Billion-Year-Old Nuclear Reactors",
@@ -653,7 +744,7 @@
    "claim": "Who, or what, ran nuclear reactors in Gabon two billion years ago?"
   },
   {
-   "order": 51,
+   "order": 57,
    "id": "takarkori",
    "code": "16.03",
    "title": "The Ghost Lineage of the Green Sahara",
@@ -666,7 +757,7 @@
    "claim": "Do the first Green Sahara genomes reveal a North African lineage that stayed apart for tens of thousands of years?"
   },
   {
-   "order": 52,
+   "order": 58,
    "id": "nan-madol",
    "code": "06.05",
    "title": "Nan Madol: The Basalt City on the Reef",
@@ -679,7 +770,7 @@
    "claim": "Who stacked a city of basalt logs on a Pacific reef, and when?"
   },
   {
-   "order": 53,
+   "order": 59,
    "id": "dwarka",
    "code": "04.08",
    "title": "Dwarka: Krishna's City Under the Sea?",
@@ -692,7 +783,7 @@
    "claim": "Does a city from the age of the Mahabharata lie under the sea off Gujarat?"
   },
   {
-   "order": 54,
+   "order": 60,
    "id": "dilmun-mounds",
    "code": "14.06",
    "title": "Bahrain: Island of the Dead?",
@@ -705,7 +796,7 @@
    "claim": "Was Bahrain a sacred burial island for the whole region, as once proposed?"
   },
   {
-   "order": 55,
+   "order": 61,
    "id": "sealed-door",
    "code": "05.02",
    "title": "The door inside the Great Pyramid",
@@ -718,7 +809,7 @@
    "claim": "Egypt hid what lies behind the Great Pyramid's doors?"
   },
   {
-   "order": 56,
+   "order": 62,
    "id": "osiris-shaft",
    "code": "05.08",
    "title": "The Osiris Shaft",
@@ -731,7 +822,7 @@
    "claim": "Older than its dates?"
   },
   {
-   "order": 57,
+   "order": 63,
    "id": "kerkouane",
    "code": "15.07",
    "title": "Kerkouane: The Town Nobody Rebuilt",
@@ -744,7 +835,7 @@
    "claim": "Why was the Punic town of Kerkouane abandoned around 250 BCE and never reoccupied?"
   },
   {
-   "order": 58,
+   "order": 64,
    "id": "orion",
    "code": "05.10",
    "title": "The Orion Correlation",
@@ -757,7 +848,7 @@
    "claim": "A map of the sky in 10,500 BCE?"
   },
   {
-   "order": 59,
+   "order": 65,
    "id": "vinland",
    "code": "11.02",
    "title": "Vinland: The Sagas Were Right",
@@ -770,7 +861,7 @@
    "claim": "Did Norse Greenlanders really reach America five centuries before Columbus?"
   },
   {
-   "order": 60,
+   "order": 66,
    "id": "gobero",
    "code": "16.06",
    "title": "The Embrace at Gobero",
@@ -783,20 +874,7 @@
    "claim": "Were Gobero's two phases of burials made by two different peoples, or one?"
   },
   {
-   "order": 61,
-   "id": "sea-peoples",
-   "code": "11.04",
-   "title": "The Sea Peoples and the End of the Bronze Age",
-   "hook": "Egypt blamed raiders from the sea.",
-   "verdict": "Mixed record",
-   "caption": "Around 1200 BCE, palaces from Greece to Syria burned or emptied. Egypt blamed the Sea Peoples. Tree rings and ancient DNA tell a bigger story.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
-   "hashtags": "#SeaPeoples #BronzeAge #AncientEgypt #History #WeighItYourself",
-   "sources": "Cline 2014, 1177 B.C. · Manning et al. 2023, Nature (doi:10.1038/s41586-022-05693-y) · Feldman et al. 2019, Science Advances (doi:10.1126/sciadv.aax0061) · Knapp & Manning 2016, American Journal of Archaeology",
-   "series": "Myths That Came True",
-   "claim": "Did the invading Sea Peoples bring down the Bronze Age world?"
-  },
-  {
-   "order": 62,
+   "order": 67,
    "id": "knossos",
    "code": "11.03",
    "title": "Knossos: Inside the Minotaur's Labyrinth",
@@ -809,7 +887,7 @@
    "claim": "Does the Minotaur legend remember a real palace and a real sea power?"
   },
   {
-   "order": 63,
+   "order": 68,
    "id": "nefud-footprints",
    "code": "14.02",
    "title": "Footprints by a Vanished Lake",
@@ -822,7 +900,7 @@
    "claim": "Did our species walk through a green Arabia about 120,000 years ago?"
   },
   {
-   "order": 64,
+   "order": 69,
    "id": "arabia-ledger",
    "code": "14.09",
    "title": "Arabia Unearthed · The Ledger",
@@ -835,7 +913,7 @@
    "claim": "What held up, and what didn't, across ancient Arabia."
   },
   {
-   "order": 65,
+   "order": 70,
    "id": "amazon-cities",
    "code": "11.05",
    "title": "Amazon Garden Cities: Lost Knowledge or Local Genius?",
@@ -848,7 +926,7 @@
    "claim": "Were the Amazon's earthworks and dark earths inherited from a lost Ice Age civilisation?"
   },
   {
-   "order": 66,
+   "order": 71,
    "id": "arthur",
    "code": "11.06",
    "title": "King Arthur: A Real Hero in Britain's Dark Age?",
@@ -861,7 +939,7 @@
    "claim": "Did a real war-leader called Arthur fight the Saxons around 500 CE?"
   },
   {
-   "order": 67,
+   "order": 72,
    "id": "el-guettar",
    "code": "15.05",
    "title": "El Guettar: The Oldest Shrine?",
@@ -874,7 +952,7 @@
    "claim": "Is the cone of stone balls at El Guettar a Stone Age offering, and the oldest ritual structure known?"
   },
   {
-   "order": 68,
+   "order": 73,
    "id": "tuskegee",
    "code": "13.02",
    "title": "Tuskegee: Forty Years Without Treatment",
@@ -887,7 +965,7 @@
    "claim": "Did the US government deliberately leave Black men with syphilis untreated for decades?"
   },
   {
-   "order": 69,
+   "order": 74,
    "id": "herculaneum-scrolls",
    "code": "12.03",
    "title": "The Herculaneum Scrolls: Reading a Burned Library",
@@ -900,7 +978,7 @@
    "claim": "Can we read ancient books that would crumble if anyone tried to open them?"
   },
   {
-   "order": 70,
+   "order": 75,
    "id": "wadi-sura",
    "code": "16.07",
    "title": "Swimmers in the Sand",
@@ -913,7 +991,7 @@
    "claim": "Do the painted 'swimmers' of Wadi Sura show real swimming, or the dead in a watery afterworld?"
   },
   {
-   "order": 71,
+   "order": 76,
    "id": "nebra-disc",
    "code": "08.01",
    "title": "The Nebra Sky Disc: A Bronze Age Map of Heaven?",
@@ -926,7 +1004,7 @@
    "claim": "Is the Nebra sky disc really 3,600 years old, and what did it know?"
   },
   {
-   "order": 72,
+   "order": 77,
    "id": "longyou-caves",
    "code": "07.02",
    "title": "The Longyou Caves: Halls Carved in Silence",
@@ -939,7 +1017,7 @@
    "claim": "Who dug the Longyou caverns, and what were they for?"
   },
   {
-   "order": 73,
+   "order": 78,
    "id": "dougga-bilingual",
    "code": "15.04",
    "title": "Dougga: The Stone That Spoke Two Languages",
@@ -952,20 +1030,7 @@
    "claim": "How was the Libyco-Berber script deciphered, and how much of it can we really read?"
   },
   {
-   "order": 74,
-   "id": "unpublished-finds",
-   "code": "13.06",
-   "title": "The Unpublished Past: Finds That Never Left the Storeroom",
-   "hook": "Hidden on purpose?",
-   "verdict": "Strong evidence",
-   "caption": "Half a million papyrus scraps, and about one in a hundred in print. A Jerusalem dig still being written up fifty years on. Why so much of the dug-up past never reaches print.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
-   "hashtags": "#Archaeology #History #Egypt #Papyrus #WeighItYourself",
-   "sources": "Parsons, in Press 2020 · Kletter & De-Groot 2001, Journal of Mediterranean Archaeology · Maeir 2022 · Childs 2004 · Kersel 2015, Journal of Eastern Mediterranean Archaeology and Heritage Studies",
-   "series": "The Files",
-   "claim": "How much excavated evidence has never been published, and why?"
-  },
-  {
-   "order": 75,
+   "order": 79,
    "id": "plain-of-jars",
    "code": "06.06",
    "title": "The Plain of Jars: Stone Vessels of the Dead?",
@@ -978,7 +1043,7 @@
    "claim": "Were the giant stone jars of Laos made to hold the dead?"
   },
   {
-   "order": 76,
+   "order": 80,
    "id": "green-sahara",
    "code": "16.05",
    "title": "The Day the Sahara Switched Off",
@@ -991,7 +1056,7 @@
    "claim": "Did the Green Sahara end abruptly, within a few generations?"
   },
   {
-   "order": 77,
+   "order": 81,
    "id": "diquis-spheres",
    "code": "06.07",
    "title": "The Stone Spheres of Costa Rica: Round on Purpose",
@@ -1004,7 +1069,7 @@
    "claim": "Were the Diquís spheres lined up to point at the sky or the sea?"
   },
   {
-   "order": 78,
+   "order": 82,
    "id": "cart-ruts",
    "code": "06.08",
    "title": "The Cart Ruts of Malta: Railway Lines Cut in Stone",
@@ -1017,7 +1082,7 @@
    "claim": "How old are the cart ruts, and could they be older than any known civilisation?"
   },
   {
-   "order": 79,
+   "order": 83,
    "id": "capsian",
    "code": "15.03",
    "title": "Snails, Ash and a Sicilian Ancestor",
@@ -1030,7 +1095,7 @@
    "claim": "Were Tunisia's Stone Age foragers cut off from Europe?"
   },
   {
-   "order": 80,
+   "order": 84,
    "id": "lost-scripts",
    "code": "12.01",
    "title": "Lost Scripts: The Writing Nobody Can Read",
@@ -1043,7 +1108,7 @@
    "claim": "Do the Indus signs write a language, and could we ever read them?"
   },
   {
-   "order": 81,
+   "order": 85,
    "id": "alexandria-library",
    "code": "12.04",
    "title": "The Library of Alexandria Did Not Burn in a Day",
@@ -1056,7 +1121,7 @@
    "claim": "Was the Library destroyed in one catastrophe, and what did we really lose?"
   },
   {
-   "order": 82,
+   "order": 86,
    "id": "garamantes",
    "code": "16.08",
    "title": "The Kingdom That Drank Its Fossil Water",
@@ -1069,7 +1134,7 @@
    "claim": "Did the Garamantes' desert state fade when its ancient groundwater ran out?"
   },
   {
-   "order": 83,
+   "order": 87,
    "id": "sahara-ledger",
    "code": "16.09",
    "title": "When the Sahara Was Green · The Ledger",
@@ -1082,7 +1147,7 @@
    "claim": "What held up, and what didn't, across the Sahara."
   },
   {
-   "order": 84,
+   "order": 88,
    "id": "scrolls-monopoly",
    "code": "12.05",
    "title": "The Dead Sea Scrolls: Forty Years Behind Closed Doors",
@@ -1095,7 +1160,7 @@
    "claim": "Was access to the Dead Sea Scrolls restricted for decades by a small group?"
   },
   {
-   "order": 85,
+   "order": 89,
    "id": "khafre-pillars",
    "code": "05.01",
    "title": "Pillars under Khafre?",
@@ -1108,7 +1173,7 @@
    "claim": "A vast structure 648 metres under Khafre's pyramid?"
   },
   {
-   "order": 86,
+   "order": 90,
    "id": "tritonis",
    "code": "15.06",
    "title": "Lake Tritonis: The Lake That Moved",
@@ -1121,7 +1186,7 @@
    "claim": "Was the Greek Lake Tritonis the Chott el Djerid of southern Tunisia?"
   },
   {
-   "order": 87,
+   "order": 91,
    "id": "maghreb-ledger",
    "code": "15.09",
    "title": "Carthage and Before · The Ledger",
@@ -1134,7 +1199,7 @@
    "claim": "What held up, and what didn't, in Tunisia and the Maghreb."
   },
   {
-   "order": 88,
+   "order": 92,
    "id": "sphinx-chambers",
    "code": "05.04",
    "title": "Under the Sphinx",
@@ -1147,7 +1212,7 @@
    "claim": "A Hall of Records under the Sphinx?"
   },
   {
-   "order": 89,
+   "order": 93,
    "id": "merer",
    "code": "05.06",
    "title": "The Diary of Merer",
@@ -1160,7 +1225,7 @@
    "claim": "What did the work crews write down?"
   },
   {
-   "order": 90,
+   "order": 94,
    "id": "sphinx-surveys",
    "code": "05.07",
    "title": "The Sphinx Surveys",
@@ -1173,7 +1238,7 @@
    "claim": "Was research shut down?"
   },
   {
-   "order": 91,
+   "order": 95,
    "id": "builders-town",
    "code": "05.09",
    "title": "The Builders' Town",
@@ -1186,7 +1251,7 @@
    "claim": "Who worked at Giza?"
   },
   {
-   "order": 92,
+   "order": 96,
    "id": "sacred-measures",
    "code": "05.11",
    "title": "Sacred Measures",
@@ -1199,7 +1264,7 @@
    "claim": "Is the Earth built into the pyramid?"
   },
   {
-   "order": 93,
+   "order": 97,
    "id": "lost-civilization",
    "code": "04.05",
    "title": "Was There a Lost Ice Age Civilisation?",
@@ -1212,20 +1277,7 @@
    "claim": "Did an advanced civilisation flourish in the Ice Age, then vanish?"
   },
   {
-   "order": 94,
-   "id": "drowned-coasts",
-   "code": "04.06",
-   "title": "The Drowned Coasts: A Continent's Worth of Lost Land",
-   "hook": "A continent's worth of land you've never seen.",
-   "verdict": "Plausible",
-   "caption": "When the ice melted, the sea rose more than 120 metres and took the coasts where Ice Age people lived: a drowned village off Palestine, a Stone Age wall under the Baltic, and almost everything else still unsearched.\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
-   "hashtags": "#IceAge #Underwater #Archaeology #Doggerland #WeighItYourself",
-   "sources": "Lambeck et al. 2014, PNAS (doi:10.1073/pnas.1411762111) · Deschamps et al. 2012, Nature (doi:10.1038/nature10902) · Galili et al. 1993, Journal of Field Archaeology · Geersen et al. 2024, PNAS (doi:10.1073/pnas.2312008121)",
-   "series": "Drowned Worlds",
-   "claim": "What human history lies on the drowned Ice Age coasts?"
-  },
-  {
-   "order": 95,
+   "order": 98,
    "id": "aboriginal-sea",
    "code": "04.07",
    "title": "Stories Older Than the Sea: Australia's Drowned Coasts",
@@ -1238,7 +1290,7 @@
    "claim": "Can a spoken story remember a coastline that drowned 10,000 years ago?"
   },
   {
-   "order": 96,
+   "order": 99,
    "id": "rama-setu",
    "code": "04.09",
    "title": "Rama Setu: A Bridge Built by an Army or by the Sea?",
@@ -1251,7 +1303,7 @@
    "claim": "Is Adam's Bridge a human-made causeway?"
   },
   {
-   "order": 97,
+   "order": 100,
    "id": "kalambo",
    "code": "01.01",
    "title": "Carpentry before our species",
@@ -1264,7 +1316,7 @@
    "claim": "Human relatives built with wood before our species existed?"
   },
   {
-   "order": 98,
+   "order": 101,
    "id": "other-humans",
    "code": "01.02",
    "title": "The Other Humans",
@@ -1277,7 +1329,7 @@
    "claim": "How many kinds of human shared the Earth with us?"
   },
   {
-   "order": 99,
+   "order": 102,
    "id": "first-sailors",
    "code": "01.03",
    "title": "The First Sailors",
@@ -1290,7 +1342,7 @@
    "claim": "Did human relatives cross the sea on purpose?"
   },
   {
-   "order": 100,
+   "order": 103,
    "id": "denisovan-giants",
    "code": "01.04",
    "title": "Denisovan Giants",
@@ -1303,7 +1355,7 @@
    "claim": "Were the Denisovans giants?"
   },
   {
-   "order": 101,
+   "order": 104,
    "id": "ice-age-surgeons",
    "code": "01.05",
    "title": "The Ice Age Surgeons",
@@ -1316,7 +1368,7 @@
    "claim": "Surgery 31,000 years ago?"
   },
   {
-   "order": 102,
+   "order": 105,
    "id": "shigir-idol",
    "code": "01.06",
    "title": "The Shigir Idol",
@@ -1329,7 +1381,7 @@
    "claim": "A wooden giant from the end of the Ice Age?"
   },
   {
-   "order": 103,
+   "order": 106,
    "id": "first-americans",
    "code": "01.08",
    "title": "The First Americans",
@@ -1342,7 +1394,7 @@
    "claim": "When did people reach the Americas?"
   },
   {
-   "order": 104,
+   "order": 107,
    "id": "old-copper",
    "code": "01.09",
    "title": "Old Copper",
@@ -1355,7 +1407,7 @@
    "claim": "Did a billion pounds of copper vanish?"
   },
   {
-   "order": 105,
+   "order": 108,
    "id": "sky-fell",
    "code": "03.01",
    "title": "Did a comet end the Ice Age world?",
@@ -1368,7 +1420,7 @@
    "claim": "A comet triggered the Younger Dryas cold?"
   },
   {
-   "order": 106,
+   "order": 109,
    "id": "scablands",
    "code": "03.02",
    "title": "The Flood Geologists Laughed At",
@@ -1381,7 +1433,7 @@
    "claim": "Did catastrophic floods carve the Scablands?"
   },
   {
-   "order": 107,
+   "order": 110,
    "id": "carolina-bays",
    "code": "03.03",
    "title": "Half a Million Ovals",
@@ -1394,7 +1446,7 @@
    "claim": "Were the Carolina Bays made by one cosmic impact?"
   },
   {
-   "order": 108,
+   "order": 111,
    "id": "taurids",
    "code": "03.04",
    "title": "The Comet That Keeps Coming Back",
@@ -1407,7 +1459,7 @@
    "claim": "Is a giant comet still breaking up over our heads?"
   },
   {
-   "order": 109,
+   "order": 112,
    "id": "mammoths",
    "code": "03.05",
    "title": "The Mammoth Mystery",
@@ -1420,7 +1472,7 @@
    "claim": "Did one cataclysm kill the Ice Age giants?"
   },
   {
-   "order": 110,
+   "order": 113,
    "id": "malta-temples",
    "code": "07.03",
    "title": "Malta's Temples: Older Than the Pyramids, but Ice Age?",
@@ -1433,7 +1485,7 @@
    "claim": "Were Malta's megalithic temples built in the Ice Age by a people now lost beneath the sea?"
   },
   {
-   "order": 111,
+   "order": 114,
    "id": "temple-acoustics",
    "code": "07.04",
    "title": "Temples That Sing: Sound and Ancient Stone",
@@ -1446,7 +1498,7 @@
    "claim": "Did ancient builders design their sacred spaces for sound?"
   },
   {
-   "order": 112,
+   "order": 115,
    "id": "cymatic-temples",
    "code": "07.05",
    "title": "Cymatic Temples: Did Sound Shape the Stones?",
@@ -1459,7 +1511,7 @@
    "claim": "Was sound a working technology for designing or building ancient monuments?"
   },
   {
-   "order": 113,
+   "order": 116,
    "id": "delphi",
    "code": "07.06",
    "title": "The Oracle of Delphi: Did the Earth Speak Through Her?",
@@ -1472,7 +1524,7 @@
    "claim": "Did gas from faults under the temple put the Pythia into her trance?"
   },
   {
-   "order": 114,
+   "order": 117,
    "id": "great-year",
    "code": "08.02",
    "title": "The Great Year: Did Myths Remember the Turning Sky?",
@@ -1485,7 +1537,7 @@
    "claim": "Do ancient myths encode knowledge of precession far older than Hipparchus?"
   },
   {
-   "order": 115,
+   "order": 118,
    "id": "serpent-mound",
    "code": "08.03",
    "title": "Serpent Mound: How Old Is the Great Snake?",
@@ -1498,7 +1550,7 @@
    "claim": "Was Serpent Mound first laid out in the Ice Age, as its sunset alignment is said to show?"
   },
   {
-   "order": 116,
+   "order": 119,
    "id": "edfu-texts",
    "code": "08.04",
    "title": "The Edfu Texts: A Lost Homeland on a Temple Wall?",
@@ -1511,7 +1563,7 @@
    "claim": "Do the Edfu texts remember a real civilisation older than Egypt?"
   },
   {
-   "order": 117,
+   "order": 120,
    "id": "plasma-petroglyphs",
    "code": "08.05",
    "title": "Thunder Beings: Did Rock Art Record a Plasma Sky?",
@@ -1524,7 +1576,7 @@
    "claim": "Do prehistoric petroglyphs record a real, extreme plasma display in the sky?"
   },
   {
-   "order": 118,
+   "order": 121,
    "id": "flood",
    "code": "09.01",
    "title": "The Flood: One Story, Many Waters",
@@ -1537,7 +1589,7 @@
    "claim": "Do the world's flood stories remember real floods?"
   },
   {
-   "order": 119,
+   "order": 122,
    "id": "yu-flood",
    "code": "09.02",
    "title": "Yu the Great and the Flood That Made a Dynasty",
@@ -1550,7 +1602,7 @@
    "claim": "Did a real megaflood lie behind Yu's flood and the Xia?"
   },
   {
-   "order": 120,
+   "order": 123,
    "id": "gilgamesh",
    "code": "09.03",
    "title": "Gilgamesh: Was the First Epic Hero a Real King?",
@@ -1563,7 +1615,7 @@
    "claim": "Was Gilgamesh a real king of Uruk?"
   },
   {
-   "order": 121,
+   "order": 124,
    "id": "ark-rest",
    "code": "09.04",
    "title": "Where the Ark Came to Rest: Ararat, Judi, Durupınar",
@@ -1576,7 +1628,7 @@
    "claim": "Is the Durupınar formation the Ark?"
   },
   {
-   "order": 122,
+   "order": 125,
    "id": "babel",
    "code": "09.05",
    "title": "The Tower of Babel Stood in Babylon",
@@ -1589,7 +1641,7 @@
    "claim": "Was the Tower of Babel a real building?"
   },
   {
-   "order": 123,
+   "order": 126,
    "id": "iram",
    "code": "09.06",
    "title": "ʿĀd and Iram of the Pillars",
@@ -1602,7 +1654,7 @@
    "claim": "Is the fort at Shisr the lost Iram?"
   },
   {
-   "order": 124,
+   "order": 127,
    "id": "thamud",
    "code": "09.07",
    "title": "Thamud, Salih and the Houses Carved in Mountains",
@@ -1615,7 +1667,7 @@
    "claim": "Were Thamud a real people, and are Hegra's facades theirs?"
   },
   {
-   "order": 125,
+   "order": 128,
    "id": "sodom",
    "code": "09.08",
    "title": "Sodom, the People of Lut, and a Comet Paper That Fell",
@@ -1628,7 +1680,7 @@
    "claim": "Did an airburst destroy a real Sodom?"
   },
   {
-   "order": 126,
+   "order": 129,
    "id": "exodus",
    "code": "10.01",
    "title": "Moses, Pharaoh and the Sea That Stepped Back",
@@ -1641,7 +1693,7 @@
    "claim": "Did an exodus from Egypt happen on the scale the text gives?"
   },
   {
-   "order": 127,
+   "order": 130,
    "id": "jericho",
    "code": "10.02",
    "title": "Jericho: The Walls That Fell Too Early",
@@ -1654,7 +1706,7 @@
    "claim": "Did Jericho's walls fall when the Book of Joshua says they did?"
   },
   {
-   "order": 128,
+   "order": 131,
    "id": "joshua-sun",
    "code": "10.03",
    "title": "Joshua's Long Day: The Oldest Eclipse on Record?",
@@ -1667,7 +1719,7 @@
    "claim": "Did Joshua's poet see an annular eclipse?"
   },
   {
-   "order": 129,
+   "order": 132,
    "id": "solomon-mines",
    "code": "10.04",
    "title": "King Solomon's Mines: Right Century, Whose Kingdom?",
@@ -1680,7 +1732,7 @@
    "claim": "Were the Arabah mines booming in Solomon's day, and whose were they?"
   },
   {
-   "order": 130,
+   "order": 133,
    "id": "sheba",
    "code": "10.05",
    "title": "The Queen of Sheba and the Flood of the Dam",
@@ -1693,7 +1745,7 @@
    "claim": "Did a queen of Saba visit Solomon, and does the dam story fit Marib?"
   },
   {
-   "order": 131,
+   "order": 134,
    "id": "dhul-qarnayn",
    "code": "10.06",
    "title": "Dhul-Qarnayn and the Wall Against Gog and Magog",
@@ -1706,7 +1758,7 @@
    "claim": "Can archaeology find the barrier of Dhul-Qarnayn?"
   },
   {
-   "order": 132,
+   "order": 135,
    "id": "ark-covenant",
    "code": "10.07",
    "title": "The Ark of the Covenant: Lost, Hidden or Guarded?",
@@ -1719,7 +1771,7 @@
    "claim": "What happened to the Ark, and could the Aksum tradition ever be tested?"
   },
   {
-   "order": 133,
+   "order": 136,
    "id": "star-bethlehem",
    "code": "10.08",
    "title": "The Star of Bethlehem: A Sky Worth Reading",
@@ -1732,7 +1784,7 @@
    "claim": "Was Matthew's star a real event in the sky?"
   },
   {
-   "order": 134,
+   "order": 137,
    "id": "moon-split",
    "code": "10.09",
    "title": "The Splitting of the Moon: What a Rille Can't Tell Us",
@@ -1745,7 +1797,7 @@
    "claim": "Are lunar rilles the scar of the Moon's splitting?"
   },
   {
-   "order": 135,
+   "order": 138,
    "id": "oldest-marks",
    "code": "02.01",
    "title": "Older Than Us: The First Deliberate Marks",
@@ -1758,7 +1810,7 @@
    "claim": "Did humans before our own species make deliberate marks and symbols?"
   },
   {
-   "order": 136,
+   "order": 139,
    "id": "ice-age-signs",
    "code": "02.02",
    "title": "The same signs, everywhere",
@@ -1771,7 +1823,7 @@
    "claim": "One lost culture taught the world the same signs?"
   },
   {
-   "order": 137,
+   "order": 140,
    "id": "ice-age-writing",
    "code": "02.03",
    "title": "Ice Age Notation: Records Before Writing?",
@@ -1784,7 +1836,7 @@
    "claim": "Did Ice Age people record information in signs, long before writing?"
   },
   {
-   "order": 138,
+   "order": 141,
    "id": "shared-symbols",
    "code": "02.04",
    "title": "The Same Signs Everywhere: One Source or One Brain?",
@@ -1797,7 +1849,7 @@
    "claim": "Why do the same symbols appear in cultures that never met?"
   },
   {
-   "order": 139,
+   "order": 142,
    "id": "band-of-holes",
    "code": "02.05",
    "title": "The Band of Holes: A Spreadsheet Dug Into a Mountain?",
@@ -1810,7 +1862,7 @@
    "claim": "Who dug thousands of holes in rows on a Peruvian ridge, and why?"
   },
   {
-   "order": 140,
+   "order": 143,
    "id": "dating-methods",
    "code": "00.02",
    "title": "How We Date the Past",
@@ -1823,7 +1875,7 @@
    "claim": null
   },
   {
-   "order": 141,
+   "order": 144,
    "id": "ooparts",
    "code": "00.05",
    "title": "Out-of-Place Artefacts: Impossible Objects on Trial",
@@ -1836,20 +1888,7 @@
    "claim": "Are there manufactured objects older than humankind?"
   },
   {
-   "order": 142,
-   "id": "files-ledger",
-   "code": "13.08",
-   "title": "The Files · The Ledger",
-   "hook": "What was really hidden?",
-   "verdict": "Mixed record",
-   "caption": "MKUltra, Tuskegee, Roswell, the Pentagon's UFO study, psychic spies: what is on the record, what is still only said, and what is ruled out.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
-   "hashtags": "#MKUltra #Roswell #ColdWar #History #WeighItYourself",
-   "sources": "US Senate 1977, Project MKULTRA · CDC, The Untreated Syphilis Study at Tuskegee · GAO 1995 · US Air Force 1994, Roswell Report · AARO 2024 · Mumford, Rose & Goslin 1995, American Institutes for Research",
-   "series": "The Files",
-   "claim": "What institutions hid, and what they only claimed to hide."
-  },
-  {
-   "order": 143,
+   "order": 145,
    "id": "stones-ledger",
    "code": "06.09",
    "title": "Impossible Stones · The Ledger",
@@ -1862,7 +1901,7 @@
    "claim": "What stands, what waits, and what the stones never said."
   },
   {
-   "order": 144,
+   "order": 146,
    "id": "myths-ledger",
    "code": "11.08",
    "title": "Myths That Came True · The Ledger",
@@ -1875,7 +1914,7 @@
    "claim": "Which legends held up, and which didn't."
   },
   {
-   "order": 145,
+   "order": 147,
    "id": "unreadable-ledger",
    "code": "12.07",
    "title": "Unreadable · The Ledger",
@@ -1888,7 +1927,7 @@
    "claim": "What we can read, what we can't, and what was never there."
   },
   {
-   "order": 146,
+   "order": 148,
    "id": "giza-ledger",
    "code": "05.16",
    "title": "The Ledger: Under Giza",
@@ -1901,20 +1940,7 @@
    "claim": "What is known under Giza?"
   },
   {
-   "order": 147,
-   "id": "drowned-ledger",
-   "code": "04.10",
-   "title": "Drowned Worlds · The Ledger",
-   "hook": "Nine places under the sea. Nine verdicts.",
-   "verdict": "Mixed record",
-   "caption": "Nine places under the sea, nine verdicts: what is plausible, what is still open, and what is ruled out, from the drowned coasts to Atlantis.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
-   "hashtags": "#Atlantis #Underwater #Yonaguni #Archaeology #WeighItYourself",
-   "sources": "Geersen et al. 2024, PNAS (doi:10.1073/pnas.2312008121) · Nunn & Reid 2016, Australian Geographer (doi:10.1080/00049182.2015.1077539) · Matton & Jébrak 2014, Journal of African Earth Sciences · Every source in the nine case files of Drowned Worlds",
-   "series": "Drowned Worlds",
-   "claim": "What stands, what waits, and what the sea never hid."
-  },
-  {
-   "order": 148,
+   "order": 149,
    "id": "before-us-ledger",
    "code": "01.10",
    "title": "The Ledger: Before Us",
@@ -1927,7 +1953,7 @@
    "claim": "What do we know about the people before history?"
   },
   {
-   "order": 149,
+   "order": 150,
    "id": "sky-fell-ledger",
    "code": "03.06",
    "title": "The Sky Fell? · The Ledger",
@@ -1940,7 +1966,7 @@
    "claim": "What do we know about the end of the Ice Age?"
   },
   {
-   "order": 150,
+   "order": 151,
    "id": "underworlds-ledger",
    "code": "07.07",
    "title": "Underworlds · The Ledger",
@@ -1953,7 +1979,7 @@
    "claim": "What the underground and the singing stones really tell us."
   },
   {
-   "order": 151,
+   "order": 152,
    "id": "sky-ledger",
    "code": "08.06",
    "title": "Sky Watchers · The Ledger",
@@ -1966,7 +1992,7 @@
    "claim": "What the ancients saw overhead, weighed."
   },
   {
-   "order": 152,
+   "order": 153,
    "id": "scripture-ledger",
    "code": "09.09",
    "title": "Scripture and Stone I · The Ledger",
@@ -1979,7 +2005,7 @@
    "claim": "Where do sacred texts meet the ground?"
   },
   {
-   "order": 153,
+   "order": 154,
    "id": "scripture-ledger-2",
    "code": "10.10",
    "title": "Scripture and Stone II · The Ledger",
@@ -1992,7 +2018,7 @@
    "claim": "What stands, what waits, and what is never rated."
   },
   {
-   "order": 154,
+   "order": 155,
    "id": "signs-ledger",
    "code": "02.06",
    "title": "The First Signs · The Ledger",
@@ -2005,7 +2031,7 @@
    "claim": "Marks, codes and records before writing, weighed."
   },
   {
-   "order": 155,
+   "order": 156,
    "id": "where-we-stand",
    "code": "00.01",
    "title": "Where is the rock going?",
@@ -2018,7 +2044,7 @@
    "claim": "A calculable road, and a question physics can't answer."
   },
   {
-   "order": 156,
+   "order": 157,
    "id": "evidence-grades",
    "code": "00.03",
    "title": "Seven Grades of Evidence",
@@ -2031,7 +2057,7 @@
    "claim": null
   },
   {
-   "order": 157,
+   "order": 158,
    "id": "lf-under-giza-c1",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -2048,7 +2074,7 @@
    "dur": 129.7
   },
   {
-   "order": 158,
+   "order": 159,
    "id": "lf-ufo-files-c1",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -2065,7 +2091,7 @@
    "dur": 128.2
   },
   {
-   "order": 159,
+   "order": 160,
    "id": "lf-under-giza-c2",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -2082,7 +2108,7 @@
    "dur": 139.7
   },
   {
-   "order": 160,
+   "order": 161,
    "id": "lf-ufo-files-c2",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -2099,7 +2125,7 @@
    "dur": 137.3
   },
   {
-   "order": 161,
+   "order": 162,
    "id": "lf-under-giza-c3",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -2116,7 +2142,7 @@
    "dur": 108.6
   },
   {
-   "order": 162,
+   "order": 163,
    "id": "lf-ufo-files-c3",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -2133,7 +2159,7 @@
    "dur": 115.7
   },
   {
-   "order": 163,
+   "order": 164,
    "id": "lf-under-giza-c4",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -2150,7 +2176,7 @@
    "dur": 149.3
   },
   {
-   "order": 164,
+   "order": 165,
    "id": "lf-ufo-files-c4",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -2167,10 +2193,10 @@
    "dur": 112.0
   },
   {
-   "order": 165,
+   "order": 166,
    "id": "lf-atlantis-c1",
    "kind": "clip",
-   "long": "lf-atlantis",
+   "long": "lf-atlantis-v2",
    "code": "LF.02.1",
    "title": "Atlantis has one ancient witness: Plato, writing around 360 BCE",
    "hook": "Who first told of Atlantis?",
@@ -2184,7 +2210,7 @@
    "dur": 100.4
   },
   {
-   "order": 166,
+   "order": 167,
    "id": "lf-ancient-astronauts-c1",
    "kind": "clip",
    "long": "lf-ancient-astronauts",
@@ -2199,23 +2225,6 @@
    "claim": "Do the round-headed giants painted at Tassili n'Ajjer show visitors in space helmets?",
    "part": "1/4",
    "dur": 97.2
-  },
-  {
-   "order": 167,
-   "id": "lf-atlantis-c2",
-   "kind": "clip",
-   "long": "lf-atlantis",
-   "code": "LF.02.2",
-   "title": "Plato's Atlantis date and the end of the Ice Age: clue or coincidence?",
-   "hook": "Plato's date, an Ice Age clue?",
-   "verdict": "Open question",
-   "caption": "Plato's story sets Atlantis about 9600 BCE, and Greenland's ice dates the end of the last Ice Age cold snap to about 9700 BCE, give or take a century. Seas were rising then and drowning coasts where people lived, but people worked stone, not metal. The rising sea is real; the triremes in Atlantis's docks are the warships of Plato's own day.\n\nIs it more than coincidence that Plato's date for Atlantis falls at the end of the Ice Age? Verdict: Open question.\n\nPart 2 of 5 from our deep dive \"Atlantis: The Whole File, Weighed\". Weigh it yourself: residualcontinuum.com",
-   "hashtags": "#IceAge #SeaLevelRise #IceCores #WeighItYourself",
-   "sources": "Plato, Timaeus and Critias (trans. Jowett 1892) · Walker et al. 2009 (doi:10.1002/jqs.1227) · Lambeck et al. 2014 (doi:10.1073/pnas.1411762111) · Gutscher 2005 (doi:10.1130/G21597AR.1) · McKusick & Shinn 1980 (doi:10.1038/287011a0) · Friedrich et al. 2006 (doi:10.1126/science.1125087) · Soter & Katsonopoulou 2011 (doi:10.1002/gea.20366)",
-   "series": "Drowned Worlds",
-   "claim": "Is it more than coincidence that Plato's date for Atlantis falls at the end of the Ice Age?",
-   "part": "2/5",
-   "dur": 90.7
   },
   {
    "order": 168,
@@ -2238,7 +2247,7 @@
    "order": 169,
    "id": "lf-atlantis-c3",
    "kind": "clip",
-   "long": "lf-atlantis",
+   "long": "lf-atlantis-v2",
    "code": "LF.02.3",
    "title": "Is Atlantis under the Atlantic? What the sea floor and Spartel Bank show",
    "hook": "Is Atlantis under the Atlantic?",
@@ -2272,7 +2281,7 @@
    "order": 171,
    "id": "lf-atlantis-c4",
    "kind": "clip",
-   "long": "lf-atlantis",
+   "long": "lf-atlantis-v2",
    "code": "LF.02.4",
    "title": "The Eye of the Sahara, Bimini and Santorini: was any of them Atlantis?",
    "hook": "Sahara, Bimini or Santorini?",
@@ -2306,7 +2315,7 @@
    "order": 173,
    "id": "lf-atlantis-c5",
    "kind": "clip",
-   "long": "lf-atlantis",
+   "long": "lf-atlantis-v2",
    "code": "LF.02.5",
    "title": "Helike: the real city of Poseidon that sank in one night in Plato's lifetime",
    "hook": "Did a real city sink in a night?",
@@ -4937,7 +4946,7 @@
   },
   {
    "order": 3,
-   "id": "lf-atlantis",
+   "id": "lf-atlantis-v2",
    "kind": "long",
    "code": "LF.02",
    "title": "Atlantis: The Whole File, Weighed",
@@ -4949,6 +4958,7 @@
    "description": "One island empire, one ancient source. We follow Atlantis from Plato's Timaeus and Critias, written around 360 BCE, to the end of the Ice Age, the floor of the Atlantic, four places where people have looked for it, and a Greek city that really did sink in Plato's own lifetime.\n\nVerdict: Ruled out, for a real Atlantis as Plato describes it, with its date and its place. What is real, and still almost unsearched: the coasts the sea drowned as the ice melted, where people really lived. Weigh it yourself.\n\nChapters\n0:00 Introduction\n0:31 The only witness\n2:12 A date at the end of the ice\n3:43 No room on the sea floor\n5:52 Three places on the map\n8:04 The city that really sank\n9:26 The weighing\n\nSources\nPlato, Timaeus 17a-27b (esp. 19b-c, 20d-25d, 26c-e) and Critias 108e-121c, trans. B. Jowett (Oxford, 1892)\nWalker et al. 2009, Journal of Quaternary Science 24(1): 3-17, doi:10.1002/jqs.1227\nLambeck, Rouby, Purcell, Sun & Sambridge 2014, Sea level and global ice volumes from the Last Glacial Maximum to the Holocene, PNAS 111, doi:10.1073/pnas.1411762111\nDeschamps et al. 2012, Ice-sheet collapse and sea-level rise at the Bølling warming 14,600 years ago, Nature 483, doi:10.1038/nature10902\nGalili et al. 1993, on Atlit-Yam, Journal of Field Archaeology 20 (as cited in the drowned-coasts Short)\nLarson et al. 2014, Current perspectives and the future of domestication studies, PNAS 111, doi:10.1073/pnas.1323964111\nMorrison, Coates & Rankov 2000, The Athenian Trireme, 2nd ed., Cambridge University Press\nDonnelly 1882, Atlantis: The Antediluvian World, Harper & Brothers (Part I, 'The Testimony of the Sea')\nKious & Tilling 1996, This Dynamic Earth: The Story of Plate Tectonics, US Geological Survey\nMaxwell et al. 1970, Deep sea drilling in the South Atlantic (DSDP Leg 3, Glomar Challenger), Science 168\nWhite, McKenzie & O'Nions 1992, Journal of Geophysical Research 97(B13): 19683-19715, doi:10.1029/92JB01749\nChristensen & Mooney 1995, Seismic velocity structure and composition of the continental crust: a global view, Journal of Geophysical Research 100, doi:10.1029/95JB00259\nYaemsiri, Hou, Slining & He 2010, Journal of the European Academy of Dermatology and Venereology 24(4): 420-423, doi:10.1111/j.1468-3083.2009.03426.x\nCollina-Girard 2001, L'Atlantide devant le détroit de Gibraltar? Mythe et géologie, Comptes Rendus de l'Académie des Sciences, Série IIa, 333\nGutscher 2005, Destruction of Atlantis by a great earthquake and tsunami? A geological analysis of the Spartel Bank hypothesis, Geology 33(8): 685-688, doi:10.1130/G21597AR.1\nNature News, 18 July 2005, Seafloor survey buoys Atlantis claim\nMatton, Jébrak & Lee 2005, Resolving the Richat enigma, Geology 33(8): 665-668, doi:10.1130/G21542AR.1\nMatton & Jébrak 2014, The 'eye of Africa' (Richat dome, Mauritania), Journal of African Earth Sciences 97: 109-124, doi:10.1016/j.jafrearsci.2014.04.006\nAbdeina et al. 2024, How old is the Eye of Africa? Lithos, doi:10.1016/j.lithos.2024.107698\nMcKusick & Shinn 1980, Bahamian Atlantis reconsidered, Nature 287: 11-12, doi:10.1038/287011a0\nShinn 2004, A geologist's adventures with Bimini beachrock and Atlantis true believers, Skeptical Inquirer 28(1)\nShinn 2009, The mystique of beachrock, in Swart, Eberli & McKenzie (eds), Perspectives in Carbonate Geology, IAS Special Publication 41, Wiley-Blackwell\nBronk Ramsey et al. 2010, Radiocarbon-based chronology for dynastic Egypt, Science 328, doi:10.1126/science.1189395\nFriedrich et al. 2006, Santorini eruption radiocarbon dated to 1627-1600 B.C., Science 312: 548, doi:10.1126/science.1125087\nPearson et al. 2018, Annual radiocarbon record indicates 16th century BCE date for the Thera eruption, Science Advances 4(8): eaar8241, doi:10.1126/sciadv.aar8241\nDoumas 1983, Thera: Pompeii of the Ancient Aegean, Thames & Hudson; Hellenic Ministry of Culture, site description of Akrotiri\nFrost 1913, The Critias and Minoan Crete, Journal of Hellenic Studies 33\nGalanopoulos & Bacon 1969, Atlantis: The Truth Behind the Legend, Nelson; Finley 1969, review in The New York Review of Books, 22 May 1969\nStrabo, Geography 8.7.2, trans. H. L. Jones (Loeb)\nSoter & Katsonopoulou 2011, Submergence and uplift of settlements in the area of Helike, Greece, Geoarchaeology 26(4): 584-610, doi:10.1002/gea.20366\nGiovannini 1985, Peut-on démythifier l'Atlantide? Museum Helveticum\nO'Connor & Robertson, Heraclides of Pontus, MacTutor History of Mathematics (University of St Andrews)\nKraut, Plato, Stanford Encyclopedia of Philosophy (Plato c. 428/427 to 348/347 BCE); Encyclopaedia Britannica, Solon (c. 630 to c. 560 BCE)",
    "hashtags": "#Atlantis #Plato #IceAge #LostCity #WeighItYourself",
    "sources": "",
+   "replaces": "lf-atlantis",
    "teaser": "lf-atlantis-teaser",
    "teaser_title": "Where did Atlantis go?"
   },
@@ -5495,6 +5505,112 @@
    "sources": "",
    "teaser": "lf-carthage-teaser",
    "teaser_title": "Did Rome really sow Carthage with salt?"
+  }
+ ],
+ "retired": [
+  {
+   "order": 94,
+   "id": "drowned-coasts",
+   "code": "04.06",
+   "title": "The Drowned Coasts: A Continent's Worth of Lost Land",
+   "hook": "A continent's worth of land you've never seen.",
+   "verdict": "Plausible",
+   "caption": "When the ice melted, the sea rose 120 metres and swallowed the coasts where Ice Age people liked to live: a drowned village, a Stone Age wall under the Baltic, and skulls from the sea floor off Java.\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#IceAge #Underwater #Archaeology #Doggerland #WeighItYourself",
+   "sources": "Lambeck et al. 2014, PNAS · Deschamps et al. 2012, Nature · Galili et al. 1993 · Geersen et al. 2024, PNAS · Berghuis et al. 2025 · Gaffney et al. 2007",
+   "series": "Drowned Worlds",
+   "claim": "What human history lies on the drowned Ice Age coasts?",
+   "retired": "drowned-coasts-v2"
+  },
+  {
+   "order": 61,
+   "id": "sea-peoples",
+   "code": "11.04",
+   "title": "The Sea Peoples and the End of the Bronze Age",
+   "hook": "Egypt blamed raiders from the sea.",
+   "verdict": "Mixed record",
+   "caption": "Around 1200 BCE palaces from Greece to Syria burned or emptied. Egypt blamed the Sea Peoples; tree rings, pollen and ancient DNA tell a bigger story.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#SeaPeoples #BronzeAge #AncientEgypt #History #WeighItYourself",
+   "sources": "Cline 2014, 1177 B.C. · Knapp & Manning 2016 · Kaniewski et al. 2011 · Manning et al. 2023, Nature · Feldman et al. 2019, Science Advances · Drews 1993",
+   "series": "Myths That Came True",
+   "claim": "Did the invading Sea Peoples bring down the Bronze Age world?",
+   "retired": "sea-peoples-v2"
+  },
+  {
+   "order": 74,
+   "id": "unpublished-finds",
+   "code": "13.06",
+   "title": "The Unpublished Past: Finds That Never Left the Storeroom",
+   "hook": "Hidden on purpose?",
+   "verdict": "Strong evidence",
+   "caption": "Half a million papyrus fragments, ten thousand rescue digs, one Jerusalem excavation written up fifty years late: why so much of the dug-up past never reaches print.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Archaeology #History #Egypt #Papyrus #WeighItYourself",
+   "sources": "Kletter & De-Groot 2001 · Israel Antiquities Authority, Favissa · Press 2020 · Maeir 2022 · Childs 2004 · Kersel 2015 · Cremo & Thompson 1993",
+   "series": "The Files",
+   "claim": "How much excavated evidence has never been published, and why?",
+   "retired": "unpublished-finds-v2"
+  },
+  {
+   "order": 147,
+   "id": "drowned-ledger",
+   "code": "04.10",
+   "title": "Drowned Worlds · The Ledger",
+   "hook": "Here's the ledger.",
+   "verdict": "Mixed record",
+   "caption": "The verdicts of Drowned Worlds in one ledger: what is established, what is plausible, what waits under the sea, and what is ruled out.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#History #Atlantis #Underwater #Archaeology #WeighItYourself",
+   "sources": "Every source in the nine case files of File 04",
+   "series": "Drowned Worlds",
+   "claim": "What stands, what waits, and what the sea never hid.",
+   "retired": "drowned-ledger-v2"
+  },
+  {
+   "order": 142,
+   "id": "files-ledger",
+   "code": "13.08",
+   "title": "The Files · The Ledger",
+   "hook": "Here's the ledger.",
+   "verdict": "Mixed record",
+   "caption": "The verdicts of The Files in one ledger: the secrets that are on the record, the one with strong evidence, the claims still awaiting evidence, and the one ruled out.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#History #CIA #UFO #TheFiles #WeighItYourself",
+   "sources": "Every source in the case files of File 13",
+   "series": "The Files",
+   "claim": "What institutions hid, and what they only claimed to hide.",
+   "retired": "files-ledger-v2"
+  },
+  {
+   "order": 167,
+   "id": "lf-atlantis-c2",
+   "kind": "clip",
+   "long": "lf-atlantis",
+   "code": "LF.02.2",
+   "title": "Plato's Atlantis date and the end of the Ice Age: clue or coincidence?",
+   "hook": "Plato's date, an Ice Age clue?",
+   "verdict": "Open question",
+   "caption": "Plato's story sets Atlantis about 9600 BCE, and Greenland's ice dates the end of the last Ice Age cold snap to about 9700 BCE, give or take a century. Seas were rising then and drowning coasts where people lived, but people worked stone, not metal. The rising sea is real; the triremes in Atlantis's docks are the warships of Plato's own day.\n\nIs it more than coincidence that Plato's date for Atlantis falls at the end of the Ice Age? Verdict: Open question.\n\nPart 2 of 5 from our deep dive \"Atlantis: The Whole File, Weighed\". Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#IceAge #SeaLevelRise #IceCores #WeighItYourself",
+   "sources": "Plato, Timaeus and Critias (trans. Jowett 1892) · Walker et al. 2009 (doi:10.1002/jqs.1227) · Lambeck et al. 2014 (doi:10.1073/pnas.1411762111) · Gutscher 2005 (doi:10.1130/G21597AR.1) · McKusick & Shinn 1980 (doi:10.1038/287011a0) · Friedrich et al. 2006 (doi:10.1126/science.1125087) · Soter & Katsonopoulou 2011 (doi:10.1002/gea.20366)",
+   "series": "Drowned Worlds",
+   "claim": "Is it more than coincidence that Plato's date for Atlantis falls at the end of the Ice Age?",
+   "part": "2/5",
+   "dur": 90.7,
+   "retired": "lf-atlantis-c2-v2"
+  },
+  {
+   "order": 3,
+   "id": "lf-atlantis",
+   "kind": "long",
+   "code": "LF.02",
+   "title": "Atlantis: The Whole File, Weighed",
+   "yt_title": "Where Did Atlantis Go? Plato, the Ice Age and the Sea Floor",
+   "hook": "Could an empire really sink in one night?",
+   "verdict": "Ruled out",
+   "series": "Drowned Worlds",
+   "caption": "One island empire, one ancient source. We follow Atlantis from Plato's Timaeus and Critias, written around 360 BCE, to the end of the Ice Age, the floor of the Atlantic, four places where people have looked for it, and a Greek city that really did sink in Plato's own lifetime.\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+   "description": "One island empire, one ancient source. We follow Atlantis from Plato's Timaeus and Critias, written around 360 BCE, to the end of the Ice Age, the floor of the Atlantic, four places where people have looked for it, and a Greek city that really did sink in Plato's own lifetime.\n\nVerdict: Ruled out, for a real Atlantis as Plato describes it, with its date and its place. What is real, and still almost unsearched: the coasts the sea drowned as the ice melted, where people really lived. Weigh it yourself.\n\nChapters\n0:00 Introduction\n0:31 The only witness\n2:12 A date at the end of the ice\n3:43 No room on the sea floor\n5:52 Three places on the map\n8:04 The city that really sank\n9:26 The weighing\n\nSources\nPlato, Timaeus 17a-27b (esp. 19b-c, 20d-25d, 26c-e) and Critias 108e-121c, trans. B. Jowett (Oxford, 1892)\nWalker et al. 2009, Journal of Quaternary Science 24(1): 3-17, doi:10.1002/jqs.1227\nLambeck, Rouby, Purcell, Sun & Sambridge 2014, Sea level and global ice volumes from the Last Glacial Maximum to the Holocene, PNAS 111, doi:10.1073/pnas.1411762111\nDeschamps et al. 2012, Ice-sheet collapse and sea-level rise at the Bølling warming 14,600 years ago, Nature 483, doi:10.1038/nature10902\nGalili et al. 1993, Atlit-Yam, a prehistoric site on the sea floor off the coast of Palestine (as cited in the drowned-coasts Short)\nLarson et al. 2014, Current perspectives and the future of domestication studies, PNAS 111, doi:10.1073/pnas.1323964111\nMorrison, Coates & Rankov 2000, The Athenian Trireme, 2nd ed., Cambridge University Press\nDonnelly 1882, Atlantis: The Antediluvian World, Harper & Brothers (Part I, 'The Testimony of the Sea')\nKious & Tilling 1996, This Dynamic Earth: The Story of Plate Tectonics, US Geological Survey\nMaxwell et al. 1970, Deep sea drilling in the South Atlantic (DSDP Leg 3, Glomar Challenger), Science 168\nWhite, McKenzie & O'Nions 1992, Journal of Geophysical Research 97(B13): 19683-19715, doi:10.1029/92JB01749\nChristensen & Mooney 1995, Seismic velocity structure and composition of the continental crust: a global view, Journal of Geophysical Research 100, doi:10.1029/95JB00259\nYaemsiri, Hou, Slining & He 2010, Journal of the European Academy of Dermatology and Venereology 24(4): 420-423, doi:10.1111/j.1468-3083.2009.03426.x\nCollina-Girard 2001, L'Atlantide devant le détroit de Gibraltar? Mythe et géologie, Comptes Rendus de l'Académie des Sciences, Série IIa, 333\nGutscher 2005, Destruction of Atlantis by a great earthquake and tsunami? A geological analysis of the Spartel Bank hypothesis, Geology 33(8): 685-688, doi:10.1130/G21597AR.1\nNature News, 18 July 2005, Seafloor survey buoys Atlantis claim\nMatton, Jébrak & Lee 2005, Resolving the Richat enigma, Geology 33(8): 665-668, doi:10.1130/G21542AR.1\nMatton & Jébrak 2014, The 'eye of Africa' (Richat dome, Mauritania), Journal of African Earth Sciences 97: 109-124, doi:10.1016/j.jafrearsci.2014.04.006\nAbdeina et al. 2024, How old is the Eye of Africa? Lithos, doi:10.1016/j.lithos.2024.107698\nMcKusick & Shinn 1980, Bahamian Atlantis reconsidered, Nature 287: 11-12, doi:10.1038/287011a0\nShinn 2004, A geologist's adventures with Bimini beachrock and Atlantis true believers, Skeptical Inquirer 28(1)\nShinn 2009, The mystique of beachrock, in Swart, Eberli & McKenzie (eds), Perspectives in Carbonate Geology, IAS Special Publication 41, Wiley-Blackwell\nBronk Ramsey et al. 2010, Radiocarbon-based chronology for dynastic Egypt, Science 328, doi:10.1126/science.1189395\nFriedrich et al. 2006, Santorini eruption radiocarbon dated to 1627-1600 B.C., Science 312: 548, doi:10.1126/science.1125087\nPearson et al. 2018, Annual radiocarbon record indicates 16th century BCE date for the Thera eruption, Science Advances 4(8): eaar8241, doi:10.1126/sciadv.aar8241\nDoumas 1983, Thera: Pompeii of the Ancient Aegean, Thames & Hudson; Hellenic Ministry of Culture, site description of Akrotiri\nFrost 1913, The Critias and Minoan Crete, Journal of Hellenic Studies 33\nGalanopoulos & Bacon 1969, Atlantis: The Truth Behind the Legend, Nelson; Finley 1969, review in The New York Review of Books, 22 May 1969\nStrabo, Geography 8.7.2, trans. H. L. Jones (Loeb)\nSoter & Katsonopoulou 2011, Submergence and uplift of settlements in the area of Helike, Greece, Geoarchaeology 26(4): 584-610, doi:10.1002/gea.20366\nGiovannini 1985, Peut-on démythifier l'Atlantide? Museum Helveticum\nO'Connor & Robertson, Heraclides of Pontus, MacTutor History of Mathematics (University of St Andrews)\nKraut, Plato, Stanford Encyclopedia of Philosophy (Plato c. 428/427 to 348/347 BCE); Encyclopaedia Britannica, Solon (c. 630 to c. 560 BCE)",
+   "hashtags": "#Atlantis #Plato #IceAge #LostCity #WeighItYourself",
+   "sources": "",
+   "retired": "lf-atlantis-v2"
   }
  ]
 }
