@@ -27,6 +27,16 @@ The site writes the current room into the URL hash, so a reload, restored tab or
 ## D21 · 23 Dec 2026 · Seven old films are replaced by corrected versions
 The owner chose "Replace them everywhere" for the films that called the land around Jerusalem Israel: drowned-coasts, sea-peoples, unpublished-finds, drowned-ledger, files-ledger, lf-atlantis-c2 and the long lf-atlantis. The new versions have the same name with -v2, so every network gets them as new posts. In studio/plan.json the old entries moved to `retired`: their past numbers still read, but they are never picked or sent again. An entry with `replaces` names the film it stands in for. The six short ones come right after the twelve New Evidence films.
 
+## D40 · 23 Dec 2026 · Nothing here contradicts Islam
+Standing rule from the owner: nothing Residual Continuum publishes may contradict Islam, with no bias or discrimination. After a full check the owner chose "Fix all the clear ones" for Parts 1 and 2 of the list. What changed:
+- A first human pair and Adam: Matter of faith, no verdict. The crucifixion: who reports it, what the Quran says (4:157 to 158), not rated. Jesus as a historical person stays Established.
+- No earlier species is called our ancestor or relative; the finds, dates and other kinds of human stay.
+- A line only scripture can speak for is stamped Matter of faith, for every tradition alike. Ruins, dates and theories keep their grades, and a case stamp now says what it rates ("The 600,000", "The dam", "Shisr fort").
+- Living scriptures in Witnesses carry no grade.
+- api/_faith.js holds the rule for every AI writer; the daily writer also refuses a draft that uses the banned wording.
+- studio/plan.json: 9 old films whose spoken words break the rule moved to `retired` with `hold: true`. The names ending in -v2 are the corrected versions to come.
+Points where Muslim scholars differ are the owner's to decide and were not touched.
+
 ## D10 · 7 Dec 2026 · Speed and accessibility pass
 The 1,700-entry bibliography moved to t/sources.html and loads when the method room opens, on search focus, or from a #bib- reference link (which used to route to Home by mistake). Google Fonts load without blocking first paint. /t/ chunks get a one-year immutable cache (URLs are versioned). Throttled phone test (4x CPU, 1.6 Mbps, 150 ms, brotli): first paint 840 to 592 ms, DOM ready 5.15 to 4.57 s, initial transfer 659 to 585 KB, DOM nodes 46.5k to 41.2k. Accessibility: verdict pills take their colour from the surface (were unreadable on dark story stages in light theme), light-theme gold buttons and small gold labels now pass 4.5:1, skip link focuses the room heading instead of routing to Home, #main is the main landmark, two accessible names now match their visible text. axe-core finds no WCAG A/AA violations on 16 rooms. Next big speed step, not done: split the heaviest rooms (earth, atlas, faiths, reads, map) into on-demand files; that changes how room scripts start, so it needs its own pass.
 
