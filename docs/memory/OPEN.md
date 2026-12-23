@@ -1,5 +1,10 @@
 # OPEN · Residual Continuum
 
+- **Hide the old videos that say Israel.** The seven corrected films post under new ids (D21). The old copies stay on YouTube until their new versions are out there. Next: once posting works again and the new ones are public, the owner hides the old ones in YouTube Studio. Then check that the Atlantis film on the Watch page plays the new video. Whose move: the owner; Claude sends the list.
+- **Films that still break the rule on faith (D40).** 9 old films are on hold and 5 new unposted ones (21.48, 20.34, 23.49, 23.29, 25.20) need a line spoken again and a new render. Next: the scripts are corrected, then voiced and rendered once the farm has room. Whose move: Claude; the room for files is the owner's yes.
+- **Points where scholars differ (D40).** The worldwide flood, Joshua's sun, hadith grades and similar wait for the owner. Whose move: the owner.
+- **The render farm's release `films` fills up.** GitHub allows 1,000 files in one release and it holds 730. The new batches alone bring several hundred films. Next: the studio reads a second release (api/_studio.js available, videoUrl) before those are published. Whose move: Claude.
+
 Everything unfinished, each with its next step and whose move it is. When an item closes, delete it here, and add a line to DECISIONS.md if a decision closed it.
 
 Seeded on 17 Nov 2026.
@@ -11,4 +16,4 @@ Seeded on 17 Nov 2026.
 5. **Films Facebook missed.** A film that reached another network counts as done, so the poster never offers it to Facebook again. Next: decide whether to send the missed ones, and how many a day. Whose move: the owner.
 6. **dc-bamberg is 435 MB.** Instagram takes 300 MB at most, so it needs a smaller render in rc-render. Whose move: Claude.
 7. **Meta API v21.0 expires on 21 Jan 2027**, and Meta calls graph-video.facebook.com deprecated. Expired versions fall forward to the next one, so posting should not stop that day. Next: read the v22 to v26 changelogs, then move api/_nets.js. Whose move: Claude.
-8. **Posting stopped on every network (owner, 23 Dec 2026).** Checked: production deployments are ready, the store answers, the 12 newest films are on the release and none was ever downloaded, so no network got as far as fetching one. Facebook and Instagram share one token, so one lost sign-in stops both; the cause is not confirmed, because the posting log is locked. Next: merge PR 7, read the hourly `studio:` line in Vercel's logs, and have the owner add META_SYSTEM_TOKEN (SETUP.md). Whose move: the owner, then Claude.
+8. **Posting stopped on every network (owner, 23 Dec 2026).** Checked: production deployments are ready, the store answers, the 12 newest films are on the release and none was ever downloaded, so no network got as far as fetching one. Facebook and Instagram share one token, so one lost sign-in stops both; the cause is not confirmed, because the posting log is locked. Next: merge PR 7, read the hourly `studio:` line in Vercel's logs, and have the owner add META_SYSTEM_TOKEN (SETUP.md). Whose move: the owner, then Claude. Seen on the accounts on 23 Dec: last posts 2 Dec on Facebook and Instagram, 15 Dec on YouTube; Meta shows no restriction; no system user exists yet. The Meta app had never been published, so its Facebook posts were hidden from the public; published on 23 Dec with the owner's yes.
