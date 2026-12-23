@@ -1,7 +1,7 @@
 # OPEN · Residual Continuum
 
 - **Hide the old videos that say Israel.** The seven corrected films post under new ids (D21). The old copies stay on YouTube until their new versions are out there. Next: once posting works again and the new ones are public, the owner hides the old ones in YouTube Studio. Then check that the Atlantis film on the Watch page plays the new video. Whose move: the owner; Claude sends the list.
-- **The render farm's release `films` fills up.** GitHub allows 1,000 files in one release and it holds 730. The new batches alone bring several hundred films. Next: the studio reads a second release (api/_studio.js available, videoUrl) before those are published. Whose move: Claude.
+- **The render farm's release `films` fills up.** GitHub allows 1,000 files in one release and it holds 730. Since 23 Dec 2026 the farm goes on in `films-2` by itself (rc-render shorts/tools/rel.py) and the studio reads both (api/_studio.js). Next: check the first film that lands in `films-2` plays through /api/studio?action=video. Whose move: Claude.
 
 Everything unfinished, each with its next step and whose move it is. When an item closes, delete it here, and add a line to DECISIONS.md if a decision closed it.
 
