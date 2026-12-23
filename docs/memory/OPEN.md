@@ -1,5 +1,10 @@
 # OPEN · Residual Continuum
 
+- **Hide the old videos that say Israel.** The seven corrected films post under new ids (D21). The old copies stay on YouTube until their new versions are out there. Next: once posting works again and the new ones are public, the owner hides the old ones in YouTube Studio. Then check that the Atlantis film on the Watch page plays the new video. Whose move: the owner; Claude sends the list.
+- **Films that still break the rule on faith (D40).** 9 old films are on hold and 5 new unposted ones (21.48, 20.34, 23.49, 23.29, 25.20) need a line spoken again and a new render. Next: the scripts are corrected, then voiced and rendered once the farm has room. Whose move: Claude; the room for files is the owner's yes.
+- **Points where scholars differ (D40).** The worldwide flood, Joshua's sun, hadith grades and similar wait for the owner. Whose move: the owner.
+- **The render farm's release `films` fills up.** GitHub allows 1,000 files in one release and it holds 730. The new batches alone bring several hundred films. Next: the studio reads a second release (api/_studio.js available, videoUrl) before those are published. Whose move: Claude.
+
 Everything unfinished, each with its next step and whose move it is. When an item closes, delete it here, and add a line to DECISIONS.md if a decision closed it.
 
 Seeded on 17 Nov 2026.

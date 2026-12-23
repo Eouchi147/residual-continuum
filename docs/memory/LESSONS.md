@@ -13,3 +13,5 @@ L3 · undated (AUDIT.md) · Removing old code with a non-greedy regex stopped at
 L60 · 22 Dec 2026 · The first deploy of tools/split.mjs failed (ERR_FS_CP_EINVAL): it copied the repository into a folder inside itself, and it had only been tried with an output folder outside the repository. Rule: run a build step exactly as vercel.json runs it, default output folder included, before pushing.
 
 L4 · 17 Nov 2026 · The duplicate check read a field the writer never stored: index entries carry source as the outlet's name, the check reads source.url, so it never fired and 26 of 48 posts repeated a link. Rule: test a guard against the stored data, not against the shape the writer meant. Source: api/draft.js as it stood before PR #2 (lines 339 and 374), blog/index.json.
+
+L40 · 23 Dec 2026 · The first list of lines about human descent named 12 places; reading every row found about 60 more ("including us", "our family", "your arm is a remodelled fin"). Rule: when a standing rule arrives, search for the idea in every wording, page by page, before saying how many lines break it.

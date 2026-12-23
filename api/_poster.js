@@ -75,6 +75,7 @@ export async function compose(f, d) {
 export async function sendRecord(rec, opts = {}) {
   const d = await dials();
   const f = film(rec.film); if (!f) throw new Error("no film " + rec.film + " in the plan");
+  if (f.retired) throw new Error(rec.film + " was replaced by " + f.retired + ", so it is not sent again");
   const t0 = opts.began || Date.now(), budget = opts.budget || 270e3;
   const ctx = { left: () => budget - (Date.now() - t0) };
   rec.results = rec.results || {};

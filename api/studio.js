@@ -111,9 +111,11 @@ async function watchList() {
   if (Array.isArray(posted)) { const o = {}; for (let i = 0; i < posted.length; i += 2) o[posted[i]] = posted[i + 1]; posted = o; }
   const today = new Date().toISOString().slice(0, 10), films = [];
   for (const f of longFilms()) {
-    let r = null; try { r = JSON.parse(posted[f.id + "|youtube"] || "null"); } catch { }
-    if (!r || r.private || !/^[A-Za-z0-9_-]{11}$/.test(r.id || "") || !/^\d{4}-\d\d-\d\d$/.test(r.date || "") || r.date > today) continue;
-    films.push({ id: f.id, vid: r.id, date: r.date });
+    const live = id => { let r = null; try { r = JSON.parse(posted[id + "|youtube"] || "null"); } catch { }
+      return r && !r.private && /^[A-Za-z0-9_-]{11}$/.test(r.id || "") && /^\d{4}-\d\d-\d\d$/.test(r.date || "") && r.date <= today ? r : null; };
+    /* a corrected film takes the page's place of the one it replaces, once it is out itself */
+    const r = live(f.id) || (f.replaces && live(f.replaces)); if (!r) continue;
+    films.push({ id: f.replaces || f.id, vid: r.id, date: r.date });
   }
   return { films };
 }
