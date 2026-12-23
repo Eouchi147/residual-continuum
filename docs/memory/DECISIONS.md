@@ -30,8 +30,8 @@ The 1,700-entry bibliography moved to t/sources.html and loads when the method r
 ## D11 · 17 Dec 2026 · Footer credit for Busier.ca
 The owner asked for a "Website by Busier.ca" link on all his websites. It is the last small link in each room footer of index.html (26 footers, class ft-fix) and in the nav of watch.html, a normal link to https://busier.ca. Nothing else changed.
 
-## D20 · 22 Dec 2026 · Twelve New Evidence shorts go first in the posting queue
-The owner approved the twelve films with the new narrators and their captions. They sit at the front of studio/plan.json (codes 17.01 to 17.12); everything else moved down by twelve, in the same order. The films are in rc-render's films release. How they are made: rc-render, shorts/HOWTO.md.
-
 ## D21 · 23 Dec 2026 · Seven old films are replaced by corrected versions
 The owner chose "Replace them everywhere" for the films that called the land around Jerusalem Israel: drowned-coasts, sea-peoples, unpublished-finds, drowned-ledger, files-ledger, lf-atlantis-c2 and the long lf-atlantis. The new versions have the same name with -v2, so every network gets them as new posts. In studio/plan.json the old entries moved to `retired`: their past numbers still read, but they are never picked or sent again. An entry with `replaces` names the film it stands in for. The six short ones come right after the twelve New Evidence films.
+
+## D20 · 22 Dec 2026 · Twelve New Evidence shorts go first in the posting queue
+The owner approved the twelve films with the new narrators and their captions. They sit at the front of studio/plan.json (codes 17.01 to 17.12); everything else moved down by twelve, in the same order. The films are in rc-render's films release. How they are made: rc-render, shorts/HOWTO.md.
