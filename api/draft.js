@@ -33,6 +33,7 @@
  */
 
 import { chatFree, extractJSON } from "./_models.js";
+import { FAITH_RULE, FAITH_BAD } from "./_faith.js";
 import { linkKey, seenKeys, isSeen, recoverSources } from "./_seen.js";
 import cases from "./cases.json" with { type: "json" };
 
@@ -172,7 +173,8 @@ and what would settle it.
 HONESTY, absolute: use only facts in the material supplied. Never invent a number, name, date,
 quote or place. Attribute claims ("the team argues", "the study reports"). Never use proof
 language: no "proves", "proof", "undeniable", "definitely", "irrefutable". No em dashes. Treat
-every religion and culture with respect and never rate matters of faith. Plain text only, no
+every religion and culture with respect and never rate matters of faith. ${FAITH_RULE}
+Plain text only, no
 HTML, no markdown. Never write any email address or personal contact detail.
 If a detail is not in the material, simply leave it out: do not write about what the source
 fails to say. Keep all caveats for the "doesnt_show" field and at most one paragraph of the body.
@@ -219,6 +221,7 @@ export function shapeArticle(o, storyLen = 0) {
   const all = [o.title, o.dek, ...body].join(" ");
   const hits = BANNED.reduce((n, [re]) => n + (all.match(re) || []).length, 0);
   if (hits > 2) throw new Error("breaks the house rules");   /* let another model write it */
+  if (FAITH_BAD.test(all)) throw new Error("breaks the rule on faith");
   return { ...o, body };
 }
 
