@@ -189,7 +189,7 @@ async function ytThumb(videoId, id, token) {
 /* a teaser's (or a chapter clip's) description points to its long film on YouTube, once it is there */
 async function teaserDesc(f, desc) {
   let url = "";
-  if (kvReady() && f.long) { try { const v = (await kv([["HGET", K.posted, f.long + "|youtube"]]))[0]; if (v) url = JSON.parse(v).url || ""; } catch { } }
+  if (kvReady() && f.long) { try { const { film } = await import("./_studio.js"), l = film(f.long), v = await kv([f.long, l && l.replaces].filter(Boolean).map(id => ["HGET", K.posted, id + "|youtube"])); const s = v.find(Boolean); if (s) url = JSON.parse(s).url || ""; } catch { } }
   const d = String(desc || "");
   if (url) return d.replace("{long_url}", url);
   return d.replace(/Watch the full deep dive: \{long_url\}\s*/, "").replace("{long_url}", "").trim();

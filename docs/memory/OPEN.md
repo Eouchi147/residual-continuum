@@ -1,5 +1,10 @@
 # OPEN · Residual Continuum
 
+- **Hide the old videos that say Israel.** The seven corrected films post under new ids (D21). The old copies stay on YouTube until their new versions are out there. Next: once posting works again and the new ones are public, the owner hides the old ones in YouTube Studio. Then check that the Atlantis film on the Watch page plays the new video. Whose move: the owner; Claude sends the list.
+- **Films that still break the rule on faith (D40).** 9 old films are on hold and 5 new unposted ones (21.48, 20.34, 23.49, 23.29, 25.20) need a line spoken again and a new render. Next: the scripts are corrected, then voiced and rendered once the farm has room. Whose move: Claude; the room for files is the owner's yes.
+- **Points where scholars differ (D40).** The worldwide flood, Joshua's sun, hadith grades and similar wait for the owner. Whose move: the owner.
+- **The render farm's release `films` fills up.** GitHub allows 1,000 files in one release and it holds 730. The new batches alone bring several hundred films. Next: the studio reads a second release (api/_studio.js available, videoUrl) before those are published. Whose move: Claude.
+
 Everything unfinished, each with its next step and whose move it is. When an item closes, delete it here, and add a line to DECISIONS.md if a decision closed it.
 
 Seeded on 17 Nov 2026.
@@ -9,4 +14,4 @@ Seeded on 17 Nov 2026.
 3. **The content update waits for review.** PR #8. Next: the owner reads the Vercel preview and merges (a merge to main deploys). Whose move: the owner.
 4. **Four finds still moving.** Alexander's tomb (publication of the coins, more digging), Monte Verde (independent dating), the Greenland platinum (a third laboratory), the Big Void (acoustic results). Next: look for news on each in January 2027 and change the verdicts if the evidence does. Whose move: Claude.
 5. **The daily writer's new check has not met the live models.** It passed mocked runs. Next: read the first posts published after PR #8 merges. Whose move: Claude.
-6. **Six finished films and one clip still call the land Israel.** sea-peoples, unpublished-finds, drowned-coasts, files-ledger, drowned-ledger, lf-atlantis and its clip lf-atlantis-c2. The scripts are corrected in rc-render; the finished files are not. Next: the owner decides whether to re-render and re-post them. Whose move: the owner.
+6. **Old uploads that call the land Israel.** PR #14 put corrected versions of the seven films in the posting queue. The old uploads on YouTube are still public. Next: the owner decides whether to take them down. Whose move: the owner.

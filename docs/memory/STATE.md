@@ -20,6 +20,7 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The redesign is live since 7 Dec 2026 (PR #4 merged).
 - Content on PR #8, waiting for the owner's merge: 105 cases, 27 people, 24 wonders, 156 map pins; December 2026 findings on 27 older pages; four new pages (Alexander's tomb, the Stone Hills, poison arrows, Sak Tahn Waax); 54 daily posts, each checked against its source; 17 corrections logged.
 - Story bodies live in t/*.html. A new case also needs, in index.html: the structured-data list, tpl-map (with a new v), card, chip counts, map pin, planet row, gd-data and thread counts; plus api/cases.json and api/kb.json.
+- The rule on faith (D40, 23 Dec 2026) is applied to the site, the queue and every AI writer (api/_faith.js).
 - Two Vercel projects build every commit: residual-continuum serves residualcontinuum.com and holds the keys; residual-continuum-fdge has no keys and no domain of its own (OPEN.md, item 1).
 
 ## Not verified on 18 Nov

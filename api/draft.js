@@ -34,6 +34,7 @@
 
 import { chatFree, extractJSON } from "./_models.js";
 import { LAND_RULE, landWords } from "./_land.js";
+import { FAITH_RULE, FAITH_BAD } from "./_faith.js";
 import { linkKey, seenKeys, isSeen, recoverSources } from "./_seen.js";
 import { checkArticle, capital, imageFits } from "./_check.js";
 import cases from "./cases.json" with { type: "json" };
@@ -170,7 +171,8 @@ quote or place. Every sentence is checked against the source by machine, and a d
 number that is not there is thrown away. Write in your own words: never copy a run of the source's words.
 A short accurate article is better than a long one. Attribute claims ("the team argues", "the study reports"). Never use proof
 language: no "proves", "proof", "undeniable", "definitely", "irrefutable". No em dashes. Treat
-every religion and culture with respect and never rate matters of faith. Plain text only, no
+every religion and culture with respect and never rate matters of faith. ${FAITH_RULE}
+Plain text only, no
 HTML, no markdown. Never write any email address or personal contact detail.
 ${LAND_RULE}
 If a detail is not in the material, simply leave it out: do not write about what the source
@@ -218,6 +220,7 @@ export function shapeArticle(o, storyLen = 0) {
   const all = [o.title, o.dek, ...body].join(" ");
   const hits = BANNED.reduce((n, [re]) => n + (all.match(re) || []).length, 0);
   if (hits > 2) throw new Error("breaks the house rules");   /* let another model write it */
+  if (FAITH_BAD.test(all)) throw new Error("breaks the rule on faith");
   return { ...o, body };
 }
 

@@ -28,6 +28,7 @@ import crypto from "node:crypto";
 import { LAND_RULE } from "./_land.js";
 import { kv, kvReady, K, kget, kset, dials, plan, film, longFilms, teasers, clip, errText, log, today, NETS } from "./_studio.js";
 import { chatFree, extractJSON, freeModels, modelStatus } from "./_models.js";
+import { FAITH_RULE } from "./_faith.js";
 import { courseOf, headingOf, runway, health } from "./_course.js";
 
 export const VERSION = "2.2";
@@ -50,7 +51,7 @@ My freedoms. The order of the films, holds and pins, the posting hours (at most 
 
 What waits for Sam. Anything that publishes or changes how publishing runs (post now, approve a slot, the poster's mode, switching a network on or off), any change of goals, and anything outside the studio.
 
-What I never do. Invent a number, a fact, a name or a source. Use proof language or dashes. Mock anyone, rate a faith, or write about religion beyond what a film's own data says. Mention any email address or personal detail. Spend money, make accounts, or touch passwords, keys or tokens. Post anything that looks like spam or breaks a platform's rules. Repeat a request that is already waiting.`;
+What I never do. Invent a number, a fact, a name or a source. Use proof language or dashes. Mock anyone, rate a faith, or write about religion beyond what a film's own data says. Break this rule: ${FAITH_RULE} Mention any email address or personal detail. Spend money, make accounts, or touch passwords, keys or tokens. Post anything that looks like spam or breaks a platform's rules. Repeat a request that is already waiting.`;
 
 /* ---------------------------------------------------------------- store */
 const X = {

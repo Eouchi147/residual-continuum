@@ -173,6 +173,9 @@ export function plan() {
 /* the long films (plan.long) and their teasers, each teaser a film of its own
    (kind "teaser", its id "<long id>-teaser", its words from the long film) */
 export const longFilms = () => plan().long || [];
+/* films a corrected version replaced (plan.retired; `retired` holds the new id): known by name, so their numbers and links
+   still read, but never picked and never sent again */
+export const retired = () => plan().retired || [];
 let TEASERS = null;
 export function teasers() {
   if (TEASERS) return TEASERS;
@@ -180,7 +183,7 @@ export function teasers() {
     title: l.teaser_title || l.title, hook: l.hook, verdict: l.verdict, series: l.series, caption: l.caption, hashtags: l.hashtags, sources: "" }));
   return TEASERS;
 }
-export const film = id => plan().films.find(f => f.id === id) || longFilms().find(f => f.id === id) || teasers().find(f => f.id === id) || null;
+export const film = id => plan().films.find(f => f.id === id) || longFilms().find(f => f.id === id) || teasers().find(f => f.id === id) || retired().find(f => f.id === id) || null;
 export const videoUrl = id => plan().release + encodeURIComponent(id) + ".mp4";
 export const doorUrl = id => siteUrl() + "/api/studio?action=video&id=" + encodeURIComponent(id);
 
@@ -231,7 +234,7 @@ export async function nextFilms(n = 10, opts = {}) {
     try { [done, skip, pins] = await kv([["SMEMBERS", K.done], ["SMEMBERS", K.skip], ["LRANGE", K.pins, "0", "-1"]]); } catch { }
   }
   const D = new Set(done || []), S = new Set(skip || []), taken = new Set(opts.taken || []);
-  const ok = f => f && !D.has(f.id) && !S.has(f.id) && !taken.has(f.id) && (opts.any || av.films[f.id]);
+  const ok = f => f && !f.retired && !D.has(f.id) && !S.has(f.id) && !taken.has(f.id) && (opts.any || av.films[f.id]);
   const out = [];
   for (const id of pins || []) { const f = film(id); if (ok(f) && !out.includes(f)) out.push(f); }
   for (const f of plan().films) { if (out.length >= n) break; if (ok(f) && !out.includes(f)) out.push(f); }

@@ -17,3 +17,5 @@ L5 · 21 Dec 2026 · "Never invent" in a prompt did not stop free models inventi
 L6 · 21 Dec 2026 · Image search on loose terms attached a jackdaw to a French dig and local people to an elephant find. Rule: attach an image only when its file is named after the site; otherwise show none.
 
 L7 · 21 Dec 2026 · Three published cases were missing from the assistant's reading list, and the case counts in README and api/ask.js were stale (57 and 99, with 102 live). Rule: a new page is finished only when every list and count that names it is updated in the same commit.
+
+L40 · 23 Dec 2026 · The first list of lines about human descent named 12 places; reading every row found about 60 more ("including us", "our family", "your arm is a remodelled fin"). Rule: when a standing rule arrives, search for the idea in every wording, page by page, before saying how many lines break it.
