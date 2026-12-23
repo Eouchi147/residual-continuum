@@ -13,3 +13,5 @@ L3 · undated (AUDIT.md) · Removing old code with a non-greedy regex stopped at
 - 23 Dec 2026: Instagram reels went out for two months with blank or black covers, because the API takes the first frame unless told otherwise. Rule: after the first post on any network, open the profile and look at it the way a visitor does.
 
 L4 · 17 Nov 2026 · The duplicate check read a field the writer never stored: index entries carry source as the outlet's name, the check reads source.url, so it never fired and 26 of 48 posts repeated a link. Rule: test a guard against the stored data, not against the shape the writer meant. Source: api/draft.js as it stood before PR #2 (lines 339 and 374), blog/index.json.
+
+L40 · 23 Dec 2026 · The first list of lines about human descent named 12 places; reading every row found about 60 more ("including us", "our family", "your arm is a remodelled fin"). Rule: when a standing rule arrives, search for the idea in every wording, page by page, before saying how many lines break it.

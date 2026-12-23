@@ -27,6 +27,16 @@ The site writes the current room into the URL hash, so a reload, restored tab or
 ## D21 · 23 Dec 2026 · Seven old films are replaced by corrected versions
 The owner chose "Replace them everywhere" for the films that called the land around Jerusalem Israel: drowned-coasts, sea-peoples, unpublished-finds, drowned-ledger, files-ledger, lf-atlantis-c2 and the long lf-atlantis. The new versions have the same name with -v2, so every network gets them as new posts. In studio/plan.json the old entries moved to `retired`: their past numbers still read, but they are never picked or sent again. An entry with `replaces` names the film it stands in for. The six short ones come right after the twelve New Evidence films.
 
+## D40 · 23 Dec 2026 · Nothing here contradicts Islam
+Standing rule from the owner: nothing Residual Continuum publishes may contradict Islam, with no bias or discrimination. After a full check the owner chose "Fix all the clear ones" for Parts 1 and 2 of the list. What changed:
+- A first human pair and Adam: Matter of faith, no verdict. The crucifixion: who reports it, what the Quran says (4:157 to 158), not rated. Jesus as a historical person stays Established.
+- No earlier species is called our ancestor or relative; the finds, dates and other kinds of human stay.
+- A line only scripture can speak for is stamped Matter of faith, for every tradition alike. Ruins, dates and theories keep their grades, and a case stamp now says what it rates ("The 600,000", "The dam", "Shisr fort").
+- Living scriptures in Witnesses carry no grade.
+- api/_faith.js holds the rule for every AI writer; the daily writer also refuses a draft that uses the banned wording.
+- studio/plan.json: 9 old films whose spoken words break the rule moved to `retired` with `hold: true`. The names ending in -v2 are the corrected versions to come.
+Points where Muslim scholars differ are the owner's to decide and were not touched.
+
 ## D50 · 23 Dec 2026 · The poster works for reach: catch-up on, teasers off, ledgers last
 The owner asked for as many views as possible. Read that day in YouTube Studio (1 Oct to 22 Dec) and on the Instagram profile (all 130 reels):
 - Instagram: 57,151 views from 130 reels. YouTube: 23,674 views. Instagram had posted nothing since 2 Dec.
