@@ -15,7 +15,7 @@
    minutes), so two runs can never send the same slot.
 --------------------------------------------------------------------------- */
 import { kv, kvReady, K, kget, kset, dials, film, nextFilms, nextLong, available, shape, log, today, errText, NETS } from "./_studio.js";
-import { NETWORKS, filmBytes } from "./_nets.js";
+import { NETWORKS, filmBytes, checkAccess } from "./_nets.js";
 import { captionsFor } from "./_director.js";
 
 const ORDER = ["facebook", "instagram", "threads", "bluesky", "youtube", "x", "tiktok", "pinterest"].filter(n => NETS.includes(n));
@@ -94,6 +94,7 @@ export async function sendRecord(rec, opts = {}) {
     rec.results[net] = r;
     await notePosted(rec, net, r);
     await writeSlot(rec);
+    if (!r.ok && !r.pending) console.error("studio: " + net + " did not take " + f.id + ": " + (r.error || r.skipped || ""));
     if (!r.skipped) await log(r.ok ? "posted" : r.pending ? "pending" : "failed", { film: f.id, net, url: r.url || "", error: r.error || "", note: r.note || "" });
   }
   return writeSlot(rec);
@@ -121,7 +122,8 @@ export async function finishPending(ctx) {
       touched = true;
       out.push({ key, net, ok: !!n.ok, pending: !!n.pending });
       if (n.ok) await log("posted", { film: rec.film, net, url: n.url || "", finished: true });
-      else if (!n.pending) await log("failed", { film: rec.film, net, error: n.error || "", finished: true });
+      else if (!n.pending) console.error("studio: " + net + " did not finish " + rec.film + ": " + (n.error || ""));
+      if (!n.ok && !n.pending) await log("failed", { film: rec.film, net, error: n.error || "", finished: true });
     }
     if (touched) await writeSlot(rec);
   }
@@ -207,14 +209,39 @@ async function longDue(d, date, hour, now, ctx, out) {
   out.teaser = t && d.mode === "auto" ? await sendRecord(t, { began: Date.now(), budget: ctx.left() - 15e3 }) : t;
 }
 
+async function recentState() {
+  const out = [];
+  try { for (const k of (await recentKeys(10)).slice(-12)) { const [dt, h] = k.split("#"); const r = await readSlot(dt, h); if (r) out.push(k + " " + r.film + " " + r.status + " " + Object.entries(r.results || {}).map(([n, x]) => n + ":" + (x.ok ? "ok" : x.pending ? "pending" : x.error || x.skipped || "?")).join(", ")); } } catch { }
+  return out;
+}
+
+/* A network whose access has died is written to the log once, when it dies, and
+   once when it is back; until then every hour's run says so in Vercel's logs. */
+async function watchAccess() {
+  const now = await checkAccess(), was = (await kget("rc:access")) || {}, next = {};
+  for (const [net, a] of Object.entries(now)) {
+    if (a.off) continue;
+    if (a.unknown) { if (was[net]) next[net] = was[net]; continue; }
+    next[net] = a.ok ? "ok" : "dead";
+    if (!a.ok && was[net] !== "dead") await log("failed", { net, error: "access lost, connect it again in Settings: " + a.error });
+    if (a.ok && was[net] === "dead") await log("access", { net, note: "access works again" });
+    if (!a.ok) console.error("studio: " + net + " access is dead: " + a.error);
+  }
+  await kset("rc:access", next);
+  return now;
+}
+
 export async function runDue(opts = {}) {
   const began = Date.now(), budget = opts.budget || 280e3;
   const ctx = { left: () => budget - (Date.now() - began) };
   const out = { at: new Date().toISOString(), finished: [], slot: null, healed: [] };
   if (!kvReady()) return { ...out, error: "no store: connect an Upstash Redis store to the Vercel project" };
+  try { out.access = await watchAccess(); } catch (e) { out.accessError = errText(e); }
   out.finished = await finishPending(ctx);
   const d = await dials();
   const now = new Date(), date = today(now), hour = now.getUTCHours();
+  /* one line an hour in Vercel's logs: enough to see why nothing went out */
+  console.log("studio: " + JSON.stringify({ mode: d.mode, slots: d.slots, start: d.start, on: NETS.filter(n => d.nets[n] !== false), access: out.access, recent: await recentState() }));
   if (d.mode !== "off" && (!d.start || date >= d.start)) {
     /* the latest slot hour that has come, within the last three hours: a run
        that was missed catches up, a whole missed day does not flood */
