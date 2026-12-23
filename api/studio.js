@@ -13,7 +13,7 @@
 import { Readable } from "node:stream";
 import { env, kv, kvReady, K, kget, kset, json, readBody, isOwner, isCron, passwordOk, makeSession, dials, setDials, plan, film,
          available, farmRuns, readLog, nextFilms, nextLong, longFilms, videoUrl, randomState, pkce, siteUrl, errText, NETS, shape } from "./_studio.js";
-import { NETWORKS, netStatus, TT_AUDIT, TT_STANDING } from "./_nets.js";
+import { NETWORKS, netStatus, ttPassed, TT_AUDIT, TT_STANDING } from "./_nets.js";
 import { runDue, calendar, approve, reject, retry, postNow, readSlot, postedTo, compose } from "./_poster.js";
 import { chat, chatHistory, proposals, decide, doAction, captionsFor, snapshot } from "./_director.js";
 
@@ -229,7 +229,7 @@ export default async function handler(req, res) {
         const T = NETWORKS.tiktok;
         if (!T || !T.ready()) return json(res, 200, { ok: false, error: "TikTok's app keys are not in Vercel yet" });
         const ci = await T.creator();
-        return json(res, 200, { ...ci, auditPassed: (await kget(TT_AUDIT)) || "", standing: (await kget(TT_STANDING)) || null });
+        return json(res, 200, { ...ci, auditPassed: await ttPassed(), standing: (await kget(TT_STANDING)) || null });
       }
       case "tt_post": {
         if (req.method !== "POST") return json(res, 405, { error: "POST only" });
@@ -257,7 +257,7 @@ export default async function handler(req, res) {
       /* the choices scheduled TikTok posts use, saved by the owner once TikTok has audited the app */
       case "tt_standing": {
         if (req.method !== "POST") return json(res, 200, { standing: (await kget(TT_STANDING)) || null });
-        if (!(await kget(TT_AUDIT))) return json(res, 400, { error: "TikTok has not audited the app yet: scheduled TikTok posts wait for it" });
+        if (!(await ttPassed())) return json(res, 400, { error: "TikTok has not audited the app yet: scheduled TikTok posts wait for it" });
         if (A.clear === true) { await kv([["DEL", TT_STANDING]]); return json(res, 200, { standing: null }); }
         const ci = await NETWORKS.tiktok.creator(); if (!ci.ok) return json(res, 400, { error: ci.error });
         const st = { privacy: String(A.privacy || ""), comment: A.comment === true && !ci.commentOff, duet: A.duet === true && !ci.duetOff, stitch: A.stitch === true && !ci.stitchOff, at: new Date().toISOString(), by: "owner" };

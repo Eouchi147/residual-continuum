@@ -11,9 +11,13 @@
    it waits in the console for a yes, like any other post.
 --------------------------------------------------------------------------- */
 import { kv, K, kget, plan, available, getTok, isLedger, log } from "./_studio.js";
+import { zReady } from "./_zernio.js";
+import { TT_STANDING } from "./_nets.js";
 
-/* X is left out: its API is paid per post. TikTok waits for its audit. */
-const NETS = ["instagram", "facebook", "youtube"];
+/* X is left out: its API is paid per post. TikTok joins once it goes through Zernio and the owner has saved
+   his choices for scheduled posts: every older film is new there. */
+const NETS = ["instagram", "facebook", "youtube", "tiktok"];
+const open = async n => { const t = await getTok(n); return !!t && (n !== "tiktok" || (t.via === "zernio" && zReady() && !!(await kget(TT_STANDING)))); };
 const REST_DAYS = 10;                                   // a film that failed to catch up is not picked again before this
 const hh = h => String(h).padStart(2, "0");
 
@@ -42,7 +46,7 @@ export async function catchUp(d, date, hour, ctx, P) {
   const key = "C" + hh(due);
   if (ctx.left() < 150e3 || await P.readSlot(date, key)) return null;
   const nets = [];
-  for (const n of NETS) if (d.nets[n] !== false && await getTok(n)) nets.push(n);
+  for (const n of NETS) if (d.nets[n] !== false && await open(n)) nets.push(n);
   if (!nets.length || !(await P.claim(date, key))) return null;
 
   const recent = new Set();

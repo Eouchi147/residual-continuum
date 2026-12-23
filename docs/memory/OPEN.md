@@ -1,6 +1,6 @@
 # OPEN · Residual Continuum
 
-- **TikTok cannot be automated with our own app.** TikTok's sharing guidelines (read 23 Dec 2026) refuse the audit to a tool that only posts to its owner's accounts, and without the audit every post is private. Next: the owner chooses a scheduler TikTok has already approved, or posts by hand. Whose move: the owner.
+- **TikTok through Zernio (D51): turn it on, then check the first post is public.** The steps are in SETUP.md, "TikTok". Whose move: the owner, then Claude. Also: privacy.html says films go out "through each platform's official API"; it needs a mention of Zernio, wording for the owner to approve.
 - **Check the reach changes (D50) two weeks after posting restarts.** Compare the catch-up posts on Instagram with new films, and look at the profile's covers. Whose move: Claude.
 - **Hide the old videos that say Israel.** The seven corrected films post under new ids (D21). The old copies stay on YouTube until their new versions are out there. Next: once posting works again and the new ones are public, the owner hides the old ones in YouTube Studio. Then check that the Atlantis film on the Watch page plays the new video. Whose move: the owner; Claude sends the list.
 - **Films that still break the rule on faith (D40).** 9 old films are on hold and 5 new unposted ones (21.48, 20.34, 23.49, 23.29, 25.20) need a line spoken again and a new render. Next: the scripts are corrected, then voiced and rendered once the farm has room. Whose move: Claude; the room for files is the owner's yes.

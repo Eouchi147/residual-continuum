@@ -100,7 +100,7 @@ async function beat(patch) {
    What is true about the studio that the numbers cannot tell: read by every
    role and by the chat; Sam edits it in the console. */
 const DEFAULT_NOTES = `- YouTube: uploads through the API stay private until Google's YouTube API audit passes (submitted 1 Oct 2026). Until then Sam uploads the films to YouTube by hand in YouTube Studio, and the studio's YouTube switch stays off. Never ask to turn it on: it would post private duplicates.
-- X is held until the project makes money (Sam's decision). TikTok waits for Sam's developer account. Never ask to turn either on.
+- X is held until the project makes money (Sam's decision). Never ask to turn it on. TikTok goes through Zernio once Sam has connected it and saved his choices for scheduled posts.
 - Custom YouTube thumbnails need the channel phone-verified (Sam's step); until then thumbnails are not a lever.
 - Facebook and Instagram post on their own at the posting hours. The long films go to Facebook on their weekdays and their teasers to Instagram the hour after.
 - Your levers are only these: the order of the films (pin, hold), the Shorts posting hours, the long films' days and hour, the captions and the AI-captions switch. Experiments use these levers only; for anything else, file a work order.`;
