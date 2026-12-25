@@ -35,6 +35,7 @@ import kb from "./kb.json" with { type: "json" };
 import { LAND_RULE } from "./_land.js";
 import { chatFree, extractJSON, freeModels, modelStatus } from "./_models.js";
 import { FAITH_RULE } from "./_faith.js";
+import { ORIGINS_RULE } from "./_origins.js";
 
 const FROM = process.env.SUPPORT_FROM || "onboarding@resend.dev";
 
@@ -144,6 +145,7 @@ HARD RULES
  instead. En dashes in numeric ranges are fine.
 
 10. ${LAND_RULE}
+11. ${ORIGINS_RULE}
 
 REGISTER
 Warm, curious and a little playful, but exact. 2 to 5 sentences. Where the

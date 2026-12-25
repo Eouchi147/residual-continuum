@@ -273,7 +273,7 @@ export async function nextLong(n = 1, opts = {}) {
   let done = [], skip = [];
   if (kvReady()) { try { [done, skip] = await kv([["SMEMBERS", K.done], ["SMEMBERS", K.skip]]); } catch { } }
   const D = new Set(done || []), S = new Set(skip || []), taken = new Set(opts.taken || []);
-  return longFilms().filter(f => !D.has(f.id) && !S.has(f.id) && !taken.has(f.id) && (opts.any || av.films[f.id])).slice(0, n);
+  return longFilms().filter(f => !f.hold && !D.has(f.id) && !S.has(f.id) && !taken.has(f.id) && (opts.any || av.films[f.id])).slice(0, n);
 }
 
 /* ------------------------------------------------- the words for a network */
@@ -293,6 +293,8 @@ const codeOf = f => String((f && f.kind === "teaser" ? (longFilms().find(l => l.
 const pageOf = (f, from) => { const c = codeOf(f); return c ? siteUrl() + "/v/" + encodeURIComponent(c) + (from ? "?from=" + from : "") : siteUrl(); };
 /* the caption's own "residualcontinuum.com" becomes that address too, short enough to type */
 const ownSite = (s, f) => { const c = codeOf(f); return String(s).replace(/\bresidualcontinuum\.com\b(?!\/)/g, SITE() + (c ? "/v/" + c : "")); };
+/* one line that gives a viewer a reason to follow, under every Short */
+const FOLLOW = "Follow for a new case every day.";
 const FROM = { youtube: "yt", facebook: "fb", threads: "threads", bluesky: "bluesky", pinterest: "pinterest" };
 
 export function shape(f, net, custom) {
@@ -307,12 +309,12 @@ export function shape(f, net, custom) {
       let t = String(f.title || f.hook).replace(/\s+/g, " ").trim();
       const tail = " #Shorts";
       if (t.length + tail.length > 100) t = clip(t, 100 - tail.length);
-      return { title: t + tail, description: [cap, src, "The story and its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900),
+      return { title: t + tail, description: [cap, FOLLOW, src, "The story and its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900),
                tags: [...new Set(["Residual Continuum", "history", "archaeology", ...tags.map(x => x.slice(1))])].slice(0, 15) };
     }
-    case "facebook": return { text: [cap, src, link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 5000) };
-    case "instagram": return { text: [cap, src, "Every case, with its sources: link in bio.", tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };
-    case "tiktok": return { text: [cap, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };
+    case "facebook": return { text: [cap, FOLLOW, src, link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 5000) };
+    case "instagram": return { text: [cap, FOLLOW, src, "Every case, with its sources: link in bio.", tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };
+    case "tiktok": return { text: [cap, FOLLOW, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };
     case "threads": {
       const t = [f.hook, f.title + ".", (f.verdict ? "Verdict: " + f.verdict + "." : ""), link].filter(Boolean).join("\n\n");
       return { text: custom ? clip(custom, 500) : clip(t, 500) };
@@ -363,7 +365,7 @@ function shapeLong(f, net, custom) {
     }
     case "instagram": return { text: [cap, "The full deep dive is on our YouTube channel: link in bio.", tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };
     case "tiktok": return { text: [f.kind === "clip" ? cap : String(f.title), "The full deep dive is on our YouTube channel, Residual Continuum.", tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };
-    case "facebook": return { text: [cap, src, link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 5000) };
+    case "facebook": return { text: [cap, FOLLOW, src, link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 5000) };
     case "x": return { text: clip(String(f.title) + " Verdict: " + f.verdict + ".", 240) };
     default: return { text: cap };
   }
