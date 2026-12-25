@@ -28,11 +28,11 @@ A field guide to the human past built around one pattern: rises and collapses, d
 
 ## Not verified on 18 Nov
 
-- The studio's posting state.
 - Why the Phys.org feed returned no items in the health check of 17 Nov (OPEN.md, item 2).
 - The fix on a second day, and on a day when the feeds hold nothing new: one live run is one data point; the offline tests cover both cases.
 
-- 21 Dec 2026: the Facebook fix for films over 90 seconds is live since 25 Dec (PR #7) (OPEN.md, items 4 to 7).
+- 25 Dec 2026: posting works again. It had stopped because Meta cancelled the saved personal sign-in (password change or security reset), which Facebook and Instagram share. The studio now uses META_SYSTEM_TOKEN, a Meta system user key with no end date (SETUP.md). The 15:00 UTC short was opened on both accounts and is public. Films one network missed are sent there later by the catch-up (D50).
+- 21 Dec 2026: the Facebook fix for films over 90 seconds is live since 25 Dec (PR #7) (OPEN.md, items 4, 6 and 7).
 - 21 Dec 2026: engraved plates and off-centre layouts (D52) are live. To redraw a plate: python3 tools/plates.py <name>, then raise V in plates.js and ?v= in index.html and watch.html.
 - 7 Dec 2026: third redesign pass (detail sweep, D8) pushed to PR #4; all 31 views checked, no script errors.
 - 21 Dec 2026: the admin rebuilt as one dashboard (D43).
