@@ -12,7 +12,7 @@
 --------------------------------------------------------------------------- */
 import { Readable } from "node:stream";
 import { env, kv, kvReady, K, kget, kset, json, readBody, isOwner, isCron, passwordOk, makeSession, dials, setDials, plan, film,
-         available, farmRuns, readLog, nextFilms, nextLong, longFilms, videoUrl, randomState, pkce, siteUrl, errText, NETS, shape } from "./_studio.js";
+         available, farmRuns, readLog, nextFilms, nextLong, longFilms, videoUrls, randomState, pkce, siteUrl, errText, NETS, shape } from "./_studio.js";
 import { NETWORKS, netStatus, TT_AUDIT, TT_STANDING } from "./_nets.js";
 import { runDue, calendar, approve, reject, retry, postNow, readSlot, postedTo, compose } from "./_poster.js";
 import { chat, chatHistory, proposals, decide, doAction, captionsFor, snapshot } from "./_director.js";
@@ -41,10 +41,13 @@ async function door(req, res, id, ext = "") {
   }
   if (!film(id)) return json(res, 404, { error: "no such film" });
   const kind = KINDS[ext]; if (!kind) return json(res, 400, { error: "no such kind of file" });
-  let url = videoUrl(id).replace(/\.mp4$/, kind[0]);
+  const urls = videoUrls(id).map(u => u.replace(/\.mp4$/, kind[0])); let url = urls[0];
   try {
-    const h = await fetch(url, { method: "HEAD", redirect: "manual" });
-    const loc = h.headers.get("location"); if (loc && /^https:\/\//.test(loc)) url = loc;
+    for (const u of urls) {                               // films, then films-2 and so on
+      const h = await fetch(u, { method: "HEAD", redirect: "manual" });
+      if (h.status === 404) continue;
+      const loc = h.headers.get("location"); url = loc && /^https:\/\//.test(loc) ? loc : u; break;
+    }
   } catch { }
   try { if (!HOSTS.some(re => re.test(new URL(url).hostname))) return json(res, 502, { error: "the film is not where it should be" }); } catch { return json(res, 502, { error: "bad film url" }); }
   const head = {}; if (req.headers.range) head.range = req.headers.range;

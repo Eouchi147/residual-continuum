@@ -184,31 +184,42 @@ export function teasers() {
   return TEASERS;
 }
 export const film = id => plan().films.find(f => f.id === id) || longFilms().find(f => f.id === id) || teasers().find(f => f.id === id) || retired().find(f => f.id === id) || null;
-export const videoUrl = id => plan().release + encodeURIComponent(id) + ".mp4";
+/* GitHub holds 1,000 files in one release, so the farm goes on in films-2, then
+   films-3 (rc-render shorts/tools/rel.py). HOME remembers which release a film
+   is in, from the last look at the farm; a film it does not know is in films. */
+const STORE_MAX = 9, HOME = new Map();
+const storeUrl = n => n > 1 ? plan().release.replace(/\/$/, "-" + n + "/") : plan().release;
+const learn = films => { HOME.clear(); for (const [id, f] of Object.entries(films || {})) if (f.store > 1) HOME.set(id, f.store); };
+export const videoUrl = id => storeUrl(HOME.get(id) || 1) + encodeURIComponent(id) + ".mp4";
+/* every place it can be, the likeliest first: for a reader that cannot wait for a look at the farm */
+export const videoUrls = id => [...new Set([HOME.get(id) || 1, 1, 2, 3, 4])].map(n => storeUrl(n) + encodeURIComponent(id) + ".mp4");
 export const doorUrl = id => siteUrl() + "/api/studio?action=video&id=" + encodeURIComponent(id);
 
 /* What the render farm has finished: the assets of the `films` release on the
-   farm's repository, read from GitHub's public API and kept ten minutes. */
+   farm's repository (and of films-2 and so on), read from GitHub's public API
+   and kept ten minutes. */
 async function gh(url) {
   const h = { accept: "application/vnd.github+json", "user-agent": "rc-studio" };
   if (env("GITHUB_TOKEN")) h.authorization = "Bearer " + env("GITHUB_TOKEN");
   let r = await fetch(url, { headers: h });
   if ((r.status === 401 || r.status === 403) && h.authorization) { delete h.authorization; r = await fetch(url, { headers: h }); }
-  if (!r.ok) throw new Error("GitHub " + r.status);
+  if (!r.ok) throw Object.assign(new Error("GitHub " + r.status), { status: r.status });
   return r.json();
 }
 export async function available(opts = {}) {
-  if (!opts.fresh && kvReady()) { try { const c = await kget(K.avail); if (c && c.at && Date.now() - c.at < 10 * 60e3) return c; } catch { } }
+  if (!opts.fresh && kvReady()) { try { const c = await kget(K.avail); if (c && c.at && Date.now() - c.at < 10 * 60e3) { learn(c.films); return c; } } catch { } }
   const out = { at: Date.now(), films: {} };
   try {
-    for (let page = 1; page <= 5; page++) {
-      const j = await gh(`https://api.github.com/repos/${FARM_REPO()}/releases/tags/films`);
+    for (let n = 1; n <= STORE_MAX; n++) {
+      let j;
+      try { j = await gh(`https://api.github.com/repos/${FARM_REPO()}/releases/tags/films${n > 1 ? "-" + n : ""}`); }
+      catch (e) { if (n > 1 && e.status === 404) break; throw e; }      // no further release yet
       for (const a of j.assets || []) {
         const m = /^(.+)\.mp4$/.exec(a.name || "");
-        if (m) out.films[m[1]] = { size: a.size, at: a.updated_at, downloads: a.download_count };
-      }
-      break;          // one release answer carries every asset (up to 1,000)
+        if (m && !out.films[m[1]]) out.films[m[1]] = { size: a.size, at: a.updated_at, downloads: a.download_count, ...(n > 1 ? { store: n } : {}) };
+      }               // one release answer carries every asset (up to 1,000)
     }
+    learn(out.films);
   } catch (e) { out.error = errText(e); }
   if (kvReady() && !out.error) { try { await kset(K.avail, out, 900); } catch { } }
   return out;

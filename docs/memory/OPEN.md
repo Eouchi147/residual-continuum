@@ -4,6 +4,7 @@
 - **Films that still break the rule on faith (D40).** 9 old films are on hold and 9 new unposted ones (21.48, 21.06, 20.34, 20.33, 20.50, 23.49, 23.29, 25.20, and a clip of 23.59) need a line spoken again and a new render. Next: the scripts are corrected, then voiced and rendered once the farm has room. Whose move: Claude; the room for files is the owner's yes.
 - **Points where scholars differ (D40).** The worldwide flood, Joshua's sun, hadith grades and similar wait for the owner. Whose move: the owner.
 - **The render farm's release `films` fills up.** GitHub allows 1,000 files in one release and it holds 730. The new batches alone bring several hundred films. Next: the studio reads a second release (api/_studio.js available, videoUrl) before those are published. Whose move: Claude.
+- **The render farm's release `films` fills up.** GitHub allows 1,000 files in one release and it holds 730. Since 23 Dec 2026 the farm goes on in `films-2` by itself (rc-render shorts/tools/rel.py) and the studio reads both (api/_studio.js). Next: check the first film that lands in `films-2` plays through /api/studio?action=video. Whose move: Claude.
 
 Everything unfinished, each with its next step and whose move it is. When an item closes, delete it here, and add a line to DECISIONS.md if a decision closed it.
 
