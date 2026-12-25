@@ -157,6 +157,15 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
+    },
+    {
+      "source": "/og/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, s-maxage=604800"
+        }
+      ]
     }
   ],
   "functions": {
@@ -172,6 +181,10 @@
     },
     "api/hit.js": {
       "maxDuration": 10
+    },
+    "api/page.js": {
+      "maxDuration": 15,
+      "includeFiles": "{index.html,index.full.html,watch.html,t/*.html,blog/**,studio/plan.json,og/cards.json,images/watch/*.webp}"
     }
   },
   "fluid": true,
@@ -183,6 +196,30 @@
     {
       "source": "/studio/callback/:net",
       "destination": "/api/studio?action=callback&net=:net"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/page?k=sitemap"
+    },
+    {
+      "source": "/rc-:hash([a-f0-9]+).css",
+      "destination": "/api/page?k=css&s=:hash"
+    },
+    {
+      "source": "/daily/feed.xml",
+      "destination": "/api/page?k=feed"
+    },
+    {
+      "source": "/:kind(case|wonder|person|age|earth|witness|faith|read|daily|film|v)/:slug",
+      "destination": "/api/page?k=:kind&s=:slug"
+    },
+    {
+      "source": "/:room(cases|wonders|people|ages|living-earth|witnesses|faiths|daily|films)",
+      "destination": "/api/page?k=room&s=:room"
+    },
+    {
+      "source": "/links",
+      "destination": "/api/page?k=links"
     }
   ]
 }

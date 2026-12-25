@@ -39,6 +39,18 @@ Every entry says it was written with a free AI model from the linked source. To 
 * To run it now: Vercel, the project, Settings, Cron Jobs, **Run**.
 * OpenRouter's free models allow a limited number of requests per day on an account with no credit; adding a small credit once raises that limit a lot while the models stay free.
 
+# Being found, shared and followed
+
+How the pages work is in README.md, "Every story has a page of its own". What needs a person:
+
+1. **Google.** In Google Search Console add `residualcontinuum.com` and submit `https://residualcontinuum.com/sitemap.xml`. The sitemap keeps itself up to date.
+2. **Bio links.** Put `https://residualcontinuum.com/links` in every social profile. On a network without its own mark in the visit counter, add `?from=` and a name, for example `/links?from=ig`.
+3. **Follow links.** The site shows the accounts connected in the console. Open `https://residualcontinuum.com/api/page?k=ways` to see what it shows. To set an address by hand, or `false` to hide a network, edit `PINNED` in `api/_social.js`.
+4. **Share pictures.** After a new story, or a changed title, claim or verdict: `node tools/share-cards.mjs` (it needs Playwright's Chromium), then commit `og/`. It draws only what changed.
+5. **A new film.** If its id does not match a story's id, add `"story": "case-…"` to its entry in `studio/plan.json`, so its caption link and its page lead to that story.
+
+`https://residualcontinuum.com/api/page?k=check` counts what the pages can see: stories, posts, films, share pictures and the long films' stills. A file the pages read must be in `includeFiles` in `vercel.json`, or it is missing on the live site only.
+
 # The Studio: the console and the AI social poster
 
 `/admin` (not linked anywhere) is the owner's console: the films and the render farm, the posting schedule, every network's connection, and the Director, an AI that runs the console with you. Files: `admin.html`, `api/studio.js` (the one endpoint), `api/_studio.js` (store, session, dials, plan), `api/_nets.js` (one module per network), `api/_poster.js` (the hourly poster), `api/_director.js` (the AI), `studio/plan.json` (the 144 films in posting order, with their captions and sources).
