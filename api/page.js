@@ -342,6 +342,7 @@ button.rd-film{width:100%;text-align:left;cursor:pointer;font:inherit;padding:0}
 [data-theme="light"] .rd-more a{color:var(--text)}
 .rd-more b{font:500 15px/1.3 var(--display,Newsreader,Georgia,serif);flex:1;min-width:0}
 .rd-more small{font:500 11.5px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--d-muted,#b0a595);white-space:nowrap}
+@media (max-width:599px){.rd-more small{white-space:normal;line-height:1.35;max-width:45%;text-align:right}}
 [data-theme="light"] .rd-more small{color:var(--muted)}
 .rd-more .rd-pl{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--lg-tint-hover);color:var(--gold,#e8b87a)}
 [data-theme="light"] .rd-more .rd-pl{color:var(--accent-ink,var(--accent))}

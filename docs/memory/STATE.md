@@ -2,7 +2,7 @@
 
 Where the project stands now. Rewrite this file so it is true today; do not append to it.
 
-Last update: 21 Dec 2026, on the branch of PR #8 (content), not yet merged.
+Last update: 25 Dec 2026, on the branch of PR #8, which now gathers every waiting site change. Not yet merged.
 
 ## What it is
 
@@ -19,12 +19,11 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The studio: every hour Vercel Cron calls /api/studio?action=due; at each posting hour the next finished film from rc-render's films release goes to the connected networks, after the owner's yes in Approve each mode or on its own in Automatic mode (SETUP.md).
 - The films are rendered in the separate rc-render repo.
 - The redesign is live since 7 Dec 2026 (PR #4 merged).
-- Content update (PR #8, merged 25 Dec 2026): 105 cases, 27 people, 24 wonders, 156 map pins; December 2026 findings on 27 older pages; four new pages (Alexander's tomb, the Stone Hills, poison arrows, Sak Tahn Waax); 54 daily posts, each checked against its source; 19 corrections logged.
+- Content update (in PR #8): 105 cases, 27 people, 24 wonders, 156 map pins; December 2026 findings on 27 older pages; four new pages (Alexander's tomb, the Stone Hills, poison arrows, Sak Tahn Waax); 54 daily posts, each checked against its source; 19 corrections logged.
 - Story bodies live in t/*.html. A new case also needs, in index.html: the structured-data list, tpl-map (with a new v), card, chip counts, map pin, planet row, gd-data and thread counts; plus api/cases.json and api/kb.json.
 - The rule on faith (D40, 23 Dec 2026) is applied to the site, the queue and every AI writer (api/_faith.js).
 - Pages for search and sharing (22 Dec 2026, D30): api/page.js gives every story, room, daily post and film its own address, picture and sitemap entry; paths.js adds Share, the film and the follow links inside the guide. How it works: README.md, "Every story has a page of its own".
-- The redesign (7 Dec 2026): a unified glass navigation and design layer is on branch claude/project-thread-up0gfq, waiting for the owner to review the pull request (OPEN.md, item 3).
-- Two Vercel projects build every commit: residual-continuum serves residualcontinuum.com and holds the keys; residual-continuum-fdge has no keys and no domain of its own (OPEN.md, item 1).
+- One Vercel project, residual-continuum, builds this repo: main only, no previews for claude/* branches (D61). The spare residual-continuum-fdge is unlinked from GitHub since 25 Dec 2026.
 
 ## Not verified on 18 Nov
 
@@ -33,6 +32,6 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The fix on a second day, and on a day when the feeds hold nothing new: one live run is one data point; the offline tests cover both cases.
 
 - 21 Dec 2026: the Facebook fix for films over 90 seconds is live since 25 Dec (PR #7) (OPEN.md, items 4 to 7).
-- 21 Dec 2026: engraved plates and off-centre layouts (D50) are on branch claude/project-thread-7qc4zf, waiting for the owner's review. To redraw a plate: python3 tools/plates.py <name>, then raise V in plates.js and ?v= in index.html and watch.html.
+- 21 Dec 2026: engraved plates and off-centre layouts (D52) are in PR #8. To redraw a plate: python3 tools/plates.py <name>, then raise V in plates.js and ?v= in index.html and watch.html.
 - 7 Dec 2026: third redesign pass (detail sweep, D8) pushed to PR #4; all 31 views checked, no script errors.
-- 21 Dec 2026: the admin rebuilt as one dashboard (D40), on branch claude/project-thread-3y7kkc, waiting for review.
+- 21 Dec 2026: the admin rebuilt as one dashboard (D43), in PR #8.

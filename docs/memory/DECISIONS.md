@@ -65,7 +65,7 @@ The Greenland platinum spike and the age of Monte Verde moved from solid to disp
 ## D14 · 22 Dec 2026 · The land around Jerusalem is called Palestine
 Owner's standing rule, applied to the site, the daily posts, the assistant and every writing prompt (api/_land.js). Reading taken: it is about naming the land. Official names (Israel Antiquities Authority, Israel Museum), titles of cited works, quotations, the state as an actor (its courts, its government) and the ancient people and kingdom of Israel keep their wording, because changing those would make a source or a fact wrong.
 
-## D50 · 21 Dec 2026 · Engraved plates and off-centre layouts
+## D52 · 21 Dec 2026 · Engraved plates and off-centre layouts
 Every room gets one drawing of its own (a "plate"): a real object modelled in 3D or measured from published figures, redrawn as banknote-style lines, set off centre and running off the edge. 33 drawings, each in a dark and a light version, in images/plates, made by tools/plates.py (tools/engrave.py is the toolkit; tools/ is not deployed). plates.css and plates.js are separate files loaded after the main style, so they do not collide with edits to index.html. The plate replaces the faded photo behind the room title; photos stay on every card. Card grids use uneven column widths. Measured plates (Great Pyramid section, Stonehenge plan, the skyline, gear teeth) use figures already on the site; the clay tablet and papyrus marks are patterns and are captioned as such. Reason: the owner asked for many more really well made asymmetric visuals throughout the project (21 Dec 2026).
 
 ## D20 · 22 Dec 2026 · Twelve New Evidence shorts go first in the posting queue
@@ -80,11 +80,14 @@ Until now the whole site was one address to a search engine, and every shared li
 - Captions link to the film's own short address, /v/<code>, with ?from= so the visit counter can say which network sent the reader.
 - The browser files are named paths.js and paths.css: ad blockers hide files and classes called social or share.
 
-## D40 · 21 Dec 2026 · The admin is one simple dashboard
+## D43 · 21 Dec 2026 · The admin is one simple dashboard
 The nine-room console became three pages (Today, Films, Results) plus Settings and an Ask panel. Today leads with one list of everything that waits for the owner, built in api/_pilot.js (needsYou). Nothing records which old tools were used, so the kept set is a judgement: posting, approving, fixing, films, results, connections. Left off the pages, with their code still running: the AI's journal, playbook, experiments, trend radar, weekly review, the daily comment drafts and the follow-and-join list. The poster (api/_poster.js, api/_nets.js) is untouched. TikTok's by-hand panel, the YouTube test upload and the policy line stay, because the platforms' reviews of the app rely on them. Reason: the owner found the console very complicated and asked for a renewal, not a reskin. Source: the owner's message of 21 Dec 2026.
 
 ## D41 · 22 Dec 2026 · None of the old admin tools come back
-Asked which of the tools left off the dashboard to restore, the owner chose "None, keep it simple". This confirms the set in D40. Source: the owner's answer of 22 Dec 2026.
+Asked which of the tools left off the dashboard to restore, the owner chose "None, keep it simple". This confirms the set in D43. Source: the owner's answer of 22 Dec 2026.
 
 ## D42 · 22 Dec 2026 · Visitors and views lead the Results page
 The owner asked for the numbers, visitors and views, in the admin. Results now opens with website visitors, page views and visits (today, 7 days, 30 days) and video views by network; Today shows the same week in short. Limits, written on the page: YouTube counts every video, Facebook and Instagram count the newest 40, TikTok and X are not counted. A network that could not be read says so instead of showing 0.
+
+## D61 · 25 Dec 2026 · One merge, one deploy
+The owner asked for the lowest possible Vercel cost: every merge to main and every preview is a paid build. So waiting pull requests are gathered into one before merging, branches named claude/* build no preview (vercel.json, git.deploymentEnabled), and changes are tested locally with node tools/split.mjs. The spare project residual-continuum-fdge is unlinked from GitHub. Source: the owner's message of 25 Dec 2026.
