@@ -18,7 +18,7 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The studio: every hour Vercel Cron calls /api/studio?action=due; at each posting hour the next finished film from rc-render's films release goes to the connected networks, after the owner's yes in Approve each mode or on its own in Automatic mode (SETUP.md).
 - The films are rendered in the separate rc-render repo.
 - The redesign is live since 7 Dec 2026 (PR #4 merged).
-- Content on PR #8, waiting for the owner's merge: 105 cases, 27 people, 24 wonders, 156 map pins; December 2026 findings on 27 older pages; four new pages (Alexander's tomb, the Stone Hills, poison arrows, Sak Tahn Waax); 54 daily posts, each checked against its source; 19 corrections logged.
+- Content update (PR #8, merged 25 Dec 2026): 105 cases, 27 people, 24 wonders, 156 map pins; December 2026 findings on 27 older pages; four new pages (Alexander's tomb, the Stone Hills, poison arrows, Sak Tahn Waax); 54 daily posts, each checked against its source; 19 corrections logged.
 - Story bodies live in t/*.html. A new case also needs, in index.html: the structured-data list, tpl-map (with a new v), card, chip counts, map pin, planet row, gd-data and thread counts; plus api/cases.json and api/kb.json.
 - The rule on faith (D40, 23 Dec 2026) is applied to the site, the queue and every AI writer (api/_faith.js).
 - Two Vercel projects build every commit: residual-continuum serves residualcontinuum.com and holds the keys; residual-continuum-fdge has no keys and no domain of its own (OPEN.md, item 1).
@@ -29,3 +29,4 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - Why the Phys.org feed returned no items in the health check of 17 Nov (OPEN.md, item 2).
 - The fix on a second day, and on a day when the feeds hold nothing new: one live run is one data point; the offline tests cover both cases.
 
+- 21 Dec 2026: the Facebook fix for films over 90 seconds is live since 25 Dec (PR #7) (OPEN.md, items 4 to 7).
