@@ -43,8 +43,8 @@ Every entry says it was written with a free AI model from the linked source. To 
 
 How the pages work is in README.md, "Every story has a page of its own". What needs a person:
 
-1. **Google.** In Google Search Console add `residualcontinuum.com` and submit `https://residualcontinuum.com/sitemap.xml`. The sitemap keeps itself up to date.
-2. **Bio links.** Put `https://residualcontinuum.com/links` in every social profile. On a network without its own mark in the visit counter, add `?from=` and a name, for example `/links?from=ig`.
+1. **Google.** Done on 25 Dec 2026: `residualcontinuum.com` is a domain property in Google Search Console and `https://residualcontinuum.com/sitemap.xml` is submitted. The sitemap keeps itself up to date. The proof of ownership is the `google-site-verification` TXT record in the domain's DNS on Vercel: keep it, because without it Google ends the access.
+2. **Bio links.** Put `https://residualcontinuum.com/links` in every social profile. End it with the network's mark for the visit counter: `/links?from=yt`, `fb`, `tw` (X), `ig` or `tt`.
 3. **Follow links.** The site shows the accounts connected in the console. Open `https://residualcontinuum.com/api/page?k=ways` to see what it shows. To set an address by hand, or `false` to hide a network, edit `PINNED` in `api/_social.js`.
 4. **Share pictures.** After a new story, or a changed title, claim or verdict: `node tools/share-cards.mjs` (it needs Playwright's Chromium), then commit `og/`. It draws only what changed.
 5. **A new film.** If its id does not match a story's id, add `"story": "case-…"` to its entry in `studio/plan.json`, so its caption link and its page lead to that story.
