@@ -2,11 +2,11 @@
 
 Where the project stands now. Rewrite this file so it is true today; do not append to it.
 
-Last rewrite: 18 Nov 2026, from the repo, when main was at 613a87f (18 Nov 2026, 04:30 UTC: the daily discovery for 18 Nov).
+Last update: 25 Dec 2026, on the branch of PR #8, which now gathers every waiting site change. Not yet merged.
 
 ## What it is
 
-A field guide to the human past built around one pattern: rises and collapses, drowned coastlines, and knowledge lost and found. Every open question gets what is solid, the mainstream story, the challengers' case at its strongest, what would settle it, and two meters: the weight of evidence and how confident the textbooks sound. One static page with no build step, plus api/ functions on Vercel: https://residualcontinuum.com.
+A field guide to the human past built around one pattern: rises and collapses, drowned coastlines, and knowledge lost and found. Every open question gets what is solid, the mainstream story, the challengers' case at its strongest, what would settle it, and two meters: the weight of evidence and how confident the textbooks sound. One page, index.html, plus api/ functions on Vercel: https://residualcontinuum.com. At each deploy tools/split.mjs moves the rooms and stories into files that load when opened (D60; README.md, Deploy).
 
 ## Where it stands
 
@@ -14,12 +14,16 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The repeats: 48 posts from 26 Sep to 17 Nov used 22 distinct source links, so 26 posts re-used a link already posted. The fix merged on 17 Nov (PR #2, commit 7f8633f): a story already posted, by link or by title, is left out before the model picks (api/_seen.js).
 - Its first live run, the 18 Nov post (commit 613a87f, 04:30 UTC), took a story never posted before: no earlier post has its link or its title. blog/index.json now carries source_url on 41 of its 49 entries, the new one and 40 recovered, each equal to the link in its post file; the 8 oldest entries (26 Sep to 8 Oct) are past the recovery window and keep only the outlet's name.
 - Known limit of the fix: the same find told again in a new article, under a new link and a new title, still passes (1 of the first 48 posts, 7 Nov).
+- Rooms on demand (22 Dec 2026, D60), in PR #8. Slow phone test (4x CPU, 1.6 Mbps, 150 ms), before and after: first page 773 to 202 KB, Home usable 3.6 to 1.3 s, main heading 3.6 to 1.5 s, a shared story open 5.2 to 3.0 s. The very first paint, still a dark screen, comes about 0.2 s later.
 - The site assistant (/api/ask) answers on free models only, re-picked from OpenRouter's catalogue every 30 minutes (SETUP.md).
 - The studio: every hour Vercel Cron calls /api/studio?action=due; at each posting hour the next finished film from rc-render's films release goes to the connected networks, after the owner's yes in Approve each mode or on its own in Automatic mode (SETUP.md).
 - The films are rendered in the separate rc-render repo.
-- The redesign (7 Dec 2026): a unified glass navigation and design layer is on branch claude/project-thread-up0gfq, waiting for the owner to review the pull request (OPEN.md, item 3).
+- The redesign is live since 7 Dec 2026 (PR #4 merged).
+- Content update (in PR #8): 105 cases, 27 people, 24 wonders, 156 map pins; December 2026 findings on 27 older pages; four new pages (Alexander's tomb, the Stone Hills, poison arrows, Sak Tahn Waax); 56 daily posts, each checked against its source; 20 corrections logged.
+- Story bodies live in t/*.html. A new case also needs, in index.html: the structured-data list, tpl-map (with a new v), card, chip counts, map pin, planet row, gd-data and thread counts; plus api/cases.json and api/kb.json.
 - The rule on faith (D40, 23 Dec 2026) is applied to the site, the queue and every AI writer (api/_faith.js).
-- Two Vercel projects build every commit: residual-continuum serves residualcontinuum.com and holds the keys; residual-continuum-fdge has no keys and no domain of its own (OPEN.md, item 1).
+- Pages for search and sharing (22 Dec 2026, D30): api/page.js gives every story, room, daily post and film its own address, picture and sitemap entry; paths.js adds Share, the film and the follow links inside the guide. How it works: README.md, "Every story has a page of its own".
+- One Vercel project, residual-continuum, builds this repo: main only, no previews for claude/* branches (D61), and no build for a commit that changes only notes (D63). The spare residual-continuum-fdge is unlinked from GitHub since 25 Dec 2026.
 
 ## Not verified on 18 Nov
 
@@ -27,5 +31,7 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - Why the Phys.org feed returned no items in the health check of 17 Nov (OPEN.md, item 2).
 - The fix on a second day, and on a day when the feeds hold nothing new: one live run is one data point; the offline tests cover both cases.
 
+- 21 Dec 2026: the Facebook fix for films over 90 seconds is live since 25 Dec (PR #7) (OPEN.md, items 4 to 7).
+- 21 Dec 2026: engraved plates and off-centre layouts (D52) are in PR #8. To redraw a plate: python3 tools/plates.py <name>, then raise V in plates.js and ?v= in index.html and watch.html.
 - 7 Dec 2026: third redesign pass (detail sweep, D8) pushed to PR #4; all 31 views checked, no script errors.
-- 21 Dec 2026: the Facebook fix for films over 90 seconds is on branch claude/project-thread-awzkbl, waiting for review (OPEN.md, items 4 to 7).
+- 21 Dec 2026: the admin rebuilt as one dashboard (D43), in PR #8.

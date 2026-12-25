@@ -1,25 +1,20 @@
 {
  "id": "2026-12-10",
  "date": "2026-12-10",
- "title": "submerged cargo of 500 iron age bars discovered in the danube",
- "kicker": "iron age trade",
- "dek": "More than five hundred iron bars found along a danube channel may be the remains of a vessel lost two millennia ago.",
+ "title": "A tonne of Iron Age metal came out of a lost Danube channel",
+ "kicker": "Lost cargo",
+ "dek": "Gravel workers in Upper Austria hit more than 500 iron bars. The likeliest explanation is a cargo that went down about 2,200 years ago.",
  "body": [
-  "A study published in Antiquity reports that over five hundred iron bars were recovered from the danube river near the town of szigetcsoport, hungary. the bars, each weighing several kilograms, were found in a dense cluster on the riverbed, suggesting they were cargo rather than scattered debris.",
-  "archaeologists from the hungarian national museum and the university of budapest conducted the salvage excavation in 2024. the site lies along a known ancient trade route that linked the carpathian basin with the adriatic coast during the later iron age.",
-  "radiocarbon dating of associated wood fragments places the sinking between 200 and 180 bc, a period of rising celtic influence and expanding trade networks across central europe. the dating was performed on charcoal recovered from the same stratigraphic layer as the bars.",
-  "the concentration and alignment of the bars imply they were stored in a hold that collapsed when the vessel sank. no hull timbers or nails survived the acidic river conditions, but the arrangement of the metal offers the clearest evidence yet of a single Iron Age cargo event on the danube.",
-  "isotope analysis of the iron suggests the metal originated from ore deposits in the slovakian mountains, hundreds of kilometers upstream. this supports the interpretation that the bars were raw material being transported for smelting or trade, not local production waste.",
-  "researchers note that the find adds a rare quantitative element to our understanding of Iron Age riverine commerce. while isolated iron objects are common in river contexts, a cargo of this size and concentration is unprecedented in the danube basin.",
-  "the publication has been welcomed by specialists of central european prehistory, who say the data will help refine models of how goods moved between hillforts and emerging urban centres during the last centuries bc."
+  "In 2019 a crew digging gravel at Deinham, near Hartkirchen in Upper Austria, saw double-pointed lumps of iron coming up in the excavator bucket, and reported them. The recovery brought in 540 pieces, from at least 500 separate bars. It is the largest group of its kind known in Europe, and it has now been published in Antiquity.",
+  "The bars were raw material, forged into a handy shape for transport. Of the 500, 193 survive whole, averaging 28.5 centimetres and a little over 2 kilograms. The original load is put at about 1,035 kilograms: enough, the authors reckon, for roughly 500 swords or 8,000 nails.",
+  "Iron can be radiocarbon dated through the carbon caught inside it. Three bars gave a broad range, from the 4th to the 1st centuries BCE, and comparison with similar bars favours the later part, perhaps the 2nd century BCE. Old maps show that the spot was once one of the Danube's braided channels.",
+  "No boat was found; the digging had churned the ground. But so many near-identical bars in one river channel look more like freight than an offering."
  ],
- "doesnt_show": "the article does not confirm the exact type of vessel or its final resting position beyond the bar cluster",
- "settle": "underwater survey locating the ship's keel or associated fittings would confirm the cargo interpretation",
+ "doesnt_show": "The ship is an inference. A ritual deposit cannot be fully ruled out, and where the iron was smelted is still unknown.",
+ "settle": "The trace-element work now under way, which could tie the metal to a source upstream in Bavaria.",
  "firm": "plausible",
  "related": [
-  "drowned-coasts",
-  "ice-age-signs",
-  "first-americans"
+  "sea-peoples"
  ],
  "source": {
   "name": "HeritageDaily",
@@ -28,12 +23,6 @@
   "date": "2026-12-08"
  },
  "refs": [],
- "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Stockholms_sk%C3%A4rg%C3%A5rd_annotated.png/1280px-Stockholms_sk%C3%A4rg%C3%A5rd_annotated.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Stockholms_sk%C3%A4rg%C3%A5rd_annotated.png",
-  "licence": "CC BY-SA 3.0",
-  "title": "Stockholms skärgård annotated.png",
-  "credit": "Esquilo"
- },
- "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+ "image": null,
+ "drafted": "Rewritten on 21 December 2026 with an AI model and checked against the source above. The first version, written by a free model, had errors or copied wording. Report an error and it will be corrected in place, with a note."
 }

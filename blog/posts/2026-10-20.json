@@ -1,25 +1,21 @@
 {
  "id": "2026-10-20",
  "date": "2026-10-20",
- "title": "submerged ice age coast reveals ancient aboriginal landscape",
- "kicker": "sea country",
- "dek": "diving rangers uncovered stone tools near a former river and a freshwater spring, supporting the sea floor holds deep cultural layers.",
+ "title": "Tools on the seabed map a drowned Aboriginal coast",
+ "kicker": "Sea Country",
+ "dek": "Two new underwater sites off Murujuga in Western Australia, one by a lost spring and one by a lost river, went under at least 9,000 years ago.",
  "body": [
-  "beneath the turquoise waters off western australia, a rocky hill once overlooked a winding river channel. today, that hill stands as a silent sentinel over a drowned landscape, its base carpeted in sand and sea grass. archaeologists working with murujuga rangers descended into the blue, finding stone artefacts resting on the ancient seabed. each piece tells a quiet story of people who once walked this now-submerged ground.",
-  "the discoveries cluster around two distinct features. one site sits near a freshwater spring that would have been a lifeline for mobile communities. the other rests beside a hilltop vantage point overlooking a former river course. these were not random camps; they were places of choice, where water and visibility shaped daily life. the artefacts lie where they fell, preserved in the quiet dark of the ocean.",
-  "the research team, from flinders university and partners, included murujuga rangers who received scientific diving training. their local knowledge proved essential, guiding the divers to spots where the sea floor yielded its secrets. the collaboration model shows how indigenous expertise and scientific methods can move together under the waves. the rangers' presence turned a standard survey into a partnership of care and curiosity.",
-  "analysis of the stone tools reveals an unexpected detail. some were made from material sourced near rosemary island, roughly 23 kilometres from where they were found. this suggests people deliberately selected and carried stone across a landscape that is now underwater. the movement of raw material points to planning, to a sense of place, and to connections that stretched across a terrain that no longer exists above the tide.",
-  "the sites were submerged at least 9,000 years ago, yet the artefacts may be far older. rising seas after the last ice age drowned more than two million square kilometres of australia's continental shelf, erasing coastlines that had been occupied for millennia. these underwater sites are not isolated curiosities; they are part of a wider cultural landscape, a submerged network of places once walked by the ngarda-ngarli people.",
-  "the work builds on the deep history of sea country project, which has been mapping australia's drowned past since 2020. each new find adds a chapter to a story that began at least 50,000 years ago, when the ngarda-ngarli people first cared for this country. the sea did not erase that care; it simply moved the landscape beneath the waves. protecting these submerged places is now a matter of preserving the continuity of a living culture.",
-  "professor jonathan benjamin, the study's lead author, puts it simply: these landscapes did not simply disappear when they were flooded. they remain part of country, preserving evidence of lives, knowledge, and connection. we are only beginning to understand the scale of australia's submerged heritage. each discovery reveals another thread in the deep human story of this continent."
+  "When the ice melted, the sea took more than two million square kilometres of Australia. Off Murujuga, in the north-west, divers have now found stone tools at two places on that lost land: beside an ancient freshwater spring, and near a rocky hill that overlooked a river channel.",
+  "Both went under at least 9,000 years ago. The tools could be a good deal older. Some are made of stone from near Rosemary Island, about 23 kilometres away, so people chose their material and carried it.",
+  "Murujuga Rangers Malik Churnside and Richard Variakojis trained as scientific divers and took part in the surveys. The study, led by Jonathan Benjamin of Flinders University, is in Quaternary Science Reviews, and builds on underwater finds reported in 2020 and 2023.",
+  "The researchers see these as parts of one cultural landscape, not as lone finds. For the Ngarda-Ngarli people, who have cared for Murujuga for at least 50,000 years, it never stopped being Country."
  ],
- "doesnt_show": "the exact age of the artefacts has not been determined, and no organic material suitable for direct dating was reported",
- "settle": "radiocarbon dating of associated organic remains would provide a firm chronology",
- "firm": "plausible",
+ "doesnt_show": "The flooding gives a minimum age. The tools themselves have not been dated.",
+ "settle": "A buried layer on the seabed with tools and something that can be dated.",
+ "firm": "strong",
  "related": [
   "drowned-coasts",
-  "aboriginal-sea",
-  "first-americans"
+  "aboriginal-sea"
  ],
  "source": {
   "name": "HeritageDaily",
@@ -29,11 +25,11 @@
  },
  "refs": [],
  "image": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Underwater_Archaeology_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "page": "https://commons.wikimedia.org/wiki/File:Underwater_Archaeology_Centre.jpg",
-  "licence": "Public domain",
-  "title": "Underwater Archaeology Centre.jpg",
-  "credit": "Psychostevouk (talk)"
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Burrup_rock_art.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Burrup_rock_art.JPG",
+  "licence": "CC0",
+  "title": "Burrup rock art.JPG",
+  "credit": "Tradimus"
  },
- "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+ "drafted": "Rewritten on 21 December 2026 with an AI model and checked against the source above. The first version, written by a free model, had errors or copied wording. Report an error and it will be corrected in place, with a note."
 }

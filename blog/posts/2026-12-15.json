@@ -1,25 +1,21 @@
 {
  "id": "2026-12-15",
  "date": "2026-12-15",
- "title": "bronze age settlement uncovered beneath mediterranean waves",
- "kicker": "submerged ruins",
- "dek": "offshore dig reveals structures and possible burial sites from a forgotten coast.",
+ "title": "A Bronze Age shore lies a metre under the sea near Haifa",
+ "kicker": "Drowned coast",
+ "dek": "Walls, three pits and ten stone anchors in Neve Yam Bay show that the harbour settlement of Tel Nami once reached land that is now sea floor.",
  "body": [
-  "waves have peeled back the sea floor to expose a bronze age settlement off the mediterranean coast near tel nami. divers and sonar first spotted stone foundations and pottery fragments half-buried in sand and surf. the site sits on a submerged ridge that once jutted above the waterline, hinting at a landscape now lost to rising seas.",
-  "the team mapped several structures, including what may be domestic rooms and a possible anchorage. scattered among the walls are ceramic shards typical of the late bronze age, suggesting the settlement was active when maritime trade crisscrossed the sea. a nearby cluster of pits has been interpreted as a possible cemetery, though no intact burials have been lifted.",
-  "excavation was led by underwater archaeologists using high-resolution sonar and underwater photography. finds were recovered in situ and dated by associated pottery typology and radiocarbon samples from organic material trapped between stones. the methods follow standard maritime protocols, but the submerged context adds layers of complexity to interpretation.",
-  "the discovery adds to a growing picture of bronze age coastal communities that built close to the water's edge. as sea levels climbed after the last ice age, many such settlements were inundated, their remains now scattered across the continental shelf. this site offers a rare glimpse into how people adapted to a shoreline that was slowly disappearing.",
-  "what makes this find notable is the combination of architecture, artifact scatter, and the hint of a ceremonial or burial precinct in one location. it suggests the place was more than a simple fishing camp; it may have been a small town with social stratification. the proximity to a possible anchorage also points to its role in coastal trade networks.",
-  "scholars caution that much remains unknown. the full extent of the settlement has not been mapped, and the function of the pit features is still under debate. preservation varies across the site, with some areas stripped by currents while others are sealed under sand. without dry-land context, many details of daily life remain speculative.",
-  "future work will focus on expanding the survey area and carefully excavating the identified features. researchers hope to retrieve more precise dates and identify whether the settlement was a permanent village or a seasonal waystation. the site sits within a larger underwater landscape that may yet reveal other settlements, trade routes, or evidence of the environmental changes that reshaped the coast."
+  "Swim out from the beach at Neve Yam Bay, south of Haifa, and the past is about a metre below you. Archaeologists from the University of Haifa, surveying between 2017 and 2025, recorded sandstone walls and other remains across an area of about 45 by 5 metres, and published them in Antiquity.",
+  "The remains date to the Bronze Age, roughly 3300 to 1200 BCE, and seem to belong to the wider landscape of Tel Nami, a coastal settlement studied since the 1990s. Three pits lie at the north-eastern end, one of them still under its capstone. The team thinks this may have been a burial area.",
+  "Close by, ten stone anchors sit together on the seabed. That points to a place where ships waited, on a coast that traded with Cyprus, Anatolia and the Aegean. Two shipwrecks were already known nearby.",
+  "The sea in this region now stands at least 2 metres higher than it did at the end of the Bronze Age. That is a small rise on paper. On a low coast it was enough to take the edge of a town."
  ],
- "doesnt_show": "it does not yet show intact burials, a clear chronology, or the full extent of the settlement's architecture.",
- "settle": "precise radiocarbon dates and a complete ground plan of the structures would clarify the site's date and function.",
+ "doesnt_show": "The burials and the anchorage are both interpretations, and the link between these walls and Tel Nami itself is not yet established.",
+ "settle": "Excavation of the pits and walls, with direct dates, and a wider map of the seabed around them.",
  "firm": "plausible",
  "related": [
-  "sea-peoples",
   "drowned-coasts",
-  "first-americans"
+  "sea-peoples"
  ],
  "source": {
   "name": "HeritageDaily",
@@ -28,12 +24,6 @@
   "date": "2026-12-13"
  },
  "refs": [],
- "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Zdru%C5%BEenjem_-_lokalne_volitve_2018.jpg/1280px-Zdru%C5%BEenjem_-_lokalne_volitve_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Zdru%C5%BEenjem_-_lokalne_volitve_2018.jpg",
-  "licence": "CC BY-SA 4.0",
-  "title": "Združenjem - lokalne volitve 2018.jpg",
-  "credit": "Slowiki"
- },
- "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+ "image": null,
+ "drafted": "Rewritten on 21 December 2026 with an AI model and checked against the source above. The first version, written by a free model, had errors or copied wording. Report an error and it will be corrected in place, with a note."
 }

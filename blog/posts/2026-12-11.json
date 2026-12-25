@@ -1,25 +1,20 @@
 {
  "id": "2026-12-11",
  "date": "2026-12-11",
- "title": "Iron Age monuments form a flower of circles in western France",
- "kicker": "Monumental pattern",
- "dek": "Forty-four enclosures arranged in a distinctive flower-like layout reveal a level of planning that challenges assumptions about Iron Age societies in the region.",
+ "title": "Forty-four ditched monuments grew like a flower in western France",
+ "kicker": "Iron Age rings",
+ "dek": "Round enclosures sit in the middle, open ones spread around them like petals. The place was used, and added to, for well over a thousand years.",
  "body": [
-  "Archaeologists in western France have mapped a complex of 44 prehistoric monuments arranged in a pattern that resembles a flower from above. Circular enclosures sit at the center while larger open structures radiate outward like petals, creating a deliberate geometric design across the landscape.",
-  "The monuments were identified through aerial survey and geophysical prospection rather than excavation. Their layout suggests a single coordinated design rather than gradual accumulation, implying that Iron Age communities here could organize labor and surveying at a scale rarely attributed to them in current textbooks.",
-  "Each circular enclosure measures tens of meters across. The surrounding petal structures are open, lacking the ditches and banks that define the central rings. This contrast in form hints at different functions: the circles may have enclosed space for gatherings or rituals while the petals framed processional routes or marked boundaries visible from a distance.",
-  "No verified radiocarbon dates or artifact assemblages have been published for the site. The Iron Age attribution rests on morphological comparison with known enclosures in the region. Without direct dating, the complex could span multiple phases or even earlier periods, a possibility the current evidence cannot rule out.",
-  "The flower pattern itself is unusual in the European Iron Age record. Most known enclosures appear singly or in loose clusters. A radial design of this clarity suggests either a powerful central authority capable of imposing a plan or a shared cosmological template that guided construction across generations.",
-  "Western France holds dense concentrations of later prehistoric monuments, yet few have been surveyed with the resolution applied here. The discovery raises the likelihood that other planned landscapes remain hidden beneath modern fields, detectable only through the same non-invasive methods.",
-  "HeritageDaily reports the investigation but does not name the research team, the specific commune, or the institution directing the work. The absence of a peer-reviewed publication means the interpretation rests on a press summary rather than detailed stratigraphic or chronological data."
+  "Seen in plan, Les Pierrailleuses looks designed. Closed rings cluster at the centre, and open enclosures surround them like petals: 44 monuments in all, on a rise above the Niort plain at Saint-Symphorien in western France. A survey in 2010 had picked out 14 of them. Inrap then excavated 2.1 hectares between September 2019 and August 2020.",
+  "The digging tells a slower story than the plan. Activity began in the Late Neolithic or Early Bronze Age. It picked up at the end of the Bronze Age and grew most between about 800 and 500 BCE, when the flower shape was already apparent. More was added until about 300 BCE.",
+  "Few of the enclosures cut across one another, so older monuments were probably still visible, and perhaps cared for, as new ones were dug. The ditches run from 15 centimetres to 1.55 metres deep. One ring of posts was later replaced by a ditch with almost the same outline.",
+  "There are surprisingly few dead: one cremation and four burials, two of them in very large pits at the centre of their own enclosures. The excavators read the place as a ceremonial and funerary landscape that people kept returning to."
  ],
- "doesnt_show": "The summary provides no direct dates, no excavation results, and no artifact evidence to confirm the Iron Age attribution or the sequence of construction.",
- "settle": "Targeted excavation with radiocarbon sampling from ditch fills and structural features would establish the chronology and test whether the flower pattern was built in a single phase.",
- "firm": "plausible",
+ "doesnt_show": "With few objects and some disturbed ground, the dates are broad. The petals look like one design, but the evidence points to growth over many generations.",
+ "settle": "More radiocarbon dates from the ditches, to put the 44 monuments in order.",
+ "firm": "strong",
  "related": [
-  "plain-of-jars",
-  "cart-ruts",
-  "amazon-cities"
+  "nebra-disc"
  ],
  "source": {
   "name": "HeritageDaily",
@@ -28,12 +23,6 @@
   "date": "2026-12-09"
  },
  "refs": [],
- "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Western_Jackdaw_2025_05_23_03.jpg/1280px-Western_Jackdaw_2025_05_23_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Western_Jackdaw_2025_05_23_03.jpg",
-  "licence": "CC BY 4.0",
-  "title": "Western Jackdaw 2025 05 23 03.jpg",
-  "credit": "Alexis Lours"
- },
- "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+ "image": null,
+ "drafted": "Rewritten on 21 December 2026 with an AI model and checked against the source above. The first version, written by a free model, had errors or copied wording. Report an error and it will be corrected in place, with a note."
 }

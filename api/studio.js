@@ -12,10 +12,11 @@
 --------------------------------------------------------------------------- */
 import { Readable } from "node:stream";
 import { env, kv, kvReady, K, kget, kset, json, readBody, isOwner, isCron, passwordOk, makeSession, dials, setDials, plan, film,
-         available, farmRuns, readLog, nextFilms, nextLong, longFilms, videoUrl, randomState, pkce, siteUrl, errText, NETS, shape } from "./_studio.js";
+         available, farmRuns, readLog, nextFilms, nextLong, longFilms, videoUrls, randomState, pkce, siteUrl, errText, NETS, shape } from "./_studio.js";
 import { NETWORKS, netStatus, TT_AUDIT, TT_STANDING } from "./_nets.js";
 import { runDue, calendar, approve, reject, retry, postNow, readSlot, postedTo, compose } from "./_poster.js";
 import { chat, chatHistory, proposals, decide, doAction, captionsFor, snapshot } from "./_director.js";
+import { ttPassed } from "./_nets.js";
 
 const COOKIE = (v, maxAge) => `rcs=${v}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${maxAge}`;
 const RELEASE = /^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/download\//;
@@ -41,10 +42,13 @@ async function door(req, res, id, ext = "") {
   }
   if (!film(id)) return json(res, 404, { error: "no such film" });
   const kind = KINDS[ext]; if (!kind) return json(res, 400, { error: "no such kind of file" });
-  let url = videoUrl(id).replace(/\.mp4$/, kind[0]);
+  const urls = videoUrls(id).map(u => u.replace(/\.mp4$/, kind[0])); let url = urls[0];
   try {
-    const h = await fetch(url, { method: "HEAD", redirect: "manual" });
-    const loc = h.headers.get("location"); if (loc && /^https:\/\//.test(loc)) url = loc;
+    for (const u of urls) {                               // films, then films-2 and so on
+      const h = await fetch(u, { method: "HEAD", redirect: "manual" });
+      if (h.status === 404) continue;
+      const loc = h.headers.get("location"); url = loc && /^https:\/\//.test(loc) ? loc : u; break;
+    }
   } catch { }
   try { if (!HOSTS.some(re => re.test(new URL(url).hostname))) return json(res, 502, { error: "the film is not where it should be" }); } catch { return json(res, 502, { error: "bad film url" }); }
   const head = {}; if (req.headers.range) head.range = req.headers.range;
@@ -171,7 +175,7 @@ export default async function handler(req, res) {
     if (action === "callback") {
       const st = String(q.state || ""), net = String(q.net || "");
       const saved = kvReady() ? await kget(K.oauth(st)) : null;
-      const back = (msg, ok) => { res.statusCode = 302; res.setHeader("Location", "/admin#networks?" + new URLSearchParams({ net, ok: ok ? "1" : "0", msg }).toString()); res.end(); };
+      const back = (msg, ok) => { res.statusCode = 302; res.setHeader("Location", "/admin#settings?" + new URLSearchParams({ net, ok: ok ? "1" : "0", msg }).toString()); res.end(); };
       if (!saved || saved.net !== net) return back("this sign-in link expired; press Connect again", false);
       await kv([["DEL", K.oauth(st)]]);
       if (q.error) return back(String(q.error_description || q.error).slice(0, 200), false);
@@ -183,12 +187,20 @@ export default async function handler(req, res) {
     const b = req.method === "POST" ? await readBody(req) : {};
     const A = { ...q, ...b };
     switch (action) {
+      /* the dashboard (admin.html): everything Today and Results show, and every film */
+      case "pilot": { const P = await import("./_pilot.js"); return json(res, 200, await P.pilot(await setupState())); }
+      case "pilot_films": { const P = await import("./_pilot.js"); return json(res, 200, await P.films()); }
+      case "log": return json(res, 200, { log: await readLog(Math.min(200, Number(A.n) || 80)) });
+      case "discovery_now": {
+        if (req.method !== "POST") return json(res, 405, { error: "POST only" });
+        const P = await import("./_pilot.js"); return json(res, 200, await P.publishDiscovery());
+      }
       case "overview": return json(res, 200, await overview());
       case "plan": return json(res, 200, { films: await planView() });
       case "film": {
         const f = film(String(A.id)); if (!f) return json(res, 404, { error: "no such film" });
         const d = await dials();
-        return json(res, 200, { film: f, words: await compose(f, { ...d, aiCaptions: false }), posted: await postedTo(f.id), video: siteUrl() + "/api/studio?action=video&id=" + encodeURIComponent(f.id) });
+        return json(res, 200, { film: f, words: await compose(f, { ...d, aiCaptions: false }), edit: await (await import("./_pilot.js")).filmEdit(f), posted: await postedTo(f.id), video: siteUrl() + "/api/studio?action=video&id=" + encodeURIComponent(f.id) });
       }
       case "slot": return json(res, 200, { record: await readSlot(String(A.date), String(A.hour)) });
       case "dials": return json(res, 200, { dials: req.method === "POST" ? await setDials(A.patch || {}) : await dials() });
@@ -229,7 +241,7 @@ export default async function handler(req, res) {
         const T = NETWORKS.tiktok;
         if (!T || !T.ready()) return json(res, 200, { ok: false, error: "TikTok's app keys are not in Vercel yet" });
         const ci = await T.creator();
-        return json(res, 200, { ...ci, auditPassed: (await kget(TT_AUDIT)) || "", standing: (await kget(TT_STANDING)) || null });
+        return json(res, 200, { ...ci, auditPassed: await ttPassed(), standing: (await kget(TT_STANDING)) || null });
       }
       case "tt_post": {
         if (req.method !== "POST") return json(res, 405, { error: "POST only" });
@@ -257,7 +269,7 @@ export default async function handler(req, res) {
       /* the choices scheduled TikTok posts use, saved by the owner once TikTok has audited the app */
       case "tt_standing": {
         if (req.method !== "POST") return json(res, 200, { standing: (await kget(TT_STANDING)) || null });
-        if (!(await kget(TT_AUDIT))) return json(res, 400, { error: "TikTok has not audited the app yet: scheduled TikTok posts wait for it" });
+        if (!(await ttPassed())) return json(res, 400, { error: "TikTok has not audited the app yet: scheduled TikTok posts wait for it" });
         if (A.clear === true) { await kv([["DEL", TT_STANDING]]); return json(res, 200, { standing: null }); }
         const ci = await NETWORKS.tiktok.creator(); if (!ci.ok) return json(res, 400, { error: ci.error });
         const st = { privacy: String(A.privacy || ""), comment: A.comment === true && !ci.commentOff, duet: A.duet === true && !ci.duetOff, stitch: A.stitch === true && !ci.stitchOff, at: new Date().toISOString(), by: "owner" };

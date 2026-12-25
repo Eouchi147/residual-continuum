@@ -1,25 +1,20 @@
 {
  "id": "2026-12-02",
  "date": "2026-12-02",
- "title": "8500-year-old settlement identified in egypt's western desert",
- "kicker": "prehistoric oasis",
- "dek": "Archaeologists uncover one of the largest known residential sites from the Holocene in Egypt's harshest reaches.",
+ "title": "A large settlement stood in Egypt's desert when it was green",
+ "kicker": "Green Sahara",
+ "dek": "Around 200 stone structures and tool scatters near Farafra point to people living beside vanished lakes about 8,500 years ago.",
  "body": [
-  "A joint Egyptian-Italian mission has identified one of the largest known prehistoric residential settlements in Egypt's Western Desert, located in the Rajah Valley on the eastern edge of the Farafra Depression. Known as Site 1, the site encompasses around 200 archaeological features, including stone structures and extensive concentrations of stone tools. The scale and organisation of the remains suggest a substantial human settlement rather than a temporary or seasonal camp.",
-  "Preliminary dating places the site during the Holocene, approximately 8,500 years ago. Excavations and surveys have revealed stone structures surrounded by concentrations of archaeological material. The distribution of stone tools and other remains indicates that individual areas were probably used for domestic and everyday activities, providing evidence for how the settlement was organised. Researchers say the findings point to repeated or sustained human occupation of the area.",
-  "Geological and geoarchaeological investigations have revealed that the landscape encountered by these prehistoric communities was markedly different from the arid environment of Farafra today. Researchers identified sedimentary basins and deposits associated with ancient lakes, indicating periods when the region experienced considerably wetter environmental conditions. Locally available stone also provided communities with raw material for constructing structures and manufacturing tools.",
-  "Fieldwork on the upper plateau began in 2023, targeting areas that had previously received little archaeological investigation. Surveys identified a number of prehistoric stone structures across different parts of the plateau, leading to more extensive archaeological and environmental investigations. The 2025 field season included archaeological survey, excavation, geographical and photographic documentation, as well as geological and geoarchaeological studies.",
-  "Comparisons with archaeological sites previously investigated in Wadi Al-Abid in the Farafra Oasis, together with sites in other areas of Egypt's Western Desert, have helped researchers establish the settlement's preliminary chronology. The project has also documented archaeological sites associated with ancient lake environments elsewhere in the region. These findings are helping researchers reconstruct how prehistoric communities responded as environmental conditions across the Sahara changed and increasingly arid conditions developed.",
-  "The investigation forms part of a long-running programme studying prehistoric settlement and environmental change in the Farafra Oasis. Researchers hope the newly identified settlement will provide further evidence for how communities organised their living spaces, exploited local resources and adapted to changing climatic conditions during the Holocene. Further archaeological and environmental studies are planned to refine the chronology of Site 1 and establish how its stone structures and activity areas developed over time.",
-  "With around 200 archaeological features already identified, the settlement provides new evidence for the scale of prehistoric occupation in a part of Egypt's Western Desert that was once considerably wetter than it is today."
+  "West of the Nile, on a dry plateau at the edge of the Farafra Depression, an Egyptian and Italian mission has mapped a place it calls Site 1. It counts about 200 features there: stone structures, and dense spreads of stone tools between them.",
+  "Egypt's antiquities ministry describes it as one of the largest prehistoric settlements known in the Western Desert. Its size and layout suggest people stayed, or kept coming back, rather than camping for a season. Different areas seem to have had different everyday uses.",
+  "The ground explains why. The team found basins and lake deposits, the marks of a much wetter time. Work on this upper plateau, which had hardly been studied, began in 2023, with a fuller season in 2025.",
+  "This is the green Sahara in close-up, a landscape that later dried out and helped push people towards the Nile."
  ],
- "doesnt_show": "The exact social structure, subsistence strategies, or precise calendar dates for the occupation phases have not yet been determined.",
- "settle": "Refined radiocarbon dates and analysis of plant and animal remains will clarify the settlement's duration and daily life.",
+ "doesnt_show": "The age of about 8,500 years is preliminary, and comes from comparison with other sites in the region rather than from direct dates.",
+ "settle": "Radiocarbon dates from Site 1 itself, with plant and animal remains.",
  "firm": "plausible",
  "related": [
-  "ice-age-signs",
-  "drowned-coasts",
-  "first-americans"
+  "lost-civilization"
  ],
  "source": {
   "name": "HeritageDaily",
@@ -35,5 +30,5 @@
   "title": "White Desert, Farafra depression, Egypt.jpg",
   "credit": "Vyacheslav Argenberg"
  },
- "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+ "drafted": "Rewritten on 21 December 2026 with an AI model and checked against the source above. The first version, written by a free model, had errors or copied wording. Report an error and it will be corrected in place, with a note."
 }

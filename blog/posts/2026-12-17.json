@@ -1,25 +1,21 @@
 {
  "id": "2026-12-17",
  "date": "2026-12-17",
- "title": "146000-year-old tools reveal ancient humans thrived in ice age cold",
- "kicker": "stone tools",
- "dek": "New dates push human innovation back to a brutal glacial period in central China.",
+ "title": "These toolmakers worked through an ice age 146,000 years ago",
+ "kicker": "Older than thought",
+ "dek": "Crystals grown inside a buried rib bone have moved some of the stone tools at Lingjing, in central China, from a warm spell into a glacial cold.",
  "body": [
-  "For more than a decade, archaeologists working at a site in central China have been uncovering evidence of a surprisingly sophisticated ancient human population. Scattered among the remains of butchered animals are carefully crafted stone tools that reveal remarkable levels of intelligence, planning, and creativity.",
-  "Now, tiny crystals discovered inside an ancient animal bone have helped researchers establish that some of these tools were made 146,000 years ago, during a particularly harsh ice age. The discovery challenges the long-held assumption that technological innovation among these early humans emerged during warmer, more favorable periods.",
-  "People often imagine creativity as something that flourishes in good times. Finding out that these stone tools were made during a harsh ice age tells a different story. Hard times can force us to adapt.",
-  "Zhao and his colleagues, under the direction of senior author Zhangyang Li, have been investigating stone artifacts recovered from the Lingjing archaeological site in central China. The site was once occupied by an extinct group of ancient humans known as Homo juluensis. This extinct kind of human may have encountered Homo sapiens. They possessed an unusual combination of physical characteristics, including exceptionally large brains and features shared with both ancient East Asian human populations and European Neanderthals.",
-  "For years, archaeologists generally believed that ancient humans living in East Asia during the late Middle Pleistocene experienced relatively limited technological development compared with their contemporaries in Europe and Africa. The discoveries at Lingjing, however, paint a very different picture. Although the roughly disc-shaped stones recovered at Lingjing may appear unremarkable, a detailed examination revealed evidence of a highly organized and sophisticated manufacturing technique.",
-  "The ancient humans used smaller stones as hammers to strike larger pieces of rock known as cores. Each carefully directed blow could detach a thin, sharp fragment called a flake, which could then be used as a cutting or scraping tool. Producing these flakes consistently required an understanding of how different types of stone respond to force. Some of the cores were shaped relatively evenly on both sides. Others displayed a much more deliberate design, with one surface primarily used as a striking platform and the other carefully shaped to generate sharp flakes.",
-  "These asymmetrical designs are particularly revealing. Rather than simply breaking rocks apart in the hope of obtaining useful fragments, the toolmakers appear to have understood the geometry of the entire stone. They assigned distinct functions to different surfaces and carefully controlled the angles of their strikes, allowing them to repeatedly produce useful cutting edges. This was not casual flake production, but a technology that required planning, precision, and a deep understanding of stone properties and fracture mechanics. The underlying logic of this system shows important similarities to Middle Paleolithic technologies often associated with Neanderthals in Europe and with early toolmakers in Africa, suggesting that advanced technological thinking was not limited to western Eurasia."
+  "The clock was inside a bone. At Lingjing, in central China, calcite crystals had grown in the hollow of a rib from a deer-like animal. Calcite traps a little uranium, which turns into thorium at a known rate, so the crystals can be dated even where radiocarbon has run out.",
+  "They came out at about 146,000 years. The tools had been put at no more than about 126,000 years. The difference is modest, but it changes the weather: the old date fell in a warm period, and the new one places some of the tools in a harsh glacial.",
+  "The makers are assigned to Homo juluensis, an extinct people with very large brains and a mix of East Asian and Neanderthal-like features. Their tools start from disc-shaped cores. Some were worked evenly on both faces. Others had one face used as a platform and the other shaped so that sharp flakes came away as planned.",
+  "That takes foresight, and the authors compare the logic to tools made by Neanderthals in Europe and by people in Africa at a similar time. The old idea that East Asia lagged behind looks weaker. The study, led by Yuchao Zhao of the Field Museum with Zhanyang Li of Shandong University, is in the Journal of Human Evolution."
  ],
- "doesnt_show": "It does not show exactly how often these sophisticated techniques were used during glacial intervals, nor does it confirm that cold stress directly caused the innovation.",
- "settle": "Securely dated tool assemblages from multiple glacial periods across eastern Eurasia would confirm the pattern.",
+ "doesnt_show": "The study does not show that the cold caused the invention, only that skilled toolmaking went on through it. Homo juluensis is a recent name that not every specialist accepts.",
+ "settle": "More dated tool sites from cold phases across eastern Asia.",
  "firm": "strong",
  "related": [
-  "ice-age-signs",
-  "first-americans",
-  "other-humans"
+  "other-humans",
+  "denisovan-giants"
  ],
  "source": {
   "name": "ScienceDaily",
@@ -46,5 +42,5 @@
   }
  ],
  "image": null,
- "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+ "drafted": "Rewritten on 21 December 2026 with an AI model and checked against the source above. The first version, written by a free model, had errors or copied wording. Report an error and it will be corrected in place, with a note."
 }

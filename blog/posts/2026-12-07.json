@@ -1,7 +1,7 @@
 {
  "id": "2026-12-07",
  "date": "2026-12-07",
- "title": "chance and constraint reshaped human faces and brains",
+ "title": "Chance and constraint shaped human faces and brains",
  "kicker": "evolution reconsidered",
  "dek": "A new study finds random processes and biological limits, not just natural selection, drove the shift to larger brains and smaller faces.",
  "body": [
@@ -39,12 +39,6 @@
    ]
   }
  ],
- "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Milwaukee_Public_Museum_November_2023_061_%28Africa--Eastern_Africa%29.jpg/1280px-Milwaukee_Public_Museum_November_2023_061_%28Africa--Eastern_Africa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_Public_Museum_November_2023_061_(Africa--Eastern_Africa).jpg",
-  "licence": "CC BY-SA 4.0",
-  "title": "Milwaukee Public Museum November 2023 061 (Africa--Eastern Africa).jpg",
-  "credit": "Michael Barera"
- },
+ "image": null,
  "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
 }

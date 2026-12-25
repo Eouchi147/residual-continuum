@@ -139,17 +139,22 @@ export const DEFAULT_DIALS = {
   /* the long films (16:9 deep dives) and their vertical teasers: on these UTC
      weekdays (0 = Sunday) at this UTC hour the next long film goes to YouTube
      and Facebook; on the next run its teaser goes to YouTube Shorts,
-     Instagram and TikTok, linking to it */
-  long: { on: true, days: [1, 3, 6], hour: 18 },
+     Instagram and TikTok, linking to it. The teasers are off since 23 Dec 2026:
+     viewers swipe them away (docs/memory/DECISIONS.md, D50); the chapter clips
+     do that job */
+  long: { on: true, days: [1, 3, 6], hour: 18, teaser: false },
+  /* catching up (api/_reach.js): at these UTC hours one film that already went
+     out somewhere goes to the networks that missed it, the most watched first */
+  catchup: { on: true, hours: [1, 17] },
 };
 export async function dials() {
   let d = {};
   if (kvReady()) { try { d = (await kget(K.dials)) || {}; } catch { } }
-  return { ...DEFAULT_DIALS, ...d, nets: { ...DEFAULT_DIALS.nets, ...(d.nets || {}) }, long: { ...DEFAULT_DIALS.long, ...(d.long || {}) } };
+  return { ...DEFAULT_DIALS, ...d, nets: { ...DEFAULT_DIALS.nets, ...(d.nets || {}) }, long: { ...DEFAULT_DIALS.long, ...(d.long || {}) }, catchup: { ...DEFAULT_DIALS.catchup, ...(d.catchup || {}) } };
 }
 export async function setDials(patch) {
   const cur = await dials();
-  const next = { ...cur, ...patch, nets: { ...cur.nets, ...((patch && patch.nets) || {}) }, long: { ...cur.long, ...((patch && patch.long) || {}) } };
+  const next = { ...cur, ...patch, nets: { ...cur.nets, ...((patch && patch.nets) || {}) }, long: { ...cur.long, ...((patch && patch.long) || {}) }, catchup: { ...cur.catchup, ...((patch && patch.catchup) || {}) } };
   if (!["off", "approve", "auto"].includes(next.mode)) throw new Error("mode must be off, approve or auto");
   if (!["propose", "act"].includes(next.ai)) throw new Error("ai must be propose or act");
   next.slots = [...new Set((next.slots || []).map(Number).filter(h => Number.isInteger(h) && h >= 0 && h <= 23))].sort((a, b) => a - b).slice(0, 6);
@@ -158,6 +163,9 @@ export async function setDials(patch) {
   next.long.days = [...new Set((next.long.days || []).map(Number).filter(x => Number.isInteger(x) && x >= 0 && x <= 6))].sort();
   next.long.hour = Number(next.long.hour);
   if (!Number.isInteger(next.long.hour) || next.long.hour < 0 || next.long.hour > 23) throw new Error("the long films' hour must be 0 to 23 (UTC)");
+  next.long.teaser = !!next.long.teaser;
+  next.catchup.on = !!next.catchup.on;
+  next.catchup.hours = [...new Set((next.catchup.hours || []).map(Number).filter(h => Number.isInteger(h) && h >= 0 && h <= 23))].sort((a, b) => a - b).slice(0, 4);
   await kset(K.dials, next);
   return next;
 }
@@ -184,31 +192,42 @@ export function teasers() {
   return TEASERS;
 }
 export const film = id => plan().films.find(f => f.id === id) || longFilms().find(f => f.id === id) || teasers().find(f => f.id === id) || retired().find(f => f.id === id) || null;
-export const videoUrl = id => plan().release + encodeURIComponent(id) + ".mp4";
+/* GitHub holds 1,000 files in one release, so the farm goes on in films-2, then
+   films-3 (rc-render shorts/tools/rel.py). HOME remembers which release a film
+   is in, from the last look at the farm; a film it does not know is in films. */
+const STORE_MAX = 9, HOME = new Map();
+const storeUrl = n => n > 1 ? plan().release.replace(/\/$/, "-" + n + "/") : plan().release;
+const learn = films => { HOME.clear(); for (const [id, f] of Object.entries(films || {})) if (f.store > 1) HOME.set(id, f.store); };
+export const videoUrl = id => storeUrl(HOME.get(id) || 1) + encodeURIComponent(id) + ".mp4";
+/* every place it can be, the likeliest first: for a reader that cannot wait for a look at the farm */
+export const videoUrls = id => [...new Set([HOME.get(id) || 1, 1, 2, 3, 4])].map(n => storeUrl(n) + encodeURIComponent(id) + ".mp4");
 export const doorUrl = id => siteUrl() + "/api/studio?action=video&id=" + encodeURIComponent(id);
 
 /* What the render farm has finished: the assets of the `films` release on the
-   farm's repository, read from GitHub's public API and kept ten minutes. */
+   farm's repository (and of films-2 and so on), read from GitHub's public API
+   and kept ten minutes. */
 async function gh(url) {
   const h = { accept: "application/vnd.github+json", "user-agent": "rc-studio" };
   if (env("GITHUB_TOKEN")) h.authorization = "Bearer " + env("GITHUB_TOKEN");
   let r = await fetch(url, { headers: h });
   if ((r.status === 401 || r.status === 403) && h.authorization) { delete h.authorization; r = await fetch(url, { headers: h }); }
-  if (!r.ok) throw new Error("GitHub " + r.status);
+  if (!r.ok) throw Object.assign(new Error("GitHub " + r.status), { status: r.status });
   return r.json();
 }
 export async function available(opts = {}) {
-  if (!opts.fresh && kvReady()) { try { const c = await kget(K.avail); if (c && c.at && Date.now() - c.at < 10 * 60e3) return c; } catch { } }
+  if (!opts.fresh && kvReady()) { try { const c = await kget(K.avail); if (c && c.at && Date.now() - c.at < 10 * 60e3) { learn(c.films); return c; } } catch { } }
   const out = { at: Date.now(), films: {} };
   try {
-    for (let page = 1; page <= 5; page++) {
-      const j = await gh(`https://api.github.com/repos/${FARM_REPO()}/releases/tags/films`);
+    for (let n = 1; n <= STORE_MAX; n++) {
+      let j;
+      try { j = await gh(`https://api.github.com/repos/${FARM_REPO()}/releases/tags/films${n > 1 ? "-" + n : ""}`); }
+      catch (e) { if (n > 1 && e.status === 404) break; throw e; }      // no further release yet
       for (const a of j.assets || []) {
         const m = /^(.+)\.mp4$/.exec(a.name || "");
-        if (m) out.films[m[1]] = { size: a.size, at: a.updated_at, downloads: a.download_count };
-      }
-      break;          // one release answer carries every asset (up to 1,000)
+        if (m && !out.films[m[1]]) out.films[m[1]] = { size: a.size, at: a.updated_at, downloads: a.download_count, ...(n > 1 ? { store: n } : {}) };
+      }               // one release answer carries every asset (up to 1,000)
     }
+    learn(out.films);
   } catch (e) { out.error = errText(e); }
   if (kvReady() && !out.error) { try { await kset(K.avail, out, 900); } catch { } }
   return out;
@@ -225,8 +244,13 @@ export async function farmRuns() {
   return out;
 }
 
-/* The next film: pinned ones first, then the plan's order, skipping what has
-   gone out, what is held back and what the farm has not finished. */
+/* A ledger film sums up a series. Nobody who meets it in a feed has seen the
+   series, so ledgers draw almost no views and go last. */
+export const isLedger = f => /(^|-)ledger(-|$)/.test(String((f && f.id) || ""));
+
+/* The next film: pinned ones first, then the plan's order with the ledgers
+   last, skipping what has gone out, what is held back (in the console, or by
+   "hold" in the plan) and what the farm has not finished. */
 export async function nextFilms(n = 10, opts = {}) {
   const av = opts.avail || await available();
   let done = [], skip = [], pins = [];
@@ -234,10 +258,11 @@ export async function nextFilms(n = 10, opts = {}) {
     try { [done, skip, pins] = await kv([["SMEMBERS", K.done], ["SMEMBERS", K.skip], ["LRANGE", K.pins, "0", "-1"]]); } catch { }
   }
   const D = new Set(done || []), S = new Set(skip || []), taken = new Set(opts.taken || []);
-  const ok = f => f && !f.retired && !D.has(f.id) && !S.has(f.id) && !taken.has(f.id) && (opts.any || av.films[f.id]);
+  const ok = f => f && !f.retired && !f.hold && !D.has(f.id) && !S.has(f.id) && !taken.has(f.id) && (opts.any || av.films[f.id]);
   const out = [];
   for (const id of pins || []) { const f = film(id); if (ok(f) && !out.includes(f)) out.push(f); }
-  for (const f of plan().films) { if (out.length >= n) break; if (ok(f) && !out.includes(f)) out.push(f); }
+  const line = [...plan().films.filter(f => !isLedger(f)), ...plan().films.filter(isLedger)];
+  for (const f of line) { if (out.length >= n) break; if (ok(f) && !out.includes(f)) out.push(f); }
   return out.slice(0, n);
 }
 
@@ -257,20 +282,32 @@ export function baseText(f) {
   const cap = String(f.caption || "").trim();
   return cap;
 }
+/* Words the AI wrote with a blank left in them ("[YouTube link]") went out as
+   they were in autumn 2026: such words are dropped and the plan's are used. */
+const usable = s => /\[[^\]]*\b(link|url|handle|title|insert)\b[^\]]*\]/i.test(String(s || "")) ? "" : s;
 /* Each network gets its own words. The plan's caption already carries the
    verdict; the sources and the link are added where a network can hold them. */
+/* A film's own address: its story when the site has one, else its own page (api/page.js, /v/<code>).
+   ?from= lets the visit counter say which network sent the reader. */
+const codeOf = f => String((f && f.kind === "teaser" ? (longFilms().find(l => l.id === f.long) || {}).code : f && f.code) || "").trim();
+const pageOf = (f, from) => { const c = codeOf(f); return c ? siteUrl() + "/v/" + encodeURIComponent(c) + (from ? "?from=" + from : "") : siteUrl(); };
+/* the caption's own "residualcontinuum.com" becomes that address too, short enough to type */
+const ownSite = (s, f) => { const c = codeOf(f); return String(s).replace(/\bresidualcontinuum\.com\b(?!\/)/g, SITE() + (c ? "/v/" + c : "")); };
+const FROM = { youtube: "yt", facebook: "fb", threads: "threads", bluesky: "bluesky", pinterest: "pinterest" };
+
 export function shape(f, net, custom) {
+  custom = usable(custom);
   if (f && (f.kind === "long" || f.kind === "teaser" || f.kind === "clip")) return shapeLong(f, net, custom);
-  const link = siteUrl();
+  const link = pageOf(f, FROM[net]);
   const tags = tagsOf(f);
-  const cap = String(custom || baseText(f)).replace(/\bresidualcontinuum\.com\b/g, SITE());
+  const cap = ownSite(custom || baseText(f), f);
   const src = f.sources ? "Sources: " + f.sources : "";
   switch (net) {
     case "youtube": {
       let t = String(f.title || f.hook).replace(/\s+/g, " ").trim();
       const tail = " #Shorts";
       if (t.length + tail.length > 100) t = clip(t, 100 - tail.length);
-      return { title: t + tail, description: [cap, src, "Every case, with its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900),
+      return { title: t + tail, description: [cap, src, "The story and its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900),
                tags: [...new Set(["Residual Continuum", "history", "archaeology", ...tags.map(x => x.slice(1))])].slice(0, 15) };
     }
     case "facebook": return { text: [cap, src, link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 5000) };
@@ -305,14 +342,14 @@ export function shape(f, net, custom) {
    filled in when the teaser or clip is sent, from wherever the long film went
    out on YouTube. */
 function shapeLong(f, net, custom) {
-  const link = siteUrl(), tags = tagsOf(f);
-  const cap = String(custom || f.caption || "").replace(/\bresidualcontinuum\.com\b/g, SITE());
+  const link = pageOf(f, FROM[net]), tags = tagsOf(f);
+  const cap = ownSite(custom || f.caption || "", f);
   const src = f.kind === "clip" && f.sources ? "Sources (the full film): " + f.sources : "";
   const ytTags = [...new Set(["Residual Continuum", "history", "archaeology", "documentary", ...tags.map(x => x.slice(1))])].slice(0, 15);
   if (f.kind === "long") {
     switch (net) {
       case "youtube": return { title: clip(String(f.yt_title || f.title).replace(/\s+/g, " ").trim(), 100),
-                               description: [String(f.description || cap).trim(), tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900), tags: ytTags };
+                               description: [String(f.description || cap).trim(), "The story and its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900), tags: ytTags };
       case "facebook": return { title: clip(String(f.yt_title || f.title), 250), text: [String(f.description || cap).trim(), link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 5000) };
       case "x": return { text: clip(String(f.yt_title || f.title) + ". Verdict: " + f.verdict + ".", 240) };
       default: return { text: [cap, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };
@@ -322,7 +359,7 @@ function shapeLong(f, net, custom) {
     case "youtube": {
       let t = String(f.title || f.hook).replace(/\s+/g, " ").trim(); const tail = " #Shorts";
       if (t.length + tail.length > 100) t = clip(t, 100 - tail.length);
-      return { title: t + tail, description: [cap, "Watch the full deep dive: {long_url}", src, "Every case, with its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900), tags: ytTags };
+      return { title: t + tail, description: [cap, "Watch the full deep dive: {long_url}", src, "The story and its sources: " + link, tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 4900), tags: ytTags };
     }
     case "instagram": return { text: [cap, "The full deep dive is on our YouTube channel: link in bio.", tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };
     case "tiktok": return { text: [f.kind === "clip" ? cap : String(f.title), "The full deep dive is on our YouTube channel, Residual Continuum.", tags.join(" ")].filter(Boolean).join("\n\n").slice(0, 2150) };

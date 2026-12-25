@@ -3,3 +3,6 @@
 CLAUDE.md
 docs/memory/
 docs/redesign/
+# the scripts that draw images and share cards; split.mjs stays, because the build runs it (vercel.json, buildCommand)
+tools/*
+!tools/split.mjs

@@ -25,6 +25,7 @@
    Everything it does is written to the journal, which the console shows.
 --------------------------------------------------------------------------- */
 import crypto from "node:crypto";
+import { LAND_RULE } from "./_land.js";
 import { kv, kvReady, K, kget, kset, dials, plan, film, longFilms, teasers, clip, errText, log, today, NETS } from "./_studio.js";
 import { chatFree, extractJSON, freeModels, modelStatus } from "./_models.js";
 import { FAITH_RULE } from "./_faith.js";
@@ -100,7 +101,7 @@ async function beat(patch) {
    What is true about the studio that the numbers cannot tell: read by every
    role and by the chat; Sam edits it in the console. */
 const DEFAULT_NOTES = `- YouTube: uploads through the API stay private until Google's YouTube API audit passes (submitted 1 Oct 2026). Until then Sam uploads the films to YouTube by hand in YouTube Studio, and the studio's YouTube switch stays off. Never ask to turn it on: it would post private duplicates.
-- X is held until the project makes money (Sam's decision). TikTok waits for Sam's developer account. Never ask to turn either on.
+- X is held until the project makes money (Sam's decision). Never ask to turn it on. TikTok goes through Zernio once Sam has connected it and saved his choices for scheduled posts.
 - Custom YouTube thumbnails need the channel phone-verified (Sam's step); until then thumbnails are not a lever.
 - Facebook and Instagram post on their own at the posting hours. The long films go to Facebook on their weekdays and their teasers to Instagram the hour after.
 - Your levers are only these: the order of the films (pin, hold), the Shorts posting hours, the long films' days and hour, the captions and the AI-captions switch. Experiments use these levers only; for anything else, file a work order.`;
@@ -408,7 +409,7 @@ export async function brief() {
 /* ------------------------------------------------------------- the council */
 const VOICE = "Write in British English, plainly. Never an em dash or an en dash. Never proof language (proves, proof, undeniable, definitely, certainly).";
 const ask = async (role, content, opts = {}) => {
-  const sys = CONSTITUTION + (opts.notes ? "\n\nStanding facts from Sam (true until he changes them):\n" + opts.notes : "") + "\n\nYour role today: " + role + "\n" + VOICE;
+  const sys = CONSTITUTION + (opts.notes ? "\n\nStanding facts from Sam (true until he changes them):\n" + opts.notes : "") + "\n\nYour role today: " + role + "\n" + LAND_RULE + "\n" + VOICE;
   const r = await chatFree({ messages: [{ role: "system", content: sys }, { role: "user", content }],
     parse: extractJSON, max_tokens: opts.max_tokens || 1400, temperature: opts.temperature ?? 0.3, title: "Residual Continuum Explorer",
     budgetMs: opts.budgetMs || 60e3, hedgeMs: opts.hedgeMs || 8e3, exclude: opts.exclude || [], lastResort: opts.lastResort !== false });

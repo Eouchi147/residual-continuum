@@ -1,24 +1,20 @@
 {
  "id": "2026-11-19",
  "date": "2026-11-19",
- "title": "green arabia: hippos in the desert 125,000 years ago",
- "kicker": "125,000 years",
- "dek": "Ancient lakes once filled the Arabian Empty Quarter, and people lived beside them.",
+ "title": "Hippos, hunters and perhaps poison in a green Arabia",
+ "kicker": "Green Arabia",
+ "dek": "About 125,000 years ago a lake of 340 square kilometres lay in what is now the Empty Quarter. People made thousands of tools on its shore.",
  "body": [
-  "In the Mundafan region of southern Saudi Arabia, researchers have uncovered an ancient lakeside site where hippos wallowed alongside early humans. The Saudi Heritage Commission, KAUST, and Griffith University announced the findings, published in Science. Thousands of stone tools and fossilized animal remains paint a picture of a dramatically greener landscape.",
-  "Using satellite terrain modeling, the team reconstructed a lake covering 340 square kilometers, up to 29 meters deep. Sediments and aquatic fossils confirm it was a stable freshwater body bordered by grasslands. Among the animals recovered were hippos, extinct long-horned buffaloes, camels, and Arabian oryx, suggesting a rich ecosystem that has long vanished.",
-  "More than 5,500 stone tools, mostly flint, were recovered from the main excavation area. The makers used Levallois techniques, carefully shaping stone to produce prepared flakes. Microscopic and chemical analysis of the tools revealed plant residues, including toxic compounds. Some plant material suggests tips were attached to shafts, possibly as hunting weapons.",
-  "Perhaps most striking, residues point to the use of poisonous plant compounds, a tentative interpretation that, if confirmed, would represent some of the earliest evidence of such practices in the region. Other residues indicate processing of tubers, bushes, and palm leaves. The people living here relied on vegetation for food, tools, and daily tasks.",
-  "The site's uniqueness lies in the preservation of animal fossils, stone tools, and plant remains within a single, dated context. This rare combination allows scientists to reconstruct not just what people ate, but how they hunted and worked with plant fibers. The ancient lake shore provided freshwater, game, raw material, and fuel in one place.",
-  "Professor Frans van Buchem of KAUST called the collaboration exciting, noting it allows a complete reconstruction of past life and behavior. Dr. Faisal Al-Jibreen of the Heritage Commission emphasized how the site explains how ancient environments shaped human and animal life. Professor Chris Clarkson of Griffith University highlighted the rarity of finding animal remains, tools, and plants together in one secure context.",
-  "The discoveries offer important clues about how early humans moved across the Arabian Peninsula, developed technology, and adapted to changing climates. They show populations were highly adaptable, making sophisticated use of available resources. Building heritage science capabilities in the Kingdom, researchers say, will turn even the smallest traces into major stories of the past."
+  "Today Mundafan is desert. About 125,000 years ago it held a freshwater lake that covered some 340 square kilometres and reached 29 metres deep. At Uruq al-Julaybah, on the old shoreline, researchers have found the bones of hippos, long-horned buffalo, camels, oryx, gazelles and ostriches.",
+  "People were there too. The main dig produced 5,511 stone pieces larger than 2 centimetres, nearly all flint, made with the Levallois method of preparing a stone so that it gives a planned flake.",
+  "The surprise was on the edges. Microscopes and chemistry picked up resin and wood, which suggests that some points were fixed to shafts. They also found residues of several plants, some of them toxic. The authors raise the possibility of poisoned weapons, and keep it tentative. Other residues show people working tubers, shrubs and palm leaves.",
+  "The study, in Science, was led by the Saudi Heritage Commission, KAUST and Griffith University. It strengthens a wider case: in its wet phases Arabia was a place to live, not just a barrier to cross."
  ],
- "doesnt_show": "The study does not confirm that poison was used on projectiles, only that toxic plant residues were found on tools.",
- "settle": "Direct chemical analysis of tool tips to detect residues of specific poisonous compounds.",
- "firm": "plausible",
+ "doesnt_show": "Toxic plants on a tool do not show that anyone used poison on purpose, and no animal here has been shown to be a kill.",
+ "settle": "The same residues found again and again on points, and not on other tools.",
+ "firm": "strong",
  "related": [
-  "ice-age-signs",
-  "first-americans",
+  "other-humans",
   "megafauna-extinction"
  ],
  "source": {
@@ -52,5 +48,5 @@
   "title": "Figure 4. Regional archaeology and palaeohydrology of the Mundafan area.png",
   "credit": "Rémy Crassard , Michael D. Petraglia, Nick A. Drake, Paul Breeze, Bernard Gratuze, Abdullah Alsharekh, Mounir Arbach, Hu"
  },
- "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+ "drafted": "Rewritten on 21 December 2026 with an AI model and checked against the source above. The first version, written by a free model, had errors or copied wording. Report an error and it will be corrected in place, with a note."
 }

@@ -20,6 +20,7 @@
      redirect, so it is given this site's own door (/api/studio?action=video).
 --------------------------------------------------------------------------- */
 import { env, SITE, siteUrl, sleep, errText, getTok, putTok, kv, kvReady, kget, K, videoUrl, doorUrl, clip, today, available } from "./_studio.js";
+import { zReady, zConnect, zAccess, zCreator, zPost, zStatus, zFinish } from "./_zernio.js";
 
 const cb = net => "https://" + SITE() + "/studio/callback/" + net;
 const form = o => new URLSearchParams(Object.entries(o).filter(([, v]) => v != null && v !== "")).toString();
@@ -360,6 +361,9 @@ async function fbLong(f, w, t, ctx, state) {
     return done.pending ? { ...done, pending: { fb: s.vid } } : done;
   } catch (e) { return s ? { ok: false, pending: { fbv: s }, error: errText(e) } : { ok: false, error: errText(e) }; }
 }
+/* Instagram takes a reel's first frame as its cover, and the films open on an
+   empty or black one: two seconds in, the hook and the object are on screen. */
+const IG_COVER_MS = 2000;
 async function igPublish(t, cid) {
   for (let i = 0; i < 4; i++) {
     if (i) await sleep(4000);
@@ -390,7 +394,7 @@ const instagram = {
     let size = 0; try { size = await filmSize(f.id); } catch { }
     if (size > IG_MAX) return { ok: false, fatal: true, error: "the film is " + Math.round(size / 1e6) + " MB and Instagram takes 300 MB at most: it needs a smaller render" };
     const c = await jfetch(`${GRAPH}/${t.igId}/media`, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + t.token },
-      body: JSON.stringify({ media_type: "REELS", video_url: doorUrl(f.id), caption: w.text, share_to_feed: true }) });
+      body: JSON.stringify({ media_type: "REELS", video_url: doorUrl(f.id), caption: w.text, share_to_feed: true, thumb_offset: IG_COVER_MS }) });
     if (!c.ok || !c.j || !c.j.id) return { ok: false, error: "Instagram container: " + said(c.j, c.t, "http " + c.r.status) };
     const cid = c.j.id, t0 = Date.now();
     while (Date.now() - t0 < 45e3 && (!ctx || ctx.left() > 25e3)) {
@@ -643,17 +647,22 @@ const x = {
      are allowed (no defaults) and has pressed Post: his express consent, post by post;
    - until TikTok audits the app, TikTok makes every post from it private (Only me) for good and only
      takes posts to a private account, so the scheduler leaves TikTok alone until the audit has passed
-     (rc:tt:audit) and the owner has saved his choices for scheduled posts (rc:tt:standing). */
+     (rc:tt:audit) and the owner has saved his choices for scheduled posts (rc:tt:standing).
+   With ZERNIO_API_KEY in Vercel the films go through Zernio instead (api/_zernio.js), whose posts
+   are public: no audit to wait for, the same panel and the same saved choices. */
 const TT = "https://open.tiktokapis.com/v2";
 export const TT_AUDIT = "rc:tt:audit", TT_STANDING = "rc:tt:standing";
-const ttReady = () => !!(env("TIKTOK_CLIENT_KEY") && env("TIKTOK_CLIENT_SECRET"));
+const ttReady = () => zReady() || !!(env("TIKTOK_CLIENT_KEY") && env("TIKTOK_CLIENT_SECRET"));
+/* may scheduled posts be public? */
+export const ttPassed = async () => zReady() ? "zernio" : (await kget(TT_AUDIT)) || "";
 const ttErr = (x, fallback) => {
   const e = x && x.j && x.j.error;
   const m = e && typeof e === "object" && e.code && e.code !== "ok" ? (e.message ? e.message + " (" + e.code + ")" : e.code) : "";
   return clip(String(m || (x && x.j && x.j.error_description) || fallback || ("http " + (x && x.r ? x.r.status : "?"))), 220);
 };
 async function ttAccess() {
-  const t = await getTok("tiktok"); if (!t) return { ok: false, skipped: "TikTok is not connected" };
+  if (zReady()) return zAccess();
+  const t = await getTok("tiktok"); if (!t || t.via) return { ok: false, skipped: "TikTok is not connected" };
   if (t.access && t.accessExp > Date.now() + 60e3) return { ok: true, token: t.access };
   const { r, j, t: txt } = await jfetch(TT + "/oauth/token/", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" },
     body: form({ client_key: env("TIKTOK_CLIENT_KEY"), client_secret: env("TIKTOK_CLIENT_SECRET"), grant_type: "refresh_token", refresh_token: t.refresh }) });
@@ -699,10 +708,11 @@ function ttCheck(ci, s) {
   return "";
 }
 const tiktok = {
-  label: "TikTok", kind: "oauth", vars: ["TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET"],
+  label: "TikTok", kind: "oauth", vars: ["ZERNIO_API_KEY"],
   ready: ttReady,
-  connectUrl: st => "https://www.tiktok.com/v2/auth/authorize/?" + form({ client_key: env("TIKTOK_CLIENT_KEY"), scope: "user.info.basic,video.publish", response_type: "code", redirect_uri: cb("tiktok"), state: st }),
+  connectUrl: st => zReady() ? cb("tiktok") + "?" + form({ code: "zernio", state: st }) : "https://www.tiktok.com/v2/auth/authorize/?" + form({ client_key: env("TIKTOK_CLIENT_KEY"), scope: "user.info.basic,video.publish", response_type: "code", redirect_uri: cb("tiktok"), state: st }),
   async exchange(code) {
+    if (zReady()) return zConnect();
     const { r, j, t } = await jfetch(TT + "/oauth/token/", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" },
       body: form({ client_key: env("TIKTOK_CLIENT_KEY"), client_secret: env("TIKTOK_CLIENT_SECRET"), code, grant_type: "authorization_code", redirect_uri: cb("tiktok") }) });
     if (!r.ok || !j || !j.access_token) return { ok: false, error: said(j, t, "http " + r.status) };
@@ -711,26 +721,30 @@ const tiktok = {
     return { ok: true, who };
   },
   /* for the console's TikTok panel */
-  async creator() { const a = await ttAccess(); if (!a.ok) return { ok: false, error: a.error || a.skipped }; return ttCreator(a.token); },
+  async creator() { if (zReady()) return zCreator(); const a = await ttAccess(); if (!a.ok) return { ok: false, error: a.error || a.skipped }; return ttCreator(a.token); },
   async post(f, s, caption) {
     const a = await ttAccess(); if (!a.ok) return { ok: false, error: a.error || a.skipped };
-    const ci = await ttCreator(a.token); if (!ci.ok) return ci;
+    const ci = await this.creator(); if (!ci.ok) return ci;
     const bad = ttCheck(ci, s); if (bad) return { ok: false, error: bad };
+    if (zReady()) return zPost(f, s, caption, filmBytes);
     return ttPublish(a.token, f, s, caption);
   },
-  async status(pid) { const a = await ttAccess(); if (!a.ok) return { error: a.error || a.skipped }; return ttStatus(a.token, pid); },
+  async status(pid) { if (zReady()) return zStatus(pid); const a = await ttAccess(); if (!a.ok) return { error: a.error || a.skipped }; return ttStatus(a.token, pid); },
   /* the scheduler: only after TikTok's audit, with the choices the owner saved for scheduled posts */
   async send(f, w, ctx) {
-    const passed = await kget(TT_AUDIT);
-    if (!passed) return { ok: false, skipped: "TikTok keeps posts from apps it has not audited private for good: scheduled TikTok posts wait for the audit" };
+    if (!(await ttPassed())) return { ok: false, skipped: "TikTok keeps posts from apps it has not audited private for good: scheduled TikTok posts wait for the audit" };
     const st = await kget(TT_STANDING);
     if (!st || !st.privacy) return { ok: false, skipped: "save the choices for scheduled TikTok posts in a film's TikTok panel first" };
     const a = await ttAccess(); if (!a.ok) return a;
-    const ci = await ttCreator(a.token); if (!ci.ok) return ci;
+    const ci = await this.creator(); if (!ci.ok) return ci;
     const s = { privacy: st.privacy, comment: !!st.comment && !ci.commentOff, duet: !!st.duet && !ci.duetOff, stitch: !!st.stitch && !ci.stitchOff };
     const bad = ttCheck(ci, s); if (bad) return { ok: false, error: "TikTok: " + bad + " (choose again in the console)" };
-    const p = await ttPublish(a.token, f, s, w.text); if (!p.ok) return p;
     const priv = s.privacy === "SELF_ONLY";
+    if (zReady()) {
+      const z = await zPost(f, s, w.text, filmBytes);
+      return z.ok ? { ok: false, pending: { z: z.publishId, priv, since: new Date().toISOString() }, note: "handed to Zernio; the next run checks that TikTok has it" } : z;
+    }
+    const p = await ttPublish(a.token, f, s, w.text); if (!p.ok) return p;
     for (let i = 0; i < 10 && (!ctx || ctx.left() > 15e3); i++) {
       await sleep(5000);
       const x = await ttStatus(a.token, p.publishId);
@@ -740,6 +754,7 @@ const tiktok = {
     return { ok: false, pending: { tt: p.publishId, priv }, note: "TikTok is still processing" };
   },
   async finish(p) {
+    if (p.z) return zFinish(p);
     const a = await ttAccess(); if (!a.ok) return a;
     const x = await ttStatus(a.token, p.tt);
     if (x.status === "PUBLISH_COMPLETE") return { ok: true, id: (x.publicaly_available_post_id && x.publicaly_available_post_id[0]) || p.tt, private: p.priv || undefined };

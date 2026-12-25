@@ -15,8 +15,9 @@
 1. Reads the newest stories from ScienceDaily (archaeology, ancient civilizations, early humans), HeritageDaily and Phys.org, plus new journal papers from CrossRef.
 2. Every story already posted (the same link or the same title as a post in `blog/index.json`) is left out (`api/_seen.js`), then the best free model picks the single most fascinating new find for this site.
 3. The full story is read, any DOI in it is checked against CrossRef (a DOI that does not resolve is dropped).
-4. The model writes the article in the site's voice. It is checked automatically: no proof language, no em dashes, no email addresses, a minimum length, a real source link. A draft that breaks the rules is thrown away and another model writes it.
-5. An openly licensed Wikimedia Commons image is attached with its credit.
+4. A story whose page cannot be read in full is skipped and the next one is tried: with only a headline to go on, the models invent the rest.
+5. The model writes the article in the site's voice, and `api/_check.js` compares it with the source. A name or number that is not in the source, copied wording, lower-case writing, proof language or an email address: the draft is thrown away and another model writes it. One stray sentence outside the opening is cut instead.
+   An openly licensed Wikimedia Commons image is attached with its credit, but only when its file name carries the site's name. No image beats a wrong one.
 6. Two small files are committed to the repository: `blog/posts/<date>.json` and `blog/index.json`. Vercel redeploys and the entry appears on the Daily discovery page and on Home. `index.html` is never touched.
 
 Every entry says it was written with a free AI model from the linked source. To correct one, edit its file in `blog/posts/` on GitHub.
@@ -38,13 +39,42 @@ Every entry says it was written with a free AI model from the linked source. To 
 * To run it now: Vercel, the project, Settings, Cron Jobs, **Run**.
 * OpenRouter's free models allow a limited number of requests per day on an account with no credit; adding a small credit once raises that limit a lot while the models stay free.
 
+# Being found, shared and followed
+
+How the pages work is in README.md, "Every story has a page of its own". What needs a person:
+
+1. **Google.** In Google Search Console add `residualcontinuum.com` and submit `https://residualcontinuum.com/sitemap.xml`. The sitemap keeps itself up to date.
+2. **Bio links.** Put `https://residualcontinuum.com/links` in every social profile. On a network without its own mark in the visit counter, add `?from=` and a name, for example `/links?from=ig`.
+3. **Follow links.** The site shows the accounts connected in the console. Open `https://residualcontinuum.com/api/page?k=ways` to see what it shows. To set an address by hand, or `false` to hide a network, edit `PINNED` in `api/_social.js`.
+4. **Share pictures.** After a new story, or a changed title, claim or verdict: `node tools/share-cards.mjs` (it needs Playwright's Chromium), then commit `og/`. It draws only what changed.
+5. **A new film.** If its id does not match a story's id, add `"story": "case-…"` to its entry in `studio/plan.json`, so its caption link and its page lead to that story.
+
+`https://residualcontinuum.com/api/page?k=check` counts what the pages can see: stories, posts, films, share pictures and the long films' stills. A file the pages read must be in `includeFiles` in `vercel.json`, or it is missing on the live site only.
+
 # The Studio: the console and the AI social poster
 
-`/admin` (not linked anywhere) is the owner's console: the films and the render farm, the posting schedule, every network's connection, and the Director, an AI that runs the console with you. Files: `admin.html`, `api/studio.js` (the one endpoint), `api/_studio.js` (store, session, dials, plan), `api/_nets.js` (one module per network), `api/_poster.js` (the hourly poster), `api/_director.js` (the AI), `studio/plan.json` (the 144 films in posting order, with their captions and sources).
+`/admin` (not linked anywhere) is the owner's dashboard. It has three pages, and Settings behind the button at the top right:
+
+| Page | What it is for |
+|---|---|
+| Today | What needs the owner (posts to approve, a network that refused a film, the AI's ideas and requests, comments left to the owner), the next film, the posting switch (Off, Ask me first, Automatic), the week, and the daily discovery |
+| Films | Every film: watch it, post it, play it next, hold it back, edit its words. TikTok's by-hand panel and YouTube's private test upload are inside each film |
+| Results | Website visitors and page views (today, 7 days, 30 days), video views by network, followers, the most watched films, what is working, the goals |
+| Settings | Posting times (shown in the owner's own time, kept in UTC), networks, what the AI may do, what it should know, the log |
+
+**Ask** opens the AI from any page.
+
+Files: `admin.html`, `api/studio.js` (the one endpoint), `api/_pilot.js` (what the dashboard reads), `api/_studio.js` (store, session, dials, plan), `api/_nets.js` (one module per network), `api/_poster.js` (the hourly poster), `api/_director.js` (the AI's actions and chat), `api/_explorer.js` (its daily thinking), `studio/plan.json` (the films in posting order, with their captions and sources).
+
+The earlier console also showed the AI's journal, playbook, experiments, trend radar and weekly review, the daily list of videos to comment on, and the follow-and-join checklist. They are no longer on a page. The code behind them still runs, and its endpoints in `api/studio.js` are unchanged.
 
 ## How it posts
 
-Every hour Vercel Cron calls `/api/studio?action=due`. At each posting hour (UTC, set in the console) the next film is chosen: films you pinned first, then the plan's order, among the films the render farm (`Eouchi147/rc-render`, release `films`) has finished. In **Approve each** mode the post waits for your yes in the console; in **Automatic** it goes to every connected network on its own. A network still processing a video is finished on the next run, never uploaded twice. A film already on a network is never sent there again.
+Every hour Vercel Cron calls `/api/studio?action=due`. At each posting hour (UTC, set in the console) the next film is chosen: films you pinned first, then the plan's order, among the films the render farm (`Eouchi147/rc-render`, release `films`) has finished. In **Ask me first** mode the post waits for your yes in the console; in **Automatic** it goes to every connected network on its own. A network still processing a video is finished on the next run, never uploaded twice. A film already on a network is never sent there again.
+
+**Catching up.** A film counts as done once one network has it, so a network that was down used to miss it for good. Twice a day (`catchup.hours`, 01:00 and 17:00 UTC unless changed) `api/_reach.js` takes one film that already went out somewhere and sends it to those of Instagram, Facebook and YouTube that lack it, the most watched first. In Approve each mode it waits for your yes like any other post. A film with `"hold": true` in `studio/plan.json` is never picked, here or in the main queue. The short teasers of the long films are off (`long.teaser`), and the ledger films go last (DECISIONS, D50).
+
+**TikTok** goes through Zernio (`api/_zernio.js`), because TikTok keeps posts from an unaudited app private and does not audit tools that only serve their owner. To turn it on: (1) sign up at zernio.com and connect the TikTok account there; (2) make an API key in Zernio and put it in Vercel as `ZERNIO_API_KEY` (Production), then redeploy; (3) in the console, Networks, TikTok, press Connect; (4) open any film, and in its TikTok panel choose who can watch and what viewers may do, then press "Use these choices for scheduled TikTok posts". Nothing is posted before step 4. From then on each new film goes to TikTok too, and catching up sends it the older ones. To stop, switch TikTok off in the console. Posts carry TikTok's AI label, because the narrators are AI voices. If Zernio holds several TikTok accounts, name ours in `ZERNIO_TIKTOK`.
 
 ## What you set up once (Vercel → residual-continuum → Settings)
 
@@ -62,7 +92,7 @@ Every hour Vercel Cron calls `/api/studio?action=due`. At each posting hour (UTC
 | Facebook + Instagram | `META_APP_ID`, `META_APP_SECRET` | Meta app with Facebook Login; NOOR's app works. Add the redirect URI. Instagram must be a professional account linked to the Residual Continuum Page. |
 | Threads | `THREADS_APP_ID`, `THREADS_APP_SECRET` | the Threads use case of a Meta app |
 | X | `X_CLIENT_ID`, `X_CLIENT_SECRET` | developer.x.com app, OAuth 2.0, Web App, read and write |
-| TikTok | `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET` | developers.tiktok.com app with Login Kit and the Content Posting API; posts stay private until TikTok audits the app |
+| TikTok | `ZERNIO_API_KEY` | an account at zernio.com with our TikTok connected (free for two accounts); see "TikTok" below. `TIKTOK_CLIENT_KEY` and `TIKTOK_CLIENT_SECRET` still work without it, but TikTok keeps those posts private until it audits the app |
 | Pinterest | `PINTEREST_APP_ID`, `PINTEREST_APP_SECRET` | developers.pinterest.com app; video pins need Standard access |
 | Bluesky | none | an app password, typed into the console |
 
@@ -81,4 +111,4 @@ Tokens won by Connect are kept in the store, sealed with AES-GCM under a key der
 
 ## The Director (the AI)
 
-Free OpenRouter models only, through `api/_models.js`. It reads the whole studio and answers in the Director room; it can pin, hold, reorder, write captions per network and change the posting hours. While the "AI" dial reads **Proposes**, every change waits for your Approve; on **Acts** it makes non-publishing changes itself. Anything that publishes (post now, approve a slot, switching to Automatic) always waits for you.
+Free OpenRouter models only, through `api/_models.js`. It reads the whole studio and answers in Ask; it can pin, hold, reorder, write captions per network and change the posting hours. While "Make small changes on its own" is off in Settings, every change waits for your yes on Today; when it is on, the AI makes non-publishing changes itself. Anything that publishes (post now, approve a slot, switching to Automatic) always waits for you.

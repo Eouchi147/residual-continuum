@@ -37,11 +37,63 @@ Standing rule from the owner: nothing Residual Continuum publishes may contradic
 - studio/plan.json: 9 old films whose spoken words break the rule moved to `retired` with `hold: true`. The names ending in -v2 are the corrected versions to come.
 Points where Muslim scholars differ are the owner's to decide and were not touched.
 
+## D50 · 23 Dec 2026 · The poster works for reach: catch-up on, teasers off, ledgers last
+The owner asked for as many views as possible. Read that day in YouTube Studio (1 Oct to 22 Dec) and on the Instagram profile (all 130 reels):
+- Instagram: 57,151 views from 130 reels. YouTube: 23,674 views. Instagram had posted nothing since 2 Dec.
+- The roughly 30-second teasers of the long films: 12 of them in YouTube's top 50, a median 25% stayed to watch. The other 35 Shorts in the top 50: median 67%. On Instagram none of about 30 teasers reached 1,000 views; 29 of about 98 other films did.
+- Ledger films on Instagram: 9 to 14 views each.
+So: teasers stop (long.teaser false; the chapter clips stay, they hold viewers), ledgers go to the end of the queue, and a film one network missed is sent there later (api/_reach.js). Instagram covers are taken at 2 seconds, because the films open on an empty or black frame. AI captions with an unfilled "[YouTube link]" are dropped. The pace of new films and the posting hours did not change.
+
+## D51 · 23 Dec 2026 · TikTok goes through Zernio
+The owner chose Zernio's free plan over Buffer, Upload-Post and leaving TikTok out. Reason: TikTok keeps posts from our own unaudited app private, and its rules exclude tools that only serve their owner's accounts; Zernio's documentation says videos go out public, with no monthly limit. Built in api/_zernio.js behind the TikTok panel that already existed. It posts nothing until the owner has added the key, pressed Connect and saved the choices for scheduled posts. Posts carry TikTok's AI label (AI voices; TikTok says the label does not affect distribution). Tested only against a simulated Zernio.
+
 ## D10 · 7 Dec 2026 · Speed and accessibility pass
 The 1,700-entry bibliography moved to t/sources.html and loads when the method room opens, on search focus, or from a #bib- reference link (which used to route to Home by mistake). Google Fonts load without blocking first paint. /t/ chunks get a one-year immutable cache (URLs are versioned). Throttled phone test (4x CPU, 1.6 Mbps, 150 ms, brotli): first paint 840 to 592 ms, DOM ready 5.15 to 4.57 s, initial transfer 659 to 585 KB, DOM nodes 46.5k to 41.2k. Accessibility: verdict pills take their colour from the surface (were unreadable on dark story stages in light theme), light-theme gold buttons and small gold labels now pass 4.5:1, skip link focuses the room heading instead of routing to Home, #main is the main landmark, two accessible names now match their visible text. axe-core finds no WCAG A/AA violations on 16 rooms. Next big speed step, not done: split the heaviest rooms (earth, atlas, faiths, reads, map) into on-demand files; that changes how room scripts start, so it needs its own pass.
+
+## D60 · 22 Dec 2026 · Rooms and stories load when opened
+index.html stays the one source for every room; tools/split.mjs cuts it up at each deploy (vercel.json, buildCommand) and falls back to the whole page if it meets anything unexpected. Reason: the page had grown to 773 KB on the wire and a slow phone could not use it for 3.6 seconds. Rejected: splitting the source itself, because the daily work, the film renderer and api/page.js all read the whole index.html. Consequences: the first HTML no longer carries the text of the rooms, so search engines read it from the pages of api/page.js (D30, pull request 12); a script that touches a room must also listen for rc:room.
 
 ## D11 · 17 Dec 2026 · Footer credit for Busier.ca
 The owner asked for a "Website by Busier.ca" link on all his websites. It is the last small link in each room footer of index.html (26 footers, class ft-fix) and in the nav of watch.html, a normal link to https://busier.ca. Nothing else changed.
 
+## D12 · 21 Dec 2026 · The daily writer may only say what its source says
+All 82 daily posts were checked against their sources. Free models had invented places, institutions, dates and measurements, mostly when the story page could not be read, and copied source wording at other times. 29 posts were rewritten, others corrected, 28 repeats removed (one entry per find), unrelated images removed. api/_check.js now refuses a draft with names or numbers missing from the source, or copied wording; unread stories are skipped; the minimum length dropped from 380 to 170 words, because a floor rewards padding.
+
+## D13 · 21 Dec 2026 · December 2026 findings, and what counts as solid
+The Greenland platinum spike and the age of Monte Verde moved from solid to disputed, because each now has a published challenge. No verdict changed. Alexander's tomb enters as an open question, not a find: no name, coffin or body is reported and nothing is peer reviewed. Findings known only from press or project reports are described as reported.
+
+## D14 · 22 Dec 2026 · The land around Jerusalem is called Palestine
+Owner's standing rule, applied to the site, the daily posts, the assistant and every writing prompt (api/_land.js). Reading taken: it is about naming the land. Official names (Israel Antiquities Authority, Israel Museum), titles of cited works, quotations, the state as an actor (its courts, its government) and the ancient people and kingdom of Israel keep their wording, because changing those would make a source or a fact wrong.
+
+## D52 · 21 Dec 2026 · Engraved plates and off-centre layouts
+Every room gets one drawing of its own (a "plate"): a real object modelled in 3D or measured from published figures, redrawn as banknote-style lines, set off centre and running off the edge. 33 drawings, each in a dark and a light version, in images/plates, made by tools/plates.py (tools/engrave.py is the toolkit; tools/ is not deployed). plates.css and plates.js are separate files loaded after the main style, so they do not collide with edits to index.html. The plate replaces the faded photo behind the room title; photos stay on every card. Card grids use uneven column widths. Measured plates (Great Pyramid section, Stonehenge plan, the skyline, gear teeth) use figures already on the site; the clay tablet and papyrus marks are patterns and are captioned as such. Reason: the owner asked for many more really well made asymmetric visuals throughout the project (21 Dec 2026).
+
 ## D20 · 22 Dec 2026 · Twelve New Evidence shorts go first in the posting queue
 The owner approved the twelve films with the new narrators and their captions. They sit at the front of studio/plan.json (codes 17.01 to 17.12); everything else moved down by twelve, in the same order. The films are in rc-render's films release. How they are made: rc-render, shorts/HOWTO.md.
+
+## D30 · 22 Dec 2026 · Every story gets its own address
+Until now the whole site was one address to a search engine, and every shared link showed the same title with no picture. api/page.js now draws a page for each story, room, text room, daily post and film on request, from the site's own files (no build step, nothing generated to go stale). Decided with it:
+- A verdict leaves a story only when the story states the claim it rates. Share pictures and link previews print the claim beside it; lists use the guide's own "The claim: ..." label. The first draft of the share cards read "Quran: Mixed record"; texts, faiths and people now carry no verdict outside their own story.
+- Film to story pairs are matched by hand (api/_social.js). A film whose subject no page covers has no pair and keeps its own page.
+- Follow links come from the accounts connected in the console; only YouTube is pinned, because only that address was checked.
+- Search engines are asked to keep a film's page only when the film plays there, or when no story covers it. Chapter clips are left out of the index.
+- Captions link to the film's own short address, /v/<code>, with ?from= so the visit counter can say which network sent the reader.
+- The browser files are named paths.js and paths.css: ad blockers hide files and classes called social or share.
+
+## D43 · 21 Dec 2026 · The admin is one simple dashboard
+The nine-room console became three pages (Today, Films, Results) plus Settings and an Ask panel. Today leads with one list of everything that waits for the owner, built in api/_pilot.js (needsYou). Nothing records which old tools were used, so the kept set is a judgement: posting, approving, fixing, films, results, connections. Left off the pages, with their code still running: the AI's journal, playbook, experiments, trend radar, weekly review, the daily comment drafts and the follow-and-join list. The poster (api/_poster.js, api/_nets.js) is untouched. TikTok's by-hand panel, the YouTube test upload and the policy line stay, because the platforms' reviews of the app rely on them. Reason: the owner found the console very complicated and asked for a renewal, not a reskin. Source: the owner's message of 21 Dec 2026.
+
+## D41 · 22 Dec 2026 · None of the old admin tools come back
+Asked which of the tools left off the dashboard to restore, the owner chose "None, keep it simple". This confirms the set in D43. Source: the owner's answer of 22 Dec 2026.
+
+## D42 · 22 Dec 2026 · Visitors and views lead the Results page
+The owner asked for the numbers, visitors and views, in the admin. Results now opens with website visitors, page views and visits (today, 7 days, 30 days) and video views by network; Today shows the same week in short. Limits, written on the page: YouTube counts every video, Facebook and Instagram count the newest 40, TikTok and X are not counted. A network that could not be read says so instead of showing 0.
+
+## D61 · 25 Dec 2026 · One merge, one deploy
+The owner asked for the lowest possible Vercel cost: every merge to main and every preview is a paid build. So waiting pull requests are gathered into one before merging, branches named claude/* build no preview (vercel.json, git.deploymentEnabled), and changes are tested locally with node tools/split.mjs. The spare project residual-continuum-fdge is unlinked from GitHub. Source: the owner's message of 25 Dec 2026.
+
+## D62 · 25 Dec 2026 · No mixing with other kinds of human, no DNA of theirs in us
+The site, the queue and the AI writers no longer say that early humans had children with Neanderthals, Denisovans or any other kind of human, or that people today carry their DNA. Removed from Many Kinds of Human, The Great Awakening (its section on mixing is gone), Denisovan Giants, The Other Humans, the myth entry, the home page, the glossary, the dating guide, the quiz and one daily post's picture. Kept: the finds, their dates, genomes read from old bones, and Denny, whose parents were a Neanderthal and a Denisovan. On hold in studio/plan.json: lf-denisovans, lf-denisovans-c3, and denisovan-giants, whose narration makes the claim although its caption does not. The rule for the writers is in api/_faith.js. Source: the owner's answer of 25 Dec 2026, "Yes, take it out everywhere".
+
+## D63 · 25 Dec 2026 · A commit that changes only notes builds nothing
+vercel.json, ignoreCommand: when everything since the last deployed commit is in docs/ or a .md file, Vercel skips the build. A redeploy by hand of the live commit still builds, so new keys can be picked up. The daily post still builds once a day, because it changes the site. Source: the owner's cost rule of 25 Dec 2026.
