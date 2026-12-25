@@ -91,3 +91,9 @@ The owner asked for the numbers, visitors and views, in the admin. Results now o
 
 ## D61 · 25 Dec 2026 · One merge, one deploy
 The owner asked for the lowest possible Vercel cost: every merge to main and every preview is a paid build. So waiting pull requests are gathered into one before merging, branches named claude/* build no preview (vercel.json, git.deploymentEnabled), and changes are tested locally with node tools/split.mjs. The spare project residual-continuum-fdge is unlinked from GitHub. Source: the owner's message of 25 Dec 2026.
+
+## D62 · 25 Dec 2026 · No mixing with other kinds of human, no DNA of theirs in us
+The site, the queue and the AI writers no longer say that early humans had children with Neanderthals, Denisovans or any other kind of human, or that people today carry their DNA. Removed from Many Kinds of Human, The Great Awakening (its section on mixing is gone), Denisovan Giants, The Other Humans, the myth entry, the home page, the glossary, the dating guide, the quiz and one daily post's picture. Kept: the finds, their dates, genomes read from old bones, and Denny, whose parents were a Neanderthal and a Denisovan. On hold in studio/plan.json: lf-denisovans, lf-denisovans-c3, and denisovan-giants, whose narration makes the claim although its caption does not. The rule for the writers is in api/_faith.js. Source: the owner's answer of 25 Dec 2026, "Yes, take it out everywhere".
+
+## D63 · 25 Dec 2026 · A commit that changes only notes builds nothing
+vercel.json, ignoreCommand: when everything since the last deployed commit is in docs/ or a .md file, Vercel skips the build. A redeploy by hand of the live commit still builds, so new keys can be picked up. The daily post still builds once a day, because it changes the site. Source: the owner's cost rule of 25 Dec 2026.

@@ -12,7 +12,7 @@ Everything unfinished, each with its next step and whose move it is. When an ite
 
 Seeded on 17 Nov 2026.
 
-1. **The combined pull request waits for the owner.** #8 now holds 8, 10, 12, 9, 15, 16 and 13. Next: add ZERNIO_API_KEY and the Meta key in Vercel, then merge once. Whose move: the owner.
+1. **The combined pull request waits for the owner.** #8 now holds 8, 10, 12, 9, 15, 16 and 13. Both keys (Zernio and Meta) are saved in Vercel since 25 Dec. Next: the owner says yes, then merge once. Whose move: the owner.
 2. **The Phys.org feed returns nothing.** The health check of 17 Nov (/api/draft?check=1) read 60, 60, 60 and 100 items from the other four feeds and 0 from Phys.org. Next: check the feed address in api/draft.js. Whose move: Claude.
 4. **Facebook and Instagram posting, live check.** The Facebook length fix is tested against simulated Meta replies only. Next: after the merge, retry one failed Facebook post in the console and read the result. Instagram's own failures, if any, are not known: the console's log is locked to the owner. Whose move: the owner, then Claude.
 5. **Films Facebook missed.** A film that reached another network counts as done, so the poster never offers it to Facebook again. Next: decide whether to send the missed ones, and how many a day. Whose move: the owner.

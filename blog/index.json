@@ -671,10 +671,7 @@
    "kicker": "Prehistoric pharmacy",
    "dek": "Experiments recreating Neanderthal birch tar production show every sample stopped Staphylococcus aureus growth, suggesting the adhesive doubled as a natural antibiotic.",
    "firm": "plausible",
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Geographical_distribution_of_Neanderthal_archaeological_sites_and_genome-wide_distribution_of_Neanderthal_alleles_in_the_genomes_of_ancient_modern_humans.webp/1280px-Geographical_distribution_of_Neanderthal_archaeological_sites_and_genome-wide_distribution_of_Neanderthal_alleles_in_the_genomes_of_ancient_modern_humans.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Geographical distribution of Neanderthal archaeological sites and genome-wide distribution of Neanderthal alleles in the genomes of ancient modern humans.webp"
-   },
+   "image": null,
    "source": "ScienceDaily",
    "source_url": "https://www.sciencedaily.com/releases/2026/10/261008005256.htm",
    "source_title": "Neanderthals may have used prehistoric glue as an ancient antibiotic"
