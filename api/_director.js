@@ -20,6 +20,7 @@ import crypto from "node:crypto";
 import { LAND_RULE } from "./_land.js";
 import { chatFree, extractJSON } from "./_models.js";
 import { FAITH_RULE } from "./_faith.js";
+import { ORIGINS_RULE, ORIGINS_BAD } from "./_origins.js";
 import { kv, kvReady, K, kget, kset, dials, setDials, plan, film, nextFilms, nextLong, longFilms, available, farmRuns, readLog, shape, NETS, clip, log, errText, siteUrl } from "./_studio.js";
 
 export const RULES = `House rules for every word you write for Residual Continuum:
@@ -31,6 +32,7 @@ export const RULES = `House rules for every word you write for Residual Continuu
 - ${FAITH_RULE}
 - Never invent a fact, a number, a name or a source: use only what the film's own data says.
 - ${LAND_RULE}
+- ${ORIGINS_RULE}
 - Never mention any email address.
 - Keep each film's verdict in its exact words (Established, Strong evidence, Plausible, Mixed record, Open question, Awaiting evidence, Ruled out).`;
 
@@ -57,7 +59,7 @@ Answer with JSON only: {"youtube":"...","facebook":"...","instagram":"...","tikt
   const out = {};
   for (const n of NETS) {
     const t = String((value && value[n]) || "").trim();
-    if (!t || BAD.test(t) || t.length > LIMIT[n]) continue;
+    if (!t || BAD.test(t) || ORIGINS_BAD.test(t) || t.length > LIMIT[n]) continue;
     if (["youtube", "facebook", "instagram"].includes(n) && !t.toLowerCase().includes(String(f.verdict).toLowerCase())) continue;
     out[n] = t;
   }
@@ -129,6 +131,7 @@ export async function doAction(a, by = "owner") {
       need(args.id); if (!NETS.includes(args.net)) throw new Error("no network " + args.net);
       const t = String(args.text || "").trim(); if (!t) throw new Error("empty caption");
       if (BAD.test(t)) throw new Error("the caption breaks the house rules (dash, proof language or an email)");
+      if (ORIGINS_BAD.test(t)) throw new Error("the caption states the pyramids' age or builder as fact: say who dates or credits them");
       if (t.length > LIMIT[args.net]) throw new Error("too long for " + args.net);
       await kv([["HSET", K.cap(args.id), args.net, t]]); break;
     }

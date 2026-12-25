@@ -160,13 +160,16 @@ function films() {
   return FILMS;
 }
 /* the story a film is about: the hand-checked list first, then a film whose id is a story's own */
+/* a corrected or remade film ("replaces" in studio/plan.json) tells the story of the one it replaced */
+const pairOf = (id, seen = 0) => { if (id in FILM_STORY) return FILM_STORY[id]; const f = films().by[id]; return f && f.replaces && seen < 5 ? pairOf(f.replaces, seen + 1) : undefined; };
 function storyOfFilm(f) {
   const S = site(); if (!f) return null;
   const pick = v => { const id = Array.isArray(v) ? v[0] : v; return (id && S.cards[id]) ? S.cards[id] : null; };
   if (f.story && S.cards[f.story]) return S.cards[f.story];
-  if (f.id in FILM_STORY) return pick(FILM_STORY[f.id]);
-  if (f.long && f.long in FILM_STORY) return pick(FILM_STORY[f.long]);
-  for (const pre of ["case-", "marvel-", "person-", "book-", "le-"]) if (S.cards[pre + f.id]) return S.cards[pre + f.id];
+  const own = pairOf(f.id), whole = f.long ? pairOf(f.long) : undefined;
+  if (own !== undefined) return pick(own);
+  if (whole !== undefined) return pick(whole);
+  for (const id of [f.id, f.replaces]) if (id) for (const pre of ["case-", "marvel-", "person-", "book-", "le-"]) if (S.cards[pre + id]) return S.cards[pre + id];
   return null;
 }
 let BY_STORY = null;
@@ -176,7 +179,7 @@ function filmsOfStory(id) {
     const put = (id, f) => { const l = BY_STORY[id] = BY_STORY[id] || []; if (!l.includes(f)) l.push(f); };
     for (const f of films().all) {
       const c = storyOfFilm(f); if (c) put(c.id, f);
-      if (Array.isArray(FILM_STORY[f.id])) for (const id of FILM_STORY[f.id]) if (site().cards[id]) put(id, f);
+      const all = pairOf(f.id); if (Array.isArray(all)) for (const id of all) if (site().cards[id]) put(id, f);
     }
     /* the long film first, then shorts of their own, then chapter clips */
     const rank = f => f.kind === "long" ? 0 : f.kind === "clip" ? 2 : 1;

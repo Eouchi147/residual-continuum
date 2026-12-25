@@ -32,14 +32,15 @@
    "order": 3,
    "id": "oldest-wreck",
    "code": "17.03",
-   "title": "The Ship That Sank When Giza Was New",
+   "title": "The Shipwreck With No Ship",
    "hook": "The ship is gone. Its cargo isn't.",
    "verdict": "Plausible",
    "caption": "Local sailors gave the clue. On the sea floor off Kekova, Turkey: no ship at all, only its cargo of clay jars, stuck to the rock for perhaps 4,500 years. Is it the oldest shipwreck ever found?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
    "hashtags": "#Shipwreck #Turkey #BronzeAge #Archaeology #WeighItYourself",
    "sources": "Öniz & Öztosun 2026, Journal of Maritime Archaeology (doi:10.1007/s11457-026-09532-3) · Sowada 2026, The Conversation · ScienceDaily, 26 Oct 2026",
    "series": "New Evidence",
-   "claim": "Is the wreck off Kekova, Turkey, the oldest shipwreck ever found?"
+   "claim": "Is the wreck off Kekova, Turkey, the oldest shipwreck ever found?",
+   "hold": true
   },
   {
    "order": 4,
@@ -251,6 +252,123 @@
   },
   {
    "order": 19,
+   "id": "tut-dagger",
+   "code": "19.07",
+   "title": "Tutankhamun's Dagger Fell From the Sky",
+   "hook": "Iron, before the Iron Age.",
+   "verdict": "Established",
+   "caption": "Tutankhamun's iron dagger is 10.8 per cent nickel, far more than any iron smelted from ore in the ancient world, and in 2022 a second team found the crystal pattern of an iron meteorite in the blade. Who forged it is still argued over. Gold or sky iron: which would you keep?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Tutankhamun #AncientEgypt #Meteorite #Archaeology #WeighItYourself",
+   "sources": "Comelli et al. 2016, Meteoritics & Planetary Science 51 · Matsui et al. 2022, Meteoritics & Planetary Science 57",
+   "series": "Lost Recipe",
+   "claim": "Was the blade of Tutankhamun's iron dagger made from a meteorite?"
+  },
+  {
+   "order": 20,
+   "id": "abydos-helicopter",
+   "code": "19.15",
+   "title": "The Helicopter in the Egyptian Temple",
+   "hook": "A helicopter. Carved 3,300 years ago?",
+   "verdict": "Established",
+   "caption": "A helicopter, a submarine and a plane, carved in the temple of Seti I at Abydos about 3,300 years ago? Read the signs: they are two royal titles, the son's cut over the father's, and the plaster between them fell out. Be honest: what did you see first?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#AncientEgypt #Abydos #Hieroglyphs #AncientAliens #WeighItYourself",
+   "sources": "Roberson 2016, Kmt 27, Anatomy of a Palimpsest · Brand 2023, Ramesses II, Egypt's Ultimate Pharaoh (Lockwood Press)",
+   "series": "Myth Check",
+   "claim": "Is the Abydos 'helicopter' two royal titles carved one over the other?"
+  },
+  {
+   "order": 21,
+   "id": "dendra-armor",
+   "code": "19.24",
+   "title": "They Tested 3,500-Year-Old Armour on Marines",
+   "hook": "Too clumsy to fight in?",
+   "verdict": "Strong evidence",
+   "caption": "The Dendra armour, about 3,500 years old, was long written off as too cumbersome for anything but ceremony. In 2024, 13 Greek marines wore a 23 kilo replica through an 11-hour battle taken from Homer's Iliad, and all of them finished. Would you last eleven hours in bronze?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#AncientGreece #BronzeAge #Mycenae #Iliad #WeighItYourself",
+   "sources": "Flouris et al. 2024, PLOS ONE (doi:10.1371/journal.pone.0301494) · University of Birmingham, 22 May 2024 · Live Science, May 2024 · Discover, May 2024",
+   "series": "Myth Check",
+   "claim": "Was the Dendra armour fit for real combat, and not only for ceremony?"
+  },
+  {
+   "order": 22,
+   "id": "ramesses-throat",
+   "code": "20.02",
+   "title": "The Pharaoh's Throat Was Cut",
+   "hook": "A collar hid the wound.",
+   "verdict": "Strong evidence",
+   "caption": "A linen collar hid it for 3,000 years: the throat of Ramesses III was cut to the bone, and the embalmers left a healing amulet in the wound. An ancient court record names the plotters, a queen and her son. They killed the king and still lost the throne. So did the plot succeed or fail?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#RamessesIII #AncientEgypt #ColdCase #Mummies #WeighItYourself",
+   "sources": "Hawass et al. 2012, BMJ (doi:10.1136/bmj.e8268) · Judicial Papyrus of Turin, Museo Egizio",
+   "series": "Cold Case",
+   "claim": "Was Ramesses III murdered in the harem conspiracy?"
+  },
+  {
+   "order": 23,
+   "id": "mary-celeste",
+   "code": "20.08",
+   "title": "Mary Celeste: A Sound Ship, Nobody Aboard",
+   "hook": "Sound ship. Nobody aboard.",
+   "verdict": "Plausible",
+   "caption": "In 1872 the Mary Celeste was found adrift east of the Azores with her cargo and six months of food aboard, and not one of the ten people who sailed in her. The warm breakfast is fiction. The empty barrels and the dismantled pump are not. Fumes or flooding: which would have put you in the boat?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#MaryCeleste #GhostShip #Unsolved #MaritimeHistory #WeighItYourself",
+   "sources": "Gibraltar Vice Admiralty Court, salvage hearing 1872 to 1873 · Royal Museums Greenwich, The mystery of the Mary Celeste · UCL News, May 2006 (Andrea Sella) · Smithsonian Magazine, Nov 2007",
+   "series": "Vanished",
+   "claim": "Why did everyone leave the Mary Celeste?"
+  },
+  {
+   "order": 24,
+   "id": "dyatlov",
+   "code": "20.09",
+   "title": "Dyatlov Pass: Solved by a Cartoon's Snow?",
+   "hook": "They cut their way out.",
+   "verdict": "Plausible",
+   "caption": "In 1959 nine hikers cut their way out of their tent in the Ural Mountains and died in the snow, three of them with injuries like a car crash. A 2021 study, using snow code written for the film Frozen, says a small slab avalanche could explain it. Does that close the case for you?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#DyatlovPass #ColdCase #UnsolvedMysteries #Avalanche #WeighItYourself",
+   "sources": "Gaume & Puzrin 2021, Communications Earth & Environment (doi:10.1038/s43247-020-00081-8) · Puzrin & Gaume 2022, Communications Earth & Environment (doi:10.1038/s43247-022-00393-x) · EPFL news, 2021 and 2022",
+   "series": "Cold Case",
+   "claim": "Did a slab avalanche kill the nine hikers at Dyatlov Pass?"
+  },
+  {
+   "order": 25,
+   "id": "titanic-depth",
+   "code": "18.01",
+   "title": "How Deep Is the Titanic? Guess Before the Gauge Stops",
+   "hook": "Guess the depth.",
+   "verdict": "Strong evidence",
+   "caption": "How deep is the Titanic? Lock in a guess before the gauge stops. She was found in 1985 by a team with twelve days left over from a secret Navy mission, and part of her famous bow railing has now fallen off. How close was your guess?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Titanic #Shipwreck #DeepSea #History #WeighItYourself",
+   "sources": "Woods Hole Oceanographic Institution, 1985 discovery of RMS Titanic · NOAA Ocean Exploration · Magellan and Atlantic Productions scan, 2022 (NPR, 20 May 2023) · RMS Titanic Inc. expedition, 2024 (NPR, 2 Sep 2024)",
+   "series": "Wreck Dive",
+   "claim": "Is the wreck of the Titanic falling apart?"
+  },
+  {
+   "order": 26,
+   "id": "valeriana",
+   "code": "18.07",
+   "title": "The Maya City Found on Page 16 of Google",
+   "hook": "Found on page 16.",
+   "verdict": "Strong evidence",
+   "caption": "A lost Maya city turned up on page 16 of a Google search. A PhD student found a forgotten 2013 forest scan of Campeche, Mexico, and under the trees were 6,764 buildings and a city now called Valeriana, about 15 minutes' walk from a main road. What is the best thing you ever found by accident?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Maya #Lidar #LostCity #Archaeology #WeighItYourself",
+   "sources": "Auld-Thomas et al. 2024, Antiquity 98 (doi:10.15184/aqy.2024.148) · BBC News, 29 Oct 2024",
+   "series": "Found by Accident",
+   "claim": "Did a web search really turn up a lost Maya city?"
+  },
+  {
+   "order": 27,
+   "id": "wr-royal-cache",
+   "code": "24.05",
+   "title": "A Second Funeral for the Kings",
+   "hook": "One family kept this secret for ten years.",
+   "verdict": "Established",
+   "caption": "For ten years, one family near Luxor knew where the kings of Egypt were hidden, and sold their treasures to tourists. Then one brother talked. If your family had found that shaft, who would you have told?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#WhatRemains #AncientEgypt #RamessesII #Mummies #History #WeighItYourself",
+   "sources": "Gaston Maspero, Les momies royales de Deir el-Bahari (Cairo, 1889), extracts in English at https://www.anonymousswisscollector.com/2016/04/19th-century-tomb-robbers-the-royal-mummies-of-deir-el-bahari-by-gaston-maspero-1889.html · New Lines Magazine: How a goat discovered Luxor's ancient Egyptian treasures, https://newlinesmag.com/essays/how-a-goat-discovered-luxors-ancient-egyptian-treasures/ · Ancient Egypt Magazine: The Royal Cache at Deir el-Bahri, 1881, https://the-past.com/ancient-egypt/135/the-picture-desk/the-royal-cache-at-deir-el-bahri-1881/ · National Geographic: Egypt's royal mummies are on the move, and it's not their first road trip, https://www.nationalgeographic.com/history/article/egyptian-royal-mummies-are-moving-not-first-road-trip",
+   "series": "What Remains",
+   "claim": "Did a village family find a hidden tomb full of royal mummies and keep it secret for ten years?"
+  },
+  {
+   "order": 28,
    "id": "roswell-mogul",
    "code": "13.04",
    "title": "Roswell: A Balloon, a Secret and a Legend",
@@ -263,7 +381,7 @@
    "claim": "Was a craft of non-human origin recovered at Roswell in 1947 and hidden?"
   },
   {
-   "order": 20,
+   "order": 29,
    "id": "uap-disclosure",
    "code": "13.05",
    "title": "UAP Disclosure: What the Government Has Admitted",
@@ -276,7 +394,7 @@
    "claim": "Does the US government hold recovered craft of non-human origin?"
   },
   {
-   "order": 21,
+   "order": 30,
    "id": "carthage-salt",
    "code": "15.02",
    "title": "Carthage: The Salt That Never Was",
@@ -289,7 +407,7 @@
    "claim": "Did Rome salt the earth of Carthage in 146 BCE?"
   },
   {
-   "order": 22,
+   "order": 31,
    "id": "troy",
    "code": "11.01",
    "title": "Troy: The Myth the Experts Wrote Off",
@@ -302,7 +420,7 @@
    "claim": "Was Homer's Troy a real city, and did it fall in a real war?"
   },
   {
-   "order": 23,
+   "order": 32,
    "id": "baalbek",
    "code": "06.01",
    "title": "Baalbek: The Heaviest Stones Ever Moved",
@@ -315,7 +433,7 @@
    "claim": "Did Roman builders move Baalbek's giant blocks, or did they inherit them?"
   },
   {
-   "order": 24,
+   "order": 33,
    "id": "mustatils",
    "code": "14.01",
    "title": "The Rectangles: Arabia's Oldest Monuments",
@@ -328,7 +446,7 @@
    "claim": "Who built Arabia's giant stone rectangles, and what were they for?"
   },
   {
-   "order": 25,
+   "order": 34,
    "id": "atlantis",
    "code": "04.02",
    "title": "Atlantis: Plato's Island and the 9600 BCE Coincidence",
@@ -341,7 +459,7 @@
    "claim": "Was Atlantis a real drowned civilisation?"
   },
   {
-   "order": 26,
+   "order": 35,
    "id": "gobekli",
    "code": "01.07",
    "title": "Stone giants before farming",
@@ -354,7 +472,7 @@
    "claim": "Göbekli Tepe's dig is being slowed to hide what's buried?"
   },
   {
-   "order": 27,
+   "order": 36,
    "id": "desert-glass",
    "code": "16.02",
    "title": "Tutankhamun's Sky-Glass",
@@ -367,7 +485,7 @@
    "claim": "Is the scarab on Tutankhamun's pectoral made of glass melted by a cosmic impact?"
   },
   {
-   "order": 28,
+   "order": 37,
    "id": "puma-punku",
    "code": "06.02",
    "title": "Puma Punku: The Lego Temple of the Andes",
@@ -380,7 +498,7 @@
    "claim": "Is Puma Punku a Tiwanaku temple, or the ruin of something far older?"
   },
   {
-   "order": 29,
+   "order": 38,
    "id": "derinkuyu",
    "code": "07.01",
    "title": "Derinkuyu: The City Beneath Cappadocia",
@@ -393,7 +511,7 @@
    "claim": "How old are the deepest levels of Cappadocia's underground cities?"
   },
   {
-   "order": 30,
+   "order": 39,
    "id": "tophet",
    "code": "15.01",
    "title": "Carthage: Sacrifice or Cemetery?",
@@ -406,7 +524,7 @@
    "claim": "Did Carthage sacrifice its children, or is the tophet a cemetery for infants who died naturally?"
   },
   {
-   "order": 31,
+   "order": 40,
    "id": "sphinx-erosion",
    "code": "05.05",
    "title": "The Sphinx and the Rain",
@@ -419,7 +537,7 @@
    "claim": "Older than Khafre, carved by rain?"
   },
   {
-   "order": 32,
+   "order": 41,
    "id": "richat",
    "code": "04.01",
    "title": "The Eye of the Sahara: Atlantis in the Desert?",
@@ -432,7 +550,7 @@
    "claim": "Is the Richat Structure Plato's Atlantis?"
   },
   {
-   "order": 33,
+   "order": 42,
    "id": "tassili",
    "code": "16.04",
    "title": "Tassili: The Great Martian God",
@@ -445,7 +563,7 @@
    "claim": "Do the Round Head paintings of Tassili n'Ajjer show ancient astronauts?"
   },
   {
-   "order": 34,
+   "order": 43,
    "id": "gunung-padang",
    "code": "06.04",
    "title": "Gunung Padang: The Pyramid That Was Retracted",
@@ -458,7 +576,7 @@
    "claim": "Is there a human-made structure tens of thousands of years old inside Gunung Padang?"
   },
   {
-   "order": 35,
+   "order": 44,
    "id": "voynich",
    "code": "12.02",
    "title": "The Voynich Manuscript: Language or Beautiful Nonsense?",
@@ -471,7 +589,7 @@
    "claim": "Does the Voynich script hide a real language, or nothing at all?"
   },
   {
-   "order": 36,
+   "order": 45,
    "id": "ea-nasir",
    "code": "14.07",
    "title": "The First Complaint Letter",
@@ -484,7 +602,7 @@
    "claim": "Where did the Bronze Age copper of Mesopotamia, and of Ea-nasir's bad deal, come from?"
   },
   {
-   "order": 37,
+   "order": 46,
    "id": "piri-reis",
    "code": "12.06",
    "title": "The Piri Reis Map: Antarctica Before the Ice?",
@@ -497,7 +615,7 @@
    "claim": "Does a map from 1513 show Antarctica's coast free of ice?"
   },
   {
-   "order": 38,
+   "order": 47,
    "id": "mkultra",
    "code": "13.01",
    "title": "MKUltra: the files that survived",
@@ -510,7 +628,7 @@
    "claim": "The CIA ran illegal drug experiments on unwitting people?"
   },
   {
-   "order": 40,
+   "order": 48,
    "id": "stargate-psychic",
    "code": "13.03",
    "title": "Stargate: The Pentagon's Psychic Spies",
@@ -523,7 +641,7 @@
    "claim": "Did government-funded remote viewing ever produce reliable intelligence?"
   },
   {
-   "order": 41,
+   "order": 49,
    "id": "shroud",
    "code": "11.07",
    "title": "The Shroud of Turin: The Most Tested Cloth on Earth",
@@ -536,7 +654,7 @@
    "claim": "Is the Shroud's linen ancient, and how did its image form?"
   },
   {
-   "order": 42,
+   "order": 50,
    "id": "nabonidus-tayma",
    "code": "14.05",
    "title": "The King Who Moved to Arabia",
@@ -549,7 +667,7 @@
    "claim": "Why did Nabonidus, the last king of Babylon, spend ten years at the Arabian oasis of Tayma?"
   },
   {
-   "order": 43,
+   "order": 51,
    "id": "yonaguni",
    "code": "04.04",
    "title": "Yonaguni: A Drowned Staircase Off Japan",
@@ -562,7 +680,7 @@
    "claim": "Is the Yonaguni formation a drowned monument?"
   },
   {
-   "order": 44,
+   "order": 52,
    "id": "bimini",
    "code": "04.03",
    "title": "The Bimini Road: Atlantis Pavement or Beachrock?",
@@ -575,7 +693,7 @@
    "claim": "Did people build the Bimini Road before the end of the Ice Age?"
   },
   {
-   "order": 45,
+   "order": 53,
    "id": "wabar",
    "code": "14.08",
    "title": "Wabar: The Meteorite That Was Not a City",
@@ -588,7 +706,7 @@
    "claim": "Are the Wabar craters in the Empty Quarter the ruins of a city destroyed from the sky?"
   },
   {
-   "order": 46,
+   "order": 54,
    "id": "sacsayhuaman",
    "code": "06.03",
    "title": "Sacsayhuamán: Walls That Fit Like a Jigsaw",
@@ -601,7 +719,7 @@
    "claim": "Did the Incas build Sacsayhuamán's giant walls, or inherit them?"
   },
   {
-   "order": 47,
+   "order": 55,
    "id": "ancient-astronauts",
    "code": "00.06",
    "title": "Ancient Astronauts: Credit Where Credit Is Due",
@@ -614,7 +732,7 @@
    "claim": "Did ancient monuments need help from visitors from space?"
   },
   {
-   "order": 48,
+   "order": 56,
    "id": "camel-cliffs",
    "code": "14.03",
    "title": "Giant Camels on the Cliffs",
@@ -627,7 +745,7 @@
    "claim": "Were Arabia's life-size cliff engravings carved about 12,000 years ago?"
   },
   {
-   "order": 49,
+   "order": 57,
    "id": "power-plant",
    "code": "05.15",
    "title": "The Giza Power Plant",
@@ -640,7 +758,7 @@
    "claim": "A machine, not a tomb?"
   },
   {
-   "order": 50,
+   "order": 58,
    "id": "stone-vases",
    "code": "05.13",
    "title": "The Stone Vases",
@@ -653,7 +771,7 @@
    "claim": "Too perfect for human hands?"
   },
   {
-   "order": 51,
+   "order": 59,
    "id": "nabta-playa",
    "code": "16.01",
    "title": "Nabta Playa: The Stones That Watched the Sky",
@@ -666,7 +784,7 @@
    "claim": "Was Nabta Playa's stone circle an astronomical observatory, 7,000 years ago?"
   },
   {
-   "order": 52,
+   "order": 60,
    "id": "drill-cores",
    "code": "05.12",
    "title": "Granite Drill Cores",
@@ -679,7 +797,7 @@
    "claim": "Lost machines, or copper and sand?"
   },
   {
-   "order": 53,
+   "order": 61,
    "id": "serapeum",
    "code": "05.14",
    "title": "The Serapeum Boxes",
@@ -692,7 +810,7 @@
    "claim": "Tombs for bulls, or something older?"
   },
   {
-   "order": 54,
+   "order": 62,
    "id": "desert-kites",
    "code": "14.04",
    "title": "Stone Age Blueprints",
@@ -705,7 +823,7 @@
    "claim": "Did Stone Age hunters draw scale plans of their giant desert traps?"
   },
   {
-   "order": 55,
+   "order": 63,
    "id": "big-void",
    "code": "05.03",
    "title": "The Big Void",
@@ -718,7 +836,7 @@
    "claim": "A hidden space above the Grand Gallery?"
   },
   {
-   "order": 56,
+   "order": 64,
    "id": "oklo",
    "code": "00.04",
    "title": "Oklo: The Two-Billion-Year-Old Nuclear Reactors",
@@ -731,7 +849,7 @@
    "claim": "Who, or what, ran nuclear reactors in Gabon two billion years ago?"
   },
   {
-   "order": 57,
+   "order": 65,
    "id": "takarkori",
    "code": "16.03",
    "title": "The Ghost Lineage of the Green Sahara",
@@ -744,7 +862,7 @@
    "claim": "Do the first Green Sahara genomes reveal a North African lineage that stayed apart for tens of thousands of years?"
   },
   {
-   "order": 58,
+   "order": 66,
    "id": "nan-madol",
    "code": "06.05",
    "title": "Nan Madol: The Basalt City on the Reef",
@@ -757,7 +875,7 @@
    "claim": "Who stacked a city of basalt logs on a Pacific reef, and when?"
   },
   {
-   "order": 59,
+   "order": 67,
    "id": "dwarka",
    "code": "04.08",
    "title": "Dwarka: Krishna's City Under the Sea?",
@@ -770,7 +888,7 @@
    "claim": "Does a city from the age of the Mahabharata lie under the sea off Gujarat?"
   },
   {
-   "order": 60,
+   "order": 68,
    "id": "dilmun-mounds",
    "code": "14.06",
    "title": "Bahrain: Island of the Dead?",
@@ -783,7 +901,7 @@
    "claim": "Was Bahrain a sacred burial island for the whole region, as once proposed?"
   },
   {
-   "order": 61,
+   "order": 69,
    "id": "sealed-door",
    "code": "05.02",
    "title": "The door inside the Great Pyramid",
@@ -796,7 +914,7 @@
    "claim": "Egypt hid what lies behind the Great Pyramid's doors?"
   },
   {
-   "order": 62,
+   "order": 70,
    "id": "osiris-shaft",
    "code": "05.08",
    "title": "The Osiris Shaft",
@@ -806,10 +924,11 @@
    "hashtags": "#Giza #OsirisShaft #AncientEgypt #Archaeology #WeighItYourself",
    "sources": "Hawass 2007, in Essays in Honor of David B. O'Connor · Hassan 1932–60, Excavations at Gîza · Frankfort 1933, The Cenotaph of Seti I",
    "series": "Under Giza",
-   "claim": "Older than its dates?"
+   "claim": "Older than its dates?",
+   "hold": true
   },
   {
-   "order": 63,
+   "order": 71,
    "id": "kerkouane",
    "code": "15.07",
    "title": "Kerkouane: The Town Nobody Rebuilt",
@@ -822,7 +941,7 @@
    "claim": "Why was the Punic town of Kerkouane abandoned around 250 BCE and never reoccupied?"
   },
   {
-   "order": 64,
+   "order": 72,
    "id": "orion",
    "code": "05.10",
    "title": "The Orion Correlation",
@@ -832,10 +951,11 @@
    "hashtags": "#Orion #Giza #Pyramids #Astronomy #WeighItYourself",
    "sources": "Bauval 1989, Discussions in Egyptology · Krupp 1997, Sky & Telescope · Fairall 1999, Astronomy & Geophysics · Spence 2000, Nature",
    "series": "Under Giza",
-   "claim": "A map of the sky in 10,500 BCE?"
+   "claim": "A map of the sky in 10,500 BCE?",
+   "hold": true
   },
   {
-   "order": 65,
+   "order": 73,
    "id": "vinland",
    "code": "11.02",
    "title": "Vinland: The Sagas Were Right",
@@ -848,7 +968,7 @@
    "claim": "Did Norse Greenlanders really reach America five centuries before Columbus?"
   },
   {
-   "order": 66,
+   "order": 74,
    "id": "gobero",
    "code": "16.06",
    "title": "The Embrace at Gobero",
@@ -861,7 +981,7 @@
    "claim": "Were Gobero's two phases of burials made by two different peoples, or one?"
   },
   {
-   "order": 67,
+   "order": 75,
    "id": "knossos",
    "code": "11.03",
    "title": "Knossos: Inside the Minotaur's Labyrinth",
@@ -874,7 +994,7 @@
    "claim": "Does the Minotaur legend remember a real palace and a real sea power?"
   },
   {
-   "order": 68,
+   "order": 76,
    "id": "nefud-footprints",
    "code": "14.02",
    "title": "Footprints by a Vanished Lake",
@@ -887,7 +1007,7 @@
    "claim": "Did our species walk through a green Arabia about 120,000 years ago?"
   },
   {
-   "order": 69,
+   "order": 77,
    "id": "arabia-ledger",
    "code": "14.09",
    "title": "Arabia Unearthed · The Ledger",
@@ -900,7 +1020,7 @@
    "claim": "What held up, and what didn't, across ancient Arabia."
   },
   {
-   "order": 70,
+   "order": 78,
    "id": "amazon-cities",
    "code": "11.05",
    "title": "Amazon Garden Cities: Lost Knowledge or Local Genius?",
@@ -913,7 +1033,7 @@
    "claim": "Were the Amazon's earthworks and dark earths inherited from a lost Ice Age civilisation?"
   },
   {
-   "order": 71,
+   "order": 79,
    "id": "arthur",
    "code": "11.06",
    "title": "King Arthur: A Real Hero in Britain's Dark Age?",
@@ -926,7 +1046,7 @@
    "claim": "Did a real war-leader called Arthur fight the Saxons around 500 CE?"
   },
   {
-   "order": 72,
+   "order": 80,
    "id": "el-guettar",
    "code": "15.05",
    "title": "El Guettar: The Oldest Shrine?",
@@ -939,7 +1059,7 @@
    "claim": "Is the cone of stone balls at El Guettar a Stone Age offering, and the oldest ritual structure known?"
   },
   {
-   "order": 73,
+   "order": 81,
    "id": "tuskegee",
    "code": "13.02",
    "title": "Tuskegee: Forty Years Without Treatment",
@@ -952,7 +1072,7 @@
    "claim": "Did the US government deliberately leave Black men with syphilis untreated for decades?"
   },
   {
-   "order": 74,
+   "order": 82,
    "id": "herculaneum-scrolls",
    "code": "12.03",
    "title": "The Herculaneum Scrolls: Reading a Burned Library",
@@ -965,7 +1085,7 @@
    "claim": "Can we read ancient books that would crumble if anyone tried to open them?"
   },
   {
-   "order": 75,
+   "order": 83,
    "id": "wadi-sura",
    "code": "16.07",
    "title": "Swimmers in the Sand",
@@ -978,7 +1098,7 @@
    "claim": "Do the painted 'swimmers' of Wadi Sura show real swimming, or the dead in a watery afterworld?"
   },
   {
-   "order": 76,
+   "order": 84,
    "id": "nebra-disc",
    "code": "08.01",
    "title": "The Nebra Sky Disc: A Bronze Age Map of Heaven?",
@@ -991,7 +1111,7 @@
    "claim": "Is the Nebra sky disc really 3,600 years old, and what did it know?"
   },
   {
-   "order": 77,
+   "order": 85,
    "id": "longyou-caves",
    "code": "07.02",
    "title": "The Longyou Caves: Halls Carved in Silence",
@@ -1004,7 +1124,7 @@
    "claim": "Who dug the Longyou caverns, and what were they for?"
   },
   {
-   "order": 78,
+   "order": 86,
    "id": "dougga-bilingual",
    "code": "15.04",
    "title": "Dougga: The Stone That Spoke Two Languages",
@@ -1017,7 +1137,7 @@
    "claim": "How was the Libyco-Berber script deciphered, and how much of it can we really read?"
   },
   {
-   "order": 79,
+   "order": 87,
    "id": "plain-of-jars",
    "code": "06.06",
    "title": "The Plain of Jars: Stone Vessels of the Dead?",
@@ -1030,7 +1150,7 @@
    "claim": "Were the giant stone jars of Laos made to hold the dead?"
   },
   {
-   "order": 80,
+   "order": 88,
    "id": "green-sahara",
    "code": "16.05",
    "title": "The Day the Sahara Switched Off",
@@ -1043,7 +1163,7 @@
    "claim": "Did the Green Sahara end abruptly, within a few generations?"
   },
   {
-   "order": 81,
+   "order": 89,
    "id": "diquis-spheres",
    "code": "06.07",
    "title": "The Stone Spheres of Costa Rica: Round on Purpose",
@@ -1056,7 +1176,7 @@
    "claim": "Were the Diquís spheres lined up to point at the sky or the sea?"
   },
   {
-   "order": 82,
+   "order": 90,
    "id": "cart-ruts",
    "code": "06.08",
    "title": "The Cart Ruts of Malta: Railway Lines Cut in Stone",
@@ -1069,7 +1189,7 @@
    "claim": "How old are the cart ruts, and could they be older than any known civilisation?"
   },
   {
-   "order": 83,
+   "order": 91,
    "id": "capsian",
    "code": "15.03",
    "title": "Snails, Ash and a Sicilian Ancestor",
@@ -1082,7 +1202,7 @@
    "claim": "Were Tunisia's Stone Age foragers cut off from Europe?"
   },
   {
-   "order": 84,
+   "order": 92,
    "id": "lost-scripts",
    "code": "12.01",
    "title": "Lost Scripts: The Writing Nobody Can Read",
@@ -1095,7 +1215,7 @@
    "claim": "Do the Indus signs write a language, and could we ever read them?"
   },
   {
-   "order": 85,
+   "order": 93,
    "id": "alexandria-library",
    "code": "12.04",
    "title": "The Library of Alexandria Did Not Burn in a Day",
@@ -1108,7 +1228,7 @@
    "claim": "Was the Library destroyed in one catastrophe, and what did we really lose?"
   },
   {
-   "order": 86,
+   "order": 94,
    "id": "garamantes",
    "code": "16.08",
    "title": "The Kingdom That Drank Its Fossil Water",
@@ -1121,7 +1241,7 @@
    "claim": "Did the Garamantes' desert state fade when its ancient groundwater ran out?"
   },
   {
-   "order": 87,
+   "order": 95,
    "id": "sahara-ledger",
    "code": "16.09",
    "title": "When the Sahara Was Green · The Ledger",
@@ -1134,7 +1254,7 @@
    "claim": "What held up, and what didn't, across the Sahara."
   },
   {
-   "order": 88,
+   "order": 96,
    "id": "scrolls-monopoly",
    "code": "12.05",
    "title": "The Dead Sea Scrolls: Forty Years Behind Closed Doors",
@@ -1147,7 +1267,7 @@
    "claim": "Was access to the Dead Sea Scrolls restricted for decades by a small group?"
   },
   {
-   "order": 89,
+   "order": 97,
    "id": "khafre-pillars",
    "code": "05.01",
    "title": "Pillars under Khafre?",
@@ -1160,7 +1280,7 @@
    "claim": "A vast structure 648 metres under Khafre's pyramid?"
   },
   {
-   "order": 90,
+   "order": 98,
    "id": "tritonis",
    "code": "15.06",
    "title": "Lake Tritonis: The Lake That Moved",
@@ -1173,7 +1293,7 @@
    "claim": "Was the Greek Lake Tritonis the Chott el Djerid of southern Tunisia?"
   },
   {
-   "order": 91,
+   "order": 99,
    "id": "maghreb-ledger",
    "code": "15.09",
    "title": "Carthage and Before · The Ledger",
@@ -1186,7 +1306,7 @@
    "claim": "What held up, and what didn't, in Tunisia and the Maghreb."
   },
   {
-   "order": 92,
+   "order": 100,
    "id": "sphinx-chambers",
    "code": "05.04",
    "title": "Under the Sphinx",
@@ -1199,7 +1319,7 @@
    "claim": "A Hall of Records under the Sphinx?"
   },
   {
-   "order": 93,
+   "order": 101,
    "id": "merer",
    "code": "05.06",
    "title": "The Diary of Merer",
@@ -1212,7 +1332,7 @@
    "claim": "What did the work crews write down?"
   },
   {
-   "order": 94,
+   "order": 102,
    "id": "sphinx-surveys",
    "code": "05.07",
    "title": "The Sphinx Surveys",
@@ -1225,7 +1345,7 @@
    "claim": "Was research shut down?"
   },
   {
-   "order": 95,
+   "order": 103,
    "id": "builders-town",
    "code": "05.09",
    "title": "The Builders' Town",
@@ -1238,7 +1358,7 @@
    "claim": "Who worked at Giza?"
   },
   {
-   "order": 96,
+   "order": 104,
    "id": "sacred-measures",
    "code": "05.11",
    "title": "Sacred Measures",
@@ -1251,7 +1371,7 @@
    "claim": "Is the Earth built into the pyramid?"
   },
   {
-   "order": 97,
+   "order": 105,
    "id": "lost-civilization",
    "code": "04.05",
    "title": "Was There a Lost Ice Age Civilisation?",
@@ -1264,7 +1384,7 @@
    "claim": "Did an advanced civilisation flourish in the Ice Age, then vanish?"
   },
   {
-   "order": 98,
+   "order": 106,
    "id": "aboriginal-sea",
    "code": "04.07",
    "title": "Stories Older Than the Sea: Australia's Drowned Coasts",
@@ -1277,7 +1397,7 @@
    "claim": "Can a spoken story remember a coastline that drowned 10,000 years ago?"
   },
   {
-   "order": 99,
+   "order": 107,
    "id": "rama-setu",
    "code": "04.09",
    "title": "Rama Setu: A Bridge Built by an Army or by the Sea?",
@@ -1290,7 +1410,7 @@
    "claim": "Is Adam's Bridge a human-made causeway?"
   },
   {
-   "order": 104,
+   "order": 108,
    "id": "ice-age-surgeons",
    "code": "01.05",
    "title": "The Ice Age Surgeons",
@@ -1303,7 +1423,7 @@
    "claim": "Surgery 31,000 years ago?"
   },
   {
-   "order": 105,
+   "order": 109,
    "id": "shigir-idol",
    "code": "01.06",
    "title": "The Shigir Idol",
@@ -1313,10 +1433,11 @@
    "hashtags": "#Archaeology #ShigirIdol #IceAge #AncientArt #WeighItYourself",
    "sources": "Zhilin et al. 2018, Quaternary International · Terberger, Zhilin & Savchenko 2021, Quaternary International",
    "series": "Before Us",
-   "claim": "A wooden giant from the end of the Ice Age?"
+   "claim": "A wooden giant from the end of the Ice Age?",
+   "hold": true
   },
   {
-   "order": 106,
+   "order": 110,
    "id": "first-americans",
    "code": "01.08",
    "title": "The First Americans",
@@ -1329,7 +1450,7 @@
    "claim": "When did people reach the Americas?"
   },
   {
-   "order": 107,
+   "order": 111,
    "id": "old-copper",
    "code": "01.09",
    "title": "Old Copper",
@@ -1342,7 +1463,7 @@
    "claim": "Did a billion pounds of copper vanish?"
   },
   {
-   "order": 108,
+   "order": 112,
    "id": "sky-fell",
    "code": "03.01",
    "title": "Did a comet end the Ice Age world?",
@@ -1355,7 +1476,7 @@
    "claim": "A comet triggered the Younger Dryas cold?"
   },
   {
-   "order": 109,
+   "order": 113,
    "id": "scablands",
    "code": "03.02",
    "title": "The Flood Geologists Laughed At",
@@ -1368,7 +1489,7 @@
    "claim": "Did catastrophic floods carve the Scablands?"
   },
   {
-   "order": 110,
+   "order": 114,
    "id": "carolina-bays",
    "code": "03.03",
    "title": "Half a Million Ovals",
@@ -1381,7 +1502,7 @@
    "claim": "Were the Carolina Bays made by one cosmic impact?"
   },
   {
-   "order": 111,
+   "order": 115,
    "id": "taurids",
    "code": "03.04",
    "title": "The Comet That Keeps Coming Back",
@@ -1394,7 +1515,7 @@
    "claim": "Is a giant comet still breaking up over our heads?"
   },
   {
-   "order": 112,
+   "order": 116,
    "id": "mammoths",
    "code": "03.05",
    "title": "The Mammoth Mystery",
@@ -1407,20 +1528,21 @@
    "claim": "Did one cataclysm kill the Ice Age giants?"
   },
   {
-   "order": 113,
+   "order": 117,
    "id": "malta-temples",
    "code": "07.03",
-   "title": "Malta's Temples: Older Than the Pyramids, but Ice Age?",
+   "title": "Malta's Temples: Older Than Stonehenge, but Ice Age?",
    "hook": "How far back does Malta go?",
    "verdict": "Ruled out",
    "caption": "Europe's oldest freestanding stone temples and an underground city of the dead: the claim they go back to the Ice Age, and what 2025's seafaring hunter-gatherers changed.\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
    "hashtags": "#Malta #Megaliths #Ggantija #Archaeology #WeighItYourself",
    "sources": "Trump 2002 · Renfrew 1973 · Malone et al. 2020 · Scerri et al. 2025, Nature · UNESCO · Hancock 2002, Underworld",
    "series": "Underworlds",
-   "claim": "Were Malta's megalithic temples built in the Ice Age by a people now lost beneath the sea?"
+   "claim": "Were Malta's megalithic temples built in the Ice Age by a people now lost beneath the sea?",
+   "hold": true
   },
   {
-   "order": 114,
+   "order": 118,
    "id": "temple-acoustics",
    "code": "07.04",
    "title": "Temples That Sing: Sound and Ancient Stone",
@@ -1433,7 +1555,7 @@
    "claim": "Did ancient builders design their sacred spaces for sound?"
   },
   {
-   "order": 115,
+   "order": 119,
    "id": "cymatic-temples",
    "code": "07.05",
    "title": "Cymatic Temples: Did Sound Shape the Stones?",
@@ -1446,7 +1568,7 @@
    "claim": "Was sound a working technology for designing or building ancient monuments?"
   },
   {
-   "order": 116,
+   "order": 120,
    "id": "delphi",
    "code": "07.06",
    "title": "The Oracle of Delphi: Did the Earth Speak Through Her?",
@@ -1459,7 +1581,7 @@
    "claim": "Did gas from faults under the temple put the Pythia into her trance?"
   },
   {
-   "order": 117,
+   "order": 121,
    "id": "great-year",
    "code": "08.02",
    "title": "The Great Year: Did Myths Remember the Turning Sky?",
@@ -1472,7 +1594,7 @@
    "claim": "Do ancient myths encode knowledge of precession far older than Hipparchus?"
   },
   {
-   "order": 118,
+   "order": 122,
    "id": "serpent-mound",
    "code": "08.03",
    "title": "Serpent Mound: How Old Is the Great Snake?",
@@ -1485,7 +1607,7 @@
    "claim": "Was Serpent Mound first laid out in the Ice Age, as its sunset alignment is said to show?"
   },
   {
-   "order": 119,
+   "order": 123,
    "id": "edfu-texts",
    "code": "08.04",
    "title": "The Edfu Texts: A Lost Homeland on a Temple Wall?",
@@ -1498,7 +1620,7 @@
    "claim": "Do the Edfu texts remember a real civilisation older than Egypt?"
   },
   {
-   "order": 120,
+   "order": 124,
    "id": "plasma-petroglyphs",
    "code": "08.05",
    "title": "Thunder Beings: Did Rock Art Record a Plasma Sky?",
@@ -1511,7 +1633,7 @@
    "claim": "Do prehistoric petroglyphs record a real, extreme plasma display in the sky?"
   },
   {
-   "order": 121,
+   "order": 125,
    "id": "flood",
    "code": "09.01",
    "title": "The Flood: One Story, Many Waters",
@@ -1524,7 +1646,7 @@
    "claim": "Do the world's flood stories remember real floods?"
   },
   {
-   "order": 122,
+   "order": 126,
    "id": "yu-flood",
    "code": "09.02",
    "title": "Yu the Great and the Flood That Made a Dynasty",
@@ -1537,7 +1659,7 @@
    "claim": "Did a real megaflood lie behind Yu's flood and the Xia?"
   },
   {
-   "order": 123,
+   "order": 127,
    "id": "gilgamesh",
    "code": "09.03",
    "title": "Gilgamesh: Was the First Epic Hero a Real King?",
@@ -1550,7 +1672,7 @@
    "claim": "Was Gilgamesh a real king of Uruk?"
   },
   {
-   "order": 124,
+   "order": 128,
    "id": "ark-rest",
    "code": "09.04",
    "title": "Where the Ark Came to Rest: Ararat, Judi, Durupınar",
@@ -1563,7 +1685,7 @@
    "claim": "Is the Durupınar formation the Ark?"
   },
   {
-   "order": 125,
+   "order": 129,
    "id": "babel",
    "code": "09.05",
    "title": "The Tower of Babel Stood in Babylon",
@@ -1576,7 +1698,7 @@
    "claim": "Was the Tower of Babel a real building?"
   },
   {
-   "order": 126,
+   "order": 130,
    "id": "iram",
    "code": "09.06",
    "title": "ʿĀd and Iram of the Pillars",
@@ -1589,7 +1711,7 @@
    "claim": "Is the fort at Shisr the lost Iram?"
   },
   {
-   "order": 127,
+   "order": 131,
    "id": "thamud",
    "code": "09.07",
    "title": "Thamud, Salih and the Houses Carved in Mountains",
@@ -1602,7 +1724,7 @@
    "claim": "Were Thamud a real people, and are Hegra's facades theirs?"
   },
   {
-   "order": 128,
+   "order": 132,
    "id": "sodom",
    "code": "09.08",
    "title": "Sodom, the People of Lut, and a Comet Paper That Fell",
@@ -1615,7 +1737,7 @@
    "claim": "Did an airburst destroy a real Sodom?"
   },
   {
-   "order": 129,
+   "order": 133,
    "id": "exodus",
    "code": "10.01",
    "title": "Moses, Pharaoh and the Sea That Stepped Back",
@@ -1628,7 +1750,7 @@
    "claim": "Did two million people, the count drawn from the Book of Exodus, cross Sinai?"
   },
   {
-   "order": 130,
+   "order": 134,
    "id": "jericho",
    "code": "10.02",
    "title": "Jericho: The Walls That Fell Too Early",
@@ -1638,10 +1760,11 @@
    "hashtags": "#Jericho #Archaeology #Bible #History #WeighItYourself",
    "sources": "Kenyon 1957 · Bruins & van der Plicht 1995, Radiocarbon · Wood 1990, BAR · Bienkowski 1990 · Barkai & Liran 2008",
    "series": "Scripture and Stone",
-   "claim": "Did Jericho's walls fall when the Book of Joshua says they did?"
+   "claim": "Did Jericho's walls fall when the Book of Joshua says they did?",
+   "hold": true
   },
   {
-   "order": 131,
+   "order": 135,
    "id": "joshua-sun",
    "code": "10.03",
    "title": "Joshua's Long Day: The Oldest Eclipse on Record?",
@@ -1654,7 +1777,7 @@
    "claim": "Did Joshua's poet see an annular eclipse?"
   },
   {
-   "order": 132,
+   "order": 136,
    "id": "solomon-mines",
    "code": "10.04",
    "title": "King Solomon's Mines: Right Century, Whose Kingdom?",
@@ -1667,7 +1790,7 @@
    "claim": "Were the Arabah mines booming in Solomon's day, and whose were they?"
   },
   {
-   "order": 133,
+   "order": 137,
    "id": "sheba",
    "code": "10.05",
    "title": "The Queen of Sheba and the Flood of the Dam",
@@ -1680,7 +1803,7 @@
    "claim": "Does the dam story fit Marib?"
   },
   {
-   "order": 135,
+   "order": 138,
    "id": "ark-covenant",
    "code": "10.07",
    "title": "The Ark of the Covenant: Lost, Hidden or Guarded?",
@@ -1693,7 +1816,7 @@
    "claim": "What happened to the Ark, and could the Aksum tradition ever be tested?"
   },
   {
-   "order": 136,
+   "order": 139,
    "id": "star-bethlehem",
    "code": "10.08",
    "title": "The Star of Bethlehem: A Sky Worth Reading",
@@ -1706,7 +1829,7 @@
    "claim": "Was Matthew's star a real event in the sky?"
   },
   {
-   "order": 137,
+   "order": 140,
    "id": "moon-split",
    "code": "10.09",
    "title": "Is This Crack a Scar on the Moon?",
@@ -1719,7 +1842,7 @@
    "claim": "Are lunar rilles the scar of the Moon's splitting?"
   },
   {
-   "order": 139,
+   "order": 141,
    "id": "ice-age-signs",
    "code": "02.02",
    "title": "The same signs, everywhere",
@@ -1732,7 +1855,7 @@
    "claim": "One lost culture taught the world the same signs?"
   },
   {
-   "order": 140,
+   "order": 142,
    "id": "ice-age-writing",
    "code": "02.03",
    "title": "Ice Age Notation: Records Before Writing?",
@@ -1745,7 +1868,7 @@
    "claim": "Did Ice Age people record information in signs, long before writing?"
   },
   {
-   "order": 141,
+   "order": 143,
    "id": "shared-symbols",
    "code": "02.04",
    "title": "The Same Signs Everywhere: One Source or One Brain?",
@@ -1758,7 +1881,7 @@
    "claim": "Why do the same symbols appear in cultures that never met?"
   },
   {
-   "order": 142,
+   "order": 144,
    "id": "band-of-holes",
    "code": "02.05",
    "title": "The Band of Holes: A Spreadsheet Dug Into a Mountain?",
@@ -1771,7 +1894,7 @@
    "claim": "Who dug thousands of holes in rows on a Peruvian ridge, and why?"
   },
   {
-   "order": 143,
+   "order": 145,
    "id": "dating-methods",
    "code": "00.02",
    "title": "How We Date the Past",
@@ -1784,7 +1907,7 @@
    "claim": null
   },
   {
-   "order": 144,
+   "order": 146,
    "id": "ooparts",
    "code": "00.05",
    "title": "Out-of-Place Artefacts: Impossible Objects on Trial",
@@ -1797,7 +1920,7 @@
    "claim": "Are there manufactured objects older than humankind?"
   },
   {
-   "order": 145,
+   "order": 147,
    "id": "stones-ledger",
    "code": "06.09",
    "title": "Impossible Stones · The Ledger",
@@ -1810,7 +1933,7 @@
    "claim": "What stands, what waits, and what the stones never said."
   },
   {
-   "order": 146,
+   "order": 148,
    "id": "myths-ledger",
    "code": "11.08",
    "title": "Myths That Came True · The Ledger",
@@ -1823,7 +1946,7 @@
    "claim": "Which legends held up, and which didn't."
   },
   {
-   "order": 147,
+   "order": 149,
    "id": "unreadable-ledger",
    "code": "12.07",
    "title": "Unreadable · The Ledger",
@@ -1836,7 +1959,7 @@
    "claim": "What we can read, what we can't, and what was never there."
   },
   {
-   "order": 148,
+   "order": 150,
    "id": "giza-ledger",
    "code": "05.16",
    "title": "The Ledger: Under Giza",
@@ -1846,10 +1969,11 @@
    "hashtags": "#Giza #Pyramids #Sphinx #AncientEgypt #WeighItYourself",
    "sources": "Full references for every film in the case files",
    "series": "Under Giza",
-   "claim": "What is known under Giza?"
+   "claim": "What is known under Giza?",
+   "hold": true
   },
   {
-   "order": 150,
+   "order": 151,
    "id": "sky-fell-ledger",
    "code": "03.06",
    "title": "The Sky Fell? · The Ledger",
@@ -1862,7 +1986,7 @@
    "claim": "What do we know about the end of the Ice Age?"
   },
   {
-   "order": 151,
+   "order": 152,
    "id": "underworlds-ledger",
    "code": "07.07",
    "title": "Underworlds · The Ledger",
@@ -1872,10 +1996,11 @@
    "hashtags": "#History #Archaeology #UndergroundCity #Underworlds #WeighItYourself",
    "sources": "Every source in the case files of File 07",
    "series": "Underworlds",
-   "claim": "What the underground and the singing stones really tell us."
+   "claim": "What the underground and the singing stones really tell us.",
+   "hold": true
   },
   {
-   "order": 152,
+   "order": 153,
    "id": "sky-ledger",
    "code": "08.06",
    "title": "Sky Watchers · The Ledger",
@@ -1888,7 +2013,7 @@
    "claim": "What the ancients saw overhead, weighed."
   },
   {
-   "order": 153,
+   "order": 154,
    "id": "scripture-ledger",
    "code": "09.09",
    "title": "Scripture and Stone I · The Ledger",
@@ -3495,13 +3620,14 @@
    "title": "Khafre's causeway, a jar and copper-flecked hammers: dating the Sphinx",
    "hook": "Who left tools in the trench?",
    "verdict": "Strong evidence",
-   "caption": "The Sphinx lies at the foot of the causeway to Khafre's pyramid at Giza, and its trench's south wall is the causeway's edge, so the trench came later. In 1978 a corner of the trench gave up abandoned blocks, half a pyramid-age jar and stone hammers, one flecked with copper. Most Egyptologists credit Khafre; his father or brother would move the date by decades, not millennia.\n\nWas the Sphinx carved as part of Khafre's building works, around 2500 BCE? Verdict: Strong evidence.\n\nPart 2 of 5 from our deep dive \"The Age of the Sphinx\". Weigh it yourself: residualcontinuum.com",
+   "caption": "The Sphinx lies at the foot of the causeway to Khafre's pyramid at Giza, and its trench's south wall is the causeway's edge, so the trench came later. In 1978 a corner of the trench gave up abandoned blocks, half a jar of a type dated to the Old Kingdom and stone hammers, one flecked with copper. Most Egyptologists credit Khafre; his father or brother would move the date by decades, not millennia.\n\nDoes the evidence tie the Sphinx to Khafre's building works, conventionally around 2500 BCE? Verdict: Strong evidence.\n\nPart 2 of 5 from our deep dive \"The Age of the Sphinx\". Weigh it yourself: residualcontinuum.com",
    "hashtags": "#Sphinx #Khafre #Giza #Egyptology #WeighItYourself",
    "sources": "Lehner 1992 (doi:10.1017/S0959774300000421) · Lehner 2003 · Dobecki & Schoch 1992 (doi:10.1002/gea.3340070603) · Schoch 1992 (KMT 3.2) · Gauri et al. 1995 (doi:10.1002/gea.3340100203) · Harrell 1994 (KMT 5.2) · Reader 2001 (doi:10.1111/1475-4754.00009) · Liritzis & Vafiadou 2015 (doi:10.1016/j.culher.2014.05.007) · Linseele et al. 2014 (doi:10.1371/journal.pone.0108517)",
    "series": "Under Giza",
-   "claim": "Was the Sphinx carved as part of Khafre's building works, around 2500 BCE?",
+   "claim": "Does the evidence tie the Sphinx to Khafre's building works, conventionally around 2500 BCE?",
    "part": "2/5",
-   "dur": 93.0
+   "dur": 93.0,
+   "hold": true
   },
   {
    "order": 250,
@@ -4138,16 +4264,17 @@
    "kind": "clip",
    "long": "lf-orion",
    "code": "LF.28.4",
-   "title": "Merer's diary, charcoal dates and a workers' town: who built Giza, and when",
-   "hook": "Who built Giza, and when?",
+   "title": "Merer's diary, charcoal dates and a workers' town: what the builders of Giza left",
+   "hook": "Who worked at Giza, and when?",
    "verdict": "Established",
-   "caption": "Charcoal in the pyramids' mortar, dated in 1984 and 1995, came out older than the history books by one to four centuries, but nowhere near 10,000 BCE. At a Red Sea harbour, Pierre Tallet's team found the diary of an inspector named Merer, ferrying limestone to the Horizon of Khufu. South of the Sphinx lies the town where the builders worked.\n\nWere the three Giza pyramids built by Khufu, his son and his grandson, about 4,500 years ago? Verdict: Established.\n\nPart 4 of 5 from our deep dive \"The Orion Correlation\". Weigh it yourself: residualcontinuum.com",
+   "caption": "Charcoal in the pyramids' mortar, dated in 1984 and 1995, came out older than the history books by one to four centuries, but nowhere near 10,000 BCE. At a Red Sea harbour, Pierre Tallet's team found the diary of an inspector named Merer, ferrying limestone to the Horizon of Khufu. South of the Sphinx lies the town where the builders worked.\n\nDo the finds at Giza tie work on the three pyramids to the reigns of Khufu, his son and his grandson? Verdict: Established. When work there first began is still open.\n\nPart 4 of 5 from our deep dive \"The Orion Correlation\". Weigh it yourself: residualcontinuum.com",
    "hashtags": "#Giza #Khufu #MererDiary #AncientEgypt #WeighItYourself",
    "sources": "Bauval 1989 (Discussions in Egyptology 13) · Krupp 1997 (Sky & Telescope) · Legon 1995 (Discussions in Egyptology 33) · Fairall 1999 (doi:10.1093/astrog/40.3.3.4) · Allan 2026 (doi:10.3724/SP.J.1440-2807.2026.02.06) · Bonani et al. 2001 (doi:10.1017/S0033822200038558) · Tallet & Marouard 2014 (doi:10.5615/neareastarch.77.1.0004) · Vondrak et al. 2011 (doi:10.1051/0004-6361/201117274) · Faulkner 1969",
    "series": "Under Giza",
-   "claim": "Were the three Giza pyramids built by Khufu, his son and his grandson, about 4,500 years ago?",
+   "claim": "Do the finds at Giza tie work on the three pyramids to the reigns of Khufu, his son and his grandson?",
    "part": "4/5",
-   "dur": 94.0
+   "dur": 94.0,
+   "hold": true
   },
   {
    "order": 288,
@@ -4235,7 +4362,7 @@
    "dur": 74.13
   },
   {
-   "order": 294,
+   "order": 293,
    "id": "lf-denisovans-c4",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -4252,7 +4379,7 @@
    "dur": 73.9
   },
   {
-   "order": 295,
+   "order": 294,
    "id": "lf-denisovans-c5",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -4269,7 +4396,7 @@
    "dur": 75.93
   },
   {
-   "order": 296,
+   "order": 295,
    "id": "lf-denisovans-c6",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -4286,7 +4413,7 @@
    "dur": 77.37
   },
   {
-   "order": 297,
+   "order": 296,
    "id": "lf-egypt-tech-c1",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -4303,7 +4430,7 @@
    "dur": 110.87
   },
   {
-   "order": 298,
+   "order": 297,
    "id": "lf-nuclear-war-c1",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -4320,7 +4447,7 @@
    "dur": 124.3
   },
   {
-   "order": 299,
+   "order": 298,
    "id": "lf-egypt-tech-c2",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -4334,10 +4461,11 @@
    "series": "Under Giza",
    "claim": "Does the spiral groove on core seven, a granite drill core from Giza, mark the track of a machine?",
    "part": "2/5",
-   "dur": 77.17
+   "dur": 77.17,
+   "hold": true
   },
   {
-   "order": 300,
+   "order": 299,
    "id": "lf-nuclear-war-c2",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -4354,7 +4482,7 @@
    "dur": 83.8
   },
   {
-   "order": 301,
+   "order": 300,
    "id": "lf-egypt-tech-c3",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -4371,7 +4499,7 @@
    "dur": 85.97
   },
   {
-   "order": 302,
+   "order": 301,
    "id": "lf-nuclear-war-c3",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -4388,7 +4516,7 @@
    "dur": 106.2
   },
   {
-   "order": 303,
+   "order": 302,
    "id": "lf-egypt-tech-c4",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -4405,7 +4533,7 @@
    "dur": 122.2
   },
   {
-   "order": 304,
+   "order": 303,
    "id": "lf-nuclear-war-c4",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -4422,7 +4550,7 @@
    "dur": 72.33
   },
   {
-   "order": 305,
+   "order": 304,
    "id": "lf-egypt-tech-c5",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -4439,7 +4567,7 @@
    "dur": 101.4
   },
   {
-   "order": 306,
+   "order": 305,
    "id": "lf-nuclear-war-c5",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -4456,7 +4584,7 @@
    "dur": 114.97
   },
   {
-   "order": 307,
+   "order": 306,
    "id": "lf-green-sahara-c1",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4473,7 +4601,7 @@
    "dur": 97.67
   },
   {
-   "order": 308,
+   "order": 307,
    "id": "lf-malta-temples-c1",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -4490,7 +4618,7 @@
    "dur": 71.17
   },
   {
-   "order": 309,
+   "order": 308,
    "id": "lf-green-sahara-c2",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4507,24 +4635,25 @@
    "dur": 89.9
   },
   {
-   "order": 310,
+   "order": 309,
    "id": "lf-malta-temples-c2",
    "kind": "clip",
    "long": "lf-malta-temples",
    "code": "LF.34.2",
-   "title": "How radiocarbon and tree rings put Malta's temples before the Great Pyramid",
-   "hook": "Older than the pyramids?",
+   "title": "How radiocarbon and tree rings rewrote the age of Malta's temples",
+   "hook": "How old are they really?",
    "verdict": "Established",
-   "caption": "For much of the twentieth century, Malta's temples were thought to be echoes of civilisations to the east. Then came radiocarbon, corrected by tree rings, and in 1973 Colin Renfrew spelled out what the new dates meant. As dated today, the temples began around 3600 BCE, about a thousand years before the Great Pyramid: not copies of the East, but the islanders' own invention.\n\nDid Malta's temples begin around 3600 BCE, about a thousand years before the Great Pyramid? Verdict: Established.\n\nPart 2 of 6 from our deep dive \"The Temple Builders of Malta\". Weigh it yourself: residualcontinuum.com",
+   "caption": "For much of the twentieth century, Malta's temples were thought to be echoes of civilisations to the east. Then came radiocarbon, corrected by tree rings, and in 1973 Colin Renfrew spelled out what the new dates meant. As dated today, the temples began around 3600 BCE, about a thousand years before the date textbooks give the Great Pyramid: not copies of the East, but the islanders' own invention.\n\nDid Malta's temples begin around 3600 BCE, centuries before Stonehenge's great stones? Verdict: Established.\n\nPart 2 of 6 from our deep dive \"The Temple Builders of Malta\". Weigh it yourself: residualcontinuum.com",
    "hashtags": "#Malta #Radiocarbon #ColinRenfrew #Megaliths #WeighItYourself",
    "sources": "Scerri et al. 2025 (doi:10.1038/s41586-025-08780-y) · Groucutt et al. 2022 (doi:10.3389/feart.2021.771683) · Ariano et al. 2022 (doi:10.1016/j.cub.2022.04.069) · Till 2017 (doi:10.15184/aqy.2016.258) · Wolfe, Swanson & Till 2020 (doi:10.1016/j.jasrep.2020.102623) · Cook et al. 2008 (doi:10.2752/175169608783489099) · Mottershead et al. 2008 (doi:10.1017/S0003598X00097787) · Rossi et al. 2025 (doi:10.1002/esp.6061) · Stoddart et al. 2022 (doi:10.17863/CAM.91914) · Renfrew 1973, Before Civilization (Jonathan Cape)",
    "series": "Underworlds",
-   "claim": "Did Malta's temples begin around 3600 BCE, about a thousand years before the Great Pyramid?",
+   "claim": "Did Malta's temples begin around 3600 BCE, centuries before Stonehenge's great stones?",
    "part": "2/6",
-   "dur": 86.27
+   "dur": 86.27,
+   "hold": true
   },
   {
-   "order": 311,
+   "order": 310,
    "id": "lf-green-sahara-c3",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4541,7 +4670,7 @@
    "dur": 93.93
   },
   {
-   "order": 312,
+   "order": 311,
    "id": "lf-malta-temples-c3",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -4558,7 +4687,7 @@
    "dur": 107.77
   },
   {
-   "order": 313,
+   "order": 312,
    "id": "lf-green-sahara-c4",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4575,7 +4704,7 @@
    "dur": 82.2
   },
   {
-   "order": 314,
+   "order": 313,
    "id": "lf-malta-temples-c4",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -4592,7 +4721,7 @@
    "dur": 74.53
   },
   {
-   "order": 315,
+   "order": 314,
    "id": "lf-green-sahara-c5",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4609,7 +4738,7 @@
    "dur": 74.87
   },
   {
-   "order": 316,
+   "order": 315,
    "id": "lf-malta-temples-c5",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -4626,7 +4755,7 @@
    "dur": 102.2
   },
   {
-   "order": 317,
+   "order": 316,
    "id": "lf-green-sahara-c6",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -4643,7 +4772,7 @@
    "dur": 108.9
   },
   {
-   "order": 318,
+   "order": 317,
    "id": "lf-malta-temples-c6",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -4660,7 +4789,7 @@
    "dur": 75.0
   },
   {
-   "order": 319,
+   "order": 318,
    "id": "lf-carthage-c1",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4677,7 +4806,7 @@
    "dur": 103.27
   },
   {
-   "order": 320,
+   "order": 319,
    "id": "lf-carthage-c2",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4694,7 +4823,7 @@
    "dur": 82.8
   },
   {
-   "order": 321,
+   "order": 320,
    "id": "lf-carthage-c3",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4711,7 +4840,7 @@
    "dur": 71.97
   },
   {
-   "order": 322,
+   "order": 321,
    "id": "lf-carthage-c4",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4728,7 +4857,7 @@
    "dur": 95.23
   },
   {
-   "order": 323,
+   "order": 322,
    "id": "lf-carthage-c5",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4745,7 +4874,7 @@
    "dur": 96.8
   },
   {
-   "order": 324,
+   "order": 323,
    "id": "lf-carthage-c6",
    "kind": "clip",
    "long": "lf-carthage",
@@ -4762,7 +4891,7 @@
    "dur": 91.4
   },
   {
-   "order": 325,
+   "order": 324,
    "id": "dc-bamberg",
    "code": "DC.01",
    "title": "The Mayor Who Was Called a Witch",
@@ -5149,7 +5278,8 @@
    "hashtags": "#Sphinx #Giza #AncientEgypt #Archaeology #WeighItYourself",
    "sources": "",
    "teaser": "lf-sphinx-teaser",
-   "teaser_title": "Is the Sphinx older than the pharaohs? The evidence, weighed"
+   "teaser_title": "Is the Sphinx older than the pharaohs? The evidence, weighed",
+   "hold": true
   },
   {
    "order": 23,
@@ -5251,7 +5381,8 @@
    "hashtags": "#Orion #Giza #Pyramids #AncientEgypt #Astronomy #WeighItYourself",
    "sources": "",
    "teaser": "lf-orion-teaser",
-   "teaser_title": "Are the Giza pyramids a map of Orion's Belt?"
+   "teaser_title": "Are the Giza pyramids a map of Orion's Belt?",
+   "hold": true
   },
   {
    "order": 29,
@@ -5271,7 +5402,52 @@
    "teaser_title": "Lost cities under the Amazon rainforest? What lidar found"
   },
   {
+   "order": 30,
+   "id": "lf-tutankhamun",
+   "kind": "long",
+   "code": "25.02",
+   "title": "What Killed Tutankhamun?",
+   "yt_title": "What Killed Tutankhamun? Every Theory, Weighed",
+   "hook": "Tutankhamun has died five different deaths",
+   "verdict": "Open question",
+   "series": "Deep Dive",
+   "caption": "Murdered, crushed, bitten, infected, even charged by a hippo. Tutankhamun has died at least five different deaths, so we tested each one against the X-rays, the scans and the DNA. Verdict: Open question. Weigh it yourself: residualcontinuum.com",
+   "description": "Murdered by a blow to the head. Crushed by a chariot. Bitten by a mosquito. Poisoned by his own broken leg. Even charged by a hippopotamus. Tutankhamun has died at least five different deaths, and each one had an expert behind it.\n\nWe open the cold case with the evidence itself: the 1968 X-rays, the 2005 CT scan, the 2010 DNA study and the letters that questioned it, plus the dagger made of meteorite iron and the hidden room that radar went looking for. Then we weigh every suspect.\n\nChapters\n0:00 Cold open\n0:32 The body in the gold\n1:55 The blow to the head\n3:19 The broken leg\n4:45 The family in the blood\n6:15 The dagger and the hidden door\n7:35 The weighing\n\nSources\nHawass et al. 2010, JAMA 303(7), doi:10.1001/jama.2010.121\nBoyer et al. 2003, American Journal of Neuroradiology 24(6), 1142\nHarrison and Abdalla 1972, Antiquity 46, The remains of Tutankhamun\nTimmann and Meyer 2010, JAMA 303(24), letter\nLorenzen and Willerslev 2010, JAMA 303(24), letter\nRühli and Ikram 2014, HOMO 65(1), Purported medical diagnoses of Pharaoh Tutankhamun\nComelli et al. 2016, Meteoritics & Planetary Science, doi:10.1111/maps.12664\nSambuelli et al. 2019, Journal of Cultural Heritage, doi:10.1016/j.culher.2019.04.001\nReeves 2015, The Burial of Nefertiti?\nCarter 1927, The Tomb of Tut.ankh.Amen, volume II (Griffith Institute, Oxford)",
+   "hashtags": "#Tutankhamun #AncientEgypt #ColdCase #Archaeology #History #WeighItYourself",
+   "sources": ""
+  },
+  {
    "order": 31,
+   "id": "lf-dyatlov",
+   "kind": "long",
+   "code": "25.14",
+   "title": "Dyatlov Pass: What Killed Nine Hikers?",
+   "yt_title": "What Killed the Dyatlov Pass Hikers? Every Theory, Weighed",
+   "hook": "The tent was cut open from inside.",
+   "verdict": "Plausible",
+   "series": "Deep Dive",
+   "caption": "A tent cut open from the inside. Nine hikers who walked away into the cold, side by side. We went through the 1959 case file and weighed every theory, from the missile to the snow slab. Verdict: Plausible. Weigh it yourself: residualcontinuum.com",
+   "description": "In February 1959, searchers in the northern Urals found a tent cut open from the inside. The nine hikers who had slept in it had walked away into the cold, some without boots, and none of them lived. Three had crushing injuries with almost no mark on the skin.\n\nThis film goes through the case file and weighs every theory fairly: an attack, a secret missile, a sound too low to hear, and the snow slab that two scientists modelled in 2021. It also says what still doesn't fit. In memory of Igor Dyatlov, Zinaida Kolmogorova, Lyudmila Dubinina, Rustem Slobodin, Yuri Doroshenko, Yuri Krivonischenko, Alexander Kolevatov, Nikolai Thibeaux-Brignolle and Semyon Zolotaryov.\n\nChapters\n0:00 Cold open\n0:30 Ten set out\n1:54 The tracks in the snow\n3:16 Three strange clues\n4:44 The suspects\n6:08 The mountain's alibi\n7:51 The weighing\n\nSources\nGaume & Puzrin 2021, Communications Earth & Environment 2, 10, doi:10.1038/s43247-020-00081-8\nPuzrin & Gaume 2022, Communications Earth & Environment 3, doi:10.1038/s43247-022-00393-x\nThe 1959 criminal case files (Ivdel and Sverdlovsk prosecutors), in the translation published by dyatlovpass.com: autopsies, radiological report (sheets 371 to 377), decision to close the case (sheets 384 to 387)\nProsecutor General's Office of Russia, Urals Federal District, conclusion announced 11 July 2020 (Andrey Kuryakov), as reported by TASS and Interfax\nDetry 2026, Forensic constraints on the tent-site trauma in the Dyatlov incident, dyatlovpass.com (26 February 2026)\nEichar 2013, Dead Mountain, Chronicle Books (the infrasound idea)\n\nMore cases, weighed: residualcontinuum.com",
+   "hashtags": "#DyatlovPass #History #Mystery #Urals #Science #WeighItYourself",
+   "sources": ""
+  },
+  {
+   "order": 32,
+   "id": "lf-mary-celeste",
+   "kind": "long",
+   "code": "25.17",
+   "title": "Why Did They Abandon the Mary Celeste?",
+   "yt_title": "Why Did the Crew Abandon the Mary Celeste? Weighed",
+   "hook": "A ship is sailing herself.",
+   "verdict": "Open question",
+   "series": "Deep Dive",
+   "caption": "A ship sailing herself across the Atlantic. Cargo in the hold, food for six months, ten people gone. The warm breakfast is fiction, but the stick on the deck is real. Verdict: Open question. Weigh it yourself: residualcontinuum.com",
+   "description": "In December 1872, a ship was found sailing herself between the Azores and Portugal. Her cargo was in the hold and there was food for six months. Her boat was gone, and so were ten people: Captain Benjamin Briggs, his wife Sarah, their two-year-old daughter Sophia, and seven crew.\n\nThis film throws out the warm breakfast that novelists added, then weighs murder, piracy, fraud, exploding alcohol and a broken pump against what was said under oath in Gibraltar, and against two laboratory experiments, the newest from 2026.\n\nChapters\n0:00 Cold open\n0:32 The breakfast that never was\n1:55 A letter to his mother\n3:20 The prosecutor's sword\n4:42 The fire that leaves no mark\n6:15 A number on a stick\n7:37 The weighing\n\nSources\nVice-Admiralty Court of Gibraltar, December 1872 to March 1873, salvage hearing of the Mary Celeste (testimony of Oliver Deveau and others; copy at Dalhousie University Archives, MS 2 518)\nRoyal Museums Greenwich, The mystery of the Mary Celeste (Andrew Choong Han Lin)\nBlumberg 2007, Abandoned Ship: The Mary Celeste, Smithsonian Magazine, with the research of Anne MacGregor\nUniversity College London 2006, Solved: the mystery of the Mary Celeste (Andrea Sella's experiment)\nChemistry World 2026, on the experiment of Jack Rowbotham and Frank Mair, University of Manchester\nConan Doyle 1884, J. Habakuk Jephson's Statement, Cornhill Magazine\n\nMore cases, weighed: residualcontinuum.com",
+   "hashtags": "#MaryCeleste #GhostShip #History #Mystery #Ships #WeighItYourself",
+   "sources": ""
+  },
+  {
+   "order": 33,
    "id": "lf-egypt-tech",
    "kind": "long",
    "code": "LF.31",
@@ -5285,10 +5461,11 @@
    "hashtags": "#AncientEgypt #StoneVases #Serapeum #GreatPyramid #Archaeology #WeighItYourself",
    "sources": "",
    "teaser": "lf-egypt-tech-teaser",
-   "teaser_title": "Stone jars too perfect for hands? Egypt's lost machines, weighed"
+   "teaser_title": "Stone jars too perfect for hands? Egypt's lost machines, weighed",
+   "hold": true
   },
   {
-   "order": 33,
+   "order": 34,
    "id": "lf-green-sahara",
    "kind": "long",
    "code": "LF.33",
@@ -5305,24 +5482,25 @@
    "teaser_title": "Hippos in the Sahara? When the biggest hot desert was green"
   },
   {
-   "order": 34,
+   "order": 35,
    "id": "lf-malta-temples",
    "kind": "long",
    "code": "LF.34",
    "title": "The Temple Builders of Malta",
-   "yt_title": "Older Than the Pyramids: Who Built Malta's Stone Temples?",
+   "yt_title": "Older Than Stonehenge: Who Built Malta's Stone Temples?",
    "hook": "Who built this, and when?",
    "verdict": "Established",
    "series": "Underworlds",
-   "caption": "At dawn on the equinox, the rising sun shines straight through the doorway of Mnajdra, a stone temple on Malta built some five thousand years ago. Malta's temples are older than the pyramids of Giza. Who built them, how do we know when, and why did they stop?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
-   "description": "At dawn on the equinox, the rising sun shines straight through the doorway of Mnajdra, a stone temple on Malta built some five thousand years ago. Malta's temples are older than the pyramids of Giza. Who built them, how do we know when, and why did they stop?\n\nWe follow Ġgantija and the giantess Sansuna of Gozo's folklore, the radiocarbon revolution that re-dated the temples, the Ice Age and drowned-temple claims, the cart ruts, the hunter-gatherers who crossed to Malta 8,500 years ago, the Ħal Saflieni Hypogeum and the thousands laid to rest in it, the Oracle Room and what was really measured there, and the end of the temple culture. Verdict: Established, built by Malta's own farming people from about 3600 BCE. Ice Age temples and Ice Age cart ruts: Ruled out. A Hypogeum carved for its sound: Open question. 110 Hz brain effects and sound-pattern spirals: Awaiting evidence. Bronze Age newcomers who cremated their dead: Strong evidence. Why the temple culture ended: Open question.\n\nChapters\n0:00 Introduction\n0:33 A place of giants\n1:44 Older than the pyramids\n3:10 Temples under the sea?\n4:58 The city of the dead\n6:13 The room that sings\n7:55 The end of the temples\n9:10 The weighing\n\nSources\nRenfrew 1973, Before Civilization: The Radiocarbon Revolution and Prehistoric Europe (Jonathan Cape)\nRenfrew 1986, in Bonanno (ed.), Archaeology and Fertility Cult in the Ancient Mediterranean (B. R. Grüner)\nEvans 1971, The Prehistoric Antiquities of the Maltese Islands (Athlone Press)\nTrump 1966, Skorba (Society of Antiquaries of London)\nTrump 2002, Malta: Prehistory and Temples (Midsea Books)\nMcLaughlin et al. 2020, in French et al., Temple Landscapes (McDonald Institute), doi:10.17863/CAM.59611\nMalone et al. 2020, in Temple Places (McDonald Institute), doi:10.17863/CAM.62641\nStoddart et al. (eds) 2022, Temple People (McDonald Institute), doi:10.17863/CAM.91914\nGroucutt et al. 2022, Frontiers in Earth Science 9: 771683, doi:10.3389/feart.2021.771683\nAriano et al. 2022, Current Biology 32: 2668-2680, doi:10.1016/j.cub.2022.04.069\nScerri et al. 2025, Nature 641: 137-143, doi:10.1038/s41586-025-08780-y\nRossi et al. 2025, Earth Surface Processes and Landforms, doi:10.1002/esp.6061\nTill 2017, Antiquity 91: 74-89, doi:10.15184/aqy.2016.258\nWolfe, Swanson & Till 2020, J. Archaeol. Sci. Rep. 34: 102623, doi:10.1016/j.jasrep.2020.102623\nCook, Pajot & Leuchter 2008, Time and Mind 1: 95-104, doi:10.2752/175169608783489099\nDebertolis, Coimbra & Eneix 2015, Journal of Anthropology and Archaeology 3(1): 59-79\nMottershead, Pearson & Schaefer 2008, Antiquity 82: 1065-1079, doi:10.1017/S0003598X00097787\nMottershead 2007, Malta Archaeological Review 8\nGroucutt 2022, J. Archaeol. Sci. Rep. 41: 103287, doi:10.1016/j.jasrep.2021.103287\nFurlani et al. 2013, Quaternary International 288: 146-157, doi:10.1016/j.quaint.2012.02.038\nAzzopardi 2007, Malta Archaeological Review 8\nZammit 1910, first report on the Hal Saflieni Hypogeum (Malta)\nHancock 2002, Underworld: Flooded Kingdoms of the Ice Age (Michael Joseph)\nAncient Apocalypse, episode 3, Sirius Rising (Netflix, 2022)\nUNESCO World Heritage List, Hal Saflieni Hypogeum (1980); Heritage Malta, Mnajdra and Ħaġar Qim",
+   "caption": "At dawn on the equinox, the rising sun shines straight through the doorway of Mnajdra, a stone temple on Malta built some five thousand years ago. Its first temples began about 5,600 years ago, a thousand years before the date textbooks give the Great Pyramid. Who built them, how do we know when, and why did they stop?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+   "description": "At dawn on the equinox, the rising sun shines straight through the doorway of Mnajdra, a stone temple on Malta built some five thousand years ago. Its first temples began about 5,600 years ago, a thousand years before the date textbooks give the Great Pyramid. Who built them, how do we know when, and why did they stop?\n\nWe follow Ġgantija and the giantess Sansuna of Gozo's folklore, the radiocarbon revolution that re-dated the temples, the Ice Age and drowned-temple claims, the cart ruts, the hunter-gatherers who crossed to Malta 8,500 years ago, the Ħal Saflieni Hypogeum and the thousands laid to rest in it, the Oracle Room and what was really measured there, and the end of the temple culture. Verdict: Established, built by Malta's own farming people from about 3600 BCE. Ice Age temples and Ice Age cart ruts: Ruled out. A Hypogeum carved for its sound: Open question. 110 Hz brain effects and sound-pattern spirals: Awaiting evidence. Bronze Age newcomers who cremated their dead: Strong evidence. Why the temple culture ended: Open question.\n\nChapters\n0:00 Introduction\n0:33 A place of giants\n1:44 How old are they?\n3:10 Temples under the sea?\n4:58 The city of the dead\n6:13 The room that sings\n7:55 The end of the temples\n9:10 The weighing\n\nSources\nRenfrew 1973, Before Civilization: The Radiocarbon Revolution and Prehistoric Europe (Jonathan Cape)\nRenfrew 1986, in Bonanno (ed.), Archaeology and Fertility Cult in the Ancient Mediterranean (B. R. Grüner)\nEvans 1971, The Prehistoric Antiquities of the Maltese Islands (Athlone Press)\nTrump 1966, Skorba (Society of Antiquaries of London)\nTrump 2002, Malta: Prehistory and Temples (Midsea Books)\nMcLaughlin et al. 2020, in French et al., Temple Landscapes (McDonald Institute), doi:10.17863/CAM.59611\nMalone et al. 2020, in Temple Places (McDonald Institute), doi:10.17863/CAM.62641\nStoddart et al. (eds) 2022, Temple People (McDonald Institute), doi:10.17863/CAM.91914\nGroucutt et al. 2022, Frontiers in Earth Science 9: 771683, doi:10.3389/feart.2021.771683\nAriano et al. 2022, Current Biology 32: 2668-2680, doi:10.1016/j.cub.2022.04.069\nScerri et al. 2025, Nature 641: 137-143, doi:10.1038/s41586-025-08780-y\nRossi et al. 2025, Earth Surface Processes and Landforms, doi:10.1002/esp.6061\nTill 2017, Antiquity 91: 74-89, doi:10.15184/aqy.2016.258\nWolfe, Swanson & Till 2020, J. Archaeol. Sci. Rep. 34: 102623, doi:10.1016/j.jasrep.2020.102623\nCook, Pajot & Leuchter 2008, Time and Mind 1: 95-104, doi:10.2752/175169608783489099\nDebertolis, Coimbra & Eneix 2015, Journal of Anthropology and Archaeology 3(1): 59-79\nMottershead, Pearson & Schaefer 2008, Antiquity 82: 1065-1079, doi:10.1017/S0003598X00097787\nMottershead 2007, Malta Archaeological Review 8\nGroucutt 2022, J. Archaeol. Sci. Rep. 41: 103287, doi:10.1016/j.jasrep.2021.103287\nFurlani et al. 2013, Quaternary International 288: 146-157, doi:10.1016/j.quaint.2012.02.038\nAzzopardi 2007, Malta Archaeological Review 8\nZammit 1910, first report on the Hal Saflieni Hypogeum (Malta)\nHancock 2002, Underworld: Flooded Kingdoms of the Ice Age (Michael Joseph)\nAncient Apocalypse, episode 3, Sirius Rising (Netflix, 2022)\nUNESCO World Heritage List, Hal Saflieni Hypogeum (1980); Heritage Malta, Mnajdra and Ħaġar Qim",
    "hashtags": "#Malta #Megaliths #Ggantija #Hypogeum #Archaeology #Underworlds #WeighItYourself",
    "sources": "",
    "teaser": "lf-malta-temples-teaser",
-   "teaser_title": "Malta's stone temples: older than the pyramids of Giza?"
+   "teaser_title": "Malta's stone temples: older than the pyramids of Giza?",
+   "hold": true
   },
   {
-   "order": 35,
+   "order": 36,
    "id": "lf-carthage",
    "kind": "long",
    "code": "LF.35",
