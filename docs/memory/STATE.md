@@ -19,7 +19,7 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The studio: every hour Vercel Cron calls /api/studio?action=due; at each posting hour the next finished film from rc-render's films release goes to the connected networks, after the owner's yes in Approve each mode or on its own in Automatic mode (SETUP.md).
 - The films are rendered in the separate rc-render repo.
 - The redesign is live since 7 Dec 2026 (PR #4 merged).
-- Content update (in PR #8): 105 cases, 27 people, 24 wonders, 156 map pins; December 2026 findings on 27 older pages; four new pages (Alexander's tomb, the Stone Hills, poison arrows, Sak Tahn Waax); 55 daily posts, 54 of them checked against their source; 20 corrections logged.
+- Content update (in PR #8): 105 cases, 27 people, 24 wonders, 156 map pins; December 2026 findings on 27 older pages; four new pages (Alexander's tomb, the Stone Hills, poison arrows, Sak Tahn Waax); 56 daily posts, each checked against its source; 20 corrections logged.
 - Story bodies live in t/*.html. A new case also needs, in index.html: the structured-data list, tpl-map (with a new v), card, chip counts, map pin, planet row, gd-data and thread counts; plus api/cases.json and api/kb.json.
 - The rule on faith (D40, 23 Dec 2026) is applied to the site, the queue and every AI writer (api/_faith.js).
 - Pages for search and sharing (22 Dec 2026, D30): api/page.js gives every story, room, daily post and film its own address, picture and sitemap entry; paths.js adds Share, the film and the follow links inside the guide. How it works: README.md, "Every story has a page of its own".
