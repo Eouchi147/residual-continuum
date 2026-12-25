@@ -139,17 +139,22 @@ export const DEFAULT_DIALS = {
   /* the long films (16:9 deep dives) and their vertical teasers: on these UTC
      weekdays (0 = Sunday) at this UTC hour the next long film goes to YouTube
      and Facebook; on the next run its teaser goes to YouTube Shorts,
-     Instagram and TikTok, linking to it */
-  long: { on: true, days: [1, 3, 6], hour: 18 },
+     Instagram and TikTok, linking to it. The teasers are off since 23 Dec 2026:
+     viewers swipe them away (docs/memory/DECISIONS.md, D50); the chapter clips
+     do that job */
+  long: { on: true, days: [1, 3, 6], hour: 18, teaser: false },
+  /* catching up (api/_reach.js): at these UTC hours one film that already went
+     out somewhere goes to the networks that missed it, the most watched first */
+  catchup: { on: true, hours: [1, 17] },
 };
 export async function dials() {
   let d = {};
   if (kvReady()) { try { d = (await kget(K.dials)) || {}; } catch { } }
-  return { ...DEFAULT_DIALS, ...d, nets: { ...DEFAULT_DIALS.nets, ...(d.nets || {}) }, long: { ...DEFAULT_DIALS.long, ...(d.long || {}) } };
+  return { ...DEFAULT_DIALS, ...d, nets: { ...DEFAULT_DIALS.nets, ...(d.nets || {}) }, long: { ...DEFAULT_DIALS.long, ...(d.long || {}) }, catchup: { ...DEFAULT_DIALS.catchup, ...(d.catchup || {}) } };
 }
 export async function setDials(patch) {
   const cur = await dials();
-  const next = { ...cur, ...patch, nets: { ...cur.nets, ...((patch && patch.nets) || {}) }, long: { ...cur.long, ...((patch && patch.long) || {}) } };
+  const next = { ...cur, ...patch, nets: { ...cur.nets, ...((patch && patch.nets) || {}) }, long: { ...cur.long, ...((patch && patch.long) || {}) }, catchup: { ...cur.catchup, ...((patch && patch.catchup) || {}) } };
   if (!["off", "approve", "auto"].includes(next.mode)) throw new Error("mode must be off, approve or auto");
   if (!["propose", "act"].includes(next.ai)) throw new Error("ai must be propose or act");
   next.slots = [...new Set((next.slots || []).map(Number).filter(h => Number.isInteger(h) && h >= 0 && h <= 23))].sort((a, b) => a - b).slice(0, 6);
@@ -158,6 +163,9 @@ export async function setDials(patch) {
   next.long.days = [...new Set((next.long.days || []).map(Number).filter(x => Number.isInteger(x) && x >= 0 && x <= 6))].sort();
   next.long.hour = Number(next.long.hour);
   if (!Number.isInteger(next.long.hour) || next.long.hour < 0 || next.long.hour > 23) throw new Error("the long films' hour must be 0 to 23 (UTC)");
+  next.long.teaser = !!next.long.teaser;
+  next.catchup.on = !!next.catchup.on;
+  next.catchup.hours = [...new Set((next.catchup.hours || []).map(Number).filter(h => Number.isInteger(h) && h >= 0 && h <= 23))].sort((a, b) => a - b).slice(0, 4);
   await kset(K.dials, next);
   return next;
 }
@@ -236,8 +244,13 @@ export async function farmRuns() {
   return out;
 }
 
-/* The next film: pinned ones first, then the plan's order, skipping what has
-   gone out, what is held back and what the farm has not finished. */
+/* A ledger film sums up a series. Nobody who meets it in a feed has seen the
+   series, so ledgers draw almost no views and go last. */
+export const isLedger = f => /(^|-)ledger(-|$)/.test(String((f && f.id) || ""));
+
+/* The next film: pinned ones first, then the plan's order with the ledgers
+   last, skipping what has gone out, what is held back (in the console, or by
+   "hold" in the plan) and what the farm has not finished. */
 export async function nextFilms(n = 10, opts = {}) {
   const av = opts.avail || await available();
   let done = [], skip = [], pins = [];
@@ -245,10 +258,11 @@ export async function nextFilms(n = 10, opts = {}) {
     try { [done, skip, pins] = await kv([["SMEMBERS", K.done], ["SMEMBERS", K.skip], ["LRANGE", K.pins, "0", "-1"]]); } catch { }
   }
   const D = new Set(done || []), S = new Set(skip || []), taken = new Set(opts.taken || []);
-  const ok = f => f && !f.retired && !D.has(f.id) && !S.has(f.id) && !taken.has(f.id) && (opts.any || av.films[f.id]);
+  const ok = f => f && !f.retired && !f.hold && !D.has(f.id) && !S.has(f.id) && !taken.has(f.id) && (opts.any || av.films[f.id]);
   const out = [];
   for (const id of pins || []) { const f = film(id); if (ok(f) && !out.includes(f)) out.push(f); }
-  for (const f of plan().films) { if (out.length >= n) break; if (ok(f) && !out.includes(f)) out.push(f); }
+  const line = [...plan().films.filter(f => !isLedger(f)), ...plan().films.filter(isLedger)];
+  for (const f of line) { if (out.length >= n) break; if (ok(f) && !out.includes(f)) out.push(f); }
   return out.slice(0, n);
 }
 
@@ -268,6 +282,9 @@ export function baseText(f) {
   const cap = String(f.caption || "").trim();
   return cap;
 }
+/* Words the AI wrote with a blank left in them ("[YouTube link]") went out as
+   they were in autumn 2026: such words are dropped and the plan's are used. */
+const usable = s => /\[[^\]]*\b(link|url|handle|title|insert)\b[^\]]*\]/i.test(String(s || "")) ? "" : s;
 /* Each network gets its own words. The plan's caption already carries the
    verdict; the sources and the link are added where a network can hold them. */
 /* A film's own address: its story when the site has one, else its own page (api/page.js, /v/<code>).
@@ -279,6 +296,7 @@ const ownSite = (s, f) => { const c = codeOf(f); return String(s).replace(/\bres
 const FROM = { youtube: "yt", facebook: "fb", threads: "threads", bluesky: "bluesky", pinterest: "pinterest" };
 
 export function shape(f, net, custom) {
+  custom = usable(custom);
   if (f && (f.kind === "long" || f.kind === "teaser" || f.kind === "clip")) return shapeLong(f, net, custom);
   const link = pageOf(f, FROM[net]);
   const tags = tagsOf(f);

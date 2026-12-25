@@ -204,6 +204,7 @@ async function longDue(d, date, hour, now, ctx, out) {
     out.long = r && d.mode === "auto" ? await sendRecord(r, { began: Date.now(), budget: ctx.left() - 20e3 }) : r;
     return;
   }
+  if (!L.teaser) return;
   if (["queued", "sending", "pending"].includes(rec.status) || (await readSlot(date, tk))) return;
   if (ctx.left() < 90e3 || !(await claim(date, tk))) return;
   const t = await openTeaser(date, tk, rec.film);
@@ -253,6 +254,10 @@ export async function runDue(opts = {}) {
       else out.slot = rec;
     }
     try { await longDue(d, date, hour, now, ctx, out); } catch (e) { out.longError = errText(e); await log("failed", { note: "long films: " + errText(e) }); }
+  }
+  if (d.mode !== "off" && (!d.start || date >= d.start)) {
+    try { const R = await import("./_reach.js"); out.catchup = await R.catchUp(d, date, hour, ctx, { claim, readSlot, writeSlot, compose, sendRecord }); }
+    catch (e) { out.catchupError = errText(e); await log("failed", { note: "catching up: " + errText(e) }); }
   }
   if (ctx.left() > 90e3) out.healed = await heal(ctx);
   /* The Explorer's heartbeat: it reads the numbers every six hours and thinks once a day */

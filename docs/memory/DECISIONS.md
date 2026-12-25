@@ -37,6 +37,16 @@ Standing rule from the owner: nothing Residual Continuum publishes may contradic
 - studio/plan.json: 9 old films whose spoken words break the rule moved to `retired` with `hold: true`. The names ending in -v2 are the corrected versions to come.
 Points where Muslim scholars differ are the owner's to decide and were not touched.
 
+## D50 · 23 Dec 2026 · The poster works for reach: catch-up on, teasers off, ledgers last
+The owner asked for as many views as possible. Read that day in YouTube Studio (1 Oct to 22 Dec) and on the Instagram profile (all 130 reels):
+- Instagram: 57,151 views from 130 reels. YouTube: 23,674 views. Instagram had posted nothing since 2 Dec.
+- The roughly 30-second teasers of the long films: 12 of them in YouTube's top 50, a median 25% stayed to watch. The other 35 Shorts in the top 50: median 67%. On Instagram none of about 30 teasers reached 1,000 views; 29 of about 98 other films did.
+- Ledger films on Instagram: 9 to 14 views each.
+So: teasers stop (long.teaser false; the chapter clips stay, they hold viewers), ledgers go to the end of the queue, and a film one network missed is sent there later (api/_reach.js). Instagram covers are taken at 2 seconds, because the films open on an empty or black frame. AI captions with an unfilled "[YouTube link]" are dropped. The pace of new films and the posting hours did not change.
+
+## D51 · 23 Dec 2026 · TikTok goes through Zernio
+The owner chose Zernio's free plan over Buffer, Upload-Post and leaving TikTok out. Reason: TikTok keeps posts from our own unaudited app private, and its rules exclude tools that only serve their owner's accounts; Zernio's documentation says videos go out public, with no monthly limit. Built in api/_zernio.js behind the TikTok panel that already existed. It posts nothing until the owner has added the key, pressed Connect and saved the choices for scheduled posts. Posts carry TikTok's AI label (AI voices; TikTok says the label does not affect distribution). Tested only against a simulated Zernio.
+
 ## D10 · 7 Dec 2026 · Speed and accessibility pass
 The 1,700-entry bibliography moved to t/sources.html and loads when the method room opens, on search focus, or from a #bib- reference link (which used to route to Home by mistake). Google Fonts load without blocking first paint. /t/ chunks get a one-year immutable cache (URLs are versioned). Throttled phone test (4x CPU, 1.6 Mbps, 150 ms, brotli): first paint 840 to 592 ms, DOM ready 5.15 to 4.57 s, initial transfer 659 to 585 KB, DOM nodes 46.5k to 41.2k. Accessibility: verdict pills take their colour from the surface (were unreadable on dark story stages in light theme), light-theme gold buttons and small gold labels now pass 4.5:1, skip link focuses the room heading instead of routing to Home, #main is the main landmark, two accessible names now match their visible text. axe-core finds no WCAG A/AA violations on 16 rooms. Next big speed step, not done: split the heaviest rooms (earth, atlas, faiths, reads, map) into on-demand files; that changes how room scripts start, so it needs its own pass.
 

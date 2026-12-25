@@ -72,6 +72,10 @@ The earlier console also showed the AI's journal, playbook, experiments, trend r
 
 Every hour Vercel Cron calls `/api/studio?action=due`. At each posting hour (UTC, set in the console) the next film is chosen: films you pinned first, then the plan's order, among the films the render farm (`Eouchi147/rc-render`, release `films`) has finished. In **Ask me first** mode the post waits for your yes in the console; in **Automatic** it goes to every connected network on its own. A network still processing a video is finished on the next run, never uploaded twice. A film already on a network is never sent there again.
 
+**Catching up.** A film counts as done once one network has it, so a network that was down used to miss it for good. Twice a day (`catchup.hours`, 01:00 and 17:00 UTC unless changed) `api/_reach.js` takes one film that already went out somewhere and sends it to those of Instagram, Facebook and YouTube that lack it, the most watched first. In Approve each mode it waits for your yes like any other post. A film with `"hold": true` in `studio/plan.json` is never picked, here or in the main queue. The short teasers of the long films are off (`long.teaser`), and the ledger films go last (DECISIONS, D50).
+
+**TikTok** goes through Zernio (`api/_zernio.js`), because TikTok keeps posts from an unaudited app private and does not audit tools that only serve their owner. To turn it on: (1) sign up at zernio.com and connect the TikTok account there; (2) make an API key in Zernio and put it in Vercel as `ZERNIO_API_KEY` (Production), then redeploy; (3) in the console, Networks, TikTok, press Connect; (4) open any film, and in its TikTok panel choose who can watch and what viewers may do, then press "Use these choices for scheduled TikTok posts". Nothing is posted before step 4. From then on each new film goes to TikTok too, and catching up sends it the older ones. To stop, switch TikTok off in the console. Posts carry TikTok's AI label, because the narrators are AI voices. If Zernio holds several TikTok accounts, name ours in `ZERNIO_TIKTOK`.
+
 ## What you set up once (Vercel → residual-continuum → Settings)
 
 | What | Where |
@@ -88,7 +92,7 @@ Every hour Vercel Cron calls `/api/studio?action=due`. At each posting hour (UTC
 | Facebook + Instagram | `META_APP_ID`, `META_APP_SECRET` | Meta app with Facebook Login; NOOR's app works. Add the redirect URI. Instagram must be a professional account linked to the Residual Continuum Page. |
 | Threads | `THREADS_APP_ID`, `THREADS_APP_SECRET` | the Threads use case of a Meta app |
 | X | `X_CLIENT_ID`, `X_CLIENT_SECRET` | developer.x.com app, OAuth 2.0, Web App, read and write |
-| TikTok | `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET` | developers.tiktok.com app with Login Kit and the Content Posting API; posts stay private until TikTok audits the app |
+| TikTok | `ZERNIO_API_KEY` | an account at zernio.com with our TikTok connected (free for two accounts); see "TikTok" below. `TIKTOK_CLIENT_KEY` and `TIKTOK_CLIENT_SECRET` still work without it, but TikTok keeps those posts private until it audits the app |
 | Pinterest | `PINTEREST_APP_ID`, `PINTEREST_APP_SECRET` | developers.pinterest.com app; video pins need Standard access |
 | Bluesky | none | an app password, typed into the console |
 
