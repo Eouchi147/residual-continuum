@@ -30,3 +30,4 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The fix on a second day, and on a day when the feeds hold nothing new: one live run is one data point; the offline tests cover both cases.
 
 - 21 Dec 2026: the Facebook fix for films over 90 seconds is live since 25 Dec (PR #7) (OPEN.md, items 4 to 7).
+- 21 Dec 2026: engraved plates and off-centre layouts (D50) are on branch claude/project-thread-7qc4zf, waiting for the owner's review. To redraw a plate: python3 tools/plates.py <name>, then raise V in plates.js and ?v= in index.html and watch.html.
