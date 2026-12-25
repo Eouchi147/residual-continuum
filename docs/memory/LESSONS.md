@@ -12,4 +12,6 @@ L3 · undated (AUDIT.md) · Removing old code with a non-greedy regex stopped at
 
 L4 · 17 Nov 2026 · The duplicate check read a field the writer never stored: index entries carry source as the outlet's name, the check reads source.url, so it never fired and 26 of 48 posts repeated a link. Rule: test a guard against the stored data, not against the shape the writer meant. Source: api/draft.js as it stood before PR #2 (lines 339 and 374), blog/index.json.
 
+L5 · 21 Dec 2026 · The Facebook poster chose between Reels (3 to 90 seconds) and a Page video by reading f.dur, but studio/plan.json carries dur for the 168 chapter clips only. All 145 main Shorts run 104 to 272 seconds (measured from the release files), so each was sent to the Reels endpoint, which does not take them. Rule: when a guard reads a field, check that every kind of record has it; measure the file when it does not. Source: api/_nets.js, studio/plan.json.
+
 L40 · 23 Dec 2026 · The first list of lines about human descent named 12 places; reading every row found about 60 more ("including us", "our family", "your arm is a remodelled fin"). Rule: when a standing rule arrives, search for the idea in every wording, page by page, before saying how many lines break it.

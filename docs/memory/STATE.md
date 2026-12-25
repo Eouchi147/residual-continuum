@@ -28,3 +28,4 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The fix on a second day, and on a day when the feeds hold nothing new: one live run is one data point; the offline tests cover both cases.
 
 - 7 Dec 2026: third redesign pass (detail sweep, D8) pushed to PR #4; all 31 views checked, no script errors.
+- 21 Dec 2026: the Facebook fix for films over 90 seconds is on branch claude/project-thread-awzkbl, waiting for review (OPEN.md, items 4 to 7).

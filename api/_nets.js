@@ -77,6 +77,22 @@ async function readPiece(id, a, b, state) {
   throw new Error("the film could not be read from the render farm");
 }
 
+/* How long a film runs, in seconds. The plan carries a length for the chapter
+   clips only, so for every other film it is read from the file itself (the mvhd
+   box, at the head of the mp4). null when it cannot be read. */
+export function mp4Seconds(buf) {
+  const i = buf.indexOf("mvhd", 0, "latin1");
+  if (i < 4 || i + 36 > buf.length) return null;
+  const v1 = buf[i + 4] === 1;
+  const scale = buf.readUInt32BE(i + (v1 ? 24 : 16));
+  const ticks = v1 ? Number(buf.readBigUInt64BE(i + 28)) : buf.readUInt32BE(i + 20);
+  return scale && ticks ? ticks / scale : null;
+}
+async function filmSeconds(f) {
+  if (Number(f.dur) > 0) return Number(f.dur);
+  try { return mp4Seconds(await readPiece(f.id, 0, 65535, {})); } catch { return null; }
+}
+
 /* ================================================================ YouTube */
 const G_TOKEN = "https://oauth2.googleapis.com/token";
 const gid = () => env("GOOGLE_CLIENT_ID") || env("YT_CLIENT_ID");
@@ -200,22 +216,68 @@ const GRAPH = "https://graph.facebook.com/v21.0";
 const META_SCOPE = "pages_show_list,pages_read_engagement,pages_read_user_content,pages_manage_engagement,pages_manage_posts,instagram_basic,instagram_content_publish,instagram_manage_comments,business_management,read_insights,instagram_manage_insights";
 const metaReady = () => !!(env("META_APP_ID") && env("META_APP_SECRET"));
 const META_CONFIG = () => env("META_CONFIG_ID") || "2346928819444598";
+/* The token for the Page and its Instagram account. META_SYSTEM_TOKEN, when it
+   is set in Vercel, wins: a system user's token belongs to the business and
+   not to a person, has no end date, and survives a changed password or a lost
+   Facebook profile. Without it, or if Meta refuses it, the token won by the
+   console's Connect button is used. */
+const wantedPage = pages => {
+  const want = (env("FB_PAGE_NAME") || "Residual Continuum").toLowerCase();
+  return pages.find(p => env("FB_PAGE_ID") ? p.id === env("FB_PAGE_ID") : String(p.name).toLowerCase() === want) || null;
+};
+const metaPages = user => jfetch(GRAPH + "/me/accounts?fields=id,name,access_token,instagram_business_account{id,username}&limit=100", { headers: { authorization: "Bearer " + user } });
+let SYS = null;                                           // {at, facebook, instagram, error}, kept ten minutes
+async function systemToks() {
+  const sys = env("META_SYSTEM_TOKEN"); if (!sys) return {};
+  if (SYS && Date.now() - SYS.at < 600e3 && !SYS.error) return SYS;
+  const out = { at: Date.now() };
+  try {
+    const pg = await metaPages(sys);
+    const page = wantedPage((pg.j && pg.j.data) || []);
+    if (!pg.ok) out.error = said(pg.j, pg.t, "http " + pg.r.status);
+    else if (!page || !page.access_token) out.error = "the system user cannot see the Page: give it full control of the Page in Meta Business settings";
+    else {
+      out.facebook = { pageId: page.id, token: page.access_token, who: page.name, system: true };
+      const ig = page.instagram_business_account;
+      if (ig && ig.id) out.instagram = { igId: ig.id, token: page.access_token, who: "@" + (ig.username || ""), system: true };
+    }
+  } catch (e) { out.error = errText(e); }
+  return (SYS = out);
+}
+async function metaTok(net) { return (await systemToks())[net] || await getTok(net); }
+/* what Meta says of a token: {ok, error, expires, dataExpires}; 0 = never */
+async function metaDebug(token) {
+  const { r, j, t } = await jfetch(GRAPH + "/debug_token?" + form({ input_token: token }), { headers: { authorization: "Bearer " + env("META_APP_ID") + "|" + env("META_APP_SECRET") } });
+  const d = j && j.data; if (!r.ok || !d) return { ok: false, unknown: true, error: said(j, t, "http " + r.status) };
+  const day = s => s ? new Date(s * 1000).toISOString().slice(0, 10) : 0;
+  return { ok: !!d.is_valid, error: d.is_valid ? "" : said(d, "", "the token is no longer valid"), expires: day(d.expires_at), dataExpires: day(d.data_access_expires_at) };
+}
 async function metaExchange(code, net) {
   const a = await jfetch(GRAPH + "/oauth/access_token?" + form({ client_id: env("META_APP_ID"), client_secret: env("META_APP_SECRET"), redirect_uri: cb(net), code }));
   if (!a.ok || !a.j || !a.j.access_token) return { ok: false, error: said(a.j, a.t, "http " + a.r.status) };
   const l = await jfetch(GRAPH + "/oauth/access_token?" + form({ grant_type: "fb_exchange_token", client_id: env("META_APP_ID"), client_secret: env("META_APP_SECRET"), fb_exchange_token: a.j.access_token }));
   const user = (l.j && l.j.access_token) || a.j.access_token;
   /* a page token minted from a long-lived user token does not expire */
-  const pg = await jfetch(GRAPH + "/me/accounts?fields=id,name,access_token,instagram_business_account{id,username}&limit=100", { headers: { authorization: "Bearer " + user } });
+  const pg = await metaPages(user);
   const pages = (pg.j && pg.j.data) || [];
-  const want = (env("FB_PAGE_NAME") || "Residual Continuum").toLowerCase();
-  const page = pages.find(p => env("FB_PAGE_ID") ? p.id === env("FB_PAGE_ID") : String(p.name).toLowerCase() === want) || null;
+  const page = wantedPage(pages);
   if (!page) return { ok: false, error: "no Facebook Page named \"" + (env("FB_PAGE_NAME") || "Residual Continuum") + "\" was shared with the app (pages seen: " + pages.map(p => p.name).join(", ") + ")" };
+  /* a token with an end date would stop the posting without a word: refuse it */
+  const dbg = await metaDebug(page.access_token);
+  if (dbg.ok && dbg.expires) return { ok: false, error: "Meta gave a token that ends on " + dbg.expires + "; press Connect again" + (l.ok ? "" : " (the long-lived token was refused: " + said(l.j, l.t, "http " + l.r.status) + ")") };
   await putTok("facebook", { pageId: page.id, token: page.access_token, who: page.name });
   const ig = page.instagram_business_account;
   if (ig && ig.id) await putTok("instagram", { igId: ig.id, token: page.access_token, who: "@" + (ig.username || "") });
   return { ok: true, who: page.name + (ig && ig.id ? " + Instagram @" + ig.username : " (no Instagram professional account is linked to this Page yet)") };
 }
+/* the reason Facebook gives, from whichever phase failed */
+const fbWhy = st => {
+  for (const k of ["uploading_phase", "processing_phase", "publishing_phase"]) {
+    const p = (st && st[k]) || {}, e = p.error || (Array.isArray(p.errors) && p.errors[0]);
+    if (e) return clip(String(e.message || e.code || e), 160);
+  }
+  return "";
+};
 async function fbStatus(videoId, tok, tries = 1) {
   let last = { ok: false, pending: { fb: videoId } };
   for (let i = 0; i < tries; i++) {
@@ -225,7 +287,7 @@ async function fbStatus(videoId, tok, tries = 1) {
     const ph = String((j.status && j.status.video_status) || "").toLowerCase();
     const url = j.permalink_url ? (/^https?:/.test(j.permalink_url) ? j.permalink_url : "https://www.facebook.com" + j.permalink_url) : "";
     if (ph === "ready" || (j.published === true && ph !== "error" && ph !== "processing")) return { ok: true, id: videoId, url };
-    if (ph === "error") return { ok: false, error: "Facebook could not process the reel" };
+    if (["error", "upload_failed", "expired"].includes(ph)) return { ok: false, error: "Facebook could not process the video (" + (fbWhy(j.status) || ph) + ")" };
     last = { ok: false, pending: { fb: videoId }, note: "Facebook is processing the reel" };
   }
   return last;
@@ -239,10 +301,12 @@ const facebook = {
     ...(META_CONFIG() ? { config_id: META_CONFIG() } : { scope: META_SCOPE }) }),
   exchange: code => metaExchange(code, "facebook"),
   async send(f, w, ctx) {
-    const t = await getTok("facebook"); if (!t) return { ok: false, skipped: "Facebook is not connected" };
-    /* Reels through the API take 3 to 90 seconds: a longer vertical film (a
-       chapter clip) goes up as a Page video, which Facebook shows as a reel */
-    if (f.kind === "long" || Number(f.dur) > 88) return fbLong(f, w, t, ctx, null);
+    const t = await metaTok("facebook"); if (!t) return { ok: false, skipped: "Facebook is not connected" };
+    /* Reels through the API take 3 to 90 seconds. A longer vertical film goes up
+       as a Page video, and so does one whose length could not be read: that
+       route has no such limit. Every main Short runs past 90 seconds. */
+    const secs = f.kind === "long" ? null : await filmSeconds(f);
+    if (!secs || secs > 88) return fbLong(f, w, t, ctx, null);
     const st = await jfetch(`${GRAPH}/${t.pageId}/video_reels`, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + t.token }, body: JSON.stringify({ upload_phase: "start" }) });
     if (!st.ok || !st.j || !st.j.video_id || !st.j.upload_url) return { ok: false, error: "Facebook start: " + said(st.j, st.t, "http " + st.r.status) };
     const up = await jfetch(st.j.upload_url, { method: "POST", headers: { authorization: "OAuth " + t.token, file_url: doorUrl(f.id) } });
@@ -253,7 +317,7 @@ const facebook = {
     return fbStatus(st.j.video_id, t.token, 3);
   },
   async finish(p, ctx, rec) {
-    const t = await getTok("facebook"); if (!t) return { ok: false, error: "Facebook is not connected" };
+    const t = await metaTok("facebook"); if (!t) return { ok: false, error: "Facebook is not connected" };
     if (p && p.fbv) {
       const { film } = await import("./_studio.js");
       const f = film(rec && rec.film); if (!f) return { ok: false, error: "the film left the plan" };
@@ -308,43 +372,49 @@ async function igPublish(t, cid) {
   }
   return { ok: false, pending: { ig: cid }, note: "Instagram is still processing the reel" };
 }
+/* code: Instagram's state for the reel ("" when it did not answer); why: its own words */
 async function igStatus(t, cid) {
-  const s = await jfetch(`${GRAPH}/${cid}?fields=status_code`, { headers: { authorization: "Bearer " + t.token } });
-  return (s.j && s.j.status_code) || "";
+  const s = await jfetch(`${GRAPH}/${cid}?fields=status_code,status`, { headers: { authorization: "Bearer " + t.token } });
+  const code = (s.j && s.j.status_code) || "";
+  return { code, why: code ? clip(String(s.j.status || ""), 160) : said(s.j, s.t, "http " + s.r.status) };
 }
+const igFailed = s => ({ ok: false, error: "Instagram could not process the video (" + s.code + (s.why ? ": " + s.why : "") + ")" });
+const IG_MAX = 300e6;                                     // Instagram's limit for a reel's file
 const instagram = {
   label: "Instagram Reels", kind: "oauth", vars: ["META_APP_ID", "META_APP_SECRET"], via: "facebook",
   ready: metaReady,
   connectUrl: st => facebook.connectUrl(st).replace(encodeURIComponent(cb("facebook")), encodeURIComponent(cb("instagram"))),
   exchange: code => metaExchange(code, "instagram"),
   async send(f, w, ctx) {
-    const t = await getTok("instagram"); if (!t) return { ok: false, skipped: "Instagram is not connected (connect Facebook with an Instagram professional account linked to the Page)" };
+    const t = await metaTok("instagram"); if (!t) return { ok: false, skipped: "Instagram is not connected (connect Facebook with an Instagram professional account linked to the Page)" };
+    let size = 0; try { size = await filmSize(f.id); } catch { }
+    if (size > IG_MAX) return { ok: false, fatal: true, error: "the film is " + Math.round(size / 1e6) + " MB and Instagram takes 300 MB at most: it needs a smaller render" };
     const c = await jfetch(`${GRAPH}/${t.igId}/media`, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + t.token },
       body: JSON.stringify({ media_type: "REELS", video_url: doorUrl(f.id), caption: w.text, share_to_feed: true }) });
     if (!c.ok || !c.j || !c.j.id) return { ok: false, error: "Instagram container: " + said(c.j, c.t, "http " + c.r.status) };
     const cid = c.j.id, t0 = Date.now();
     while (Date.now() - t0 < 45e3 && (!ctx || ctx.left() > 25e3)) {
       await sleep(3000);
-      const code = await igStatus(t, cid);
-      if (code === "FINISHED") return igPublish(t, cid);
-      if (code === "ERROR" || code === "EXPIRED") return { ok: false, error: "Instagram could not process the video (" + code + ")" };
+      const s = await igStatus(t, cid);
+      if (s.code === "FINISHED") return igPublish(t, cid);
+      if (s.code === "ERROR" || s.code === "EXPIRED") return igFailed(s);
     }
     return { ok: false, pending: { ig: cid }, note: "Instagram is still processing; it is published on the next run" };
   },
   async finish(p) {
-    const t = await getTok("instagram"); if (!t) return { ok: false, error: "Instagram is not connected" };
-    const cid = p.ig || p; const code = await igStatus(t, cid);
-    if (code === "PUBLISHED") return { ok: true, id: cid };
-    if (code === "FINISHED") return igPublish(t, cid);
-    if (code === "ERROR" || code === "EXPIRED") return { ok: false, error: "Instagram could not process the video (" + code + ")" };
-    return { ok: false, pending: p };
+    const t = await metaTok("instagram"); if (!t) return { ok: false, error: "Instagram is not connected" };
+    const cid = p.ig || p; const s = await igStatus(t, cid);
+    if (s.code === "PUBLISHED") return { ok: true, id: cid };
+    if (s.code === "FINISHED") return igPublish(t, cid);
+    if (s.code === "ERROR" || s.code === "EXPIRED") return igFailed(s);
+    return s.code ? { ok: false, pending: p } : { ok: false, pending: p, note: "Instagram did not give the reel's state: " + s.why };
   },
 };
 
 /* An end-to-end test of the long-film upload to Facebook that publishes
    nothing: the film goes up unpublished, is checked, then deleted. */
 export async function probeFbLong(id) {
-  const t = await getTok("facebook"); if (!t) return { ok: false, error: "Facebook is not connected" };
+  const t = await metaTok("facebook"); if (!t) return { ok: false, error: "Facebook is not connected" };
   const t0 = Date.now();
   const r = await fbLong({ id, kind: "long" }, { title: "Studio upload test (deleted)", text: "Studio upload test", unpublished: true }, t, { left: () => 240e3 - (Date.now() - t0) }, null);
   const vid = r.id || (r.pending && (r.pending.fb || (r.pending.fbv && r.pending.fbv.vid)));
@@ -755,9 +825,28 @@ export const callbackUrl = cb;
 
 /* what the console shows for a network: never a token */
 export async function netStatus(net) {
-  const n = NETWORKS[net]; const t = await getTok(net);
+  const n = NETWORKS[net]; const t = await (net === "facebook" || net === "instagram" ? metaTok(net) : getTok(net));
   return { net, label: n.label, kind: n.kind, ready: n.ready(), vars: n.vars, fields: n.fields || null, via: n.via || null,
            connected: !!t, who: (t && t.who) || "", since: (t && t.savedAt) || "", callback: n.kind === "oauth" ? cb(net) : "" };
+}
+
+/* Is each connected network's access alive? Asked every hour by the poster.
+   Asking also renews what can be renewed (YouTube, TikTok, X), so a network
+   that is switched off for a while does not lose its access. Never a token. */
+export async function checkAccess() {
+  const out = {};
+  const one = async (net, fn) => { try { out[net] = await fn(); } catch (e) { out[net] = { ok: false, unknown: true, error: errText(e) }; } };
+  const meta = {};
+  for (const net of ["facebook", "instagram"]) await one(net, async () => {
+    const t = await metaTok(net); if (!t) return { off: true };
+    const d = meta[t.token] || (meta[t.token] = await metaDebug(t.token));
+    return { ...d, by: t.system ? "system user" : "a person's sign-in", since: t.savedAt || "", ...(SYS && SYS.error ? { system: SYS.error } : {}) };
+  });
+  for (const [net, fn] of [["youtube", ytAccess], ["tiktok", ttAccess], ["x", xAccess]]) await one(net, async () => {
+    if (!(await getTok(net))) return { off: true };
+    const a = await fn(); return { ok: !!a.ok, error: a.error || "" };
+  });
+  return out;
 }
 
 /* ------------------------------------------------ The Explorer's senses
@@ -771,18 +860,18 @@ export async function ytGet(path) {
 /* Engage: a reply under a comment on OUR OWN Page post (pages_manage_engagement) or OUR OWN Instagram
    media (instagram_manage_comments), and nowhere else. Returns the new comment's id, never a token. */
 export async function metaReply(net, commentId, message) {
-  const tk = await getTok(net); if (!tk) return { ok: false, error: net + " is not connected" };
+  const tk = await metaTok(net); if (!tk) return { ok: false, error: net + " is not connected" };
   if (!/^[0-9_]+$/.test(String(commentId))) return { ok: false, error: "not a comment id" };
   const path = net === "instagram" ? "/" + commentId + "/replies" : "/" + commentId + "/comments";
   const { r, j, t } = await jfetch(GRAPH + path, { method: "POST", headers: { authorization: "Bearer " + tk.token, "content-type": "application/x-www-form-urlencoded" }, body: form({ message }) });
   return r.ok && j && j.id ? { ok: true, id: String(j.id) } : { ok: false, error: said(j, t, "http " + r.status) };
 }
 export async function metaIds() {
-  const f = await getTok("facebook"), i = await getTok("instagram");
+  const f = await metaTok("facebook"), i = await metaTok("instagram");
   return { pageId: (f && f.pageId) || "", igId: (i && i.igId) || "", ig: (i && i.who) || "" };
 }
 export async function metaGet(net, path) {
-  const tk = await getTok(net); if (!tk) return { ok: false, error: net + " is not connected" };
+  const tk = await metaTok(net); if (!tk) return { ok: false, error: net + " is not connected" };
   const me = net === "instagram" ? tk.igId : tk.pageId;
   const { r, j, t } = await jfetch(GRAPH + "/" + String(path).replace("{me}", me), { headers: { authorization: "Bearer " + tk.token } });
   return r.ok && j && !j.error ? { ok: true, j } : { ok: false, error: said(j, t, "http " + r.status) };
