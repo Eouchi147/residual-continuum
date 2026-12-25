@@ -12,12 +12,13 @@
 --------------------------------------------------------------------------- */
 import { kv, K, kget, plan, available, getTok, isLedger, log } from "./_studio.js";
 import { zReady } from "./_zernio.js";
-import { TT_STANDING } from "./_nets.js";
+import { TT_STANDING, netStatus } from "./_nets.js";
 
 /* X is left out: its API is paid per post. TikTok joins once it goes through Zernio and the owner has saved
    his choices for scheduled posts: every older film is new there. */
 const NETS = ["instagram", "facebook", "youtube", "tiktok"];
-const open = async n => { const t = await getTok(n); return !!t && (n !== "tiktok" || (t.via === "zernio" && zReady() && !!(await kget(TT_STANDING)))); };
+const open = async n => (await netStatus(n)).connected &&
+  (n !== "tiktok" || (zReady() && ((await getTok(n)) || {}).via === "zernio" && !!(await kget(TT_STANDING))));
 const REST_DAYS = 10;                                   // a film that failed to catch up is not picked again before this
 const hh = h => String(h).padStart(2, "0");
 
