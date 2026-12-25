@@ -72,6 +72,15 @@ Every hour Vercel Cron calls `/api/studio?action=due`. At each posting hour (UTC
 
 Optional: `PUBLIC_HOST` (the domain links point to; set it to `residualcontinuum.com` once the domain is live), `FB_PAGE_NAME` or `FB_PAGE_ID`, `PIN_BOARD_NAME`, `FARM_REPO`.
 
+### Access that does not run out
+
+| Network | How long access lasts | What to do |
+|---|---|---|
+| Facebook + Instagram | `META_SYSTEM_TOKEN` has no end date and is not tied to a person. A token from Connect has no end date either, but dies when that person changes their password or loses their profile or their role on the Page | In Meta Business settings: Users, System users, add one, give it full control of the Page, the Instagram account and the app, then Generate token with expiration "Never" and the `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `pages_read_user_content`, `pages_manage_engagement`, `read_insights`, `business_management`, `instagram_basic`, `instagram_content_publish`, `instagram_manage_comments` and `instagram_manage_insights` permissions. Save it in Vercel as `META_SYSTEM_TOKEN` (sensitive, Production) and redeploy. It is used before the Connect token |
+| YouTube, TikTok, X | short tokens, renewed by the poster on its own | nothing, unless the owner removes the app or the network refuses a renewal: then Connect again |
+
+Every hour the poster checks each connected network's access and writes one line, `studio: {...}`, to Vercel's runtime logs: the mode, the hours, each access and the last posts with their errors. A lost access is also written once to the console's log.
+
 Tokens won by Connect are kept in the store, sealed with AES-GCM under a key derived from `CRON_SECRET`; no token is ever shown in the console or sent to a page.
 
 ## The Director (the AI)
