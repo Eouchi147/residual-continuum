@@ -253,6 +253,7 @@
   {
    "order": 19,
    "id": "tut-dagger",
+   "story": "person-tutankhamun",
    "code": "19.07",
    "title": "Tutankhamun's Dagger Fell From the Sky",
    "hook": "Iron, before the Iron Age.",
@@ -5404,6 +5405,7 @@
   {
    "order": 30,
    "id": "lf-tutankhamun",
+   "story": "person-tutankhamun",
    "kind": "long",
    "code": "25.02",
    "title": "What Killed Tutankhamun?",
