@@ -23,3 +23,4 @@ Seeded on 17 Nov 2026.
 30. **Tell Google the new pages exist.** After the pull request for D30 merges: add residualcontinuum.com in Google Search Console and submit https://residualcontinuum.com/sitemap.xml. Whose move: the owner (his Google account).
 31. **Bio links.** After the same merge, set the link in each social profile to https://residualcontinuum.com/links. Whose move: the owner.
 32. **Share pictures after content changes.** Run tools/share-cards.mjs whenever a title, claim or verdict changes; until then those stories show their room's picture. Whose move: Claude.
+4. **The new admin waits for review.** It is on branch claude/project-thread-3y7kkc, tested with sample data only: no real post, sign-in or AI answer was run through it. Next: the owner merges, then the first real approval and a Reconnect are checked on the live site. Whose move: the owner, then Claude.

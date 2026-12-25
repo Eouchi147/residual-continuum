@@ -33,3 +33,5 @@ A field guide to the human past built around one pattern: rises and collapses, d
 
 - 21 Dec 2026: the Facebook fix for films over 90 seconds is live since 25 Dec (PR #7) (OPEN.md, items 4 to 7).
 - 21 Dec 2026: engraved plates and off-centre layouts (D50) are on branch claude/project-thread-7qc4zf, waiting for the owner's review. To redraw a plate: python3 tools/plates.py <name>, then raise V in plates.js and ?v= in index.html and watch.html.
+- 7 Dec 2026: third redesign pass (detail sweep, D8) pushed to PR #4; all 31 views checked, no script errors.
+- 21 Dec 2026: the admin rebuilt as one dashboard (D40), on branch claude/project-thread-3y7kkc, waiting for review.

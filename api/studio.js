@@ -171,7 +171,7 @@ export default async function handler(req, res) {
     if (action === "callback") {
       const st = String(q.state || ""), net = String(q.net || "");
       const saved = kvReady() ? await kget(K.oauth(st)) : null;
-      const back = (msg, ok) => { res.statusCode = 302; res.setHeader("Location", "/admin#networks?" + new URLSearchParams({ net, ok: ok ? "1" : "0", msg }).toString()); res.end(); };
+      const back = (msg, ok) => { res.statusCode = 302; res.setHeader("Location", "/admin#settings?" + new URLSearchParams({ net, ok: ok ? "1" : "0", msg }).toString()); res.end(); };
       if (!saved || saved.net !== net) return back("this sign-in link expired; press Connect again", false);
       await kv([["DEL", K.oauth(st)]]);
       if (q.error) return back(String(q.error_description || q.error).slice(0, 200), false);
@@ -183,12 +183,20 @@ export default async function handler(req, res) {
     const b = req.method === "POST" ? await readBody(req) : {};
     const A = { ...q, ...b };
     switch (action) {
+      /* the dashboard (admin.html): everything Today and Results show, and every film */
+      case "pilot": { const P = await import("./_pilot.js"); return json(res, 200, await P.pilot(await setupState())); }
+      case "pilot_films": { const P = await import("./_pilot.js"); return json(res, 200, await P.films()); }
+      case "log": return json(res, 200, { log: await readLog(Math.min(200, Number(A.n) || 80)) });
+      case "discovery_now": {
+        if (req.method !== "POST") return json(res, 405, { error: "POST only" });
+        const P = await import("./_pilot.js"); return json(res, 200, await P.publishDiscovery());
+      }
       case "overview": return json(res, 200, await overview());
       case "plan": return json(res, 200, { films: await planView() });
       case "film": {
         const f = film(String(A.id)); if (!f) return json(res, 404, { error: "no such film" });
         const d = await dials();
-        return json(res, 200, { film: f, words: await compose(f, { ...d, aiCaptions: false }), posted: await postedTo(f.id), video: siteUrl() + "/api/studio?action=video&id=" + encodeURIComponent(f.id) });
+        return json(res, 200, { film: f, words: await compose(f, { ...d, aiCaptions: false }), edit: await (await import("./_pilot.js")).filmEdit(f), posted: await postedTo(f.id), video: siteUrl() + "/api/studio?action=video&id=" + encodeURIComponent(f.id) });
       }
       case "slot": return json(res, 200, { record: await readSlot(String(A.date), String(A.hour)) });
       case "dials": return json(res, 200, { dials: req.method === "POST" ? await setDials(A.patch || {}) : await dials() });

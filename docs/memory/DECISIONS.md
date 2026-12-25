@@ -66,3 +66,12 @@ Until now the whole site was one address to a search engine, and every shared li
 - Search engines are asked to keep a film's page only when the film plays there, or when no story covers it. Chapter clips are left out of the index.
 - Captions link to the film's own short address, /v/<code>, with ?from= so the visit counter can say which network sent the reader.
 - The browser files are named paths.js and paths.css: ad blockers hide files and classes called social or share.
+
+## D40 · 21 Dec 2026 · The admin is one simple dashboard
+The nine-room console became three pages (Today, Films, Results) plus Settings and an Ask panel. Today leads with one list of everything that waits for the owner, built in api/_pilot.js (needsYou). Nothing records which old tools were used, so the kept set is a judgement: posting, approving, fixing, films, results, connections. Left off the pages, with their code still running: the AI's journal, playbook, experiments, trend radar, weekly review, the daily comment drafts and the follow-and-join list. The poster (api/_poster.js, api/_nets.js) is untouched. TikTok's by-hand panel, the YouTube test upload and the policy line stay, because the platforms' reviews of the app rely on them. Reason: the owner found the console very complicated and asked for a renewal, not a reskin. Source: the owner's message of 21 Dec 2026.
+
+## D41 · 22 Dec 2026 · None of the old admin tools come back
+Asked which of the tools left off the dashboard to restore, the owner chose "None, keep it simple". This confirms the set in D40. Source: the owner's answer of 22 Dec 2026.
+
+## D42 · 22 Dec 2026 · Visitors and views lead the Results page
+The owner asked for the numbers, visitors and views, in the admin. Results now opens with website visitors, page views and visits (today, 7 days, 30 days) and video views by network; Today shows the same week in short. Limits, written on the page: YouTube counts every video, Facebook and Instagram count the newest 40, TikTok and X are not counted. A network that could not be read says so instead of showing 0.
