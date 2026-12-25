@@ -12,6 +12,8 @@ L3 · undated (AUDIT.md) · Removing old code with a non-greedy regex stopped at
 
 - 23 Dec 2026: Instagram reels went out for two months with blank or black covers, because the API takes the first frame unless told otherwise. Rule: after the first post on any network, open the profile and look at it the way a visitor does.
 
+L60 · 22 Dec 2026 · The first deploy of tools/split.mjs failed (ERR_FS_CP_EINVAL): it copied the repository into a folder inside itself, and it had only been tried with an output folder outside the repository. Rule: run a build step exactly as vercel.json runs it, default output folder included, before pushing.
+
 L4 · 17 Nov 2026 · The duplicate check read a field the writer never stored: index entries carry source as the outlet's name, the check reads source.url, so it never fired and 26 of 48 posts repeated a link. Rule: test a guard against the stored data, not against the shape the writer meant. Source: api/draft.js as it stood before PR #2 (lines 339 and 374), blog/index.json.
 
 L5 · 21 Dec 2026 · "Never invent" in a prompt did not stop free models inventing: the 10 Dec post moved an Austrian find to Hungary, with a made-up museum and year. Rule: check generated text against its source in code, never write from a headline alone, and never set a word minimum that the facts cannot fill.

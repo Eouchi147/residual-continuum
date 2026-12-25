@@ -13,6 +13,7 @@ Everything unfinished, each with its next step and whose move it is. When an ite
 Seeded on 17 Nov 2026.
 
 1. **A second Vercel project builds this repo.** residual-continuum-fdge deploys every commit with no keys and no domain of its own; residualcontinuum.com is served by the project residual-continuum. Next: the owner disconnects or deletes the spare project. Whose move: the owner.
+60. **Rooms on demand waits for review.** Merge it last, after pull requests 8, 10 and 12. Next: after 12 is on main, bring main into the branch and open /api/page?k=check on its Vercel preview: stories 252, cards 311, stills 35. After the merge, read the deploy log for "split: SKIPPED". Whose move: Claude for the check, then the owner merges.
 2. **The Phys.org feed returns nothing.** The health check of 17 Nov (/api/draft?check=1) read 60, 60, 60 and 100 items from the other four feeds and 0 from Phys.org. Next: check the feed address in api/draft.js. Whose move: Claude.
 4. **Facebook and Instagram posting, live check.** The Facebook length fix is tested against simulated Meta replies only. Next: after the merge, retry one failed Facebook post in the console and read the result. Instagram's own failures, if any, are not known: the console's log is locked to the owner. Whose move: the owner, then Claude.
 5. **Films Facebook missed.** A film that reached another network counts as done, so the poster never offers it to Facebook again. Next: decide whether to send the missed ones, and how many a day. Whose move: the owner.

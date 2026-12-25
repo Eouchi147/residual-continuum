@@ -51,6 +51,10 @@ The guide is one page, so every story, room, daily post and film also has its ow
 
 ## Deploy
 
-Single file, no build step. Replace `index.html` (and `api/` when the assistant changes), commit to `main`, and Vercel deploys automatically. Photographs load at runtime from Wikimedia Commons with their licence checked and credited.
+Edit `index.html` (and `api/` when the assistant changes), commit to `main`, and Vercel deploys automatically. `index.html` holds every room and works by itself when opened from the repository. At each deploy Vercel runs `node tools/split.mjs`, which writes the served site to `dist/`: a first page with Home only, one file for each other room (`r/<room>.html`) and one for each story (`r/s/<id>.html`), fetched when a reader opens them. If `index.html` no longer looks the way the script expects, the deploy log says `split: SKIPPED` with the reason, and the whole page is served as before.
+
+To try the served site: `node tools/split.mjs /tmp/site`, then serve `/tmp/site` with any static server. A script that only one room needs goes in `<script data-room="<room>">`. A script that decorates rooms should run once at load and again on the event `rc:room`, whose `detail` is the room that has just arrived.
+
+Photographs load at runtime from Wikimedia Commons with their licence checked and credited.
 
 Environment variables for the assistant and the daily drafter are listed in SETUP.md.
