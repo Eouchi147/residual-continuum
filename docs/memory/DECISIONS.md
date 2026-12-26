@@ -103,3 +103,6 @@ Owner's standing rule: never state as fact that the pyramids are 4,500 years old
 
 ## D65 · 25 Dec 2026 · The first twelve new films join the queue
 Nine shorts (19.07, 19.15, 19.24, 20.02, 20.08, 20.09, 18.01, 18.07, 24.05) after the corrected films, and three long films (25.02, 25.14, 25.17) after lf-amazon-cities. Asked which of them could post, the owner answered that everything should be done without waiting for them. Every other new film still waits for the owner's yes. Each Short's caption now ends its text with "Follow for a new case every day.". Found on the way: "hold" in the plan was ignored for long films; nextLong now respects it.
+
+## D66 · 26 Dec 2026 · The corrected shipwreck film takes the old one's place
+oldest-wreck (17.03) used the pyramids as a fixed date. Its corrected version, oldest-wreck-v2, has that sentence taken out and nothing else changed in the words, so the owner's yes to the New Evidence films covers it. It takes the same place in studio/plan.json and is no longer on hold; the old file stays in the release and never posts. Its file is in the release `films` since 26 Dec, 02:50 UTC (rc-render shorts/publish/shipwreck-corrected.json). Found while checking: five long drafts still showed a flat pyramid date on a drawn time line, though the narration was clean, so labels and drawings are checked too.
