@@ -30,7 +30,7 @@
   },
   {
    "order": 3,
-   "id": "oldest-wreck",
+   "id": "oldest-wreck-v2",
    "code": "17.03",
    "title": "The Shipwreck With No Ship",
    "hook": "The ship is gone. Its cargo isn't.",
@@ -39,8 +39,7 @@
    "hashtags": "#Shipwreck #Turkey #BronzeAge #Archaeology #WeighItYourself",
    "sources": "Öniz & Öztosun 2026, Journal of Maritime Archaeology (doi:10.1007/s11457-026-09532-3) · Sowada 2026, The Conversation · ScienceDaily, 26 Oct 2026",
    "series": "New Evidence",
-   "claim": "Is the wreck off Kekova, Turkey, the oldest shipwreck ever found?",
-   "hold": true
+   "claim": "Is the wreck off Kekova, Turkey, the oldest shipwreck ever found?"
   },
   {
    "order": 4,
