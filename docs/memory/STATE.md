@@ -2,7 +2,7 @@
 
 Where the project stands now. Rewrite this file so it is true today; do not append to it.
 
-Last update: 25 Dec 2026. PR 8 is live; the update for the pyramid rule (D64) follows it.
+Last update: 26 Dec 2026. The update for the pyramid rule (D64, PR 20) is live, and the corrected shipwreck film is in the queue (D66).
 
 ## What it is
 

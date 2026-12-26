@@ -1,7 +1,7 @@
 # OPEN · Residual Continuum
 
 - **TikTok through Zernio (D51): check that the first post is public.** It is connected, and privacy.html names Zernio since 25 Dec. Whose move: Claude.
-- **Films to correct for the pyramid rule (D64).** The held films, and about 30 unposted drafts, state the age or the builders as fact. Next: corrected lines, new voices, new renders; then the holds go. Whose move: Claude.
+- **Films to correct for the pyramid rule (D64).** 14 unposted drafts are corrected and checked (6 shorts, 8 long films). 14 more have new lines: 10 shorts and 4 long films (25.01, 25.09, 23.50, 23.55), voiced, next the word check and the render. They still wait for the owner's yes before they post, like every draft. The older films on hold stay on hold. Whose move: Claude.
 - **Check the reach changes (D50) two weeks after posting restarts.** Compare the catch-up posts on Instagram with new films, and look at the profile's covers. Whose move: Claude.
 - **Hide the old videos that say Israel.** The seven corrected films post under new ids (D21). The old copies stay on YouTube until their new versions are out there. Next: once posting works again and the new ones are public, the owner hides the old ones in YouTube Studio. Then check that the Atlantis film on the Watch page plays the new video. Whose move: the owner; Claude sends the list.
 - **Films that still break the rule on faith (D40).** 9 old films are on hold and 9 new unposted ones (21.48, 21.06, 20.34, 20.33, 20.50, 23.49, 23.29, 25.20, and a clip of 23.59) need a line spoken again and a new render. Next: the scripts are corrected, then voiced and rendered once the farm has room. Whose move: Claude; the room for files is the owner's yes.
