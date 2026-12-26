@@ -13,7 +13,6 @@ Everything unfinished, each with its next step and whose move it is. When an ite
 Seeded on 17 Nov 2026.
 
 2. **The Phys.org feed returns nothing.** The health check of 17 Nov (/api/draft?check=1) read 60, 60, 60 and 100 items from the other four feeds and 0 from Phys.org. Next: check the feed address in api/draft.js. Whose move: Claude.
-4. **Long films on Facebook, live check.** Shorts post again since 25 Dec 2026. The length fix for films over 90 seconds is tested against simulated Meta replies only. Next: read the first long film's result (Mon, Wed, Sat, 18:00 UTC) in the studio's log. Whose move: Claude.
 6. **dc-bamberg is 435 MB.** Instagram takes 300 MB at most, so it needs a smaller render in rc-render. Whose move: Claude.
 7. **Meta API v21.0 expires on 21 Jan 2027**, and Meta calls graph-video.facebook.com deprecated. Expired versions fall forward to the next one, so posting should not stop that day. Next: read the v22 to v26 changelogs, then move api/_nets.js. Whose move: Claude.
 9. **Four finds still moving.** Alexander's tomb (publication of the coins, more digging), Monte Verde (independent dating), the Greenland platinum (a third laboratory), the Big Void (acoustic results). Next: look for news on each in January 2027 and change the verdicts if the evidence does. Whose move: Claude.
