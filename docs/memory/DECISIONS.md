@@ -124,3 +124,11 @@ The owner said yes to the last part of the faith list (D40). Applied to the site
 - No figures in the Moon film, no body on the Shroud, no caliph in the Alexandria film.
 - The Quran's share picture is a whole bound book (plate codex), not a torn roll.
 Eleven films get a corrected version, <id>-v2, in the old one's place in studio/plan.json; the old one is on hold. A -v2 film posts only once its file is in the release. Source: the owner's answer of 27 Dec 2026.
+
+## D71 · 27 Dec 2026 · One face everywhere, and the site speaks to assistants
+The owner asked for everything that makes the project findable, for socials that look premium and match, and for an llms.txt. Done:
+- One mark (a sun on the horizon and its reflection in a ring), one headline ("History is older and stranger than you were taught.") and one bio on YouTube, Instagram, Facebook, TikTok and X. tools/brand.mjs draws all of it, and the site's icons and logo. No pyramid stands beside the headline, because of the pyramid rule.
+- The old bios said "weighed fairly"; the old picture was a small sun in a thin ring; the old banner line was "The past, weighed."
+- Search engines get one record for the publisher with its five accounts, real icon files, an About page, and the short answer of each case in its structured data. About repeats what the terms and the method page already said, nothing new.
+- Assistants: robots.txt names them and lets them in, training crawlers included, as before; llms.txt and llms-full.txt are drawn from the site.
+- New pages are announced through IndexNow once a day.

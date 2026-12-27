@@ -18,6 +18,8 @@
      /films, /film/<id>      the films, each with its sources and its story
      /v/<code>               a short link printed in a film's caption
      /links                  the page behind "link in bio"
+     /about                  who publishes this, how verdicts are reached, how it is made
+     /llms.txt, /llms-full.txt   the site in plain words, for AI assistants
      /sitemap.xml            every address above
      /rc-<hash>.css          the site's own stylesheet, cut out of index.html
 
@@ -135,6 +137,11 @@ const CLAIMS = {};
 const claimOf = id => id in CLAIMS ? CLAIMS[id] : (CLAIMS[id] = text((/<p class="sh-claim">([\s\S]*?)<\/p>/.exec(bodyOf(id)) || [])[1]).replace(/^What the stamp rates:\s*/i, ""));
 const ratedOf = id => { const c = site().cards[id]; return c && c.verdict && claimOf(id) ? site().verd[c.verdict] || "" : ""; };
 
+/* the sentence under a story's title */
+const sumOf = id => text((/<p class="sh-s">([\s\S]*?)<\/p>/.exec(bodyOf(id)) || [])[1]) || site().cards[id].s;
+/* the lines under "In short", where a story has them */
+const shortOf = id => [...((/<section class="inshort"[\s\S]*?<\/section>/.exec(bodyOf(id)) || [""])[0]).matchAll(/<li>([\s\S]*?)<\/li>/g)].map(m => text(m[1]));
+
 /* ----------------------------------------------------- the daily discovery */
 let BLOG = null;
 function blog() {
@@ -218,6 +225,12 @@ function ogImage(id, sig) {
   if (c && (!sig || c.sig === sig)) return ORIGIN + "/og/" + c.file;
   return "";
 }
+/* who publishes all this: one record, the same on every page, so search engines and assistants join the pages and the accounts into one source */
+const ORG_ID = ORIGIN + "/#organization", SITE_LD = { "@type": "WebSite", "@id": ORIGIN + "/#website", name: NAME, url: ORIGIN + "/" };
+const ORG = { "@type": "Organization", "@id": ORG_ID, name: NAME, url: ORIGIN + "/" };
+const PUBLISHER = { ...ORG, logo: { "@type": "ImageObject", url: ORIGIN + "/og/logo.png", width: 512, height: 512 } };
+const ABOUT_LINE = "An independent archive of historical mysteries and lost history. Case pages, short films and a daily discovery weigh each claim on the evidence, whoever makes it, and name every source.";
+const orgFull = () => ({ ...PUBLISHER, description: ABOUT_LINE, slogan: "Weigh it yourself.", image: ORIGIN + "/og/default.jpg", sameAs: SOCIAL.filter(s => s.url).map(s => s.url), publishingPrinciples: ORIGIN + "/read/method", correctionsPolicy: ORIGIN + "/read/corrections" });
 const cardSig = (...words) => sha(words.map(w => w || "").join("|")).slice(0, 10);
 const storySig = id => { const c = site().cards[id]; const v = ratedOf(id); return cardSig(titleOf(id), v, v && claimOf(id), c.k); };
 /* everything a share picture is drawn for, for tools/share-cards.mjs */
@@ -236,7 +249,8 @@ const roomCard = room => ogImage("room-" + room) || ogImage("default") || ORIGIN
 /* ============================================================== the shell */
 const MARK = id => '<svg class="rc-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="' + id + '"><rect width="100" height="58"/></clipPath><radialGradient id="' + id + 'g" cx="50%" cy="58%" r="50%"><stop offset="0" stop-color="var(--sun,#e8b87a)" stop-opacity=".3"/><stop offset="1" stop-color="var(--sun,#e8b87a)" stop-opacity="0"/></radialGradient></defs><circle cx="50" cy="50" r="38" fill="url(#' + id + 'g)"/><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-opacity=".9" stroke-width="3"/><circle cx="50" cy="58" r="13" fill="var(--sun,#e8b87a)" clip-path="url(#' + id + ')"/><line x1="12.5" y1="58" x2="87.5" y2="58" stroke="currentColor" stroke-width="3"/><line x1="24" y1="66" x2="76" y2="66" stroke="currentColor" stroke-opacity=".45" stroke-width="2"/><line x1="33" y1="73" x2="67" y2="73" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/></svg>';
 const FONTS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&amp;display=swap";
-const ICON = "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2750%27 fill=%27%23141312%27/%3E%3CclipPath id=%27u%27%3E%3Crect width=%27100%27 height=%2758%27/%3E%3C/clipPath%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2736%27 fill=%27none%27 stroke=%27%23f5f1eb%27 stroke-width=%274%27/%3E%3Ccircle cx=%2750%27 cy=%2758%27 r=%2714%27 fill=%27%23e8b87a%27 clip-path=%27url(%23u)%27/%3E%3Cline x1=%2714%27 y1=%2758%27 x2=%2786%27 y2=%2758%27 stroke=%27%23f5f1eb%27 stroke-width=%274%27/%3E%3Cline x1=%2726%27 y1=%2767%27 x2=%2774%27 y2=%2767%27 stroke=%27%23f5f1eb%27 stroke-opacity=%27.5%27 stroke-width=%273%27/%3E%3C/svg%3E";
+/* real files, because search engines show no icon that is written into the page (tools/brand.mjs draws them) */
+const ICONS = '<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">';
 
 /* the networks' marks, drawn as single paths (simple shapes, one colour) */
 const NET_ICON = {
@@ -516,7 +530,7 @@ function shell(o) {
     o.head || "",
     '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://commons.wikimedia.org" crossorigin><link rel="preconnect" href="https://upload.wikimedia.org">',
     '<link rel="preload" as="style" href="' + FONTS + '"><link href="' + FONTS + '" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="' + FONTS + '" rel="stylesheet"></noscript>',
-    '<link rel="icon" type="image/svg+xml" href="' + ICON + '">',
+    ICONS,
     '<link rel="manifest" href="/manifest.json">',
     '<link rel="alternate" type="application/rss+xml" title="' + NAME + ': the daily discovery" href="/daily/feed.xml">',
     '<script>(function(d){try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("mo")}catch(e){}try{var t=localStorage.getItem("rc-theme")||"dark";d.setAttribute("data-theme",t)}catch(e){}})(document.documentElement)</script>',
@@ -534,7 +548,7 @@ function shell(o) {
     '<a class="u-cta" href="' + esc(guide) + '">' + esc(o.guideLabel || "Open the guide") + "</a></div></div></header>\n" +
     '<main id="main" tabindex="-1">' + crumbs + o.body + "</main>\n" +
     '<div class="rd-foot"><div class="footer"><a class="ft-brand" href="/">' + MARK("rcm-f").replace('class="rc-mark"', 'class="rc-mark ft-mark"') + "<span>" + NAME + "</span></a>Coherence is the measure, not final demonstration.<span class=\"ft-tag\">Weigh it yourself.</span>" +
-    '<a class="ft-fix" href="/">The full guide</a><a class="ft-fix" href="/films">Films</a><a class="ft-fix" href="/daily">Daily discovery</a><a class="ft-fix" href="/#corrections">Corrections</a><a class="ft-fix" href="/privacy.html">Privacy</a><a class="ft-fix" href="/terms.html">Terms</a><a class="ft-fix" href="https://busier.ca">Website by Busier.ca</a></div></div>\n' +
+    '<a class="ft-fix" href="/">The full guide</a><a class="ft-fix" href="/films">Films</a><a class="ft-fix" href="/daily">Daily discovery</a><a class="ft-fix" href="/about">About</a><a class="ft-fix" href="/#corrections">Corrections</a><a class="ft-fix" href="/privacy.html">Privacy</a><a class="ft-fix" href="/terms.html">Terms</a><a class="ft-fix" href="https://busier.ca">Website by Busier.ca</a></div></div>\n' +
     '<div class="rd-toast" id="rd-toast" role="status" aria-live="polite"></div>\n<script>' + SHELL_JS.replace("__GO__", () => JSON.stringify(Object.fromEntries(Object.keys(site().views).map(v => [v, viewPath(v)])))) + "</script>\n</body>\n</html>\n";
 }
 
@@ -574,10 +588,10 @@ function storyPage(kind, slug) {
   let b = bodyOf(id); if (!b) return null;
   const url = ORIGIN + c.path, view = S.views[K.view] || {};
   const title = titleOf(id);
-  const sum = text((/<p class="sh-s">([\s\S]*?)<\/p>/.exec(b) || [])[1]) || c.s;
+  const sum = sumOf(id);
   const claim = claimOf(id);
   const q = text((/<p class="v4-q">([\s\S]*?)<\/p>/.exec(b) || [])[1]);
-  const verdict = ratedOf(id);
+  const verdict = ratedOf(id), short = shortOf(id);
   const upd = /\(updated (\d{1,2}) ([A-Z][a-z]+) (\d{4})\)/.exec(b);
   const modified = upd && MONTHS.indexOf(upd[2]) >= 0 ? upd[3] + "-" + String(MONTHS.indexOf(upd[2]) + 1).padStart(2, "0") + "-" + upd[1].padStart(2, "0") : "";
   /* the same body the story sheet shows, with its links turned into addresses */
@@ -609,10 +623,10 @@ function storyPage(kind, slug) {
     "@context": "https://schema.org", "@type": "Article", "@id": url + "#article", mainEntityOfPage: url, url,
     headline: clip(title, 110), description: desc, image: [image], inLanguage: "en",
     ...(modified ? { dateModified: modified } : {}),
-    author: { "@type": "Organization", name: NAME, url: ORIGIN + "/" },
-    publisher: { "@type": "Organization", name: NAME, url: ORIGIN + "/", logo: { "@type": "ImageObject", url: ORIGIN + "/og/logo.png" } },
-    isPartOf: { "@type": "WebSite", name: NAME, url: ORIGIN + "/" },
-    articleSection: K.many, ...(q ? { about: q } : {}),
+    author: ORG,
+    publisher: PUBLISHER,
+    isPartOf: SITE_LD,
+    articleSection: K.many, ...(q ? { about: q } : {}), ...(short.length ? { abstract: short.join(" ") } : {}),
   }, {
     "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: NAME, item: ORIGIN + "/" },
@@ -647,7 +661,7 @@ function roomPage(room) {
     Object.values(KINDS).filter(x => x !== K).map(x => '<a class="u-chip" href="/' + x.room + '">' + esc((S.views[x.view] || {}).label || x.many) + "</a>").join("") +
     '<a class="u-chip" href="/daily">Daily discovery</a><a class="u-chip" href="/films">Films</a></div></section>' +
     '<section class="rd-sec rd-wide" aria-labelledby="rd-fo-h"><p class="rd-k">Follow</p><h2 class="rd-h" id="rd-fo-h">A new find every day</h2>' + followRow("", "room") + "</section>";
-  const ld = [{ "@context": "https://schema.org", "@type": "CollectionPage", "@id": url, url, name: v.title || K.many, description: v.desc || "", isPartOf: { "@type": "WebSite", name: NAME, url: ORIGIN + "/" },
+  const ld = [{ "@context": "https://schema.org", "@type": "CollectionPage", "@id": url, url, name: v.title || K.many, description: v.desc || "", isPartOf: SITE_LD,
     mainEntity: { "@type": "ItemList", numberOfItems: ids.length, itemListElement: ids.map((id, i) => ({ "@type": "ListItem", position: i + 1, name: S.cards[id].t, url: ORIGIN + S.cards[id].path })) } },
   { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: NAME, item: ORIGIN + "/" }, { "@type": "ListItem", position: 2, name: v.label || K.many, item: url }] }];
   return shell({ path: "/" + room, title: (v.title || K.many) + " · " + NAME, ogTitle: v.title || K.many, desc: v.desc || "", type: "website", image: roomCard(room), ld,
@@ -679,7 +693,7 @@ function readPage(slug) {
     '<a class="u-cta" href="/#' + r.hash + '">Open this in the full guide</a>' + Object.keys(READS).filter(k => k !== slug).map(k => { const x = readOf(k); return x ? '<a class="u-chip" href="/read/' + k + '">' + esc(x.label) + "</a>" : ""; }).join("") + "</div></section>" +
     '<section class="rd-sec rd-wrap" aria-labelledby="rd-fo-h"><p class="rd-k">Follow</p><h2 class="rd-h" id="rd-fo-h">A new find every day</h2>' + followRow("", "read") + "</section>";
   const image = ogImage("read-" + slug, cardSig(r.title)) || ogImage("default") || ORIGIN + "/og/default.jpg";
-  const ld = [{ "@context": "https://schema.org", "@type": r.long ? "Article" : "WebPage", "@id": url, url, ...(r.long ? { headline: clip(r.title, 110), image: [image], author: { "@type": "Organization", name: NAME, url: ORIGIN + "/" }, publisher: { "@type": "Organization", name: NAME, url: ORIGIN + "/" } } : { name: r.title }), description: r.desc, isPartOf: { "@type": "WebSite", name: NAME, url: ORIGIN + "/" } }];
+  const ld = [{ "@context": "https://schema.org", "@type": r.long ? "Article" : "WebPage", "@id": url, url, ...(r.long ? { headline: clip(r.title, 110), image: [image], author: ORG, publisher: PUBLISHER } : { name: r.title }), description: r.desc, isPartOf: SITE_LD }];
   return shell({ path: "/read/" + slug, title: clip(r.title, 70) + " · " + NAME, ogTitle: r.title, desc: r.desc, type: r.long ? "article" : "website", image, imageAlt: r.title, ld, crumbs: [[r.label]], guide: "/#" + r.hash, guideLabel: "Open in the guide", body, wide: true });
 }
 /* where a room of the guide lives as a page: its own address when it has one, else the guide itself */
@@ -696,7 +710,7 @@ function dailyPage(id) {
       '<div class="rd-act"><a class="u-cta" href="/#dispatches">Open in the guide</a><a class="u-chip" href="/daily/feed.xml">Feed</a><button type="button" class="u-chip" data-share="' + esc(v.title || "The daily discovery") + '">Share</button></div></header>' +
       '<section class="rd-sec rd-wide" aria-label="Every daily discovery"><ul class="rd-list">' + list.map(p => '<li><a class="rd-card" href="/daily/' + p.id + '" style="--c:var(--ochre)">' + (FIRM[p.firm] ? "<em>" + FIRM[p.firm] + "</em>" : "") + "<small>" + esc(longDate(p.date) + (p.kicker ? " · " + p.kicker : "")) + "</small><b>" + esc(p.title) + "</b></a></li>").join("") + "</ul></section>" +
       '<section class="rd-sec rd-wide" aria-labelledby="rd-fo-h"><p class="rd-k">Follow</p><h2 class="rd-h" id="rd-fo-h">Never miss one</h2>' + followRow("", "daily") + "</section>";
-    const ld = [{ "@context": "https://schema.org", "@type": "Blog", "@id": url, url, name: v.title || "The daily discovery", description: v.desc || "", publisher: { "@type": "Organization", name: NAME, url: ORIGIN + "/" },
+    const ld = [{ "@context": "https://schema.org", "@type": "Blog", "@id": url, url, name: v.title || "The daily discovery", description: v.desc || "", publisher: PUBLISHER,
       blogPost: list.slice(0, 30).map(p => ({ "@type": "BlogPosting", headline: clip(p.title, 110), url: ORIGIN + "/daily/" + p.id, datePublished: p.date })) }];
     return shell({ path: "/daily", title: (v.title || "The daily discovery") + " · " + NAME, ogTitle: v.title || "The daily discovery", desc: v.desc || "", type: "website", image: roomCard("daily"), ld, crumbs: [[v.label || "Daily discovery"]], guide: "/#dispatches", guideLabel: "Open in the guide", body });
   }
@@ -722,7 +736,7 @@ function dailyPage(id) {
     '<section class="rd-sec rd-wrap" aria-labelledby="rd-fo-h"><p class="rd-k">Follow</p><h2 class="rd-h" id="rd-fo-h">Tomorrow\'s find, when it lands</h2>' + followRow("", "daily") + "</section>";
   const image = im ? (im.url || im.src) : roomCard("daily");
   const ld = [{ "@context": "https://schema.org", "@type": "BlogPosting", "@id": url + "#post", mainEntityOfPage: url, url, headline: clip(p.title, 110), description: p.dek || "", image: [image], datePublished: p.date, dateModified: p.date, inLanguage: "en",
-    author: { "@type": "Organization", name: NAME, url: ORIGIN + "/" }, publisher: { "@type": "Organization", name: NAME, url: ORIGIN + "/", logo: { "@type": "ImageObject", url: ORIGIN + "/og/logo.png" } },
+    author: ORG, publisher: PUBLISHER,
     ...(/^https?:\/\//.test(src.url || "") ? { isBasedOn: src.url } : {}) },
   { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: NAME, item: ORIGIN + "/" }, { "@type": "ListItem", position: 2, name: "Daily discovery", item: ORIGIN + "/daily" }, { "@type": "ListItem", position: 3, name: p.title, item: url }] }];
   return shell({ path: "/daily/" + id, title: clip(p.title, 70) + " · " + NAME, ogTitle: p.title, desc: p.dek || paras[0] || "", type: "article", image, imageAlt: p.title, ld, shareText: p.title,
@@ -786,7 +800,7 @@ function filmsPage() {
     Object.keys(series).map((s, i) => '<section class="rd-sec rd-wide" aria-labelledby="rd-se-' + i + '"><p class="rd-k">' + series[s].length + ' shorts</p><h2 class="rd-h" id="rd-se-' + i + '">' + esc(s) + '</h2><div class="rd-more" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))">' +
       series[s].map(f => '<a href="' + filmPath(f) + '"><span class="rd-pl">' + PLAY + "</span><b>" + esc(f.title) + "</b><small>" + esc(f.verdict || "") + "</small></a>").join("") + "</div></section>").join("");
   const url = ORIGIN + "/films";
-  const ld = [{ "@context": "https://schema.org", "@type": "CollectionPage", "@id": url, url, name: "Films · " + NAME, isPartOf: { "@type": "WebSite", name: NAME, url: ORIGIN + "/" } }];
+  const ld = [{ "@context": "https://schema.org", "@type": "CollectionPage", "@id": url, url, name: "Films · " + NAME, isPartOf: SITE_LD }];
   return shell({ path: "/films", title: "Films: every mystery, weighed on the evidence · " + NAME, ogTitle: "The films of Residual Continuum", desc: "Short films and ten-minute deep dives on the great mysteries of the past. Every claim weighed, every source named, and a page for each film with the full story behind it.", type: "website", image: roomCard("films"), ld, crumbs: [["Films"]], guide: "/watch.html", guideLabel: "Watch", body });
 }
 
@@ -804,11 +818,74 @@ function linksPage() {
   return shell({ path: "/links", title: NAME + ": films, sources and the full guide", ogTitle: NAME, desc: "Every film with its sources, the daily discovery, and the full guide to the human past, weighed on evidence.", type: "website", ld: [], crumbs: [], guide: "/", guideLabel: "Open the guide", body });
 }
 
+/* ================================================================== about */
+function aboutPage() {
+  const S = site(), list = blog(), url = ORIGIN + "/about";
+  /* how many films are out is known only while the store answers */
+  const nFilms = outNow() ? films().all.filter(f => f.kind !== "clip" && isOut(f)).length : 0, scale = Object.values(S.verd).reverse();
+  const box = (h, p) => '<div class="rd-box"><b>' + h + "</b><p>" + p + "</p></div>";
+  const body = '<header class="rd-hero"><p class="rd-k">About</p><h1>Weigh the past on the evidence</h1><p class="rd-p">' + esc(ABOUT_LINE) + "</p>" +
+    '<div class="rd-act"><a class="u-cta" href="/">Open the guide</a><a class="u-chip" href="/read/method">How we weigh evidence</a><a class="u-chip" href="/read/our-purpose">Why this site exists</a></div></header>' +
+    '<article class="sheet is-open rd-sheet" style="--c:var(--accent);margin-top:34px"><div class="rd-post">' +
+    box("What is here", esc(S.order.length + " stories in seven rooms, " + list.length + " daily discoveries and " + (nFilms ? nFilms + " films." : "a library of films.")) + " Start with the " + '<a href="/cases">open cases</a>, the <a href="/wonders">wonders</a>, the <a href="/daily">daily discovery</a> or the <a href="/films">films</a>.') +
+    box("How a verdict is reached", "Every case sets out what is solid, what is disputed and what is missing, and gives each side its strongest argument. The claim is then placed on one scale of seven grades, whoever makes it: " + esc(scale.join(", ")) + ". A verdict is our reading of the published evidence, and it changes when the evidence does.") +
+    box("What is never rated", "Matters of faith. Every tradition is quoted in its own words, with the translation named, and treated by the same rule.") +
+    box("How it is made", "Films and pages are researched and written with AI assistance, checked against the sources they list, and narrated by a synthetic voice. Drawings and reconstructions are schematic.") +
+    box("When we are wrong", 'Every change of a fact, a date, a source or a verdict is dated and listed on the <a href="/read/corrections">corrections page</a>. Nothing is edited silently.') +
+    box("Write to us", 'Every story has a "Report an error" button, and the <a href="/#corrections">corrections room</a> opens the same form. A correction needs a source, like any claim here.') +
+    box("Quote us", 'You are welcome to share, link and quote short passages with a credit to Residual Continuum and a link to the page. The details are in the <a href="/terms.html">terms</a>.') +
+    "</div></article>" +
+    '<section class="rd-sec rd-wrap" aria-labelledby="rd-fo-h"><p class="rd-k">Follow</p><h2 class="rd-h" id="rd-fo-h">Where to find us</h2>' + followRow("", "about") + "</section>";
+  const ld = [{ "@context": "https://schema.org", "@type": "AboutPage", "@id": url, url, name: "About " + NAME, description: ABOUT_LINE, isPartOf: SITE_LD, mainEntity: orgFull() }];
+  return shell({ path: "/about", title: "About " + NAME + ": who we are and how we weigh evidence", ogTitle: "About " + NAME, desc: ABOUT_LINE, type: "website", ld, crumbs: [["About"]], body });
+}
+
+/* ============================================ the site in plain words, for AI assistants
+   /llms.txt is the short guide (llmstxt.org): what this is, how to read a verdict, where things are.
+   /llms-full.txt goes through every story: its summary, the claim, the verdict and the lines under "In short". */
+const md = s => noDash(String(s || "").replace(/(\w)\s*[\u2013\u2014]\s*(?=(?:c\. )?\d|present\b|today\b)/g, "$1 to ")).replace(/\s+/g, " ").trim();
+const scaleLine = () => Object.values(site().verd).reverse().join(", ");
+function llmsHead(full) {
+  return "# " + NAME + "\n\n> " + ABOUT_LINE + "\n\n" +
+    "- Site: " + ORIGIN + "/\n- Language: English\n- Accounts: " + SOCIAL.filter(s => s.url).map(s => s.label + " " + s.url).join(", ") + "\n\n" +
+    "## How to read and quote it\n\n" +
+    "- A verdict rates one stated claim, never a text, a faith or a person. Quote the claim together with its verdict.\n" +
+    "- The scale, from firmest to weakest: " + scaleLine() + ".\n" +
+    "- Awaiting discovery means that no direct support has been found yet, which is not the same as being wrong.\n" +
+    "- Dates carry the name of who gives them, such as \"Egyptologists date it to\". Please keep that with the date.\n" +
+    "- Matters of faith are never rated.\n" +
+    "- Credit " + NAME + " and link to the page of the story. Each page lists its own sources, which are the ones to cite for a fact.\n" +
+    (full ? "" : "- Every story with its summary, claim and verdict is in one file: " + ORIGIN + "/llms-full.txt\n") + "\n";
+}
+function llms() {
+  const S = site(), link = (t, p, d) => "- [" + md(t) + "](" + ORIGIN + p + ")" + (d ? ": " + md(d) : "") + "\n", out = [llmsHead(false)];
+  out.push("## Rooms\n\n" + Object.values(KINDS).map(K => link((S.views[K.view] || {}).label || K.many, "/" + K.room, (S.byKind[kindOf(K.pre)] || []).length + " stories. " + ((S.views[K.view] || {}).desc || ""))).join("") +
+    link("Daily discovery", "/daily", (S.views.dispatches || {}).desc) + link("Films", "/films", "Short films and ten-minute deep dives, each with its sources and the story behind it.") + "\n");
+  out.push("## About and method\n\n" + link("About", "/about", "Who publishes this, how verdicts are reached, how it is made.") + Object.keys(READS).map(r => { const x = readOf(r); return x ? link(x.label, "/read/" + r, x.desc) : ""; }).join("") + "\n");
+  out.push("## Open cases\n\n" + S.byKind.case.map(id => link(titleOf(id), S.cards[id].path, sumOf(id))).join("") + "\n");
+  out.push("## Latest daily discoveries\n\n" + blog().slice(0, 14).map(p => link(p.title, "/daily/" + p.id, longDate(p.date) + ". " + (p.dek || ""))).join("") + "\n");
+  out.push("## Optional\n\n" + link("Sitemap", "/sitemap.xml", "every address") + link("Feed", "/daily/feed.xml", "the daily discovery as RSS") + link("Terms", "/terms.html") + link("Privacy", "/privacy.html"));
+  return out.join("");
+}
+function llmsFull() {
+  const S = site(), out = [llmsHead(true)];
+  for (const [kind, K] of Object.entries(KINDS)) {
+    out.push("## " + md((S.views[K.view] || {}).label || K.many) + "\n\n");
+    for (const id of S.byKind[kind] || []) {
+      const c = S.cards[id], v = ratedOf(id), short = shortOf(id);
+      out.push("### " + md(titleOf(id)) + "\n\n" + ORIGIN + c.path + "\n\n" + (c.k ? md(c.k) + "\n\n" : "") + md(sumOf(id)) + "\n" +
+        (v ? "\nClaim: " + md(claimOf(id)) + "\nVerdict: " + v + "\n" : "") + (short.length ? "\n" + short.map(x => "- " + md(x)).join("\n") + "\n" : "") + "\n");
+    }
+  }
+  out.push("## Daily discoveries\n\n" + blog().map(p => "- " + longDate(p.date) + ": [" + md(p.title) + "](" + ORIGIN + "/daily/" + p.id + "). " + md(p.dek) + (FIRM[p.firm] ? " " + FIRM[p.firm] + "." : "")).join("\n") + "\n");
+  return out.join("");
+}
+
 /* ================================================================ sitemap */
 function sitemap() {
   const S = site(), F = films(), list = blog(), today = new Date().toISOString().slice(0, 10);
   const u = (p, pr, lm, extra) => "<url><loc>" + ORIGIN + p + "</loc>" + (lm ? "<lastmod>" + lm + "</lastmod>" : "") + (extra || "") + "</url>";
-  const out = [u("/", 1, list[0] ? list[0].date : today), u("/daily", .9, list[0] ? list[0].date : today), u("/films"), u("/watch.html"), u("/links")];
+  const out = [u("/", 1, list[0] ? list[0].date : today), u("/daily", .9, list[0] ? list[0].date : today), u("/films"), u("/watch.html"), u("/about"), u("/links")];
   for (const k of Object.values(KINDS)) out.push(u("/" + k.room));
   for (const r of Object.keys(READS)) if (readOf(r)) out.push(u("/read/" + r));
   for (const id of S.order) out.push(u(S.cards[id].path));
@@ -848,6 +925,7 @@ export default async function handler(req, res) {
     if (k === "css") return send(res, 200, "text/css; charset=utf-8", site().css, s === site().cssHash ? "public, max-age=31536000, immutable" : "public, max-age=300, s-maxage=300");
     if (k === "ways") return send(res, 200, "application/json; charset=utf-8", JSON.stringify(ways()), "public, max-age=600, s-maxage=3600, stale-while-revalidate=86400");
     if (k === "sitemap") return send(res, 200, "application/xml; charset=utf-8", sitemap(), "public, max-age=600, s-maxage=3600, stale-while-revalidate=86400");
+    if (k === "llms") return send(res, 200, "text/plain; charset=utf-8", s === "full" ? llmsFull() : llms(), "public, max-age=600, s-maxage=3600, stale-while-revalidate=86400");
     if (k === "feed") return send(res, 200, "application/rss+xml; charset=utf-8", feed(), "public, max-age=600, s-maxage=3600, stale-while-revalidate=86400");
     if (k === "v") {
       /* a caption's short link: /v/17.01 goes to the film's story when there is one, else to the film's own page */
@@ -865,6 +943,7 @@ export default async function handler(req, res) {
     else if (k === "film") html = filmPage(s);
     else if (k === "read") html = readPage(s);
     else if (k === "links") html = linksPage();
+    else if (k === "about") html = aboutPage();
     else if (k === "check") return send(res, 200, "application/json; charset=utf-8", JSON.stringify({ ok: true, stories: site().order.length, rooms: Object.keys(ROOMS).length, posts: blog().length, films: films().all.length, css: site().cssHash, cards: (ogImage("default"), Object.keys(CARDS || {}).length), stills: films().long.filter(f => has("images/watch/" + f.id + ".webp")).length }), "no-store");
     if (!html) return notFound(res);
     return send(res, 200, "text/html; charset=utf-8", html);

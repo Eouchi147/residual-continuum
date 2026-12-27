@@ -44,10 +44,14 @@ Every entry says it was written with a free AI model from the linked source. To 
 How the pages work is in README.md, "Every story has a page of its own". What needs a person:
 
 1. **Google.** Done on 25 Dec 2026: `residualcontinuum.com` is a domain property in Google Search Console and `https://residualcontinuum.com/sitemap.xml` is submitted. The sitemap keeps itself up to date. The proof of ownership is the `google-site-verification` TXT record in the domain's DNS on Vercel: keep it, because without it Google ends the access.
-2. **Bio links.** Put `https://residualcontinuum.com/links` in every social profile. End it with the network's mark for the visit counter: `/links?from=yt`, `fb`, `tw` (X), `ig` or `tt`.
-3. **Follow links.** The site shows the accounts connected in the console. Open `https://residualcontinuum.com/api/page?k=ways` to see what it shows. To set an address by hand, or `false` to hide a network, edit `PINNED` in `api/_social.js`.
-4. **Share pictures.** After a new story, or a changed title, claim or verdict: `node tools/share-cards.mjs` (it needs Playwright's Chromium), then commit `og/`. It draws only what changed.
-5. **A new film.** If its id does not match a story's id, add `"story": "case-…"` to its entry in `studio/plan.json`, so its caption link and its page lead to that story.
+2. **Bing, and the search engines that listen with it.** `api/_indexnow.js` tells them about new pages once a day (08:00 UTC, from the hourly job) through IndexNow; the proof is the file at the root of the site named after its key, so keep that file. After a change that touches many pages, send everything once: signed in to `/admin`, POST `/api/studio?action=indexnow` with the header `x-rc: 1`. Bing Webmaster Tools, which shows what Bing lists, needs the owner's sign-in and can import the site from Search Console.
+3. **Brave Search** takes single addresses by hand at https://search.brave.com/submit-url. It checks that a person is there, so the owner does it.
+4. **AI assistants.** `robots.txt` lets every assistant in, by name. `/llms.txt` and `/llms-full.txt` are drawn from the site's own text, so they never need an edit. Google has said that it does not use llms.txt.
+5. **Bio links.** Put `https://residualcontinuum.com/links` in every social profile, ending in the network's mark for the visit counter: `/links?from=yt`, `fb`, `tw` (X), `ig` or `tt`. Done on all but TikTok, which has no link field until about 1,000 followers.
+6. **Follow links.** The addresses are pinned in `api/_social.js` (`PINNED`). Open `https://residualcontinuum.com/api/page?k=ways` to see what the site shows.
+7. **Profile pictures and banners.** `docs/brand/`, drawn by `tools/brand.mjs`.
+8. **Share pictures.** After a new story, or a changed title, claim or verdict: `node tools/share-cards.mjs` (it needs Playwright's Chromium), then commit `og/`. It draws only what changed.
+9. **A new film.** If its id does not match a story's id, add `"story": "case-…"` to its entry in `studio/plan.json`, so its caption link and its page lead to that story.
 
 `https://residualcontinuum.com/api/page?k=check` counts what the pages can see: stories, posts, films, share pictures and the long films' stills. A file the pages read must be in `includeFiles` in `vercel.json`, or it is missing on the live site only.
 

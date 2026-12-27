@@ -24,6 +24,7 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - The rule on the pyramids and on tone (D64, 25 Dec 2026) is applied to the site and the captions, and goes to every AI writer (api/_origins.js). Films that break it are on hold.
 - The rule on faith (D40, 23 Dec 2026) is applied to the site, the queue and every AI writer (api/_faith.js); the points where scholars differ were settled on 27 Dec (D70).
 - Pages for search and sharing (D30, live since 25 Dec 2026; all 495 sitemap addresses and 306 share pictures checked on the live site that day): api/page.js gives every story, room, daily post and film its own address, picture and sitemap entry; paths.js adds Share, the film and the follow links inside the guide. How it works: README.md, "Every story has a page of its own".
+- Being found (D71, 27 Dec 2026): About page, llms.txt and llms-full.txt, icons as files, one publisher record, crawlers named in robots.txt, IndexNow once a day (api/_indexnow.js). The five social profiles share one picture, banner and bio (tools/brand.mjs).
 - One Vercel project, residual-continuum, builds this repo: main only, no previews for claude/* branches (D61), and no build for a commit that changes only notes (D63). The spare residual-continuum-fdge is unlinked from GitHub since 25 Dec 2026.
 
 ## Not verified on 18 Nov

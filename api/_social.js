@@ -22,10 +22,13 @@ const ORDER = [
   ["x", "X"], ["threads", "Threads"], ["bluesky", "Bluesky"], ["pinterest", "Pinterest"],
 ];
 
-/* checked by hand: the channel that owns the films on /watch.html (YouTube's own answer for film LF.01, 22 Dec 2026) */
+/* checked by hand: the channel that owns the films on /watch.html (YouTube's own answer for film LF.01, 22 Dec 2026).
+   The other four were opened and read on 27 Dec 2026. */
 const PINNED = {
   youtube: "https://www.youtube.com/@ResidualContinuum",
-  instagram: "", tiktok: "", facebook: "", x: "", threads: "", bluesky: "", pinterest: "",
+  instagram: "https://www.instagram.com/residualcontinuum/", tiktok: "https://www.tiktok.com/@residual.continuum",
+  facebook: "https://www.facebook.com/residualcontinuum", x: "https://x.com/ResContinuum",
+  threads: "", bluesky: "", pinterest: "",
 };
 
 const HANDLE = /^[A-Za-z0-9._-]{2,40}$/;
