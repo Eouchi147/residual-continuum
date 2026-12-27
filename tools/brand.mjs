@@ -9,7 +9,7 @@
    Kept in the repository only, to upload by hand (.vercelignore leaves them out):
      docs/brand/avatar.png            profile picture on every network
      docs/brand/youtube-banner.jpg    2560 x 1440; the words sit in the part every device shows
-     docs/brand/x-header.jpg          3 to 1
+     docs/brand/x-header.jpg          3 to 1; X shows only the middle 1250 of 1500 across
      docs/brand/facebook-cover.jpg    the words clear the crop on phones and the picture on the left
 
    Needs what tools/share-cards.mjs needs: Playwright with Chromium, the two typefaces
@@ -61,7 +61,7 @@ const banner = (W, H, n, body) => `<!DOCTYPE html><meta charset="utf-8"><style>$
 img,i,div{position:absolute}i{background:#121110;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}b{display:block;white-space:nowrap}</style>${stars(W, H, n)}${body}`;
 const BANNERS = [
   ["youtube-banner", 2560, 1440, 1, 460, plate("comet", 120, -130, 1180, css("linear-gradient(180deg,#000 54%,transparent 63%)")) + plate("world", 1960, -90, 700, "opacity:.42") + plate("timeline", -560, 392, 980, RING) + plate("dig", 1180, 985, 1380, css("linear-gradient(180deg,transparent,#000 24%)")) + plate("reads", 1190, 478, 540, FLOOR) + plate("earth", 1600, 490, 490) + plate("corrections", 1915, 492, 520) + plate("glossary", 2300, 484, 470) + words(545, 549, 88, 21)],
-  ["x-header", 1500, 500, 2, 130, plate("reads", 560, 8, 560, FLOOR) + plate("earth", 935, 52, 430) + plate("corrections", 1200, 40, 430) + words(56, 48, 72, 16)],
+  ["x-header", 1500, 500, 2, 130, plate("reads", 625, 8, 560, FLOOR) + plate("earth", 985, 52, 400) + plate("corrections", 1215, 44, 410) + words(166, 50, 68, 15)],
   ["facebook-cover", 1640, 624, 1.25, 170, plate("timeline", -470, 10, 760, RING) + plate("reads", 745, 62, 620, FLOOR) + plate("earth", 1150, 120, 470) + plate("corrections", 1420, 70, 440) + words(292, 142, 76, 18)],
 ];
 
