@@ -113,3 +113,14 @@ The owner said yes to posting the 500 new shorts, the 21 new long films and the 
 - lf-denisovans-c2 is on hold too: it says Neanderthals and Denisovans had children together, which is close to what D62 took out.
 - 19.91 has the id nan-madol-v2, because an older film already uses nan-madol.
 - The films on hold for the pyramid rule stay on hold.
+
+## D70 · 27 Dec 2026 · The points where scholars differ, settled
+The owner said yes to the last part of the faith list (D40). Applied to the site, the queue and the films:
+- No grade on hadith, on the sira or on "scientific facts" in the Quran: the rows on the Islam page and the Bukhari scores are gone, the text says what each side holds.
+- Noah's flood: "ruled out" is gone. Geologists find no single worldwide layer; Muslim scholars hold both readings (71:1, 71:26).
+- Joshua: the hadith of the sun held back for Yusha is on the page (Musnad Ahmad 14/65; Sahih al-Bukhari 3124; Sahih Muslim 1747). The eclipse of 1207 BCE is two scientists' reading, and only that reading is rated.
+- Al-Hijr: Sahih al-Bukhari 3378 and 3379 added. Sana'a: the under-text fits the tradition's own reports of companions' copies.
+- No film invites viewers to choose or taste alcohol: 22.05, 22.15, 22.47, 22.49, 22.98, and 22.34, found by the same check. The history stays.
+- No figures in the Moon film, no body on the Shroud, no caliph in the Alexandria film.
+- The Quran's share picture is a whole bound book (plate codex), not a torn roll.
+Eleven films get a corrected version, <id>-v2, in the old one's place in studio/plan.json; the old one is on hold. A -v2 film posts only once its file is in the release. Source: the owner's answer of 27 Dec 2026.

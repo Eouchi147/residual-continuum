@@ -3,7 +3,7 @@
 - **Films about moving facts (D67).** Before each of these posts, look for news: Kryptos, the Somerton man, Earhart, Cleopatra's tomb, the Indus script prize, Hawara, Homo naledi, Franklin. All were checked on 27 Dec 2026. Whose move: Claude.
 - **Check the reach changes (D50) two weeks after posting restarts.** Compare the catch-up posts on Instagram with new films, and look at the profile's covers. Whose move: Claude.
 - **Hide the old videos that say Israel.** The seven corrected films post under new ids (D21). The old copies stay on YouTube until their new versions are out there. Next: once posting works again and the new ones are public, the owner hides the old ones in YouTube Studio. Then check that the Atlantis film on the Watch page plays the new video. Whose move: the owner; Claude sends the list.
-- **Points where scholars differ (D40).** The worldwide flood, Joshua's sun, hadith grades and similar wait for the owner. Whose move: the owner.
+- **Old copies of four corrected films (D70).** The Shroud, the Library of Alexandria, Joshua's sun and the Moon film are public in their old version. Next: once each -v2 is out, the owner decides whether to hide the old one. Whose move: the owner; Claude sends the list.
 - **First film from the second store.** The release `films` is nearly full, so most new films are in `films-2`; the studio reads both (api/_studio.js). Next: check that the first one posts and plays through /api/studio?action=video. Whose move: Claude.
 
 Everything unfinished, each with its next step and whose move it is. When an item closes, delete it here, and add a line to DECISIONS.md if a decision closed it.
