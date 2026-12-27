@@ -3,6 +3,8 @@
 CLAUDE.md
 docs/memory/
 docs/redesign/
+# the pictures used on the social profiles (made by tools/brand.py)
+docs/brand/
 # the scripts that draw images and share cards; split.mjs stays, because the build runs it (vercel.json, buildCommand)
 tools/*
 !tools/split.mjs
