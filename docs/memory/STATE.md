@@ -2,7 +2,7 @@
 
 Where the project stands now. Rewrite this file so it is true today; do not append to it.
 
-Last update: 27 Dec 2026. The posting queue holds the new films and the remakes (D67): 819 shorts and 56 long films in line, at two shorts a day and three long films a week.
+Last update: 27 Dec 2026. The posting queue holds the new films and the remakes (D67): 708 shorts and 54 long films still to post, all of them in the public stores films and films-2 (checked 27 Dec), at two shorts a day and three long films a week.
 
 ## What it is
 
@@ -22,7 +22,7 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - Content update: 105 cases, 27 people, 24 wonders, 156 map pins; December 2026 findings on 27 older pages; four new pages (Alexander's tomb, the Stone Hills, poison arrows, Sak Tahn Waax); 56 daily posts, each checked against its source; 20 corrections logged.
 - Story bodies live in t/*.html. A new case also needs, in index.html: the structured-data list, tpl-map (with a new v), card, chip counts, map pin, planet row, gd-data and thread counts; plus api/cases.json and api/kb.json.
 - The rule on the pyramids and on tone (D64, 25 Dec 2026) is applied to the site and the captions, and goes to every AI writer (api/_origins.js). Films that break it are on hold.
-- The rule on faith (D40, 23 Dec 2026) is applied to the site, the queue and every AI writer (api/_faith.js).
+- The rule on faith (D40, 23 Dec 2026) is applied to the site, the queue and every AI writer (api/_faith.js); the points where scholars differ were settled on 27 Dec (D70).
 - Pages for search and sharing (D30, live since 25 Dec 2026; all 495 sitemap addresses and 306 share pictures checked on the live site that day): api/page.js gives every story, room, daily post and film its own address, picture and sitemap entry; paths.js adds Share, the film and the follow links inside the guide. How it works: README.md, "Every story has a page of its own".
 - One Vercel project, residual-continuum, builds this repo: main only, no previews for claude/* branches (D61), and no build for a commit that changes only notes (D63). The spare residual-continuum-fdge is unlinked from GitHub since 25 Dec 2026.
 
