@@ -204,6 +204,8 @@ const ytOf = f => {
   const vid = (o && o.vid) || w.vid || "";
   return YT.test(vid) && at && Date.parse(w.at || o.ytDate) <= Date.now() ? { vid, at, len: w.len || "" } : null;
 };
+/* the long films on YouTube, newest first. The date comes from ytOf: a film the studio published by itself has none in watch.html */
+const longLive = () => films().long.filter(f => ytOf(f)).sort((a, b) => Date.parse(ytOf(b).at) - Date.parse(ytOf(a).at));
 /* out anywhere yet? Unknown (no store) counts as out, so nothing disappears when the store is away */
 const isOut = f => f.kind === "long" ? !!ytOf(f) : (outNow() ? !!outOf(f) : true);
 
@@ -790,7 +792,7 @@ function filmPage(id) {
 }
 function filmsPage() {
   const F = films(), S = site();
-  const live = F.long.filter(f => ytOf(f)).sort((a, b) => Date.parse(b.watch.at) - Date.parse(a.watch.at));
+  const live = longLive();
   const soon = F.long.filter(f => !ytOf(f));
   const series = {}; const outShorts = F.shorts.filter(isOut), own = outShorts.filter(f => f.kind !== "clip"); for (const f of own) (series[f.series] = series[f.series] || []).push(f);
   const body = '<header class="rd-hero"><p class="rd-k">' + live.length + " films · " + outShorts.length + ' shorts</p><h1>Films</h1><p class="rd-p">One mystery at a time. Every claim is weighed on the evidence, every source is named, and the verdict says how sure anyone can be. Each film has a page with its sources and the full story behind it.</p>' +
@@ -809,10 +811,10 @@ function linksPage() {
   const S = site(), F = films(), list = blog();
   const latest = list[0];
   const pick = ["case-atlantis", "marvel-great-pyramid", "case-lost-civilization", "marvel-gobekli-tepe", "case-younger-dryas-impact", "marvel-antikythera-mechanism"].map(id => S.cards[id]).filter(Boolean);
-  const longLive = F.long.filter(f => ytOf(f)).sort((a, b) => Date.parse(b.watch.at) - Date.parse(a.watch.at))[0];
+  const newest = longLive()[0];
   const body = '<header class="rd-hero" style="max-width:720px;text-align:left"><p class="rd-k">You found us</p><h1 style="font-size:clamp(36px,9vw,60px)">History is older and stranger than you were taught.</h1><p class="rd-p">Every film has its sources and its full story here. Pick where to go next.</p>' + followRow("", "links") + "</header>" +
     '<section class="rd-sec rd-wrap" style="max-width:720px" aria-labelledby="rd-l1"><p class="rd-k">Just watched a film?</p><h2 class="rd-h" id="rd-l1">Find its story and its sources</h2><div class="rd-act" style="margin-top:12px"><a class="u-cta" href="/films">Every film, with sources</a><a class="u-chip" href="/watch.html">The long films</a></div>' +
-    (longLive ? '<div style="margin-top:16px">' + filmCard(longLive, { c: (storyOfFilm(longLive) || {}).c }) + "</div>" : "") + "</section>" +
+    (newest ? '<div style="margin-top:16px">' + filmCard(newest, { c: (storyOfFilm(newest) || {}).c }) + "</div>" : "") + "</section>" +
     (latest ? '<section class="rd-sec rd-wrap" style="max-width:720px" aria-labelledby="rd-l2"><p class="rd-k">Today</p><h2 class="rd-h" id="rd-l2">The daily discovery</h2><div class="rd-more"><a href="/daily/' + latest.id + '"><b>' + esc(latest.title) + "</b><small>" + esc(longDate(latest.date)) + '</small></a></div><div class="rd-act"><a class="u-chip" href="/daily">Every daily discovery</a></div></section>' : "") +
     '<section class="rd-sec rd-wrap" style="max-width:720px" aria-labelledby="rd-l3"><p class="rd-k">Start here</p><h2 class="rd-h" id="rd-l3">Six stories people open first</h2><div class="rd-grid">' + pick.map(x => cardHtml(x)).join("") + '</div><div class="rd-act"><a class="u-cta" href="/">Open the full guide</a><a class="u-chip" href="/cases">All open cases</a><a class="u-chip" href="/wonders">All wonders</a></div></section>';
   return shell({ path: "/links", title: NAME + ": films, sources and the full guide", ogTitle: NAME, desc: "Every film with its sources, the daily discovery, and the full guide to the human past, weighed on evidence.", type: "website", ld: [], crumbs: [], guide: "/", guideLabel: "Open the guide", body });
@@ -948,6 +950,7 @@ export default async function handler(req, res) {
     if (!html) return notFound(res);
     return send(res, 200, "text/html; charset=utf-8", html);
   } catch (e) {
+    console.error("page", k, s, e && e.stack);
     res.statusCode = 500; res.setHeader("Content-Type", "text/plain; charset=utf-8"); res.setHeader("Cache-Control", "no-store");
     return res.end("This page could not be drawn. Try again, or open https://" + HOST + "/");
   }
