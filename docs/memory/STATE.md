@@ -2,7 +2,7 @@
 
 Where the project stands now. Rewrite this file so it is true today; do not append to it.
 
-Last update: 26 Dec 2026. The update for the pyramid rule (D64, PR 20) is live, and the corrected shipwreck film is in the queue (D66).
+Last update: 27 Dec 2026. The posting queue holds the new films and the remakes (D67): 819 shorts and 56 long films in line, at two shorts a day and three long films a week.
 
 ## What it is
 
@@ -28,7 +28,6 @@ A field guide to the human past built around one pattern: rises and collapses, d
 
 ## Not verified on 18 Nov
 
-- The studio's posting state.
 - Why the Phys.org feed returned no items in the health check of 17 Nov (OPEN.md, item 2).
 - The fix on a second day, and on a day when the feeds hold nothing new: one live run is one data point; the offline tests cover both cases.
 

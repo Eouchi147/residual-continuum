@@ -106,3 +106,10 @@ Nine shorts (19.07, 19.15, 19.24, 20.02, 20.08, 20.09, 18.01, 18.07, 24.05) afte
 
 ## D66 · 26 Dec 2026 · The corrected shipwreck film takes the old one's place
 oldest-wreck (17.03) used the pyramids as a fixed date. Its corrected version, oldest-wreck-v2, has that sentence taken out and nothing else changed in the words, so the owner's yes to the New Evidence films covers it. It takes the same place in studio/plan.json and is no longer on hold; the old file stays in the release and never posts. Its file is in the release `films` since 26 Dec, 02:50 UTC (rc-render shorts/publish/shipwreck-corrected.json). Found while checking: five long drafts still showed a flat pyramid date on a drawn time line, though the narration was clean, so labels and drawings are checked too.
+
+## D67 · 27 Dec 2026 · The new films and the remakes join the queue
+The owner said yes to posting the 500 new shorts, the 21 new long films and the 87 remakes, a few at a time. This replaces every earlier note that these films wait for a yes, the 28 corrected drafts included. studio/plan.json gains 545 shorts and 51 long films (12 of the 521 were already in it): 869 and 87 in all. Order: after the films already first in line (17.xx, the seven Palestine versions, the launch set), the strongest questions first; two films on one subject, or of one series, are kept apart; one remake in every four posts; ledgers last. The older films follow.
+- Each remake replaces its old film: the old one is on hold and keeps its page. The long lane starts with the remake of a film whenever there is one.
+- lf-denisovans-c2 is on hold too: it says Neanderthals and Denisovans had children together, which is close to what D62 took out.
+- 19.91 has the id nan-madol-v2, because an older film already uses nan-madol.
+- The films on hold for the pyramid rule stay on hold.
