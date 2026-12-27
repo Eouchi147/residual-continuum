@@ -1,12 +1,10 @@
 # OPEN · Residual Continuum
 
-- **TikTok through Zernio (D51): check that the first post is public.** It is connected, and privacy.html names Zernio since 25 Dec. Whose move: Claude.
-- **Films corrected for the pyramid rule (D64) wait for a yes.** 28 unposted drafts are corrected, rendered and checked (16 shorts, 12 long films; rc-render branch claude/project-thread-kzr0ky, files in the drafts rc-shorts and rc-shorts-2). The older films on hold for this rule are not corrected and stay on hold; most have a corrected remake. Next: the owner says which drafts post. Whose move: the owner.
+- **Films about moving facts (D67).** Before each of these posts, look for news: Kryptos, the Somerton man, Earhart, Cleopatra's tomb, the Indus script prize, Hawara, Homo naledi, Franklin. All were checked on 27 Dec 2026. Whose move: Claude.
 - **Check the reach changes (D50) two weeks after posting restarts.** Compare the catch-up posts on Instagram with new films, and look at the profile's covers. Whose move: Claude.
 - **Hide the old videos that say Israel.** The seven corrected films post under new ids (D21). The old copies stay on YouTube until their new versions are out there. Next: once posting works again and the new ones are public, the owner hides the old ones in YouTube Studio. Then check that the Atlantis film on the Watch page plays the new video. Whose move: the owner; Claude sends the list.
-- **Films that still break the rule on faith (D40).** 9 old films are on hold and 9 new unposted ones (21.48, 21.06, 20.34, 20.33, 20.50, 23.49, 23.29, 25.20, and a clip of 23.59) need a line spoken again and a new render. Next: the scripts are corrected, then voiced and rendered once the farm has room. Whose move: Claude; the room for files is the owner's yes.
 - **Points where scholars differ (D40).** The worldwide flood, Joshua's sun, hadith grades and similar wait for the owner. Whose move: the owner.
-- **The render farm's release `films` fills up.** GitHub allows 1,000 files in one release and it holds 730. Since 23 Dec 2026 the farm goes on in `films-2` by itself (rc-render shorts/tools/rel.py) and the studio reads both (api/_studio.js). Next: check the first film that lands in `films-2` plays through /api/studio?action=video. Whose move: Claude.
+- **First film from the second store.** The release `films` is nearly full, so most new films are in `films-2`; the studio reads both (api/_studio.js). Next: check that the first one posts and plays through /api/studio?action=video. Whose move: Claude.
 
 Everything unfinished, each with its next step and whose move it is. When an item closes, delete it here, and add a line to DECISIONS.md if a decision closed it.
 
