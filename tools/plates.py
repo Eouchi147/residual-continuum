@@ -979,6 +979,34 @@ def library(pl):
             x += L + rng.uniform(.05, .11)
 
 
+@plate('bronze')
+def codex(pl):
+    """A bound book, open and whole. A plain frame, no writing: it stands for a holy book, so no invented letters."""
+    pl.disc(630, 300, 255, .6, .03)
+    top = lambda x: .13 + .33 * np.sqrt(np.clip(np.abs(x) / .5, 0, 1)) * np.exp(-np.clip(np.abs(x) - .3, 0, 9) * .62)
+
+    def sdf(p):
+        x, y, z = p[..., 0], p[..., 1], p[..., 2]
+        pages = np.maximum(np.maximum(np.maximum(y - top(x), -y), np.abs(x) - 1.72), np.abs(z) - 1.22) * .55
+        lay = .006 * np.sin(y * 95)                                    # the edges of the leaves
+        cover = box(p - V(0, -.05, 0), (1.84, .05, 1.33), .03)
+        return np.minimum(pages + np.where(y < top(x) - .03, lay, 0) * .5, cover)
+    R = lambda p: rot(rot(p, 'x', 0), 'y', 24)
+    eye, look, fov = np.array((0, 6.2, 7.4)), np.array((-.1, .1, 0)), 29
+    r = render(lambda p: sdf(R(p)), eye, look, fov, light=(-.8, .75, .15), steps=150)
+    engrave(pl, r, gap=5, slope=-12, relief=24, gamma=1.0, fill=pl.grad('{ink}', '{room}', 150, 100, 760, 720))
+    M = np.array([R(np.eye(3)[i:i + 1].astype(np.float32))[0] for i in range(3)])
+    surf = lambda x, z: project(M @ np.array((x, float(top(np.array(x))) + .012, z)), eye, look, fov)
+    for sx in (-1, 1):
+        a, b = .24, 1.56
+        for g, w in ((0, 3.4), (.06, 1.6)):
+            xs = np.linspace(a + g, b - g, 24)
+            for z in (-1.06 + g, 1.06 - g):
+                pl.line([surf(sx * x, z) for x in xs], '{deep}', w)
+            for x in (a + g, b - g):
+                pl.line([surf(sx * x, z) for z in (-1.06 + g, 1.06 - g)], '{deep}', w)
+
+
 @plate('malachite')
 def marvels(pl):
     """The Great Pyramid in section, looking west. Drawn to scale from Petrie's survey."""

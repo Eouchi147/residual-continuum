@@ -165,7 +165,10 @@ export default async function handler(req, res) {
     if (action === "logout") { res.setHeader("Set-Cookie", COOKIE("", 0)); return json(res, 200, { ok: true }); }
     if (action === "due") {
       if (!isCron(req) && !isOwner(req)) return json(res, 401, { error: "cron only" });
-      return json(res, 200, await runDue());
+      const due = await runDue();
+      /* once a day, after the daily discovery is live, search engines hear about the new pages */
+      if (new Date().getUTCHours() === 8) console.log("indexnow", JSON.stringify(await (await import("./_indexnow.js")).fresh()));
+      return json(res, 200, due);
     }
 
     /* ------------------------------------------------------ owner only */
@@ -194,6 +197,10 @@ export default async function handler(req, res) {
       case "discovery_now": {
         if (req.method !== "POST") return json(res, 405, { error: "POST only" });
         const P = await import("./_pilot.js"); return json(res, 200, await P.publishDiscovery());
+      }
+      case "indexnow": {
+        if (req.method !== "POST") return json(res, 405, { error: "POST only" });
+        return json(res, 200, await (await import("./_indexnow.js")).everything());
       }
       case "overview": return json(res, 200, await overview());
       case "plan": return json(res, 200, { films: await planView() });

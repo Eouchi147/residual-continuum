@@ -4,15 +4,25 @@
   "description": "History is older and stranger than you were taught: every open case of the human past, weighed on the evidence.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f5f1eb",
-  "theme_color": "#a87b4f",
+  "background_color": "#131211",
+  "theme_color": "#131211",
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "images/placeholder-architecture.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

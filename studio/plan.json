@@ -2809,6 +2809,20 @@
   },
   {
    "order": 208,
+   "id": "menu-carmona-wine-v2",
+   "code": "22.15",
+   "title": "The Oldest Wine You Could Still Pour",
+   "hook": "2,000 years old. Still liquid.",
+   "verdict": "Strong evidence",
+   "caption": "A Roman tomb in Carmona, Spain, sealed for 2,000 years. In a glass urn: nearly five litres of liquid, a man's cremated bones and a gold ring. Chemistry says it is white wine, the oldest still liquid. Not toxic, says the chemist. Salty, says the colleague who tried it.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Wine #AncientRome #Spain #Archaeology #WeighItYourself",
+   "sources": "Cosano et al. 2024, Journal of Archaeological Science: Reports 57, 104636 (doi:10.1016/j.jasrep.2024.104636)",
+   "series": "On the Menu",
+   "claim": "Is the liquid in the Roman urn from Carmona the oldest wine still in liquid form?",
+   "replaces": "menu-carmona-wine"
+  },
+  {
+   "order": 209,
    "id": "menu-carmona-wine",
    "code": "22.15",
    "title": "The Oldest Wine You Could Still Pour",
@@ -2818,10 +2832,11 @@
    "hashtags": "#Wine #AncientRome #Spain #Archaeology #WeighItYourself",
    "sources": "Cosano et al. 2024, Journal of Archaeological Science: Reports 57, 104636 (doi:10.1016/j.jasrep.2024.104636)",
    "series": "On the Menu",
-   "claim": "Is the liquid in the Roman urn from Carmona the oldest wine still in liquid form?"
+   "claim": "Is the liquid in the Roman urn from Carmona the oldest wine still in liquid form?",
+   "hold": true
   },
   {
-   "order": 209,
+   "order": 210,
    "id": "mars-canals",
    "code": "21.60",
    "title": "The Canals of Mars",
@@ -2834,7 +2849,7 @@
    "claim": "Were there ever canals on Mars?"
   },
   {
-   "order": 210,
+   "order": 211,
    "id": "cahokia",
    "code": "18.23",
    "title": "Which Was Bigger in 1250: London or Cahokia?",
@@ -2859,10 +2874,10 @@
    "series": "Second Look",
    "claim": "Were the giant boxes of the Serapeum made for the Apis bulls?",
    "replaces": "serapeum",
-   "order": 211
+   "order": 212
   },
   {
-   "order": 212,
+   "order": 213,
    "id": "rogue-waves",
    "code": "21.13",
    "title": "Sailors Were Right About the Giant Waves",
@@ -2875,7 +2890,7 @@
    "claim": "Can one giant wave rise out of a much smaller sea?"
   },
   {
-   "order": 213,
+   "order": 214,
    "id": "black-sea-wreck",
    "code": "18.22",
    "title": "A 2,400-Year-Old Ship With Its Mast Still in Place",
@@ -2888,7 +2903,7 @@
    "claim": "Is the Greek ship on the floor of the Black Sea the oldest intact shipwreck ever found?"
   },
   {
-   "order": 214,
+   "order": 215,
    "id": "great-wall-space",
    "code": "21.14",
    "title": "Can You See the Great Wall From Space?",
@@ -2914,10 +2929,10 @@
    "claim": "Did a real war-leader called Arthur fight the Saxons around 500 CE?",
    "replaces": "arthur",
    "story": "case-arthur",
-   "order": 215
+   "order": 216
   },
   {
-   "order": 216,
+   "order": 217,
    "id": "kukulkan",
    "code": "18.70",
    "title": "A Pyramid Inside a Pyramid Inside a Pyramid",
@@ -2930,7 +2945,7 @@
    "claim": "Is there a third pyramid hidden inside El Castillo at Chichén Itzá?"
   },
   {
-   "order": 217,
+   "order": 218,
    "id": "unicorn-narwhal",
    "code": "21.97",
    "title": "The Unicorn Horns Were Real",
@@ -2943,7 +2958,7 @@
    "claim": "Did the unicorn horns that kings and queens treasured come from a real animal?"
   },
   {
-   "order": 218,
+   "order": 219,
    "id": "lalibela",
    "code": "19.59",
    "title": "The Church They Carved From the Roof Down",
@@ -2968,10 +2983,10 @@
    "claim": "Do ancient myths encode the slow turning of the sky, long before Hipparchus measured it?",
    "replaces": "great-year",
    "story": "case-great-year",
-   "order": 219
+   "order": 220
   },
   {
-   "order": 220,
+   "order": 221,
    "id": "djoser-hydraulic",
    "code": "19.20",
    "title": "Was the First Pyramid Built by Water?",
@@ -2984,7 +2999,7 @@
    "claim": "Was Djoser's Step Pyramid built with a water-powered lift?"
   },
   {
-   "order": 221,
+   "order": 222,
    "id": "kraken",
    "code": "21.10",
    "title": "Was the Kraken Real?",
@@ -2997,7 +3012,7 @@
    "claim": "Is there a real animal behind the kraken?"
   },
   {
-   "order": 222,
+   "order": 223,
    "id": "peking-man",
    "code": "20.12",
    "title": "Peking Man May Be Under a Car Park",
@@ -3022,10 +3037,10 @@
    "series": "Second Look",
    "claim": "Did government remote viewing produce reliable intelligence?",
    "replaces": "stargate-psychic",
-   "order": 223
+   "order": 224
   },
   {
-   "order": 224,
+   "order": 225,
    "id": "cure-egypt-pregnancy-test",
    "code": "22.14",
    "title": "Egypt's 3,300 Year Old Pregnancy Test",
@@ -3038,7 +3053,7 @@
    "claim": "Could ancient Egypt really tell a pregnancy from barley and wheat?"
   },
   {
-   "order": 225,
+   "order": 226,
    "id": "linear-a",
    "code": "20.13",
    "title": "Linear A: Read Aloud, Never Understood",
@@ -3052,7 +3067,7 @@
    "story": "case-lost-scripts"
   },
   {
-   "order": 226,
+   "order": 227,
    "id": "al-sufi-andromeda",
    "code": "21.48",
    "title": "The Galaxy in the Fish's Mouth",
@@ -3076,10 +3091,10 @@
    "series": "Second Look",
    "claim": "Can we really tell how old something is?",
    "replaces": "dating-methods",
-   "order": 227
+   "order": 228
   },
   {
-   "order": 228,
+   "order": 229,
    "id": "play-senet",
    "code": "22.95",
    "title": "Can You Beat Queen Nefertari at Senet?",
@@ -3092,7 +3107,7 @@
    "claim": "Do we know how senet was really played?"
   },
   {
-   "order": 229,
+   "order": 230,
    "id": "mallory-irvine",
    "code": "20.11",
    "title": "The Photo Missing From Mallory's Pocket",
@@ -3105,7 +3120,7 @@
    "claim": "Did Mallory and Irvine reach the summit of Everest in 1924?"
   },
   {
-   "order": 230,
+   "order": 231,
    "id": "moai-hats",
    "code": "19.54",
    "title": "How Do You Put a 12-Tonne Hat on a Statue?",
@@ -3130,10 +3145,10 @@
    "series": "Second Look",
    "claim": "Can physics say where the Earth is heading, and will our galaxy really hit Andromeda?",
    "replaces": "where-we-stand",
-   "order": 231
+   "order": 232
   },
   {
-   "order": 232,
+   "order": 233,
    "id": "tut-curse",
    "code": "21.94",
    "title": "The Curse of Tutankhamun's Tomb",
@@ -3147,7 +3162,7 @@
    "story": "person-tutankhamun"
   },
   {
-   "order": 233,
+   "order": 234,
    "id": "damascus-steel",
    "code": "19.09",
    "title": "Why Damascus Steel Stopped Working",
@@ -3161,7 +3176,7 @@
    "story": "marvel-damascus-steel"
   },
   {
-   "order": 234,
+   "order": 235,
    "id": "ball-lightning",
    "code": "21.45",
    "title": "Ball Lightning, Caught at Last",
@@ -3186,10 +3201,10 @@
    "series": "Second Look",
    "claim": "Was Nabta Playa the first observatory?",
    "replaces": "nabta-playa",
-   "order": 235
+   "order": 236
   },
   {
-   "order": 236,
+   "order": 237,
    "id": "wr-warka-vase",
    "code": "24.28",
    "title": "5,000 Years in a Red Toyota",
@@ -3202,7 +3217,7 @@
    "claim": "Was the looted Warka Vase handed back at the museum gate in June 2003?"
   },
   {
-   "order": 237,
+   "order": 238,
    "id": "al-biruni",
    "code": "21.41",
    "title": "One Mountain, One Angle, One Planet",
@@ -3215,7 +3230,7 @@
    "claim": "Did al-Biruni measure the size of the Earth from one mountain?"
   },
   {
-   "order": 238,
+   "order": 239,
    "id": "flannan-isles",
    "code": "20.44",
    "title": "Flannan Isles: The Creepy Log Is a Fake",
@@ -3228,7 +3243,7 @@
    "claim": "Were the Flannan Isles lighthouse keepers swept away by the sea?"
   },
   {
-   "order": 239,
+   "order": 240,
    "id": "caral",
    "code": "18.57",
    "title": "Which Is Older: The Great Pyramid or a City in Peru?",
@@ -3241,7 +3256,7 @@
    "claim": "Is Caral in Peru older than the Great Pyramid of Giza?"
   },
   {
-   "order": 240,
+   "order": 241,
    "id": "berlin-gold-hat",
    "code": "19.51",
    "title": "The Wizard Hat Made of Real Gold",
@@ -3254,7 +3269,7 @@
    "claim": "Is the Berlin Gold Hat a Bronze Age calendar of the Sun and Moon?"
   },
   {
-   "order": 241,
+   "order": 242,
    "id": "words-oldest-joke",
    "code": "22.79",
    "title": "The Oldest Joke in the World Is Rude",
@@ -3267,7 +3282,7 @@
    "claim": "Is this Sumerian line really the oldest joke in the world?"
   },
   {
-   "order": 242,
+   "order": 243,
    "id": "wr-archimedes",
    "code": "24.24",
    "title": "Archimedes Under the Prayers",
@@ -3280,7 +3295,7 @@
    "claim": "Does the Archimedes Palimpsest hold a work of Archimedes that survives nowhere else?"
   },
   {
-   "order": 243,
+   "order": 244,
    "id": "pyramid-north",
    "code": "21.93",
    "title": "How Did the Pyramid Builders Find North?",
@@ -3293,7 +3308,7 @@
    "claim": "How did the builders of the Great Pyramid find true north?"
   },
   {
-   "order": 244,
+   "order": 245,
    "id": "zhang-seismoscope",
    "code": "19.08",
    "title": "The Earthquake Alarm of 132 CE",
@@ -3306,7 +3321,7 @@
    "claim": "Could Zhang Heng's bronze machine really detect a distant earthquake?"
   },
   {
-   "order": 245,
+   "order": 246,
    "id": "dark-side-moon",
    "code": "21.42",
    "title": "Is There a Dark Side of the Moon?",
@@ -3319,7 +3334,7 @@
    "claim": "Is one side of the Moon always dark?"
   },
   {
-   "order": 246,
+   "order": 247,
    "id": "ninth-legion",
    "code": "20.43",
    "title": "The Lost Legion's Name Is on a Dutch Tile",
@@ -3332,7 +3347,7 @@
    "claim": "What happened to Rome's Ninth Legion?"
   },
   {
-   "order": 247,
+   "order": 248,
    "id": "samalas-1257",
    "code": "21.40",
    "title": "The Missing Volcano of 1257",
@@ -3345,7 +3360,7 @@
    "claim": "Was Samalas, on Lombok in Indonesia, the source of the great mystery eruption of 1257?"
   },
   {
-   "order": 248,
+   "order": 249,
    "id": "wr-ten-thousand",
    "code": "24.22",
    "title": "The Shout on the Mountain",
@@ -3358,7 +3373,7 @@
    "claim": "Did a stranded Greek army really fight its way from Babylonia to the Black Sea?"
   },
   {
-   "order": 249,
+   "order": 250,
    "id": "viking-sunstone",
    "code": "19.50",
    "title": "The Viking Crystal That Finds the Sun",
@@ -3371,7 +3386,7 @@
    "claim": "Did Vikings find the hidden sun with a crystal?"
   },
   {
-   "order": 250,
+   "order": 251,
    "id": "cyclops-elephants",
    "code": "21.100",
    "title": "Did an Elephant Skull Make the Cyclops?",
@@ -3384,7 +3399,7 @@
    "claim": "Did fossil elephant skulls inspire the story of the one-eyed Cyclops?"
   },
   {
-   "order": 251,
+   "order": 252,
    "id": "repeating-crossbow",
    "code": "19.89",
    "title": "The Crossbow That Never Stops",
@@ -3397,7 +3412,7 @@
    "claim": "Did ancient China have a crossbow that reloads itself?"
   },
   {
-   "order": 252,
+   "order": 253,
    "id": "machu-picchu-clues",
    "code": "18.03",
    "title": "Three Clues: The City That Was Never Lost",
@@ -3410,7 +3425,7 @@
    "claim": "Was Machu Picchu ever lost, and did the Incas even call it that?"
   },
   {
-   "order": 253,
+   "order": 254,
    "id": "music-tut-trumpets",
    "code": "22.100",
    "title": "The Pharaoh's Trumpet, Live on Air",
@@ -3424,7 +3439,7 @@
    "story": "person-tutankhamun"
   },
   {
-   "order": 254,
+   "order": 255,
    "id": "lycurgus-cup",
    "code": "19.02",
    "title": "The Roman Cup That Changes Colour",
@@ -3438,7 +3453,7 @@
    "story": "marvel-lycurgus-cup"
   },
   {
-   "order": 255,
+   "order": 256,
    "id": "lake-nyos",
    "code": "21.76",
    "title": "The Lake That Exhaled",
@@ -3451,7 +3466,7 @@
    "claim": "Did a lake in Cameroon release the gas that killed more than 1,700 people in 1986?"
   },
   {
-   "order": 256,
+   "order": 257,
    "id": "colossus-rhodes",
    "code": "19.39",
    "title": "The Colossus Never Stood Like That",
@@ -3465,7 +3480,7 @@
    "story": "marvel-seven-wonders"
   },
   {
-   "order": 257,
+   "order": 258,
    "id": "moon-hoax-1835",
    "code": "21.75",
    "title": "The Great Moon Hoax",
@@ -3478,7 +3493,7 @@
    "claim": "Did a newspaper really convince people that there was life on the Moon?"
   },
   {
-   "order": 258,
+   "order": 259,
    "id": "pompeii-date",
    "code": "18.02",
    "title": "Pompeii: Was the Famous Date Wrong?",
@@ -3491,7 +3506,7 @@
    "claim": "Was Pompeii buried in October of 79 CE, and not on 24 August?"
   },
   {
-   "order": 259,
+   "order": 260,
    "id": "chicxulub-spring",
    "code": "21.73",
    "title": "The Dinosaur Killer Struck in Spring",
@@ -3505,7 +3520,7 @@
    "story": "le-chicxulub"
   },
   {
-   "order": 260,
+   "order": 261,
    "id": "temple-doors",
    "code": "19.84",
    "title": "The Temple That Opened When You Lit a Fire",
@@ -3518,7 +3533,7 @@
    "claim": "Did Hero of Alexandria design temple doors that open by fire?"
   },
   {
-   "order": 261,
+   "order": 262,
    "id": "sn1054",
    "code": "21.79",
    "title": "The Star That Shone in Daylight for 23 Days",
@@ -3531,7 +3546,7 @@
    "claim": "Is the Crab Nebula the wreck of the guest star of 1054?"
   },
   {
-   "order": 262,
+   "order": 263,
    "id": "pied-piper",
    "code": "20.29",
    "title": "The Pied Piper May Be a Real Disappearance",
@@ -3544,7 +3559,7 @@
    "claim": "Does a real loss of children lie behind the Pied Piper of Hamelin?"
   },
   {
-   "order": 263,
+   "order": 264,
    "id": "plimpton-322",
    "code": "19.81",
    "title": "The Clay Tablet That Beat Pythagoras",
@@ -3557,7 +3572,7 @@
    "claim": "Did Babylonian scribes know the rule of Pythagoras 1,000 years before him?"
   },
   {
-   "order": 264,
+   "order": 265,
    "id": "lisbon-1755",
    "code": "21.70",
    "title": "The Earthquake That Shook Philosophy",
@@ -3570,7 +3585,7 @@
    "claim": "Did the Lisbon earthquake of 1755 reach the philosophers too?"
   },
   {
-   "order": 265,
+   "order": 266,
    "id": "titanic-radio",
    "code": "18.86",
    "title": "Should We Cut Open the Titanic for Its Radio?",
@@ -3583,7 +3598,7 @@
    "claim": "Is the radio that called for help still inside the Titanic?"
   },
   {
-   "order": 266,
+   "order": 267,
    "id": "maya-venus",
    "code": "21.74",
    "title": "The Maya Book That Tracked Venus",
@@ -3596,7 +3611,7 @@
    "claim": "Did Maya scribes track Venus for a century at a time?"
   },
   {
-   "order": 267,
+   "order": 268,
    "id": "menu-egypt-yeast-bread",
    "code": "22.70",
    "title": "Bread From 4,500-Year-Old Yeast?",
@@ -3609,7 +3624,7 @@
    "claim": "Was the yeast in the famous Egyptian loaf really 4,500 years old?"
   },
   {
-   "order": 268,
+   "order": 269,
    "id": "well-man",
    "code": "20.28",
    "title": "The Saga's Dead Man Was Really in the Well",
@@ -3622,7 +3637,7 @@
    "claim": "Is the skeleton from the castle well the dead man of Sverris saga?"
   },
   {
-   "order": 269,
+   "order": 270,
    "id": "eupalinos-tunnel",
    "code": "19.32",
    "title": "Two Teams, One Mountain, No Map",
@@ -3635,7 +3650,7 @@
    "claim": "Did two teams dig toward each other through a mountain in the 6th century BCE, and meet?"
   },
   {
-   "order": 270,
+   "order": 271,
    "id": "wr-kober",
    "code": "24.08",
    "title": "180,000 Slips of Paper",
@@ -3648,7 +3663,7 @@
    "claim": "Did Alice Kober lay the groundwork for reading Linear B, before Michael Ventris?"
   },
   {
-   "order": 271,
+   "order": 272,
    "id": "zanclean",
    "code": "21.22",
    "title": "When the Atlantic Came Back",
@@ -3662,7 +3677,7 @@
    "story": "le-messinian"
   },
   {
-   "order": 272,
+   "order": 273,
    "id": "khufu-ship",
    "code": "19.03",
    "title": "The Pharaoh's Flat-Pack Ship",
@@ -3676,7 +3691,7 @@
    "story": "marvel-great-pyramid"
   },
   {
-   "order": 273,
+   "order": 274,
    "id": "dancing-plague",
    "code": "20.26",
    "title": "The Summer a City Could Not Stop Dancing",
@@ -3689,7 +3704,7 @@
    "claim": "What made hundreds of people dance for weeks in Strasbourg in 1518?"
   },
   {
-   "order": 274,
+   "order": 275,
    "id": "lion-city",
    "code": "18.33",
    "title": "China Drowned This City on Purpose. It Is Still There.",
@@ -3702,7 +3717,7 @@
    "claim": "Is a whole walled city still standing at the bottom of a Chinese lake?"
   },
   {
-   "order": 275,
+   "order": 276,
    "id": "scythian-skin",
    "code": "20.25",
    "title": "Herodotus Was Right About the Scythians",
@@ -3716,7 +3731,7 @@
    "story": "book-herodotus"
   },
   {
-   "order": 276,
+   "order": 277,
    "id": "wr-antikythera-divers",
    "code": "24.06",
    "title": "Horses on the Seabed",
@@ -3729,7 +3744,7 @@
    "claim": "Did sponge divers raise the Antikythera wreck, and what did it cost them?"
   },
   {
-   "order": 277,
+   "order": 278,
    "id": "atlit-yam",
    "code": "18.32",
    "title": "A Village Drowned 8,000 Years Ago. Its Well Is Still There.",
@@ -3742,7 +3757,7 @@
    "claim": "Do the skeletons of Atlit Yam hold the oldest confirmed case of tuberculosis?"
   },
   {
-   "order": 278,
+   "order": 279,
    "id": "lady-dai",
    "code": "20.24",
    "title": "The Body That Stayed Soft for 2,100 Years",
@@ -3756,7 +3771,7 @@
    "story": "person-xin-zhui"
   },
   {
-   "order": 279,
+   "order": 280,
    "id": "wr-necho",
    "code": "24.04",
    "title": "The Sun on the Wrong Side",
@@ -3769,7 +3784,7 @@
    "claim": "Did Phoenician sailors sail around Africa about 600 BC?"
   },
   {
-   "order": 280,
+   "order": 281,
    "id": "las-medulas",
    "code": "19.68",
    "title": "The Romans Blew Up a Mountain With Water",
@@ -3782,7 +3797,7 @@
    "claim": "Did Roman miners bring down mountains by sending water through tunnels?"
   },
   {
-   "order": 281,
+   "order": 282,
    "id": "rungholt",
    "code": "18.30",
    "title": "The Church Under the Mudflats",
@@ -3795,7 +3810,7 @@
    "claim": "Have researchers found Rungholt, the town the North Sea took in 1362?"
   },
   {
-   "order": 282,
+   "order": 283,
    "id": "wr-altamira",
    "code": "24.01",
    "title": "The Girl Who Looked Up",
@@ -3808,7 +3823,7 @@
    "claim": "Were the paintings of Altamira really made in the Ice Age?"
   },
   {
-   "order": 283,
+   "order": 284,
    "id": "substitute-king",
    "code": "21.59",
    "title": "They Crowned a Man to Die for an Eclipse",
@@ -3821,7 +3836,7 @@
    "claim": "Did Assyrian kings crown a substitute to die in their place after an eclipse?"
   },
   {
-   "order": 284,
+   "order": 285,
    "id": "gum-girl",
    "code": "20.20",
    "title": "Her Whole Genome, From a Piece of Gum",
@@ -3834,7 +3849,7 @@
    "claim": "Can one piece of chewed birch pitch tell us who chewed it?"
   },
   {
-   "order": 285,
+   "order": 286,
    "id": "wr-hoxne",
    "code": "24.03",
    "title": "The Lost Hammer",
@@ -3847,7 +3862,7 @@
    "claim": "Did a search for a lost hammer uncover the Hoxne treasure?"
   },
   {
-   "order": 286,
+   "order": 287,
    "id": "ice-age-boomerang",
    "code": "19.66",
    "title": "The 40,000-Year-Old Boomerang From Poland",
@@ -3860,7 +3875,7 @@
    "claim": "Is a curved mammoth tusk from a Polish cave a boomerang about 40,000 years old?"
   },
   {
-   "order": 287,
+   "order": 288,
    "id": "sprites",
    "code": "21.56",
    "title": "The Red Lightning Above the Storm",
@@ -3873,7 +3888,7 @@
    "claim": "Is there really lightning high above a thunderstorm?"
   },
   {
-   "order": 288,
+   "order": 289,
    "id": "hagia-sophia-dome",
    "code": "19.64",
    "title": "The Dome That Fell, and Rose Higher",
@@ -3886,7 +3901,7 @@
    "claim": "Did the dome of Hagia Sophia collapse and get rebuilt taller?"
   },
   {
-   "order": 289,
+   "order": 290,
    "id": "thessaloniki-metro",
    "code": "18.68",
    "title": "They Dug a Metro and Hit a Marble Street",
@@ -3899,7 +3914,7 @@
    "claim": "Did an ancient road make the Thessaloniki metro twelve years late?"
   },
   {
-   "order": 290,
+   "order": 291,
    "id": "schoningen-spears",
    "code": "19.65",
    "title": "The Oldest Spears Are Not Ours",
@@ -3912,7 +3927,7 @@
    "claim": "Were the wooden Schöningen spears made by early Neanderthals to hunt horses?"
   },
   {
-   "order": 291,
+   "order": 292,
    "id": "wr-silphium",
    "code": "24.38",
    "title": "The Last Stalk in Libya",
@@ -3925,7 +3940,7 @@
    "claim": "Is a rare giant fennel in Turkey the lost silphium of Cyrene?"
   },
   {
-   "order": 292,
+   "order": 293,
    "id": "sigiriya-fountains",
    "code": "19.62",
    "title": "The 1,500-Year-Old Fountains That Still Work",
@@ -3938,7 +3953,21 @@
    "claim": "Do the fountains of Sigiriya still run after about 1,500 years?"
   },
   {
-   "order": 293,
+   "order": 294,
+   "id": "zodiac-shift-v2",
+   "code": "21.08",
+   "title": "Is Your Star Sign a Month Out?",
+   "hook": "Aries begins. The Sun disagrees.",
+   "verdict": "Established",
+   "caption": "On the day the sign of Aries begins, the real Sun is still in front of Pisces. NASA did not move it. The Earth did, with a wobble that takes about 26,000 years. When is your birthday, and did you know which stars the Sun was really in?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Zodiac #Ophiuchus #Astronomy #NightSky #WeighItYourself",
+   "sources": "NASA Goddard, From Stargazers to Starships: Precession · Scientific American, Your Zodiac Sign Is Likely Wrong · EarthSky, Sun's entry into each constellation (2018) · Smithsonian Magazine 2016",
+   "series": "Myth or Not",
+   "claim": "Has the sky really moved away from the dates of the star signs?",
+   "replaces": "zodiac-shift"
+  },
+  {
+   "order": 295,
    "id": "zodiac-shift",
    "code": "21.08",
    "title": "Is Your Star Sign a Month Out?",
@@ -3948,10 +3977,11 @@
    "hashtags": "#Zodiac #Ophiuchus #Astronomy #NightSky #WeighItYourself",
    "sources": "NASA Goddard, From Stargazers to Starships: Precession · Scientific American, Your Zodiac Sign Is Likely Wrong · EarthSky, Sun's entry into each constellation (2018) · Smithsonian Magazine 2016",
    "series": "Myth or Not",
-   "claim": "Has the sky really moved away from the dates of the star signs?"
+   "claim": "Has the sky really moved away from the dates of the star signs?",
+   "hold": true
   },
   {
-   "order": 294,
+   "order": 296,
    "id": "maya-rubber",
    "code": "19.18",
    "title": "The 3,600-Year-Old Rubber Ball",
@@ -3964,7 +3994,7 @@
    "claim": "Did Mesoamericans cure rubber with morning glory juice more than 3,000 years before Goodyear?"
   },
   {
-   "order": 295,
+   "order": 297,
    "id": "rome-san-clemente",
    "code": "18.67",
    "title": "One Church in Rome, Three Worlds Below",
@@ -3977,7 +4007,7 @@
    "claim": "Is a temple of Mithras buried under the church of San Clemente?"
   },
   {
-   "order": 296,
+   "order": 298,
    "id": "thera-olive",
    "code": "21.52",
    "title": "The Olive Branch That Argued With Egypt",
@@ -3990,7 +4020,7 @@
    "claim": "Did an olive branch settle the date of the great eruption of Thera?"
   },
   {
-   "order": 297,
+   "order": 299,
    "id": "oseberg-lie",
    "code": "18.65",
    "title": "A Viking Ship Burial: Two Truths and a Lie",
@@ -4003,7 +4033,7 @@
    "claim": "Is it a lie that Vikings wore horned helmets?"
   },
   {
-   "order": 298,
+   "order": 300,
    "id": "wr-luzia",
    "code": "24.36",
    "title": "The Woman in the Metal Box",
@@ -4016,7 +4046,7 @@
    "claim": "Did the skull of Luzia survive the fire at the National Museum of Brazil?"
   },
   {
-   "order": 299,
+   "order": 301,
    "id": "pythagoras-cup",
    "code": "19.19",
    "title": "The Cup That Punishes Greedy Drinkers",
@@ -4029,7 +4059,7 @@
    "claim": "Is the self-emptying greedy cup, sold today as the cup of Pythagoras, really ancient?"
   },
   {
-   "order": 300,
+   "order": 302,
    "id": "cascadia-1700",
    "code": "21.07",
    "title": "The Earthquake Dated by a Wave in Japan",
@@ -4042,7 +4072,7 @@
    "claim": "Can a wave in Japan date an earthquake in North America?"
   },
   {
-   "order": 301,
+   "order": 303,
    "id": "egtved-girl",
    "code": "20.55",
    "title": "The Skirt That Outlived Her Skeleton",
@@ -4055,7 +4085,7 @@
    "claim": "Did the Egtved Girl come from the Black Forest?"
   },
   {
-   "order": 302,
+   "order": 304,
    "id": "wr-scurvy",
    "code": "24.35",
    "title": "The Cure They Lost",
@@ -4068,7 +4098,7 @@
    "claim": "Did the Royal Navy find a cure for scurvy, and then lose it?"
   },
   {
-   "order": 303,
+   "order": 305,
    "id": "seven-day-week",
    "code": "21.06",
    "title": "Why Monday Comes After Sunday",
@@ -4081,7 +4111,7 @@
    "claim": "Did our days of the week get their names and order from seven lights in the sky?"
   },
   {
-   "order": 304,
+   "order": 306,
    "id": "sutton-hoo-lie",
    "code": "18.63",
    "title": "Sutton Hoo: Two Truths and a Lie",
@@ -4094,7 +4124,7 @@
    "claim": "Can you see the original Sutton Hoo ship today?"
   },
   {
-   "order": 305,
+   "order": 307,
    "id": "wr-zeng-bells",
    "code": "24.34",
    "title": "Two Notes in Every Bell",
@@ -4107,7 +4137,7 @@
    "claim": "Were the bells of Marquis Yi of Zeng found still hanging after about 2,400 years, and can they still be played?"
   },
   {
-   "order": 306,
+   "order": 308,
    "id": "angkor-lidar",
    "code": "18.19",
    "title": "Angkor Wat Was Never Alone in the Jungle",
@@ -4120,7 +4150,7 @@
    "claim": "Was Angkor one of the biggest cities of its age, hidden under the forest?"
   },
   {
-   "order": 307,
+   "order": 309,
    "id": "meteorites-laigle",
    "code": "21.05",
    "title": "Stones Do Not Fall From the Sky",
@@ -4133,7 +4163,7 @@
    "claim": "Do stones really fall from the sky?"
   },
   {
-   "order": 308,
+   "order": 310,
    "id": "queen-annes-revenge",
    "code": "18.62",
    "title": "Blackbeard's Ship: Two Truths and a Lie",
@@ -4146,7 +4176,7 @@
    "claim": "Which famous fact about the ship of Blackbeard is false?"
   },
   {
-   "order": 309,
+   "order": 311,
    "id": "wr-piltdown",
    "code": "24.33",
    "title": "The English Orangutan",
@@ -4159,7 +4189,7 @@
    "claim": "Was Piltdown Man, \"the earliest Englishman\", a forgery?"
   },
   {
-   "order": 310,
+   "order": 312,
    "id": "dujiangyan",
    "code": "19.13",
    "title": "The 2,280-Year-Old River Machine",
@@ -4172,7 +4202,7 @@
    "claim": "Does the Dujiangyan river system, begun around 256 BCE, still water the plain today?"
   },
   {
-   "order": 311,
+   "order": 313,
    "id": "cocoliztli",
    "code": "20.52",
    "title": "Mexico, 1545: A Suspect in the Teeth",
@@ -4185,7 +4215,7 @@
    "claim": "Did Salmonella cause the epidemic of 1545 in Mexico?"
   },
   {
-   "order": 312,
+   "order": 314,
    "id": "istanbul-yenikapi",
    "code": "18.18",
    "title": "They Dug a Metro and Hit 37 Ships",
@@ -4198,7 +4228,7 @@
    "claim": "Were people living on the site of Istanbul 8,500 years ago?"
   },
   {
-   "order": 313,
+   "order": 315,
    "id": "algol-papyrus",
    "code": "21.89",
    "title": "The Demon Star in an Egyptian Calendar",
@@ -4211,7 +4241,7 @@
    "claim": "Did an ancient Egyptian calendar of lucky days follow the star Algol?"
   },
   {
-   "order": 314,
+   "order": 316,
    "id": "wr-lanse",
    "code": "24.31",
    "title": "Some Bumps in the Grass",
@@ -4224,7 +4254,7 @@
    "claim": "Were the Norse in North America a thousand years ago?"
   },
   {
-   "order": 315,
+   "order": 317,
    "id": "colosseum-lifts",
    "code": "19.11",
    "title": "The Colosseum Had Lifts for Lions",
@@ -4237,7 +4267,7 @@
    "claim": "Did the Colosseum have working lifts that raised wild animals through the arena floor?"
   },
   {
-   "order": 316,
+   "order": 318,
    "id": "erebus-terror",
    "code": "18.17",
    "title": "The Inuit Said Where the Ships Were",
@@ -4250,7 +4280,7 @@
    "claim": "Did Inuit knowledge lead searchers to Franklin's lost ships?"
   },
   {
-   "order": 317,
+   "order": 319,
    "id": "flat-earth-myth",
    "code": "21.02",
    "title": "Did Medieval People Think the Earth Was Flat?",
@@ -4263,7 +4293,7 @@
    "claim": "Did medieval Europeans believe the Earth was flat before Columbus sailed?"
   },
   {
-   "order": 318,
+   "order": 320,
    "id": "hunley",
    "code": "20.04",
    "title": "The Hunley: Killed by Its Own Torpedo?",
@@ -4276,7 +4306,7 @@
    "claim": "Did the blast of its own torpedo kill the crew of the Hunley?"
   },
   {
-   "order": 319,
+   "order": 321,
    "id": "trajan-column",
    "code": "19.96",
    "title": "There Is a Staircase Inside This Column",
@@ -4289,7 +4319,7 @@
    "claim": "Was a staircase carved inside the marble blocks of Trajan's Column?"
   },
   {
-   "order": 320,
+   "order": 322,
    "id": "bom-jesus",
    "code": "18.16",
    "title": "Diamond Miners Dug Up a 500-Year-Old Ship",
@@ -4302,7 +4332,7 @@
    "claim": "Is the wreck in Namibia's diamond fields a Portuguese India ship of the 1530s, the lost Bom Jesus?"
   },
   {
-   "order": 321,
+   "order": 323,
    "id": "sirius-nile",
    "code": "21.87",
    "title": "The Star That Announced the Flood",
@@ -4315,7 +4345,7 @@
    "claim": "Did the return of Sirius mark the Nile flood and the new year in ancient Egypt?"
   },
   {
-   "order": 322,
+   "order": 324,
    "id": "haya-steel",
    "code": "19.92",
    "title": "The Steel Africa Made 1,500 Years Ago",
@@ -4328,7 +4358,7 @@
    "claim": "Did people by Lake Victoria make steel about 1,500 years ago?"
   },
   {
-   "order": 323,
+   "order": 325,
    "id": "viking-horns",
    "code": "21.86",
    "title": "Did Vikings Wear Horned Helmets?",
@@ -4341,7 +4371,7 @@
    "claim": "Did Vikings wear horned helmets in battle?"
   },
   {
-   "order": 324,
+   "order": 326,
    "id": "port-royal",
    "code": "18.15",
    "title": "11:43: The Minute Port Royal Sank",
@@ -4354,7 +4384,7 @@
    "claim": "Did Port Royal slide into the sea at 17 minutes to noon on 7 June 1692?"
   },
   {
-   "order": 325,
+   "order": 327,
    "id": "leonids-1833",
    "code": "21.85",
    "title": "The Night the Stars Fell on America",
@@ -4367,7 +4397,7 @@
    "claim": "Where did the falling stars of November 1833 come from?"
   },
   {
-   "order": 326,
+   "order": 328,
    "id": "zakhiku",
    "code": "18.97",
    "title": "A Drought Uncovered a 3,400-Year-Old City",
@@ -4380,7 +4410,7 @@
    "claim": "Is the drowned city at Kemune the lost Zakhiku?"
   },
   {
-   "order": 327,
+   "order": 329,
    "id": "lightning-twice",
    "code": "21.84",
    "title": "Lightning Never Strikes Twice?",
@@ -4393,7 +4423,7 @@
    "claim": "Is it true that lightning never strikes the same place twice?"
   },
   {
-   "order": 328,
+   "order": 330,
    "id": "terracotta-lie",
    "code": "18.11",
    "title": "Terracotta Army: One Famous Fact Is False",
@@ -4407,7 +4437,7 @@
    "story": "marvel-terracotta-army"
   },
   {
-   "order": 329,
+   "order": 331,
    "id": "emu-sky",
    "code": "21.83",
    "title": "The Emu Made of Darkness",
@@ -4420,7 +4450,7 @@
    "claim": "Does the emu in the Milky Way keep time with the real bird?"
   },
   {
-   "order": 330,
+   "order": 332,
    "id": "nan-madol-v2",
    "code": "19.91",
    "title": "The City Built on Water, From Stone Logs",
@@ -4435,7 +4465,7 @@
    "story": "case-nan-madol"
   },
   {
-   "order": 331,
+   "order": 333,
    "id": "gjellestad",
    "code": "18.95",
    "title": "A Viking Ship Was Hiding Under a Potato Field",
@@ -4448,7 +4478,7 @@
    "claim": "Was there really a Viking ship under this field?"
   },
   {
-   "order": 332,
+   "order": 334,
    "id": "pagoda-earthquake",
    "code": "19.48",
    "title": "Why Pagodas Survive Earthquakes",
@@ -4461,7 +4491,7 @@
    "claim": "Does the great central pillar help a pagoda survive an earthquake?"
   },
   {
-   "order": 333,
+   "order": 335,
    "id": "oxford-aztec",
    "code": "21.37",
    "title": "Oxford Is Older Than the Aztec Capital",
@@ -4474,7 +4504,7 @@
    "claim": "Is the University of Oxford older than the Aztec capital, Tenochtitlan?"
   },
   {
-   "order": 334,
+   "order": 336,
    "id": "monte-prama",
    "code": "18.94",
    "title": "A Farmer Was Ploughing. He Hit a Giant's Head.",
@@ -4487,7 +4517,7 @@
    "claim": "Are the stone giants of Mont'e Prama really about 3,000 years old?"
   },
   {
-   "order": 335,
+   "order": 337,
    "id": "crop-circles",
    "code": "21.80",
    "title": "Who Makes Crop Circles?",
@@ -4500,7 +4530,7 @@
    "claim": "Are crop circles made by people?"
   },
   {
-   "order": 336,
+   "order": 338,
    "id": "whydah",
    "code": "18.49",
    "title": "What Sank the Pirate Ship With Its Name on a Bell?",
@@ -4513,7 +4543,7 @@
    "claim": "What sank the pirate ship Whydah in 1717?"
   },
   {
-   "order": 337,
+   "order": 339,
    "id": "south-chariot",
    "code": "19.45",
    "title": "The Chariot That Always Points South",
@@ -4526,7 +4556,7 @@
    "claim": "Could an ancient Chinese chariot point south all day with gears alone?"
   },
   {
-   "order": 338,
+   "order": 340,
    "id": "amarna-letters",
    "code": "18.93",
    "title": "A Pharaoh's Mail, Found Digging for Fertiliser",
@@ -4539,7 +4569,7 @@
    "claim": "Are the Amarna letters the real diplomatic post of the pharaohs?"
   },
   {
-   "order": 339,
+   "order": 341,
    "id": "elephant-clock",
    "code": "19.44",
    "title": "The Elephant That Told the Time",
@@ -4552,7 +4582,7 @@
    "claim": "Did al-Jazari's elephant clock really work?"
   },
   {
-   "order": 340,
+   "order": 342,
    "id": "kyrenia",
    "code": "18.48",
    "title": "Spear Points in the Hull: Who Sank the Kyrenia Ship?",
@@ -4565,7 +4595,7 @@
    "claim": "Was the Kyrenia ship sunk by pirates?"
   },
   {
-   "order": 341,
+   "order": 343,
    "id": "wr-happisburgh",
    "code": "24.19",
    "title": "Seen for Two Weeks",
@@ -4578,7 +4608,7 @@
    "claim": "Were the hollows on the beach at Happisburgh the oldest human footprints known outside Africa?"
   },
   {
-   "order": 342,
+   "order": 344,
    "id": "yinxu",
    "code": "18.92",
    "title": "People Were Eating the First Chinese Writing",
@@ -4591,7 +4621,7 @@
    "claim": "Did medicine bones lead scholars to the last Shang capital?"
   },
   {
-   "order": 343,
+   "order": 345,
    "id": "hipparchus-catalogue",
    "code": "21.34",
    "title": "The Star Catalogue Under Another Book",
@@ -4604,7 +4634,7 @@
    "claim": "Do the erased pages of a Sinai manuscript hold part of Hipparchus' lost star catalogue?"
   },
   {
-   "order": 344,
+   "order": 346,
    "id": "gloucester-1682",
    "code": "18.47",
    "title": "Who Sank the Ship Carrying the Next King?",
@@ -4617,7 +4647,7 @@
    "claim": "Who was to blame for the loss of HMS Gloucester in 1682?"
   },
   {
-   "order": 345,
+   "order": 347,
    "id": "richard-iii",
    "code": "20.38",
    "title": "Richard III: The Crooked Back Was Real",
@@ -4630,7 +4660,7 @@
    "claim": "Did Richard III really have a crooked back?"
   },
   {
-   "order": 346,
+   "order": 348,
    "id": "tower-winds",
    "code": "19.42",
    "title": "The Clock Tower That Watched the Wind",
@@ -4643,7 +4673,7 @@
    "claim": "Was the Tower of the Winds in Athens a public clock and weather station?"
   },
   {
-   "order": 347,
+   "order": 349,
    "id": "hvalsey",
    "code": "18.90",
    "title": "The Last Wedding in Viking Greenland",
@@ -4656,7 +4686,7 @@
    "claim": "Do we know why the Norse left Greenland?"
   },
   {
-   "order": 348,
+   "order": 350,
    "id": "milky-seas",
    "code": "21.31",
    "title": "The Sea That Glowed White",
@@ -4669,7 +4699,7 @@
    "claim": "Were sailors right about night seas that glow white to the horizon?"
   },
   {
-   "order": 349,
+   "order": 351,
    "id": "nanhai-one",
    "code": "18.44",
    "title": "China Lifted the Whole Seabed to Save One Ship",
@@ -4682,7 +4712,7 @@
    "claim": "Can you raise a shipwreck without digging it up?"
   },
   {
-   "order": 350,
+   "order": 352,
    "id": "cure-nubian-beer",
    "code": "22.56",
    "title": "The Antibiotic Beer of Nubia",
@@ -4695,7 +4725,7 @@
    "claim": "Did antibiotic beer cure people in ancient Nubia?"
   },
   {
-   "order": 351,
+   "order": 353,
    "id": "taung-eagle",
    "code": "20.34",
    "title": "The Child Killed by an Eagle",
@@ -4708,7 +4738,7 @@
    "claim": "Was the Taung Child killed by an eagle?"
   },
   {
-   "order": 352,
+   "order": 354,
    "id": "wr-lucy",
    "code": "24.14",
    "title": "The Arm in the Gully",
@@ -4722,7 +4752,7 @@
    "story": "person-lucy"
   },
   {
-   "order": 353,
+   "order": 355,
    "id": "gribshunden",
    "code": "18.43",
    "title": "The King's Saffron Still Smells After 527 Years Under Water",
@@ -4735,7 +4765,7 @@
    "claim": "Is Gribshunden the best preserved ship from the age of Columbus?"
   },
   {
-   "order": 354,
+   "order": 356,
    "id": "trajan-bridge",
    "code": "19.41",
    "title": "The Roman Bridge Nobody Beat for 1,000 Years",
@@ -4748,7 +4778,7 @@
    "claim": "Did Trajan's bridge cross the Danube with 20 piers and more than a kilometre of road?"
   },
   {
-   "order": 355,
+   "order": 357,
    "id": "cure-honey-wounds",
    "code": "22.52",
    "title": "Honey on a Wound: Magic or Medicine?",
@@ -4761,7 +4791,7 @@
    "claim": "Does honey help wounds heal?"
   },
   {
-   "order": 356,
+   "order": 358,
    "id": "wr-mansa-musa",
    "code": "24.10",
    "title": "The King Who Broke Gold",
@@ -4775,7 +4805,7 @@
    "story": "person-mansa-musa"
   },
   {
-   "order": 357,
+   "order": 359,
    "id": "uluburun",
    "code": "18.42",
    "title": "The Diver Who Saw Metal Biscuits With Ears",
@@ -4788,7 +4818,7 @@
    "claim": "Did one Bronze Age ship carry goods from three continents?"
   },
   {
-   "order": 358,
+   "order": 360,
    "id": "columbus-eclipse",
    "code": "21.68",
    "title": "The Eclipse Columbus Used as a Threat",
@@ -4801,7 +4831,7 @@
    "claim": "Did Columbus use a lunar eclipse to get food from the Taíno of Jamaica?"
   },
   {
-   "order": 359,
+   "order": 361,
    "id": "animals-cat-mummies-fertiliser",
    "code": "22.08",
    "title": "180,000 Cats, Sold by the Ton",
@@ -4814,7 +4844,7 @@
    "claim": "Were 180,000 Egyptian cat mummies really sold in Liverpool as fertiliser?"
   },
   {
-   "order": 360,
+   "order": 362,
    "id": "pont-du-gard",
    "code": "19.100",
    "title": "It Drops 2.5 Centimetres. On Purpose.",
@@ -4827,7 +4857,7 @@
    "claim": "Did Roman builders bring water 50 km with a total drop of only 17 metres?"
   },
   {
-   "order": 361,
+   "order": 363,
    "id": "wr-hokulea",
    "code": "24.12",
    "title": "No Compass on Board",
@@ -4840,7 +4870,7 @@
    "claim": "Could a canoe sail from Hawaii to Tahiti with no instruments at all?"
   },
   {
-   "order": 362,
+   "order": 364,
    "id": "visby-lenses",
    "code": "19.29",
    "title": "The Viking Lenses Shaped Too Well",
@@ -4853,7 +4883,7 @@
    "claim": "Did Viking Age craftworkers make lenses far better than a simple round one?"
   },
   {
-   "order": 363,
+   "order": 365,
    "id": "words-sick-notes",
    "code": "22.06",
    "title": "The 3,200 Year Old List of Excuses",
@@ -4866,7 +4896,7 @@
    "claim": "Did Egyptian tomb builders really skip work to brew beer?"
   },
   {
-   "order": 364,
+   "order": 366,
    "id": "eclipse-earth-spin",
    "code": "21.64",
    "title": "A Clay Tablet Clocked the Slowing Earth",
@@ -4879,7 +4909,7 @@
    "claim": "Do ancient eclipse records show that the day is getting longer?"
   },
   {
-   "order": 365,
+   "order": 367,
    "id": "tf-vomitorium",
    "code": "22.02",
    "title": "Did Romans Have a Vomiting Room?",
@@ -4892,7 +4922,7 @@
    "claim": "Did rich Romans have a room, the vomitorium, for being sick between courses?"
   },
   {
-   "order": 366,
+   "order": 368,
    "id": "bamboo-drill",
    "code": "19.72",
    "title": "They Drilled 1,000 Metres With Bamboo",
@@ -4905,7 +4935,7 @@
    "claim": "Did Chinese salt workers drill past one kilometre in 1835 with bamboo tools?"
   },
   {
-   "order": 367,
+   "order": 369,
    "id": "first-mammoths-pyramids",
    "code": "22.03",
    "title": "Mammoths and the Great Pyramid Overlapped",
@@ -4918,7 +4948,7 @@
    "claim": "Were woolly mammoths still alive when the Great Pyramid was built?"
   },
   {
-   "order": 368,
+   "order": 370,
    "id": "sixty-minutes",
    "code": "21.19",
    "title": "Why an Hour Has 60 Minutes",
@@ -4931,7 +4961,7 @@
    "claim": "Do the sixty minutes in an hour come from ancient Mesopotamia?"
   },
   {
-   "order": 369,
+   "order": 371,
    "id": "tf-skull-cups",
    "code": "22.38",
    "title": "Did Vikings Drink From Skulls?",
@@ -4944,7 +4974,7 @@
    "claim": "Did Vikings drink from the skulls of their enemies?"
   },
   {
-   "order": 370,
+   "order": 372,
    "id": "sinan-wreck",
    "code": "18.100",
    "title": "28 Tonnes of Coins on One Ship",
@@ -4957,7 +4987,7 @@
    "claim": "What was a ship full of Chinese coins doing on the Korean sea floor?"
   },
   {
-   "order": 371,
+   "order": 373,
    "id": "epidaurus-whisper",
    "code": "19.27",
    "title": "Can You Hear a Whisper at Epidaurus?",
@@ -4970,7 +5000,7 @@
    "claim": "Can a whisper on the stage of Epidaurus really be heard in the back row?"
   },
   {
-   "order": 372,
+   "order": 374,
    "id": "pleiades-seven",
    "code": "21.17",
    "title": "Seven Sisters. Count Them.",
@@ -4983,7 +5013,7 @@
    "claim": "Is the story of the Seven Sisters old enough to remember a different sky?"
   },
   {
-   "order": 373,
+   "order": 375,
    "id": "egypt-genome",
    "code": "20.19",
    "title": "Egypt's First Genome Came From a Pot",
@@ -4996,7 +5026,7 @@
    "claim": "Did a man buried in Egypt about 4,700 years ago carry ancestry from Mesopotamia?"
   },
   {
-   "order": 374,
+   "order": 376,
    "id": "su-song-clock",
    "code": "19.71",
    "title": "The Clock as Tall as a House",
@@ -5009,7 +5039,21 @@
    "claim": "Did Su Song build a giant water-driven clock tower in China around 1094?"
   },
   {
-   "order": 375,
+   "order": 377,
+   "id": "menu-thermopolium-v2",
+   "code": "22.05",
+   "title": "The Snack Bar That Kept Its Leftovers",
+   "hook": "The pots were still full.",
+   "verdict": "Strong evidence",
+   "caption": "A Roman street food counter, buried in 79 CE with food still in its jars: duck, pig, goat, fish and land snails, and a wine jar with crushed beans at the bottom. The ducks painted on the front look like the menu.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#AncientRome #StreetFood #FoodHistory #Archaeology #WeighItYourself",
+   "sources": "Archaeological Park of Pompeii, release of 26 Dec 2020 · Apicius, De re coquinaria 1.5",
+   "series": "On the Menu",
+   "claim": "Did the paintings on a Roman food counter show what it really sold?",
+   "replaces": "menu-thermopolium"
+  },
+  {
+   "order": 378,
    "id": "menu-thermopolium",
    "code": "22.05",
    "title": "The Snack Bar That Kept Its Leftovers",
@@ -5019,10 +5063,11 @@
    "hashtags": "#AncientRome #StreetFood #FoodHistory #Archaeology #WeighItYourself",
    "sources": "Archaeological Park of Pompeii, release of 26 Dec 2020 · Apicius, De re coquinaria 1.5",
    "series": "On the Menu",
-   "claim": "Did the paintings on a Roman food counter show what it really sold?"
+   "claim": "Did the paintings on a Roman food counter show what it really sold?",
+   "hold": true
   },
   {
-   "order": 376,
+   "order": 379,
    "id": "pirates-plank",
    "code": "21.98",
    "title": "Did Pirates Make People Walk the Plank?",
@@ -5035,7 +5080,7 @@
    "claim": "Did real pirates make their prisoners walk the plank?"
   },
   {
-   "order": 377,
+   "order": 380,
    "id": "hero-cart",
    "code": "19.70",
    "title": "The Robot You Program With String",
@@ -5048,7 +5093,7 @@
    "claim": "Did Hero of Alexandria describe a self-driving cart programmed with string?"
   },
   {
-   "order": 378,
+   "order": 381,
    "id": "words-sumerian-school",
    "code": "22.80",
    "title": "The Worst School Report in Sumer",
@@ -5061,7 +5106,7 @@
    "claim": "Was school in Sumer really like this?"
   },
   {
-   "order": 379,
+   "order": 382,
    "id": "great-zimbabwe",
    "code": "18.27",
    "title": "The Stone City They Refused to Credit",
@@ -5075,7 +5120,7 @@
    "story": "marvel-great-zimbabwe"
   },
   {
-   "order": 380,
+   "order": 383,
    "id": "tf-urine-laundry",
    "code": "22.37",
    "title": "Did Romans Wash Clothes in Urine?",
@@ -5088,7 +5133,7 @@
    "claim": "Did the Romans wash their clothes with urine?"
   },
   {
-   "order": 381,
+   "order": 384,
    "id": "tambora-1816",
    "code": "21.11",
    "title": "The Year Without a Summer",
@@ -5101,7 +5146,7 @@
    "claim": "Did a volcano in Indonesia cause the Year Without a Summer?"
   },
   {
-   "order": 382,
+   "order": 385,
    "id": "pavlopetri",
    "code": "18.29",
    "title": "The 5,000-Year-Old Town You Can Snorkel Over",
@@ -5114,7 +5159,7 @@
    "claim": "Is Pavlopetri the oldest sunken town ever found?"
   },
   {
-   "order": 383,
+   "order": 386,
    "id": "black-death-origin",
    "code": "20.18",
    "title": "The Graveyard Where the Black Death Began",
@@ -5127,7 +5172,7 @@
    "claim": "Did the Black Death begin in the mountains of Kyrgyzstan?"
   },
   {
-   "order": 384,
+   "order": 387,
    "id": "aeolipile",
    "code": "19.23",
    "title": "The Steam Engine Rome Never Used",
@@ -5140,7 +5185,7 @@
    "claim": "Did the ancient world have a working steam engine?"
   },
   {
-   "order": 385,
+   "order": 388,
    "id": "mermaids-manatees",
    "code": "21.96",
    "title": "Columbus Saw Three Mermaids",
@@ -5153,7 +5198,7 @@
    "claim": "What were the three mermaids Columbus reported in 1493?"
   },
   {
-   "order": 386,
+   "order": 389,
    "id": "mary-rose",
    "code": "18.24",
    "title": "What Sank Henry VIII's Favourite Warship?",
@@ -5166,7 +5211,7 @@
    "claim": "Why did the Mary Rose sink in the Solent on 19 July 1545?"
   },
   {
-   "order": 387,
+   "order": 390,
    "id": "maya-blue",
    "code": "19.55",
    "title": "The Blue That Nothing Can Destroy",
@@ -5179,7 +5224,7 @@
    "claim": "Was the famous Maya blue made by heating indigo, clay and incense together?"
   },
   {
-   "order": 388,
+   "order": 391,
    "id": "price-tyrian-purple",
    "code": "22.86",
    "title": "The Colour That Cost More Than Gold",
@@ -5192,7 +5237,7 @@
    "claim": "Was purple from sea snails really worth more than gold?"
   },
   {
-   "order": 389,
+   "order": 392,
    "id": "petra-clues",
    "code": "18.21",
    "title": "Three Clues: The City Carved Into a Cliff",
@@ -5206,7 +5251,7 @@
    "story": "marvel-petra-water"
   },
   {
-   "order": 390,
+   "order": 393,
    "id": "words-egypt-strike",
    "code": "22.81",
    "title": "The First Strike on Record",
@@ -5220,7 +5265,7 @@
    "story": "person-deir-el-medina"
   },
   {
-   "order": 391,
+   "order": 394,
    "id": "merv",
    "code": "18.59",
    "title": "The Biggest City on Earth in 1150: Pick One",
@@ -5233,7 +5278,7 @@
    "claim": "Was Merv the largest city in the world around 1150?"
   },
   {
-   "order": 392,
+   "order": 395,
    "id": "tf-gladiator-vegetarians",
    "code": "22.36",
    "title": "Were Gladiators Vegetarians?",
@@ -5246,7 +5291,7 @@
    "claim": "Did Roman gladiators live mostly on barley and beans?"
   },
   {
-   "order": 393,
+   "order": 396,
    "id": "wr-kon-tiki",
    "code": "24.29",
    "title": "The Right Raft, the Wrong Idea",
@@ -5259,7 +5304,7 @@
    "claim": "Did ancient Americans and Polynesians ever meet?"
   },
   {
-   "order": 394,
+   "order": 397,
    "id": "dead-stars",
    "code": "21.49",
    "title": "Are the Stars You See Already Dead?",
@@ -5272,7 +5317,7 @@
    "claim": "Are the stars we see at night already dead?"
   },
   {
-   "order": 395,
+   "order": 398,
    "id": "guess-bone-skates",
    "code": "22.31",
    "title": "The Leg Bone That Went Very Fast",
@@ -5285,7 +5330,7 @@
    "claim": "Did people really skate on the leg bones of animals?"
   },
   {
-   "order": 396,
+   "order": 399,
    "id": "flexible-glass",
    "code": "19.57",
    "title": "The Glass That Would Not Break",
@@ -5298,7 +5343,7 @@
    "claim": "Did a Roman craftsman really invent a glass that bends instead of breaking?"
   },
   {
-   "order": 397,
+   "order": 400,
    "id": "huaynaputina",
    "code": "21.47",
    "title": "A Volcano in Peru, a Famine in Russia",
@@ -5311,7 +5356,7 @@
    "claim": "Did a volcano in Peru ruin harvests as far away as Finland and Russia?"
   },
   {
-   "order": 398,
+   "order": 401,
    "id": "pi-ramesses",
    "code": "18.28",
    "title": "The Capital That Was Found in the Wrong Place",
@@ -5324,7 +5369,7 @@
    "claim": "Is Qantir, not Tanis, the real site of Ramesses the Great's capital Pi-Ramesses?"
   },
   {
-   "order": 399,
+   "order": 402,
    "id": "trex-stegosaurus",
    "code": "21.44",
    "title": "T. rex Lived Closer to You Than to Stegosaurus",
@@ -5337,7 +5382,7 @@
    "claim": "Did T. rex live closer in time to us than to Stegosaurus?"
   },
   {
-   "order": 400,
+   "order": 403,
    "id": "lindow-confession",
    "code": "20.49",
    "title": "He Confessed. The Skull Was Roman.",
@@ -5350,7 +5395,7 @@
    "claim": "Was the skull from the Cheshire bog Malika de Fernandez?"
   },
   {
-   "order": 401,
+   "order": 404,
    "id": "grass-bridge",
    "code": "19.53",
    "title": "The Bridge They Weave From Grass Every Year",
@@ -5363,7 +5408,21 @@
    "claim": "Is a grass bridge in Peru still rebuilt by hand with the Inca method?"
   },
   {
-   "order": 402,
+   "order": 405,
+   "id": "tf-medieval-water-v2",
+   "code": "22.34",
+   "title": "Did Medieval People Avoid Water?",
+   "hook": "Beer instead of water. True or false?",
+   "verdict": "Strong evidence",
+   "caption": "Did medieval people drink beer because water was dangerous? Mostly a myth. London piped in fresh spring water from the thirteenth century, doctors wrote about how good water should taste, and a pupil around 990 put it best: beer, if I have any, or water, if I have no beer.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#MiddleAges #London #Beer #TrueOrFalse #WeighItYourself",
+   "sources": "Aelfric's Colloquy, about 990, Fordham Medieval Sourcebook · Paul of Aegina · For the Poor to Drink and the Rich to Dress Their Meat, LAMAS Transactions 55 · Did medieval people drink water?, Medievalists.net 2026",
+   "series": "True or False?",
+   "claim": "Did medieval people drink beer because the water was unsafe?",
+   "replaces": "tf-medieval-water"
+  },
+  {
+   "order": 406,
    "id": "tf-medieval-water",
    "code": "22.34",
    "title": "Did Medieval People Avoid Water?",
@@ -5373,10 +5432,11 @@
    "hashtags": "#MiddleAges #London #Beer #TrueOrFalse #WeighItYourself",
    "sources": "Aelfric's Colloquy, about 990, Fordham Medieval Sourcebook · Paul of Aegina · For the Poor to Drink and the Rich to Dress Their Meat, LAMAS Transactions 55 · Did medieval people drink water?, Medievalists.net 2026",
    "series": "True or False?",
-   "claim": "Did medieval people drink beer because the water was unsafe?"
+   "claim": "Did medieval people drink beer because the water was unsafe?",
+   "hold": true
   },
   {
-   "order": 403,
+   "order": 407,
    "id": "parthenon-blue",
    "code": "19.56",
    "title": "The Parthenon Glows. You Just Can't See It.",
@@ -5389,7 +5449,7 @@
    "claim": "Were the Parthenon sculptures once painted, with Egyptian blue among the colours?"
   },
   {
-   "order": 404,
+   "order": 408,
    "id": "betelgeuse-colour",
    "code": "21.95",
    "title": "Was Betelgeuse Yellow in Roman Times?",
@@ -5402,7 +5462,7 @@
    "claim": "Did Betelgeuse turn from yellow to red in the last two thousand years?"
   },
   {
-   "order": 405,
+   "order": 409,
    "id": "linear-elamite",
    "code": "20.48",
    "title": "Linear Elamite: Cracked by One Royal Name?",
@@ -5416,7 +5476,7 @@
    "story": "case-lost-scripts"
   },
   {
-   "order": 406,
+   "order": 410,
    "id": "skara-brae",
    "code": "18.58",
    "title": "Which Is Older: Stonehenge or This Village?",
@@ -5429,7 +5489,7 @@
    "claim": "Is the village of Skara Brae older than the great stones of Stonehenge?"
   },
   {
-   "order": 407,
+   "order": 411,
    "id": "mexico-wheels",
    "code": "19.52",
    "title": "They Had Wheels. Only on the Toys.",
@@ -5442,7 +5502,7 @@
    "claim": "Did people in ancient Mexico know the wheel before Europeans arrived?"
   },
   {
-   "order": 408,
+   "order": 412,
    "id": "nut-milky-way",
    "code": "21.91",
    "title": "Did Egypt Paint the Milky Way on a Goddess?",
@@ -5455,7 +5515,7 @@
    "claim": "Is the wavy line painted along the sky goddess Nut our Milky Way?"
   },
   {
-   "order": 409,
+   "order": 413,
    "id": "wr-cosquer",
    "code": "24.27",
    "title": "The Cave Under the Sea",
@@ -5468,7 +5528,7 @@
    "claim": "Did Ice Age people paint a cave whose only entrance is now under the sea?"
   },
   {
-   "order": 410,
+   "order": 414,
    "id": "nero-fiddle",
    "code": "21.90",
    "title": "Did Nero Fiddle While Rome Burned?",
@@ -5481,7 +5541,7 @@
    "claim": "Did the emperor Nero play the fiddle while Rome burned?"
   },
   {
-   "order": 411,
+   "order": 415,
    "id": "menu-lajia-noodles",
    "code": "22.67",
    "title": "The Noodles Under a 4,000 Year Old Bowl",
@@ -5494,7 +5554,7 @@
    "claim": "Did people in China eat noodles 4,000 years ago?"
   },
   {
-   "order": 412,
+   "order": 416,
    "id": "wr-magna-carta",
    "code": "24.26",
    "title": "The $27.50 Magna Carta",
@@ -5507,7 +5567,7 @@
    "claim": "Is Harvard Law School's cheap 'copy' of Magna Carta really an original from 1300?"
   },
   {
-   "order": 413,
+   "order": 417,
    "id": "laki-1783",
    "code": "21.46",
    "title": "Did a Volcano's Fog Kill in England?",
@@ -5520,7 +5580,7 @@
    "claim": "Did the volcanic fog of 1783, from Iceland, kill people in England?"
   },
   {
-   "order": 414,
+   "order": 418,
    "id": "kleroterion",
    "code": "19.06",
    "title": "Athens Trusted This Stone Over Elections",
@@ -5533,7 +5593,7 @@
    "claim": "Was this slotted stone a lottery machine for picking the jurors and officials of Athens?"
   },
   {
-   "order": 415,
+   "order": 419,
    "id": "menu-roman-burger",
    "code": "22.69",
    "title": "The Roman Burger and Its Missing Bun",
@@ -5546,7 +5606,7 @@
    "claim": "Did the Romans really eat burgers?"
   },
   {
-   "order": 416,
+   "order": 420,
    "id": "wr-zhang-qian",
    "code": "24.25",
    "title": "The Envoy Who Kept the Staff",
@@ -5559,7 +5619,7 @@
    "claim": "Did Zhang Qian return after thirteen years with one companion out of a hundred?"
   },
   {
-   "order": 417,
+   "order": 421,
    "id": "mexico-city-under",
    "code": "18.09",
    "title": "What's Under Mexico City? Seven Temples, Stacked",
@@ -5572,7 +5632,7 @@
    "claim": "Is the Aztec capital Tenochtitlan still under the centre of Mexico City?"
   },
   {
-   "order": 418,
+   "order": 422,
    "id": "life-hair-gel",
    "code": "22.62",
    "title": "The 2,000 Year Old Hairdo",
@@ -5585,7 +5645,7 @@
    "claim": "Did ancient Egyptians use hair gel?"
   },
   {
-   "order": 419,
+   "order": 423,
    "id": "vasa",
    "code": "18.08",
    "title": "What Sank the Vasa After Just 1,300 Metres?",
@@ -5598,7 +5658,7 @@
    "claim": "Why did Sweden's great warship sink on her first voyage?"
   },
   {
-   "order": 420,
+   "order": 424,
    "id": "play-roman-dice",
    "code": "22.19",
    "title": "Rome's Crooked Dice",
@@ -5611,7 +5671,7 @@
    "claim": "Why are Roman dice lopsided: because nobody cared about the shape?"
   },
   {
-   "order": 421,
+   "order": 425,
    "id": "wr-bactrian-gold",
    "code": "24.21",
    "title": "The Crown That Folds",
@@ -5624,7 +5684,7 @@
    "claim": "Did the gold of Tillya Tepe survive Afghanistan's wars hidden in a bank vault?"
   },
   {
-   "order": 422,
+   "order": 426,
    "id": "scurvy",
    "code": "21.38",
    "title": "The Cure We Found, Then Lost",
@@ -5637,7 +5697,7 @@
    "claim": "Was a working cure for scurvy found, and then lost?"
   },
   {
-   "order": 423,
+   "order": 427,
    "id": "menu-first-chocolate",
    "code": "22.66",
    "title": "The Oldest Chocolate Was Not Mexican",
@@ -5650,7 +5710,7 @@
    "claim": "Does the oldest known cacao come from Ecuador, not Mexico?"
   },
   {
-   "order": 424,
+   "order": 428,
    "id": "vatican-obelisk",
    "code": "19.88",
    "title": "One Word, and They Would Hang You",
@@ -5663,7 +5723,7 @@
    "claim": "Did a sailor's shout really save the Vatican obelisk in 1586?"
   },
   {
-   "order": 425,
+   "order": 429,
    "id": "animals-bonn-puppy",
    "code": "22.18",
    "title": "The Ice Age Puppy Someone Nursed",
@@ -5676,7 +5736,7 @@
    "claim": "Did people nurse a gravely ill puppy for weeks, about 14,000 years ago?"
   },
   {
-   "order": 426,
+   "order": 430,
    "id": "marquis-bells",
    "code": "19.47",
    "title": "One Bell, Two Notes",
@@ -5689,7 +5749,7 @@
    "claim": "Did Chinese bell makers cast bells that each play two notes on purpose, 2,400 years ago?"
   },
   {
-   "order": 427,
+   "order": 431,
    "id": "menu-tarim-cheese",
    "code": "22.65",
    "title": "The Mummies Wearing Something Edible",
@@ -5702,7 +5762,7 @@
    "claim": "Are the lumps on the Xiaohe mummies the oldest cheese in the world?"
   },
   {
-   "order": 428,
+   "order": 432,
    "id": "war-worlds-panic",
    "code": "21.78",
    "title": "Did 'War of the Worlds' Cause Mass Panic?",
@@ -5715,7 +5775,7 @@
    "claim": "Did Orson Welles' radio play about Martians send the United States into mass panic?"
   },
   {
-   "order": 429,
+   "order": 433,
    "id": "persepolis-clues",
    "code": "18.56",
    "title": "Three Clues: The Palace That Kept the Payslips",
@@ -5728,7 +5788,7 @@
    "claim": "Did some women at Persepolis out-earn the men they worked with?"
   },
   {
-   "order": 430,
+   "order": 434,
    "id": "life-grass-beds",
    "code": "22.61",
    "title": "The Oldest Bed Had Bug Protection",
@@ -5741,7 +5801,7 @@
    "claim": "Did people bug-proof their beds 200,000 years ago?"
   },
   {
-   "order": 431,
+   "order": 435,
    "id": "akrotiri-last-day",
    "code": "18.06",
    "title": "The Buried Town Where Nobody Died",
@@ -5754,7 +5814,7 @@
    "claim": "Did the people of Akrotiri get out before the volcano buried their town?"
   },
   {
-   "order": 432,
+   "order": 436,
    "id": "menu-pompeii-pizza",
    "code": "22.68",
    "title": "The Pompeii Pizza That Is Not a Pizza",
@@ -5767,7 +5827,7 @@
    "claim": "Is the painted bread from Pompeii an ancestor of pizza?"
   },
   {
-   "order": 433,
+   "order": 437,
    "id": "new-fire",
    "code": "21.77",
    "title": "Every 52 Years, the Aztecs Put Out Every Fire",
@@ -5780,7 +5840,7 @@
    "claim": "Did the Aztecs really put out their fires and wait for a star cluster?"
   },
   {
-   "order": 434,
+   "order": 438,
    "id": "cure-willow-bark",
    "code": "22.60",
    "title": "He Chewed a Tree, Then Dosed 50 People",
@@ -5793,7 +5853,7 @@
    "claim": "Did willow bark work before aspirin?"
   },
   {
-   "order": 435,
+   "order": 439,
    "id": "san-jose-galleon",
    "code": "18.04",
    "title": "Who Owns a $17 Billion Shipwreck?",
@@ -5806,7 +5866,7 @@
    "claim": "Is the San José's cargo really worth $17 billion, and whose is it?"
   },
   {
-   "order": 436,
+   "order": 440,
    "id": "life-oldest-shoe",
    "code": "22.63",
    "title": "One Careful Owner, 5,500 Years Ago",
@@ -5819,7 +5879,7 @@
    "claim": "How did a leather shoe survive for 5,500 years, and is it the oldest shoe in the world?"
   },
   {
-   "order": 437,
+   "order": 441,
    "id": "ozette",
    "code": "18.89",
    "title": "The Day the Hillside Fell on Ozette",
@@ -5832,7 +5892,7 @@
    "claim": "Did a mudslide bury a Makah village at Ozette, as Makah tradition says?"
   },
   {
-   "order": 438,
+   "order": 442,
    "id": "price-cacao-money",
    "code": "22.17",
    "title": "The People Who Forged Chocolate Money",
@@ -5845,7 +5905,7 @@
    "claim": "Did people in Mexico really forge money made of cacao beans?"
   },
   {
-   "order": 439,
+   "order": 443,
    "id": "flying-throne",
    "code": "19.82",
    "title": "The Throne That Flew to the Ceiling",
@@ -5858,7 +5918,7 @@
    "claim": "Did the emperor in Constantinople have a throne that rose to the ceiling?"
   },
   {
-   "order": 440,
+   "order": 444,
    "id": "menu-babylonian-stew",
    "code": "22.64",
    "title": "The Oldest Recipe Forgot the Instructions",
@@ -5871,7 +5931,7 @@
    "claim": "What do the oldest known recipes say, and can you still cook from them?"
   },
   {
-   "order": 441,
+   "order": 445,
    "id": "must-farm",
    "code": "18.87",
    "title": "The Village That Burned With Dinner in the Bowls",
@@ -5884,7 +5944,7 @@
    "claim": "Did this Bronze Age village burn within a year of being built?"
   },
   {
-   "order": 442,
+   "order": 446,
    "id": "words-onfim",
    "code": "22.16",
    "title": "The Boy Who Doodled on His Homework in 1260",
@@ -5897,7 +5957,7 @@
    "claim": "Did a medieval schoolboy really leave us his homework doodles?"
   },
   {
-   "order": 443,
+   "order": 447,
    "id": "archimedes-claw",
    "code": "19.38",
    "title": "The Claw That Lifted Warships",
@@ -5910,7 +5970,7 @@
    "claim": "Could Archimedes have built a machine that lifted and capsized Roman warships?"
   },
   {
-   "order": 444,
+   "order": 448,
    "id": "ceren",
    "code": "18.88",
    "title": "You Live Here. Tonight, the Volcano Wakes.",
@@ -5923,7 +5983,7 @@
    "claim": "Did the people of Joya de Cerén get out before the ash came?"
   },
   {
-   "order": 445,
+   "order": 449,
    "id": "first-cleopatra-pyramid",
    "code": "22.13",
    "title": "Cleopatra Is Closer to the Moon Landing",
@@ -5936,7 +5996,7 @@
    "claim": "Did Cleopatra live closer in time to the Moon landing than to the building of the Great Pyramid?"
   },
   {
-   "order": 446,
+   "order": 450,
    "id": "seuthopolis",
    "code": "18.85",
    "title": "Should Bulgaria Drain a Ring in a Lake?",
@@ -5949,7 +6009,7 @@
    "claim": "Is there a Thracian royal city under Koprinka lake?"
   },
   {
-   "order": 447,
+   "order": 451,
    "id": "music-seikilos",
    "code": "22.99",
    "title": "The Song Under the Flower Pot",
@@ -5962,7 +6022,7 @@
    "claim": "Is the Seikilos epitaph the oldest complete song we have, words and notes?"
   },
   {
-   "order": 448,
+   "order": 452,
    "id": "macuahuitl",
    "code": "19.35",
    "title": "The Glass Sword That Stopped a Horse",
@@ -5975,7 +6035,7 @@
    "claim": "Could an Aztec obsidian sword take the head off a horse?"
   },
   {
-   "order": 449,
+   "order": 453,
    "id": "wr-caesar-pirates",
    "code": "24.20",
    "title": "The Prisoner Who Raised His Price",
@@ -5988,7 +6048,7 @@
    "claim": "Was Julius Caesar held by pirates, and did he have them put to death?"
   },
   {
-   "order": 450,
+   "order": 454,
    "id": "tf-viking-horns",
    "code": "22.12",
    "title": "Did Vikings Wear Horned Helmets?",
@@ -6001,7 +6061,7 @@
    "claim": "Did Vikings wear horned helmets?"
   },
   {
-   "order": 451,
+   "order": 455,
    "id": "linothorax",
    "code": "19.36",
    "title": "The Armour Made of Cloth",
@@ -6014,7 +6074,7 @@
    "claim": "Did ancient Greeks wear armour made of layers of glued linen?"
   },
   {
-   "order": 452,
+   "order": 456,
    "id": "play-lewis-chessmen",
    "code": "22.97",
    "title": "The Chess Piece That Sat in a Drawer",
@@ -6027,7 +6087,7 @@
    "claim": "Is a £5 bargain one of the missing Lewis chessmen?"
   },
   {
-   "order": 453,
+   "order": 457,
    "id": "abu-simbel-sun",
    "code": "21.28",
    "title": "Does the Sun Light Ramesses on His Birthday?",
@@ -6040,7 +6100,7 @@
    "claim": "Does the Sun light up Ramesses the Great at Abu Simbel on his birthday and coronation day?"
   },
   {
-   "order": 454,
+   "order": 458,
    "id": "guess-baby-bottle",
    "code": "22.11",
    "title": "The Tiny Pot With Feet",
@@ -6053,7 +6113,7 @@
    "claim": "Were the small spouted pots of prehistoric Europe baby bottles?"
   },
   {
-   "order": 455,
+   "order": 459,
    "id": "central-america",
    "code": "18.83",
    "title": "He Found Tons of Gold. Then 500 Coins Went Missing.",
@@ -6066,7 +6126,7 @@
    "claim": "Are 500 gold coins from the Ship of Gold really missing?"
   },
   {
-   "order": 456,
+   "order": 460,
    "id": "play-ballgame",
    "code": "22.96",
    "title": "No Hands, No Feet, One Solid Rubber Ball",
@@ -6079,7 +6139,7 @@
    "claim": "Is a game played 3,600 years ago still being played today?"
   },
   {
-   "order": 457,
+   "order": 461,
    "id": "atreus-tomb",
    "code": "19.86",
    "title": "The Dome Nobody Beat for 1,000 Years",
@@ -6092,7 +6152,7 @@
    "claim": "Was this Bronze Age tomb the widest stone dome in the world for 1,000 years?"
   },
   {
-   "order": 458,
+   "order": 462,
    "id": "saturn-ears",
    "code": "21.71",
    "title": "Galileo Saw Ears on Saturn",
@@ -6105,7 +6165,7 @@
    "claim": "What were the ears that Galileo saw on Saturn?"
   },
   {
-   "order": 459,
+   "order": 463,
    "id": "lake-nemi",
    "code": "18.39",
    "title": "They Drained a Lake to Find Caligula's Ships",
@@ -6118,7 +6178,7 @@
    "claim": "Who burned Caligula's giant ships in 1944?"
   },
   {
-   "order": 460,
+   "order": 464,
    "id": "sharks-trees",
    "code": "21.25",
    "title": "The Shark Family Is Older Than Trees",
@@ -6131,7 +6191,7 @@
    "claim": "Did the shark family appear before the first trees?"
   },
   {
-   "order": 461,
+   "order": 465,
    "id": "ness-of-brodgar",
    "code": "18.82",
    "title": "They Dug for 20 Years, Then Buried It Again",
@@ -6144,7 +6204,7 @@
    "claim": "Would the stone buildings of the Ness of Brodgar fall apart if they stayed open to the air?"
   },
   {
-   "order": 462,
+   "order": 466,
    "id": "aristarchus",
    "code": "21.27",
    "title": "The Sun at the Centre, 1,800 Years Early",
@@ -6157,7 +6217,7 @@
    "claim": "Did a Greek astronomer put the Sun at the centre 1,800 years before Copernicus?"
   },
   {
-   "order": 463,
+   "order": 467,
    "id": "barbegal-mill",
    "code": "19.34",
    "title": "The Roman Factory With 16 Wheels",
@@ -6170,7 +6230,7 @@
    "claim": "Did Rome run a water-powered flour factory at Barbegal?"
   },
   {
-   "order": 464,
+   "order": 468,
    "id": "wr-white-sands",
    "code": "24.09",
    "title": "Out With a Child, Back Alone",
@@ -6183,7 +6243,21 @@
    "claim": "Do these footprints record one person carrying a small child across the mud, then coming back without the child?"
   },
   {
-   "order": 465,
+   "order": 469,
+   "id": "first-wine-wheel-v2",
+   "code": "22.49",
+   "title": "The Wine or the Wheel?",
+   "hook": "Wine first, or wheel first?",
+   "verdict": "Strong evidence",
+   "caption": "Wine or the wheel: which came first? Jars from Georgia held grape wine about 8,000 years ago. The first clear signs of wheels come some 2,500 years later.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Wine #Georgia #Archaeology #WhichCameFirst #WeighItYourself",
+   "sources": "McGovern et al. 2017, PNAS (doi:10.1073/pnas.1714728114)",
+   "series": "Which Came First?",
+   "claim": "Did people make grape wine before the wheel was invented?",
+   "replaces": "first-wine-wheel"
+  },
+  {
+   "order": 470,
    "id": "first-wine-wheel",
    "code": "22.49",
    "title": "The Wine or the Wheel?",
@@ -6193,10 +6267,11 @@
    "hashtags": "#Wine #Georgia #Archaeology #WhichCameFirst #WeighItYourself",
    "sources": "McGovern et al. 2017, PNAS (doi:10.1073/pnas.1714728114)",
    "series": "Which Came First?",
-   "claim": "Did people make grape wine before the wheel was invented?"
+   "claim": "Did people make grape wine before the wheel was invented?",
+   "hold": true
   },
   {
-   "order": 466,
+   "order": 471,
    "id": "mes-aynak",
    "code": "18.81",
    "title": "A Buddhist City on Top of a Copper Fortune",
@@ -6209,7 +6284,7 @@
    "claim": "Is there an ancient Buddhist city on top of the Mes Aynak copper deposit?"
   },
   {
-   "order": 467,
+   "order": 472,
    "id": "wr-eyam",
    "code": "24.07",
    "title": "Seven Graves in Eight Days",
@@ -6222,7 +6297,7 @@
    "claim": "Did the village of Eyam shut itself in to keep the plague from spreading?"
   },
   {
-   "order": 468,
+   "order": 473,
    "id": "neanderthal-glue",
    "code": "19.31",
    "title": "The Glue Neanderthals Cooked Underground",
@@ -6235,7 +6310,7 @@
    "claim": "Did Neanderthals make birch tar in a planned, underground process?"
   },
   {
-   "order": 469,
+   "order": 474,
    "id": "borobudur-clues",
    "code": "18.55",
    "title": "Three Clues: The Temple That Hid Its Own Art",
@@ -6248,7 +6323,7 @@
    "claim": "Did the builders bury their own carvings to hold the monument up?"
   },
   {
-   "order": 470,
+   "order": 475,
    "id": "continental-drift",
    "code": "21.24",
    "title": "The Weatherman Who Moved the Continents",
@@ -6261,7 +6336,7 @@
    "claim": "Do the continents really move?"
   },
   {
-   "order": 471,
+   "order": 476,
    "id": "ciudad-perdida",
    "code": "18.35",
    "title": "The Lost City That Was Never Lost",
@@ -6274,7 +6349,7 @@
    "claim": "Was Colombia's Ciudad Perdida ever really lost?"
   },
   {
-   "order": 472,
+   "order": 477,
    "id": "first-oxford-aztec",
    "code": "22.46",
    "title": "Oxford or the Aztec Capital?",
@@ -6287,7 +6362,7 @@
    "claim": "Is Oxford University older than the Aztec capital?"
   },
   {
-   "order": 473,
+   "order": 478,
    "id": "inca-pleiades",
    "code": "21.21",
    "title": "The Farmers Who Read El Niño in the Stars",
@@ -6300,7 +6375,7 @@
    "claim": "Can the brightness of the Pleiades in June warn Andean farmers of a dry season?"
   },
   {
-   "order": 474,
+   "order": 479,
    "id": "tf-short-lives",
    "code": "22.45",
    "title": "Were People Once Old at 35?",
@@ -6313,7 +6388,7 @@
    "claim": "Were people in the past old at thirty-five?"
   },
   {
-   "order": 475,
+   "order": 480,
    "id": "caesar-bridge",
    "code": "19.69",
    "title": "He Built a Bridge Just to Scare Them",
@@ -6326,7 +6401,7 @@
    "claim": "Did Julius Caesar really bridge the Rhine in ten days?"
   },
   {
-   "order": 476,
+   "order": 481,
    "id": "shimao",
    "code": "18.36",
    "title": "The Stone City With Jade in Its Walls",
@@ -6339,7 +6414,7 @@
    "claim": "Was Shimao a great walled city, built about 4,300 years ago, that people long took for part of the Great Wall?"
   },
   {
-   "order": 477,
+   "order": 482,
    "id": "full-moon-madness",
    "code": "21.55",
    "title": "Does the Full Moon Change How We Behave?",
@@ -6352,7 +6427,7 @@
    "claim": "Does the full Moon change how people behave?"
   },
   {
-   "order": 478,
+   "order": 483,
    "id": "tikal-filter",
    "code": "19.30",
    "title": "The Maya Water Filter in the Jungle",
@@ -6365,7 +6440,7 @@
    "claim": "Did the Maya of Tikal filter their drinking water about 2,000 years ago?"
   },
   {
-   "order": 479,
+   "order": 484,
    "id": "vilcabamba",
    "code": "18.34",
    "title": "The Last Inca City Was Found and Not Recognised",
@@ -6378,7 +6453,21 @@
    "claim": "Is Espíritu Pampa the lost Inca capital of Vilcabamba?"
   },
   {
-   "order": 480,
+   "order": 485,
+   "id": "first-beer-bread-v2",
+   "code": "22.47",
+   "title": "Bread or Beer: Which Came First?",
+   "hook": "Bread v beer. Who wins?",
+   "verdict": "Plausible",
+   "caption": "Bread or beer? The oldest known bread crumbs, from Jordan, are about 14,400 years old. The oldest claimed beer, from a cave in Palestine, is 11,700 to 13,700 years old, and one expert says it is bread. A close fight.\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Bread #Beer #Archaeology #WhichCameFirst #WeighItYourself",
+   "sources": "Arranz-Otaegui et al. 2018, PNAS (doi:10.1073/pnas.1801071115) · Liu et al. 2018, J. Archaeol. Sci. Reports 21 · Discover, May 2020",
+   "series": "Which Came First?",
+   "claim": "Did people bake bread before they brewed beer?",
+   "replaces": "first-beer-bread"
+  },
+  {
+   "order": 486,
    "id": "first-beer-bread",
    "code": "22.47",
    "title": "Bread or Beer: Which Came First?",
@@ -6388,10 +6477,11 @@
    "hashtags": "#Bread #Beer #Archaeology #WhichCameFirst #WeighItYourself",
    "sources": "Arranz-Otaegui et al. 2018, PNAS (doi:10.1073/pnas.1801071115) · Liu et al. 2018, J. Archaeol. Sci. Reports 21 · Discover, May 2020",
    "series": "Which Came First?",
-   "claim": "Did people bake bread before they brewed beer?"
+   "claim": "Did people bake bread before they brewed beer?",
+   "hold": true
   },
   {
-   "order": 481,
+   "order": 487,
    "id": "hierapolis-saw",
    "code": "19.67",
    "title": "The Machine Carved on a Roman Tomb",
@@ -6404,7 +6494,7 @@
    "claim": "Did a Roman water mill turn round motion into sawing motion 1,700 years ago?"
   },
   {
-   "order": 482,
+   "order": 488,
    "id": "napoleon-hair",
    "code": "20.58",
    "title": "The Poison Was in Everybody's Hair",
@@ -6417,7 +6507,7 @@
    "claim": "Did stomach cancer, not arsenic, kill Napoleon?"
   },
   {
-   "order": 483,
+   "order": 489,
    "id": "chand-baori",
    "code": "19.61",
    "title": "The Well With 3,500 Steps",
@@ -6430,7 +6520,7 @@
    "claim": "Was the giant stepwell at Chand Baori built to reach and store water?"
   },
   {
-   "order": 484,
+   "order": 490,
    "id": "agassiz-ice",
    "code": "21.51",
    "title": "The Boulders That Should Not Be There",
@@ -6443,7 +6533,7 @@
    "claim": "Did ice carry giant boulders out of the Alps?"
   },
   {
-   "order": 485,
+   "order": 491,
    "id": "tf-sponge-stick",
    "code": "22.40",
    "title": "Did Romans Share a Sponge to Wipe?",
@@ -6456,7 +6546,7 @@
    "claim": "Did Romans really wipe with a shared sponge on a stick?"
   },
   {
-   "order": 486,
+   "order": 492,
    "id": "diolkos",
    "code": "19.63",
    "title": "The Greeks Dragged Ships Across Land",
@@ -6469,7 +6559,7 @@
    "claim": "Did ancient Greeks move warships across land on a grooved stone track?"
   },
   {
-   "order": 487,
+   "order": 493,
    "id": "mammoth-pyramid",
    "code": "21.12",
    "title": "Mammoths Were Alive When Giza Went Up",
@@ -6482,7 +6572,7 @@
    "claim": "Were woolly mammoths still alive when the Great Pyramid was built?"
   },
   {
-   "order": 488,
+   "order": 494,
    "id": "ivory-lady",
    "code": "20.54",
    "title": "One Tooth Unmade the Ivory Man",
@@ -6495,7 +6585,7 @@
    "claim": "Was the Ivory Man of Valencina a woman?"
   },
   {
-   "order": 489,
+   "order": 495,
    "id": "london-mithraeum",
    "code": "18.66",
    "title": "What's Under Bloomberg in London?",
@@ -6508,7 +6598,7 @@
    "claim": "Is the oldest dated document in Britain a note about money?"
   },
   {
-   "order": 490,
+   "order": 496,
    "id": "ten-days-1582",
    "code": "21.50",
    "title": "The Ten Days That Never Happened",
@@ -6521,7 +6611,7 @@
    "claim": "Did ten days really vanish from October 1582?"
   },
   {
-   "order": 491,
+   "order": 497,
    "id": "menu-shanidar-pancake",
    "code": "22.74",
    "title": "The Neanderthal Pancake",
@@ -6535,7 +6625,7 @@
    "story": "person-shanidar-z"
   },
   {
-   "order": 492,
+   "order": 498,
    "id": "napoleon-short",
    "code": "21.88",
    "title": "Was Napoleon Short?",
@@ -6548,7 +6638,7 @@
    "claim": "Was Napoleon shorter than the average man of his time?"
   },
   {
-   "order": 493,
+   "order": 499,
    "id": "beachy-head-woman",
    "code": "20.53",
    "title": "Beachy Head Woman: Three Origins, One Life",
@@ -6561,7 +6651,7 @@
    "claim": "Where did Beachy Head Woman come from?"
   },
   {
-   "order": 494,
+   "order": 500,
    "id": "guess-headrest",
    "code": "22.28",
    "title": "The Tiny Stool You Took to Bed",
@@ -6574,7 +6664,7 @@
    "claim": "Is the little Egyptian stool a pillow?"
   },
   {
-   "order": 495,
+   "order": 501,
    "id": "platinum-trick",
    "code": "19.93",
    "title": "The Metal They Could Not Melt, but Used",
@@ -6587,7 +6677,7 @@
    "claim": "Did metalworkers in ancient Ecuador shape platinum without melting it?"
   },
   {
-   "order": 496,
+   "order": 502,
    "id": "cure-trepanation",
    "code": "22.23",
    "title": "Skull Surgery Before Anaesthetic",
@@ -6600,7 +6690,7 @@
    "claim": "Did patients survive skull surgery in ancient Peru?"
   },
   {
-   "order": 497,
+   "order": 503,
    "id": "hazleton-family",
    "code": "20.51",
    "title": "The Stepsons in the Stone Age Tomb",
@@ -6613,7 +6703,7 @@
    "claim": "Was one Stone Age tomb the burial place of one family?"
   },
   {
-   "order": 498,
+   "order": 504,
    "id": "life-egypt-socks",
    "code": "22.26",
    "title": "Socks With Sandals, 1,700 Years Ago",
@@ -6626,7 +6716,7 @@
    "claim": "Was this child's sock from Roman Egypt made to be worn with sandals?"
   },
   {
-   "order": 499,
+   "order": 505,
    "id": "oldest-needle",
    "code": "19.95",
    "title": "The Oldest Needle Was Not Made by Us",
@@ -6639,7 +6729,7 @@
    "claim": "Was the world's oldest eyed needle made by Denisovans?"
   },
   {
-   "order": 500,
+   "order": 506,
    "id": "menu-tollund-meal",
    "code": "22.73",
    "title": "The Last Meal of Tollund Man",
@@ -6653,7 +6743,7 @@
    "story": "person-tollund-man"
   },
   {
-   "order": 501,
+   "order": 507,
    "id": "denny-hybrid",
    "code": "20.50",
    "title": "Her Mum Was Neanderthal. Her Dad Wasn't.",
@@ -6667,7 +6757,7 @@
    "story": "person-denny"
   },
   {
-   "order": 502,
+   "order": 508,
    "id": "tf-salt-salary",
    "code": "22.22",
    "title": "Were Roman Soldiers Paid in Salt?",
@@ -6680,7 +6770,7 @@
    "claim": "Is the story that Roman soldiers were paid in salt a modern myth?"
   },
   {
-   "order": 503,
+   "order": 509,
    "id": "dover-boat",
    "code": "18.96",
    "title": "Roadworks Hit a 3,500-Year-Old Boat",
@@ -6693,7 +6783,7 @@
    "claim": "Did roadworks in Dover really uncover a Bronze Age boat?"
   },
   {
-   "order": 504,
+   "order": 510,
    "id": "menu-chuno",
    "code": "22.71",
    "title": "The Potato That Lasted 500 Years",
@@ -6706,7 +6796,7 @@
    "claim": "Did people in the Andes freeze dry food centuries before the space age?"
   },
   {
-   "order": 505,
+   "order": 511,
    "id": "treadwheel-crane",
    "code": "19.90",
    "title": "The Human Hamster Wheel",
@@ -6719,7 +6809,7 @@
    "claim": "Did people walking inside a wheel lift the stones of the cathedrals?"
   },
   {
-   "order": 506,
+   "order": 512,
    "id": "guess-chewing-gum",
    "code": "22.21",
    "title": "The 5,700-Year-Old Lump",
@@ -6732,7 +6822,7 @@
    "claim": "Is a 5,700-year-old lump of birch pitch chewing gum, and can it tell us who chewed it?"
   },
   {
-   "order": 507,
+   "order": 513,
    "id": "trellech",
    "code": "18.91",
    "title": "Moles Dug Up a Medieval Town in Wales",
@@ -6745,7 +6835,7 @@
    "claim": "Is the lost town of Trellech under one man's field?"
   },
   {
-   "order": 508,
+   "order": 514,
    "id": "menu-colosseum-snacks",
    "code": "22.72",
    "title": "The Colosseum's Snack Bar",
@@ -6758,7 +6848,7 @@
    "claim": "What did people eat while they watched the shows at the Colosseum?"
   },
   {
-   "order": 509,
+   "order": 515,
    "id": "xanadu-clues",
    "code": "18.54",
    "title": "Three Clues: The City a Poem Made Famous",
@@ -6771,7 +6861,7 @@
    "claim": "Was the dream city of the poem a real place?"
   },
   {
-   "order": 510,
+   "order": 516,
    "id": "music-hohle-fels-flute",
    "code": "22.20",
    "title": "Five Holes, 35,000 Years Old",
@@ -6784,7 +6874,7 @@
    "claim": "Is the flute from Hohle Fels cave one of the oldest musical instruments we know?"
   },
   {
-   "order": 511,
+   "order": 517,
    "id": "water-organ",
    "code": "19.43",
    "title": "The First Keyboard Ran on Water",
@@ -6797,7 +6887,7 @@
    "claim": "Did the ancient Greeks build a keyboard organ that used water to keep its air steady?"
   },
   {
-   "order": 512,
+   "order": 518,
    "id": "words-theon-letter",
    "code": "22.25",
    "title": "An 1,800-Year-Old Tantrum, in Writing",
@@ -6810,7 +6900,7 @@
    "claim": "Is the furious letter from Oxyrhynchus really a boy writing to his father?"
   },
   {
-   "order": 513,
+   "order": 519,
    "id": "beethoven-hair",
    "code": "20.37",
    "title": "Beethoven's Famous Hair Was a Woman's",
@@ -6823,7 +6913,7 @@
    "claim": "Did a failing liver, not lead, kill Beethoven?"
   },
   {
-   "order": 514,
+   "order": 520,
    "id": "cure-pozzino-pills",
    "code": "22.59",
    "title": "The Pills From the Shipwreck",
@@ -6836,7 +6926,7 @@
    "claim": "Were the tablets from the Pozzino shipwreck a real medicine for sore eyes?"
   },
   {
-   "order": 515,
+   "order": 521,
    "id": "han-caliper",
    "code": "19.46",
    "title": "The 2,000-Year-Old Tool in Your Toolbox",
@@ -6849,7 +6939,7 @@
    "claim": "Did craftworkers in China use a sliding caliper about 2,000 years ago?"
   },
   {
-   "order": 516,
+   "order": 522,
    "id": "naledi-burial",
    "code": "20.33",
    "title": "Did This Small-Brained Species Bury Its Dead?",
@@ -6862,7 +6952,7 @@
    "claim": "Did Homo naledi deliberately bury its dead?"
   },
   {
-   "order": 517,
+   "order": 523,
    "id": "cure-neanderthal-aspirin",
    "code": "22.58",
    "title": "Did a Neanderthal Take Aspirin?",
@@ -6875,7 +6965,7 @@
    "claim": "Did a Neanderthal with an abscess treat himself with poplar and mould?"
   },
   {
-   "order": 518,
+   "order": 524,
    "id": "la-belle",
    "code": "18.45",
    "title": "They Built a Dry Hole in the Sea to Dig a Ship",
@@ -6888,7 +6978,7 @@
    "claim": "Is the wreck in Matagorda Bay really La Salle's ship La Belle?"
   },
   {
-   "order": 519,
+   "order": 525,
    "id": "first-can-opener",
    "code": "22.51",
    "title": "The Can That Nobody Could Open",
@@ -6901,7 +6991,7 @@
    "claim": "How long did the tin can wait for a can opener?"
   },
   {
-   "order": 520,
+   "order": 526,
    "id": "thames-frost",
    "code": "21.66",
    "title": "When London Held Fairs on the Thames",
@@ -6915,7 +7005,7 @@
    "story": "le-little-ice-age"
   },
   {
-   "order": 521,
+   "order": 527,
    "id": "guess-strigil",
    "code": "22.27",
    "title": "The Blade That Sold Sweat",
@@ -6928,7 +7018,7 @@
    "claim": "Were the scrapings of Greek athletes sold as medicine?"
   },
   {
-   "order": 522,
+   "order": 528,
    "id": "alvarez-iridium",
    "code": "21.61",
    "title": "The Thin Grey Line",
@@ -6942,7 +7032,7 @@
    "story": "le-chicxulub"
   },
   {
-   "order": 523,
+   "order": 529,
    "id": "cure-sushruta-nose",
    "code": "22.57",
    "title": "A New Nose, Made From a Forehead",
@@ -6955,7 +7045,7 @@
    "claim": "Did Indian surgeons really rebuild noses with skin from the face?"
   },
   {
-   "order": 524,
+   "order": 530,
    "id": "mary-letters",
    "code": "20.17",
    "title": "Mary, Queen of Scots: The Code Cracked",
@@ -6968,7 +7058,7 @@
    "claim": "Did codebreakers really find lost letters of Mary, Queen of Scots?"
   },
   {
-   "order": 525,
+   "order": 531,
    "id": "menu-garum",
    "code": "22.24",
    "title": "The Fish Sauce Rome Could Not Resist",
@@ -6981,7 +7071,7 @@
    "claim": "Which fish went into one Roman vat of garum, and can DNA still tell us?"
   },
   {
-   "order": 526,
+   "order": 532,
    "id": "newton-apple",
    "code": "21.92",
    "title": "Did an Apple Really Fall on Newton?",
@@ -6994,7 +7084,7 @@
    "claim": "Did a falling apple really set Isaac Newton thinking about gravity?"
   },
   {
-   "order": 527,
+   "order": 533,
    "id": "animals-berenice-pets",
    "code": "22.89",
    "title": "They Buried Their Pets With Collars On",
@@ -7007,7 +7097,7 @@
    "claim": "Were the animals buried at Berenice pets?"
   },
   {
-   "order": 528,
+   "order": 534,
    "id": "lice-comb",
    "code": "20.16",
    "title": "The Alphabet's First Sentence Is About Lice",
@@ -7020,7 +7110,7 @@
    "claim": "Is the oldest known sentence in an alphabet a wish against lice?"
   },
   {
-   "order": 529,
+   "order": 535,
    "id": "first-cheese-milk",
    "code": "22.50",
    "title": "Cheese, or Milk Drinkers?",
@@ -7033,7 +7123,7 @@
    "claim": "Were people making cheese before most adults could digest milk?"
   },
   {
-   "order": 530,
+   "order": 536,
    "id": "rome-lead-ice",
    "code": "21.62",
    "title": "Rome's Economy Is Written in Greenland's Ice",
@@ -7046,7 +7136,7 @@
    "claim": "Does Greenland's ice record the rise and fall of the Roman economy?"
   },
   {
-   "order": 531,
+   "order": 537,
    "id": "price-plate-money",
    "code": "22.87",
    "title": "The Coin You Needed a Horse For",
@@ -7059,7 +7149,7 @@
    "claim": "Did Sweden's giant copper coins lead to Europe's first banknotes?"
   },
   {
-   "order": 532,
+   "order": 538,
    "id": "etruscan-mummy-book",
    "code": "20.47",
    "title": "The Mummy Wrapped in a Lost Book",
@@ -7072,7 +7162,7 @@
    "claim": "Can anyone read the Etruscan linen book of Zagreb?"
   },
   {
-   "order": 533,
+   "order": 539,
    "id": "seattle-underground",
    "code": "18.71",
    "title": "Seattle Raised Its Streets and Left a City Below",
@@ -7085,7 +7175,7 @@
    "claim": "Is there an older street level under downtown Seattle?"
   },
   {
-   "order": 534,
+   "order": 540,
    "id": "price-first-coin",
    "code": "22.82",
    "title": "The First Coins Were Short on Gold",
@@ -7098,7 +7188,7 @@
    "claim": "Did the makers of the first coins skimp on the gold?"
   },
   {
-   "order": 535,
+   "order": 541,
    "id": "roman-odometer",
    "code": "19.58",
    "title": "The Cart That Counted Its Own Miles",
@@ -7111,7 +7201,7 @@
    "claim": "Did the Romans have a cart that counted the miles by dropping pebbles?"
   },
   {
-   "order": 536,
+   "order": 542,
    "id": "copiale-cipher",
    "code": "20.46",
    "title": "The Copiale Cipher: Read This Blank Page",
@@ -7124,7 +7214,7 @@
    "claim": "Has the Copiale cipher really been cracked?"
   },
   {
-   "order": 537,
+   "order": 543,
    "id": "animals-ibis",
    "code": "22.88",
    "title": "The Bird Mummy With No Bird",
@@ -7137,7 +7227,7 @@
    "claim": "Were Egypt's millions of mummified ibises wild birds?"
   },
   {
-   "order": 538,
+   "order": 544,
    "id": "kronan",
    "code": "18.50",
    "title": "The Warship That Turned Too Fast, Then Exploded",
@@ -7150,7 +7240,7 @@
    "claim": "What destroyed the Swedish flagship Kronan in 1676?"
   },
   {
-   "order": 539,
+   "order": 545,
    "id": "guess-roman-multitool",
    "code": "22.30",
    "title": "One Silver Handle, Six Little Tools",
@@ -7163,7 +7253,7 @@
    "claim": "Is the folding silver tool in the Fitzwilliam Museum a Roman pocket dinner set?"
   },
   {
-   "order": 540,
+   "order": 546,
    "id": "plato-alarm",
    "code": "19.85",
    "title": "Did Plato Invent the Alarm Clock?",
@@ -7176,7 +7266,7 @@
    "claim": "Did the philosopher Plato build an alarm clock that ran on water?"
   },
   {
-   "order": 541,
+   "order": 547,
    "id": "price-paper-money",
    "code": "22.84",
    "title": "The Money That Threatened You Back",
@@ -7189,7 +7279,7 @@
    "claim": "Did China have paper money a thousand years ago, with a death threat on it?"
   },
   {
-   "order": 542,
+   "order": 548,
    "id": "twenty-four-hours",
    "code": "21.29",
    "title": "Why a Day Has 24 Hours",
@@ -7202,7 +7292,7 @@
    "claim": "Why is a day divided into 24 hours?"
   },
   {
-   "order": 543,
+   "order": 549,
    "id": "animals-dog-epitaph",
    "code": "22.94",
    "title": "Who Speaks from This Roman Grave?",
@@ -7215,7 +7305,7 @@
    "claim": "Did Romans mourn their dogs?"
   },
   {
-   "order": 544,
+   "order": 550,
    "id": "jamestown-fort",
    "code": "18.38",
    "title": "The Fort Everyone Said the River Had Taken",
@@ -7228,7 +7318,7 @@
    "claim": "Did the James River wash away James Fort, the 1607 English fort at Jamestown?"
   },
   {
-   "order": 545,
+   "order": 551,
    "id": "tf-spices-rotten-meat",
    "code": "22.35",
    "title": "Did Spices Hide Rotten Meat?",
@@ -7241,7 +7331,7 @@
    "claim": "Did medieval cooks use spices to hide the taste of rotten meat?"
   },
   {
-   "order": 546,
+   "order": 552,
    "id": "sticky-rice",
    "code": "19.33",
    "title": "The City Walls Stuck With Rice",
@@ -7254,7 +7344,7 @@
    "claim": "Did Chinese builders make mortar stronger with sticky rice?"
   },
   {
-   "order": 547,
+   "order": 553,
    "id": "year-of-confusion",
    "code": "21.43",
    "title": "The Year That Lasted 445 Days",
@@ -7267,7 +7357,7 @@
    "claim": "Did Julius Caesar really stretch one year to 445 days?"
   },
   {
-   "order": 548,
+   "order": 554,
    "id": "animals-cat-pawprints",
    "code": "22.93",
    "title": "The Cat Who Signed a Medieval Book",
@@ -7280,7 +7370,7 @@
    "claim": "Did cats really walk on medieval books?"
   },
   {
-   "order": 549,
+   "order": 555,
    "id": "catalhoyuk-clues",
    "code": "18.53",
    "title": "Three Clues: The Town With No Streets",
@@ -7293,7 +7383,7 @@
    "claim": "Did families in this Stone Age town follow the mother's line?"
   },
   {
-   "order": 550,
+   "order": 556,
    "id": "philo-servant",
    "code": "19.83",
    "title": "The Robot Waitress of Ancient Greece",
@@ -7306,7 +7396,7 @@
    "claim": "Did a Greek engineer design a mechanical servant that mixed wine and water?"
   },
   {
-   "order": 551,
+   "order": 557,
    "id": "turunuelo",
    "code": "18.37",
    "title": "They Feasted, Burned the Building and Buried It",
@@ -7319,7 +7409,7 @@
    "claim": "Did the people of Casas del Turuñuelo destroy and bury their own building on purpose?"
   },
   {
-   "order": 552,
+   "order": 558,
    "id": "animals-tower-polar-bear",
    "code": "22.92",
    "title": "The Polar Bear That Fished in the Thames",
@@ -7332,7 +7422,7 @@
    "claim": "Did a polar bear live in the Tower of London and fish in the Thames in the 1250s?"
   },
   {
-   "order": 553,
+   "order": 559,
    "id": "seasons-distance",
    "code": "21.23",
    "title": "Is Summer When We Are Closest to the Sun?",
@@ -7345,7 +7435,7 @@
    "claim": "Is it summer because the Earth is closest to the Sun?"
   },
   {
-   "order": 554,
+   "order": 560,
    "id": "price-diocletian",
    "code": "22.83",
    "title": "Overcharge a Roman, and You Die",
@@ -7358,7 +7448,7 @@
    "claim": "Did a Roman emperor fix the price of a lion, on pain of death?"
   },
   {
-   "order": 555,
+   "order": 561,
    "id": "first-dog-farm",
    "code": "22.48",
    "title": "The Dog or the Farm?",
@@ -7371,7 +7461,7 @@
    "claim": "Were dogs living with people before the first farms?"
   },
   {
-   "order": 556,
+   "order": 562,
    "id": "tf-tulip-mania",
    "code": "22.43",
    "title": "Did Tulips Ruin Holland?",
@@ -7384,7 +7474,7 @@
    "claim": "Did the tulip crash of 1637 ruin people, and the Dutch economy with them?"
   },
   {
-   "order": 557,
+   "order": 563,
    "id": "guess-dice-tower",
    "code": "22.32",
    "title": "The Roman Box That Stops Cheats",
@@ -7397,7 +7487,7 @@
    "claim": "Is the little bronze tower from Froitzheim a Roman machine for fair dice?"
   },
   {
-   "order": 558,
+   "order": 564,
    "id": "animals-cyprus-cat",
    "code": "22.90",
    "title": "The Cat That Had No Business on Cyprus",
@@ -7410,7 +7500,7 @@
    "claim": "Did people on Cyprus keep a tame cat about 9,500 years ago?"
   },
   {
-   "order": 559,
+   "order": 565,
    "id": "tf-fork-scandal",
    "code": "22.42",
    "title": "Was the Fork an Insult to God?",
@@ -7423,7 +7513,21 @@
    "claim": "Did a medieval churchman really call the fork an insult to God?"
   },
   {
-   "order": 560,
+   "order": 566,
+   "id": "play-kottabos-v2",
+   "code": "22.98",
+   "title": "The Greek Game Where You Throw Your Wine",
+   "hook": "Miss, and you hit your friends.",
+   "verdict": "Strong evidence",
+   "caption": "Kottabos: drink your wine, keep the last sip, and throw it at a target across the room. In 2015 Heather Sharpe reported how she tested it with students, a 3D-printed cup and grape juice. Overhand worked best. Players dedicated the throw to someone they fancied.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#AncientGreece #Kottabos #History #WeighItYourself",
+   "sources": "Heather Sharpe, West Chester University, AIA meeting 2015, reported by Live Science · Atlas Obscura, on kottabos",
+   "series": "Play It",
+   "claim": "Can you really hit a target with the last sip of wine?",
+   "replaces": "play-kottabos"
+  },
+  {
+   "order": 567,
    "id": "play-kottabos",
    "code": "22.98",
    "title": "The Greek Game Where You Throw Your Wine",
@@ -7433,10 +7537,11 @@
    "hashtags": "#AncientGreece #Kottabos #DrinkingGames #History #WeighItYourself",
    "sources": "Heather Sharpe, West Chester University, AIA meeting 2015, reported by Live Science · Atlas Obscura, on kottabos",
    "series": "Play It",
-   "claim": "Can you really hit a target with the last sip of wine?"
+   "claim": "Can you really hit a target with the last sip of wine?",
+   "hold": true
   },
   {
-   "order": 561,
+   "order": 568,
    "id": "words-bath-curses",
    "code": "22.78",
    "title": "Two Gloves, One Terrible Curse",
@@ -7449,7 +7554,7 @@
    "claim": "Did people in Roman Bath really curse thieves over gloves and pots?"
   },
   {
-   "order": 562,
+   "order": 569,
    "id": "guess-bog-butter",
    "code": "22.75",
    "title": "The Lump in the Bog",
@@ -7462,7 +7567,7 @@
    "claim": "Is the waxy stuff buried in Irish bogs really butter?"
   },
   {
-   "order": 563,
+   "order": 570,
    "id": "animals-chicken-sacred",
    "code": "22.91",
    "title": "The Chicken That Got a Funeral",
@@ -7475,7 +7580,7 @@
    "claim": "When chickens first reached Europe, were they buried with respect instead of eaten?"
   },
   {
-   "order": 564,
+   "order": 571,
    "id": "tf-carrots-orange",
    "code": "22.41",
    "title": "Are Carrots Orange for a Prince?",
@@ -7488,7 +7593,7 @@
    "claim": "Did Dutch growers make carrots orange to honour William of Orange?"
   },
   {
-   "order": 565,
+   "order": 572,
    "id": "words-pompeii-graffiti",
    "code": "22.77",
    "title": "Pompeii Had a Comments Section",
@@ -7502,7 +7607,7 @@
    "story": "person-pompeii-graffiti"
   },
   {
-   "order": 566,
+   "order": 573,
    "id": "tf-olympic-amateurs",
    "code": "22.44",
    "title": "Were Ancient Olympians Amateurs?",
@@ -7515,7 +7620,7 @@
    "claim": "Were the athletes of ancient Olympia unpaid amateurs?"
   },
   {
-   "order": 567,
+   "order": 574,
    "id": "words-vindolanda-party",
    "code": "22.76",
    "title": "A Birthday Invitation From AD 100",
@@ -7529,7 +7634,7 @@
    "story": "person-claudia-severa"
   },
   {
-   "order": 568,
+   "order": 575,
    "id": "guess-glirarium",
    "code": "22.29",
    "title": "The Jar With a Lodger Inside",
@@ -7542,7 +7647,7 @@
    "claim": "Is the holey Roman jar with ledges inside a fattening jar for dormice?"
   },
   {
-   "order": 569,
+   "order": 576,
    "id": "mohenjo-daro-clues",
    "code": "18.52",
    "title": "Three Clues: The Great City With No Palace",
@@ -7555,7 +7660,7 @@
    "claim": "Did Mohenjo-daro become more equal as it grew richer?"
   },
   {
-   "order": 570,
+   "order": 577,
    "id": "teotihuacan-clues",
    "code": "18.51",
    "title": "Three Clues: The City With No Known Name",
@@ -7580,7 +7685,7 @@
    "series": "Second Look",
    "claim": "Are these four places real?",
    "replaces": "scripture-ledger-2",
-   "order": 571
+   "order": 578
   },
   {
    "id": "before-us-ledger-v2",
@@ -7594,10 +7699,10 @@
    "series": "Second Look",
    "claim": "Did people do these things earlier than we thought?",
    "replaces": "before-us-ledger",
-   "order": 572
+   "order": 579
   },
   {
-   "order": 573,
+   "order": 580,
    "id": "roswell-mogul",
    "code": "13.04",
    "title": "Roswell: A Balloon, a Secret and a Legend",
@@ -7610,7 +7715,7 @@
    "claim": "Was a craft of non-human origin recovered at Roswell in 1947 and hidden?"
   },
   {
-   "order": 574,
+   "order": 581,
    "id": "uap-disclosure",
    "code": "13.05",
    "title": "UAP Disclosure: What the Government Has Admitted",
@@ -7623,7 +7728,7 @@
    "claim": "Does the US government hold recovered craft of non-human origin?"
   },
   {
-   "order": 575,
+   "order": 582,
    "id": "carthage-salt",
    "code": "15.02",
    "title": "Carthage: The Salt That Never Was",
@@ -7637,7 +7742,7 @@
    "hold": true
   },
   {
-   "order": 576,
+   "order": 583,
    "id": "troy",
    "code": "11.01",
    "title": "Troy: The Myth the Experts Wrote Off",
@@ -7650,7 +7755,7 @@
    "claim": "Was Homer's Troy a real city, and did it fall in a real war?"
   },
   {
-   "order": 577,
+   "order": 584,
    "id": "baalbek",
    "code": "06.01",
    "title": "Baalbek: The Heaviest Stones Ever Moved",
@@ -7664,7 +7769,7 @@
    "hold": true
   },
   {
-   "order": 578,
+   "order": 585,
    "id": "mustatils",
    "code": "14.01",
    "title": "The Rectangles: Arabia's Oldest Monuments",
@@ -7677,7 +7782,7 @@
    "claim": "Who built Arabia's giant stone rectangles, and what were they for?"
   },
   {
-   "order": 579,
+   "order": 586,
    "id": "atlantis",
    "code": "04.02",
    "title": "Atlantis: Plato's Island and the 9600 BCE Coincidence",
@@ -7690,7 +7795,7 @@
    "claim": "Was Atlantis a real drowned civilisation?"
   },
   {
-   "order": 580,
+   "order": 587,
    "id": "gobekli",
    "code": "01.07",
    "title": "Stone giants before farming",
@@ -7703,7 +7808,7 @@
    "claim": "Göbekli Tepe's dig is being slowed to hide what's buried?"
   },
   {
-   "order": 581,
+   "order": 588,
    "id": "desert-glass",
    "code": "16.02",
    "title": "Tutankhamun's Sky-Glass",
@@ -7716,7 +7821,7 @@
    "claim": "Is the scarab on Tutankhamun's pectoral made of glass melted by a cosmic impact?"
   },
   {
-   "order": 582,
+   "order": 589,
    "id": "puma-punku",
    "code": "06.02",
    "title": "Puma Punku: The Lego Temple of the Andes",
@@ -7729,7 +7834,7 @@
    "claim": "Is Puma Punku a Tiwanaku temple, or the ruin of something far older?"
   },
   {
-   "order": 583,
+   "order": 590,
    "id": "derinkuyu",
    "code": "07.01",
    "title": "Derinkuyu: The City Beneath Cappadocia",
@@ -7743,7 +7848,7 @@
    "hold": true
   },
   {
-   "order": 584,
+   "order": 591,
    "id": "tophet",
    "code": "15.01",
    "title": "Carthage: Sacrifice or Cemetery?",
@@ -7756,7 +7861,7 @@
    "claim": "Did Carthage sacrifice its children, or is the tophet a cemetery for infants who died naturally?"
   },
   {
-   "order": 585,
+   "order": 592,
    "id": "sphinx-erosion",
    "code": "05.05",
    "title": "The Sphinx and the Rain",
@@ -7770,7 +7875,7 @@
    "hold": true
   },
   {
-   "order": 586,
+   "order": 593,
    "id": "richat",
    "code": "04.01",
    "title": "The Eye of the Sahara: Atlantis in the Desert?",
@@ -7783,7 +7888,7 @@
    "claim": "Is the Richat Structure Plato's Atlantis?"
   },
   {
-   "order": 587,
+   "order": 594,
    "id": "tassili",
    "code": "16.04",
    "title": "Tassili: The Great Martian God",
@@ -7796,7 +7901,7 @@
    "claim": "Do the Round Head paintings of Tassili n'Ajjer show ancient astronauts?"
   },
   {
-   "order": 588,
+   "order": 595,
    "id": "gunung-padang",
    "code": "06.04",
    "title": "Gunung Padang: The Pyramid That Was Retracted",
@@ -7810,7 +7915,7 @@
    "hold": true
   },
   {
-   "order": 589,
+   "order": 596,
    "id": "voynich",
    "code": "12.02",
    "title": "The Voynich Manuscript: Language or Beautiful Nonsense?",
@@ -7824,7 +7929,7 @@
    "hold": true
   },
   {
-   "order": 590,
+   "order": 597,
    "id": "ea-nasir",
    "code": "14.07",
    "title": "The First Complaint Letter",
@@ -7837,7 +7942,7 @@
    "claim": "Where did the Bronze Age copper of Mesopotamia, and of Ea-nasir's bad deal, come from?"
   },
   {
-   "order": 591,
+   "order": 598,
    "id": "piri-reis",
    "code": "12.06",
    "title": "The Piri Reis Map: Antarctica Before the Ice?",
@@ -7850,7 +7955,7 @@
    "claim": "Does a map from 1513 show Antarctica's coast free of ice?"
   },
   {
-   "order": 592,
+   "order": 599,
    "id": "mkultra",
    "code": "13.01",
    "title": "MKUltra: the files that survived",
@@ -7863,7 +7968,7 @@
    "claim": "The CIA ran illegal drug experiments on unwitting people?"
   },
   {
-   "order": 593,
+   "order": 600,
    "id": "stargate-psychic",
    "code": "13.03",
    "title": "Stargate: The Pentagon's Psychic Spies",
@@ -7877,7 +7982,21 @@
    "hold": true
   },
   {
-   "order": 594,
+   "order": 601,
+   "id": "shroud-v2",
+   "code": "11.07",
+   "title": "The Shroud of Turin: The Most Tested Cloth on Earth",
+   "hook": "The most tested cloth on Earth.",
+   "verdict": "Ruled out",
+   "caption": "A linen sheet with the faint image of a crucified man, dated by three laboratories to 1260–1390: the critics' case, the 2026 re-test, and the image nobody has fully explained.\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#ShroudOfTurin #Science #History #Radiocarbon #WeighItYourself",
+   "sources": "Damon et al. 1989, Nature · d'Arcis memorandum 1389 · Casabianca et al. 2019, Archaeometry · De Caro et al. 2022 · Freer-Waters & Jull 2026",
+   "series": "Myths That Came True",
+   "claim": "Is the Shroud's linen ancient, and how did its image form?",
+   "replaces": "shroud"
+  },
+  {
+   "order": 602,
    "id": "shroud",
    "code": "11.07",
    "title": "The Shroud of Turin: The Most Tested Cloth on Earth",
@@ -7887,10 +8006,11 @@
    "hashtags": "#ShroudOfTurin #Science #History #Radiocarbon #WeighItYourself",
    "sources": "Damon et al. 1989, Nature · d'Arcis memorandum 1389 · Casabianca et al. 2019, Archaeometry · De Caro et al. 2022 · Freer-Waters & Jull 2026",
    "series": "Myths That Came True",
-   "claim": "Is the Shroud's linen ancient, and how did its image form?"
+   "claim": "Is the Shroud's linen ancient, and how did its image form?",
+   "hold": true
   },
   {
-   "order": 595,
+   "order": 603,
    "id": "nabonidus-tayma",
    "code": "14.05",
    "title": "The King Who Moved to Arabia",
@@ -7903,7 +8023,7 @@
    "claim": "Why did Nabonidus, the last king of Babylon, spend ten years at the Arabian oasis of Tayma?"
   },
   {
-   "order": 596,
+   "order": 604,
    "id": "yonaguni",
    "code": "04.04",
    "title": "Yonaguni: A Drowned Staircase Off Japan",
@@ -7917,7 +8037,7 @@
    "hold": true
   },
   {
-   "order": 597,
+   "order": 605,
    "id": "bimini",
    "code": "04.03",
    "title": "The Bimini Road: Atlantis Pavement or Beachrock?",
@@ -7930,7 +8050,7 @@
    "claim": "Did people build the Bimini Road before the end of the Ice Age?"
   },
   {
-   "order": 598,
+   "order": 606,
    "id": "wabar",
    "code": "14.08",
    "title": "Wabar: The Meteorite That Was Not a City",
@@ -7944,7 +8064,7 @@
    "hold": true
   },
   {
-   "order": 599,
+   "order": 607,
    "id": "sacsayhuaman",
    "code": "06.03",
    "title": "Sacsayhuamán: Walls That Fit Like a Jigsaw",
@@ -7958,7 +8078,7 @@
    "hold": true
   },
   {
-   "order": 600,
+   "order": 608,
    "id": "ancient-astronauts",
    "code": "00.06",
    "title": "Ancient Astronauts: Credit Where Credit Is Due",
@@ -7972,7 +8092,7 @@
    "hold": true
   },
   {
-   "order": 601,
+   "order": 609,
    "id": "camel-cliffs",
    "code": "14.03",
    "title": "Giant Camels on the Cliffs",
@@ -7985,7 +8105,7 @@
    "claim": "Were Arabia's life-size cliff engravings carved about 12,000 years ago?"
   },
   {
-   "order": 602,
+   "order": 610,
    "id": "power-plant",
    "code": "05.15",
    "title": "The Giza Power Plant",
@@ -7999,7 +8119,7 @@
    "hold": true
   },
   {
-   "order": 603,
+   "order": 611,
    "id": "stone-vases",
    "code": "05.13",
    "title": "The Stone Vases",
@@ -8013,7 +8133,7 @@
    "hold": true
   },
   {
-   "order": 604,
+   "order": 612,
    "id": "nabta-playa",
    "code": "16.01",
    "title": "Nabta Playa: The Stones That Watched the Sky",
@@ -8027,7 +8147,7 @@
    "hold": true
   },
   {
-   "order": 605,
+   "order": 613,
    "id": "drill-cores",
    "code": "05.12",
    "title": "Granite Drill Cores",
@@ -8040,7 +8160,7 @@
    "claim": "Lost machines, or copper and sand?"
   },
   {
-   "order": 606,
+   "order": 614,
    "id": "serapeum",
    "code": "05.14",
    "title": "The Serapeum Boxes",
@@ -8054,7 +8174,7 @@
    "hold": true
   },
   {
-   "order": 607,
+   "order": 615,
    "id": "desert-kites",
    "code": "14.04",
    "title": "Stone Age Blueprints",
@@ -8067,7 +8187,7 @@
    "claim": "Did Stone Age hunters draw scale plans of their giant desert traps?"
   },
   {
-   "order": 608,
+   "order": 616,
    "id": "big-void",
    "code": "05.03",
    "title": "The Big Void",
@@ -8081,7 +8201,7 @@
    "hold": true
   },
   {
-   "order": 609,
+   "order": 617,
    "id": "oklo",
    "code": "00.04",
    "title": "Oklo: The Two-Billion-Year-Old Nuclear Reactors",
@@ -8095,7 +8215,7 @@
    "hold": true
   },
   {
-   "order": 610,
+   "order": 618,
    "id": "takarkori",
    "code": "16.03",
    "title": "The Ghost Lineage of the Green Sahara",
@@ -8109,7 +8229,7 @@
    "hold": true
   },
   {
-   "order": 611,
+   "order": 619,
    "id": "nan-madol",
    "code": "06.05",
    "title": "Nan Madol: The Basalt City on the Reef",
@@ -8123,7 +8243,7 @@
    "hold": true
   },
   {
-   "order": 612,
+   "order": 620,
    "id": "dwarka",
    "code": "04.08",
    "title": "Dwarka: Krishna's City Under the Sea?",
@@ -8136,7 +8256,7 @@
    "claim": "Does a city from the age of the Mahabharata lie under the sea off Gujarat?"
   },
   {
-   "order": 613,
+   "order": 621,
    "id": "dilmun-mounds",
    "code": "14.06",
    "title": "Bahrain: Island of the Dead?",
@@ -8149,7 +8269,7 @@
    "claim": "Was Bahrain a sacred burial island for the whole region, as once proposed?"
   },
   {
-   "order": 614,
+   "order": 622,
    "id": "sealed-door",
    "code": "05.02",
    "title": "The door inside the Great Pyramid",
@@ -8162,7 +8282,7 @@
    "claim": "Egypt hid what lies behind the Great Pyramid's doors?"
   },
   {
-   "order": 615,
+   "order": 623,
    "id": "osiris-shaft",
    "code": "05.08",
    "title": "The Osiris Shaft",
@@ -8176,7 +8296,7 @@
    "hold": true
   },
   {
-   "order": 616,
+   "order": 624,
    "id": "kerkouane",
    "code": "15.07",
    "title": "Kerkouane: The Town Nobody Rebuilt",
@@ -8189,7 +8309,7 @@
    "claim": "Why was the Punic town of Kerkouane abandoned around 250 BCE and never reoccupied?"
   },
   {
-   "order": 617,
+   "order": 625,
    "id": "orion",
    "code": "05.10",
    "title": "The Orion Correlation",
@@ -8203,7 +8323,7 @@
    "hold": true
   },
   {
-   "order": 618,
+   "order": 626,
    "id": "vinland",
    "code": "11.02",
    "title": "Vinland: The Sagas Were Right",
@@ -8217,7 +8337,7 @@
    "hold": true
   },
   {
-   "order": 619,
+   "order": 627,
    "id": "gobero",
    "code": "16.06",
    "title": "The Embrace at Gobero",
@@ -8231,7 +8351,7 @@
    "hold": true
   },
   {
-   "order": 620,
+   "order": 628,
    "id": "knossos",
    "code": "11.03",
    "title": "Knossos: Inside the Minotaur's Labyrinth",
@@ -8245,7 +8365,7 @@
    "hold": true
   },
   {
-   "order": 621,
+   "order": 629,
    "id": "nefud-footprints",
    "code": "14.02",
    "title": "Footprints by a Vanished Lake",
@@ -8258,7 +8378,7 @@
    "claim": "Did our species walk through a green Arabia about 120,000 years ago?"
   },
   {
-   "order": 622,
+   "order": 630,
    "id": "arabia-ledger",
    "code": "14.09",
    "title": "Arabia Unearthed · The Ledger",
@@ -8271,7 +8391,7 @@
    "claim": "What held up, and what didn't, across ancient Arabia."
   },
   {
-   "order": 623,
+   "order": 631,
    "id": "amazon-cities",
    "code": "11.05",
    "title": "Amazon Garden Cities: Lost Knowledge or Local Genius?",
@@ -8284,7 +8404,7 @@
    "claim": "Were the Amazon's earthworks and dark earths inherited from a lost Ice Age civilisation?"
   },
   {
-   "order": 624,
+   "order": 632,
    "id": "arthur",
    "code": "11.06",
    "title": "King Arthur: A Real Hero in Britain's Dark Age?",
@@ -8298,7 +8418,7 @@
    "hold": true
   },
   {
-   "order": 625,
+   "order": 633,
    "id": "el-guettar",
    "code": "15.05",
    "title": "El Guettar: The Oldest Shrine?",
@@ -8311,7 +8431,7 @@
    "claim": "Is the cone of stone balls at El Guettar a Stone Age offering, and the oldest ritual structure known?"
   },
   {
-   "order": 626,
+   "order": 634,
    "id": "tuskegee",
    "code": "13.02",
    "title": "Tuskegee: Forty Years Without Treatment",
@@ -8324,7 +8444,7 @@
    "claim": "Did the US government deliberately leave Black men with syphilis untreated for decades?"
   },
   {
-   "order": 627,
+   "order": 635,
    "id": "herculaneum-scrolls",
    "code": "12.03",
    "title": "The Herculaneum Scrolls: Reading a Burned Library",
@@ -8337,7 +8457,7 @@
    "claim": "Can we read ancient books that would crumble if anyone tried to open them?"
   },
   {
-   "order": 628,
+   "order": 636,
    "id": "wadi-sura",
    "code": "16.07",
    "title": "Swimmers in the Sand",
@@ -8351,7 +8471,7 @@
    "hold": true
   },
   {
-   "order": 629,
+   "order": 637,
    "id": "nebra-disc",
    "code": "08.01",
    "title": "The Nebra Sky Disc: A Bronze Age Map of Heaven?",
@@ -8364,7 +8484,7 @@
    "claim": "Is the Nebra sky disc really 3,600 years old, and what did it know?"
   },
   {
-   "order": 630,
+   "order": 638,
    "id": "longyou-caves",
    "code": "07.02",
    "title": "The Longyou Caves: Halls Carved in Silence",
@@ -8377,7 +8497,7 @@
    "claim": "Who dug the Longyou caverns, and what were they for?"
   },
   {
-   "order": 631,
+   "order": 639,
    "id": "dougga-bilingual",
    "code": "15.04",
    "title": "Dougga: The Stone That Spoke Two Languages",
@@ -8391,7 +8511,7 @@
    "hold": true
   },
   {
-   "order": 632,
+   "order": 640,
    "id": "plain-of-jars",
    "code": "06.06",
    "title": "The Plain of Jars: Stone Vessels of the Dead?",
@@ -8404,7 +8524,7 @@
    "claim": "Were the giant stone jars of Laos made to hold the dead?"
   },
   {
-   "order": 633,
+   "order": 641,
    "id": "green-sahara",
    "code": "16.05",
    "title": "The Day the Sahara Switched Off",
@@ -8417,7 +8537,7 @@
    "claim": "Did the Green Sahara end abruptly, within a few generations?"
   },
   {
-   "order": 634,
+   "order": 642,
    "id": "diquis-spheres",
    "code": "06.07",
    "title": "The Stone Spheres of Costa Rica: Round on Purpose",
@@ -8431,7 +8551,7 @@
    "hold": true
   },
   {
-   "order": 635,
+   "order": 643,
    "id": "cart-ruts",
    "code": "06.08",
    "title": "The Cart Ruts of Malta: Railway Lines Cut in Stone",
@@ -8445,7 +8565,7 @@
    "hold": true
   },
   {
-   "order": 636,
+   "order": 644,
    "id": "capsian",
    "code": "15.03",
    "title": "Snails, Ash and a Sicilian Ancestor",
@@ -8458,7 +8578,7 @@
    "claim": "Were Tunisia's Stone Age foragers cut off from Europe?"
   },
   {
-   "order": 637,
+   "order": 645,
    "id": "lost-scripts",
    "code": "12.01",
    "title": "Lost Scripts: The Writing Nobody Can Read",
@@ -8471,7 +8591,21 @@
    "claim": "Do the Indus signs write a language, and could we ever read them?"
   },
   {
-   "order": 638,
+   "order": 646,
+   "id": "alexandria-library-v2",
+   "code": "12.04",
+   "title": "The Library of Alexandria Did Not Burn in a Day",
+   "hook": "Quick question: which fire?",
+   "verdict": "Ruled out",
+   "caption": "Everyone knows the Library of Alexandria burned. Four suspects, four alibis, a story written 560 years late, and the slower way great libraries really die.\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#LibraryOfAlexandria #AncientEgypt #History #Books #WeighItYourself",
+   "sources": "Bagnall 2002 · El-Abbadi 1990 · Strabo 17.1.8 · Cassius Dio 42.38 · Lewis 1990 · Fraser 1972",
+   "series": "Unreadable",
+   "claim": "Was the Library destroyed in one catastrophe, and what did we really lose?",
+   "replaces": "alexandria-library"
+  },
+  {
+   "order": 647,
    "id": "alexandria-library",
    "code": "12.04",
    "title": "The Library of Alexandria Did Not Burn in a Day",
@@ -8481,10 +8615,11 @@
    "hashtags": "#LibraryOfAlexandria #AncientEgypt #History #Books #WeighItYourself",
    "sources": "Bagnall 2002 · El-Abbadi 1990 · Strabo 17.1.8 · Cassius Dio 42.38 · Lewis 1990 · Fraser 1972",
    "series": "Unreadable",
-   "claim": "Was the Library destroyed in one catastrophe, and what did we really lose?"
+   "claim": "Was the Library destroyed in one catastrophe, and what did we really lose?",
+   "hold": true
   },
   {
-   "order": 639,
+   "order": 648,
    "id": "garamantes",
    "code": "16.08",
    "title": "The Kingdom That Drank Its Fossil Water",
@@ -8498,7 +8633,7 @@
    "hold": true
   },
   {
-   "order": 640,
+   "order": 649,
    "id": "sahara-ledger",
    "code": "16.09",
    "title": "When the Sahara Was Green · The Ledger",
@@ -8511,7 +8646,7 @@
    "claim": "What held up, and what didn't, across the Sahara."
   },
   {
-   "order": 641,
+   "order": 650,
    "id": "scrolls-monopoly",
    "code": "12.05",
    "title": "The Dead Sea Scrolls: Forty Years Behind Closed Doors",
@@ -8524,7 +8659,7 @@
    "claim": "Was access to the Dead Sea Scrolls restricted for decades by a small group?"
   },
   {
-   "order": 642,
+   "order": 651,
    "id": "khafre-pillars",
    "code": "05.01",
    "title": "Pillars under Khafre?",
@@ -8537,7 +8672,7 @@
    "claim": "A vast structure 648 metres under Khafre's pyramid?"
   },
   {
-   "order": 643,
+   "order": 652,
    "id": "tritonis",
    "code": "15.06",
    "title": "Lake Tritonis: The Lake That Moved",
@@ -8551,7 +8686,7 @@
    "hold": true
   },
   {
-   "order": 644,
+   "order": 653,
    "id": "maghreb-ledger",
    "code": "15.09",
    "title": "Carthage and Before · The Ledger",
@@ -8564,7 +8699,7 @@
    "claim": "What held up, and what didn't, in Tunisia and the Maghreb."
   },
   {
-   "order": 645,
+   "order": 654,
    "id": "sphinx-chambers",
    "code": "05.04",
    "title": "Under the Sphinx",
@@ -8577,7 +8712,7 @@
    "claim": "A Hall of Records under the Sphinx?"
   },
   {
-   "order": 646,
+   "order": 655,
    "id": "merer",
    "code": "05.06",
    "title": "The Diary of Merer",
@@ -8590,7 +8725,7 @@
    "claim": "What did the work crews write down?"
   },
   {
-   "order": 647,
+   "order": 656,
    "id": "sphinx-surveys",
    "code": "05.07",
    "title": "The Sphinx Surveys",
@@ -8603,7 +8738,7 @@
    "claim": "Was research shut down?"
   },
   {
-   "order": 648,
+   "order": 657,
    "id": "builders-town",
    "code": "05.09",
    "title": "The Builders' Town",
@@ -8616,7 +8751,7 @@
    "claim": "Who worked at Giza?"
   },
   {
-   "order": 649,
+   "order": 658,
    "id": "sacred-measures",
    "code": "05.11",
    "title": "Sacred Measures",
@@ -8629,7 +8764,7 @@
    "claim": "Is the Earth built into the pyramid?"
   },
   {
-   "order": 650,
+   "order": 659,
    "id": "lost-civilization",
    "code": "04.05",
    "title": "Was There a Lost Ice Age Civilisation?",
@@ -8642,7 +8777,7 @@
    "claim": "Did an advanced civilisation flourish in the Ice Age, then vanish?"
   },
   {
-   "order": 651,
+   "order": 660,
    "id": "aboriginal-sea",
    "code": "04.07",
    "title": "Stories Older Than the Sea: Australia's Drowned Coasts",
@@ -8655,7 +8790,7 @@
    "claim": "Can a spoken story remember a coastline that drowned 10,000 years ago?"
   },
   {
-   "order": 652,
+   "order": 661,
    "id": "rama-setu",
    "code": "04.09",
    "title": "Rama Setu: A Bridge Built by an Army or by the Sea?",
@@ -8668,7 +8803,7 @@
    "claim": "Is Adam's Bridge a human-made causeway?"
   },
   {
-   "order": 653,
+   "order": 662,
    "id": "ice-age-surgeons",
    "code": "01.05",
    "title": "The Ice Age Surgeons",
@@ -8681,7 +8816,7 @@
    "claim": "Surgery 31,000 years ago?"
   },
   {
-   "order": 654,
+   "order": 663,
    "id": "shigir-idol",
    "code": "01.06",
    "title": "The Shigir Idol",
@@ -8695,7 +8830,7 @@
    "hold": true
   },
   {
-   "order": 655,
+   "order": 664,
    "id": "first-americans",
    "code": "01.08",
    "title": "The First Americans",
@@ -8708,7 +8843,7 @@
    "claim": "When did people reach the Americas?"
   },
   {
-   "order": 656,
+   "order": 665,
    "id": "old-copper",
    "code": "01.09",
    "title": "Old Copper",
@@ -8721,7 +8856,7 @@
    "claim": "Did a billion pounds of copper vanish?"
   },
   {
-   "order": 657,
+   "order": 666,
    "id": "sky-fell",
    "code": "03.01",
    "title": "Did a comet end the Ice Age world?",
@@ -8734,7 +8869,7 @@
    "claim": "A comet triggered the Younger Dryas cold?"
   },
   {
-   "order": 658,
+   "order": 667,
    "id": "scablands",
    "code": "03.02",
    "title": "The Flood Geologists Laughed At",
@@ -8748,7 +8883,7 @@
    "hold": true
   },
   {
-   "order": 659,
+   "order": 668,
    "id": "carolina-bays",
    "code": "03.03",
    "title": "Half a Million Ovals",
@@ -8761,7 +8896,7 @@
    "claim": "Were the Carolina Bays made by one cosmic impact?"
   },
   {
-   "order": 660,
+   "order": 669,
    "id": "taurids",
    "code": "03.04",
    "title": "The Comet That Keeps Coming Back",
@@ -8775,7 +8910,7 @@
    "hold": true
   },
   {
-   "order": 661,
+   "order": 670,
    "id": "mammoths",
    "code": "03.05",
    "title": "The Mammoth Mystery",
@@ -8788,7 +8923,7 @@
    "claim": "Did one cataclysm kill the Ice Age giants?"
   },
   {
-   "order": 662,
+   "order": 671,
    "id": "malta-temples",
    "code": "07.03",
    "title": "Malta's Temples: Older Than Stonehenge, but Ice Age?",
@@ -8802,7 +8937,7 @@
    "hold": true
   },
   {
-   "order": 663,
+   "order": 672,
    "id": "temple-acoustics",
    "code": "07.04",
    "title": "Temples That Sing: Sound and Ancient Stone",
@@ -8815,7 +8950,7 @@
    "claim": "Did ancient builders design their sacred spaces for sound?"
   },
   {
-   "order": 664,
+   "order": 673,
    "id": "cymatic-temples",
    "code": "07.05",
    "title": "Cymatic Temples: Did Sound Shape the Stones?",
@@ -8829,7 +8964,7 @@
    "hold": true
   },
   {
-   "order": 665,
+   "order": 674,
    "id": "delphi",
    "code": "07.06",
    "title": "The Oracle of Delphi: Did the Earth Speak Through Her?",
@@ -8842,7 +8977,7 @@
    "claim": "Did gas from faults under the temple put the Pythia into her trance?"
   },
   {
-   "order": 666,
+   "order": 675,
    "id": "great-year",
    "code": "08.02",
    "title": "The Great Year: Did Myths Remember the Turning Sky?",
@@ -8856,7 +8991,7 @@
    "hold": true
   },
   {
-   "order": 667,
+   "order": 676,
    "id": "serpent-mound",
    "code": "08.03",
    "title": "Serpent Mound: How Old Is the Great Snake?",
@@ -8869,7 +9004,7 @@
    "claim": "Was Serpent Mound first laid out in the Ice Age, as its sunset alignment is said to show?"
   },
   {
-   "order": 668,
+   "order": 677,
    "id": "edfu-texts",
    "code": "08.04",
    "title": "The Edfu Texts: A Lost Homeland on a Temple Wall?",
@@ -8883,7 +9018,7 @@
    "hold": true
   },
   {
-   "order": 669,
+   "order": 678,
    "id": "plasma-petroglyphs",
    "code": "08.05",
    "title": "Thunder Beings: Did Rock Art Record a Plasma Sky?",
@@ -8896,20 +9031,20 @@
    "claim": "Do prehistoric petroglyphs record a real, extreme plasma display in the sky?"
   },
   {
-   "order": 670,
+   "order": 679,
    "id": "flood",
    "code": "09.01",
    "title": "The Flood: One Story, Many Waters",
    "hook": "Is that one memory... or many?",
    "verdict": "Open question",
-   "caption": "Flood stories on every continent, the oldest tablets, the 120-metre rise at the end of the Ice Age, and what oral memory can carry. What is rated, and what is left to faith.\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+   "caption": "Flood stories on every continent, the oldest tablets, the 120-metre rise at the end of the Ice Age, and what oral memory can carry. Muslim scholars differ on whether Noah's flood covered the whole earth; the story itself is left to faith.\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
    "hashtags": "#Flood #IceAge #Mesopotamia #History #WeighItYourself",
    "sources": "Atrahasis tablets, British Museum · Deschamps et al. 2012, Nature · Nunn & Reid 2016, Australian Geographer · Waitt 1980",
    "series": "Scripture and Stone",
    "claim": "Do the world's flood stories remember real floods?"
   },
   {
-   "order": 671,
+   "order": 680,
    "id": "yu-flood",
    "code": "09.02",
    "title": "Yu the Great and the Flood That Made a Dynasty",
@@ -8922,7 +9057,7 @@
    "claim": "Did a real megaflood lie behind Yu's flood and the Xia?"
   },
   {
-   "order": 672,
+   "order": 681,
    "id": "gilgamesh",
    "code": "09.03",
    "title": "Gilgamesh: Was the First Epic Hero a Real King?",
@@ -8935,7 +9070,7 @@
    "claim": "Was Gilgamesh a real king of Uruk?"
   },
   {
-   "order": 673,
+   "order": 682,
    "id": "ark-rest",
    "code": "09.04",
    "title": "Where the Ark Came to Rest: Ararat, Judi, Durupınar",
@@ -8948,7 +9083,7 @@
    "claim": "Is the Durupınar formation the Ark?"
   },
   {
-   "order": 674,
+   "order": 683,
    "id": "babel",
    "code": "09.05",
    "title": "The Tower of Babel Stood in Babylon",
@@ -8962,7 +9097,7 @@
    "hold": true
   },
   {
-   "order": 675,
+   "order": 684,
    "id": "iram",
    "code": "09.06",
    "title": "ʿĀd and Iram of the Pillars",
@@ -8975,20 +9110,20 @@
    "claim": "Is the fort at Shisr the lost Iram?"
   },
   {
-   "order": 676,
+   "order": 685,
    "id": "thamud",
    "code": "09.07",
    "title": "Thamud, Salih and the Houses Carved in Mountains",
    "hook": "Houses carved into mountains.",
    "verdict": "Established",
-   "caption": "The Quran remembers Thamud. Assyrian, Greek and Roman sources, and a temple inscription of the 160s CE, place them exactly where the text does. Hegra's facades are a narrower question.\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+   "caption": "The Quran remembers Thamud. Assyrian, Greek and Roman sources, and a temple inscription of the 160s CE, place them exactly where the text does. A hadith in Sahih al-Bukhari places their wells at al-Hijr. Whether Hegra's facades are their houses is a narrower question.\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
    "hashtags": "#Thamud #Hegra #Arabia #Archaeology #WeighItYourself",
    "sources": "Annals of Sargon II · Ruwafa inscription, Bowersock 1975 · Nehmé (ed.) 2015, Les tombeaux nabatéens de Hégra · Ptolemy, Geography 6.7",
    "series": "Scripture and Stone",
    "claim": "Were Thamud a real people, and are Hegra's facades theirs?"
   },
   {
-   "order": 677,
+   "order": 686,
    "id": "sodom",
    "code": "09.08",
    "title": "Sodom, the People of Lut, and a Comet Paper That Fell",
@@ -9001,7 +9136,7 @@
    "claim": "Did an airburst destroy a real Sodom?"
   },
   {
-   "order": 678,
+   "order": 687,
    "id": "exodus",
    "code": "10.01",
    "title": "Moses, Pharaoh and the Sea That Stepped Back",
@@ -9014,7 +9149,7 @@
    "claim": "Did two million people, the count drawn from the Book of Exodus, cross Sinai?"
   },
   {
-   "order": 679,
+   "order": 688,
    "id": "jericho",
    "code": "10.02",
    "title": "Jericho: The Walls That Fell Too Early",
@@ -9028,7 +9163,21 @@
    "hold": true
   },
   {
-   "order": 680,
+   "order": 689,
+   "id": "joshua-sun-v2",
+   "code": "10.03",
+   "title": "Joshua's Long Day: The Oldest Eclipse on Record?",
+   "hook": "A ring of fire in the afternoon sky.",
+   "verdict": "Open question",
+   "caption": "Two scientists read Joshua's long day as an eclipse over Gibeon in 1207 BCE. The eclipse is certain; the link is their reading of one Hebrew verb. A hadith in Musnad Ahmad tells of the sun held back for Yusha, as Islam calls Joshua. The sign itself is a matter of faith.\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Eclipse #Bible #Astronomy #History #WeighItYourself",
+   "sources": "Humphreys & Waddington 2017, Astronomy & Geophysics · Musnad Ahmad 14/65 · Sawyer 1972 · Walton 1994 · Holladay 1968 · Merneptah stele",
+   "series": "Scripture and Stone",
+   "claim": "Did a poet see an eclipse over Gibeon, as two scientists suggest?",
+   "replaces": "joshua-sun"
+  },
+  {
+   "order": 690,
    "id": "joshua-sun",
    "code": "10.03",
    "title": "Joshua's Long Day: The Oldest Eclipse on Record?",
@@ -9038,10 +9187,11 @@
    "hashtags": "#Eclipse #Bible #Astronomy #History #WeighItYourself",
    "sources": "Humphreys & Waddington 2017, Astronomy & Geophysics · Sawyer 1972 · Walton 1994 · Holladay 1968 · Merneptah stele",
    "series": "Scripture and Stone",
-   "claim": "Did Joshua's poet see an annular eclipse?"
+   "claim": "Did Joshua's poet see an annular eclipse?",
+   "hold": true
   },
   {
-   "order": 681,
+   "order": 691,
    "id": "solomon-mines",
    "code": "10.04",
    "title": "King Solomon's Mines: Right Century, Whose Kingdom?",
@@ -9054,7 +9204,7 @@
    "claim": "Were the Arabah mines booming in Solomon's day, and whose were they?"
   },
   {
-   "order": 682,
+   "order": 692,
    "id": "sheba",
    "code": "10.05",
    "title": "The Queen of Sheba and the Flood of the Dam",
@@ -9067,7 +9217,7 @@
    "claim": "Does the dam story fit Marib?"
   },
   {
-   "order": 683,
+   "order": 693,
    "id": "ark-covenant",
    "code": "10.07",
    "title": "The Ark of the Covenant: Lost, Hidden or Guarded?",
@@ -9080,7 +9230,7 @@
    "claim": "What happened to the Ark, and could the Aksum tradition ever be tested?"
   },
   {
-   "order": 684,
+   "order": 694,
    "id": "star-bethlehem",
    "code": "10.08",
    "title": "The Star of Bethlehem: A Sky Worth Reading",
@@ -9093,7 +9243,21 @@
    "claim": "Was Matthew's star a real event in the sky?"
   },
   {
-   "order": 685,
+   "order": 695,
+   "id": "moon-split-v2",
+   "code": "10.09",
+   "title": "Is This Crack a Scar on the Moon?",
+   "hook": "What can a rille tell us?",
+   "verdict": "This crack as a scar: ruled out. The sign itself: not rated",
+   "caption": "A 300 km lunar trough shared as the scar of a miracle: what crater counts and rock samples say about the rille, and why that leaves the sign itself untouched.\n\nVerdict: This crack as a scar: ruled out. The sign itself: not rated. Weigh it yourself: residualcontinuum.com",
+   "hashtags": "#Moon #Quran #Geology #Astronomy #WeighItYourself",
+   "sources": "Watters et al. 2012, Nature Geoscience · Andrews-Hanna et al. 2013 · Wilhelms 1987, USGS · Sahih al-Bukhari 3869 · Quran 54:1–2",
+   "series": "Scripture and Stone",
+   "claim": "Are lunar rilles the scar of the Moon's splitting?",
+   "replaces": "moon-split"
+  },
+  {
+   "order": 696,
    "id": "moon-split",
    "code": "10.09",
    "title": "Is This Crack a Scar on the Moon?",
@@ -9103,10 +9267,11 @@
    "hashtags": "#Moon #Quran #Geology #Astronomy #WeighItYourself",
    "sources": "Watters et al. 2012, Nature Geoscience · Andrews-Hanna et al. 2013 · Wilhelms 1987, USGS · Sahih al-Bukhari 3869 · Quran 54:1–2",
    "series": "Scripture and Stone",
-   "claim": "Are lunar rilles the scar of the Moon's splitting?"
+   "claim": "Are lunar rilles the scar of the Moon's splitting?",
+   "hold": true
   },
   {
-   "order": 686,
+   "order": 697,
    "id": "ice-age-signs",
    "code": "02.02",
    "title": "The same signs, everywhere",
@@ -9119,7 +9284,7 @@
    "claim": "One lost culture taught the world the same signs?"
   },
   {
-   "order": 687,
+   "order": 698,
    "id": "ice-age-writing",
    "code": "02.03",
    "title": "Ice Age Notation: Records Before Writing?",
@@ -9132,7 +9297,7 @@
    "claim": "Did Ice Age people record information in signs, long before writing?"
   },
   {
-   "order": 688,
+   "order": 699,
    "id": "shared-symbols",
    "code": "02.04",
    "title": "The Same Signs Everywhere: One Source or One Brain?",
@@ -9145,7 +9310,7 @@
    "claim": "Why do the same symbols appear in cultures that never met?"
   },
   {
-   "order": 689,
+   "order": 700,
    "id": "band-of-holes",
    "code": "02.05",
    "title": "The Band of Holes: A Spreadsheet Dug Into a Mountain?",
@@ -9159,7 +9324,7 @@
    "hold": true
   },
   {
-   "order": 690,
+   "order": 701,
    "id": "dating-methods",
    "code": "00.02",
    "title": "How We Date the Past",
@@ -9173,7 +9338,7 @@
    "hold": true
   },
   {
-   "order": 691,
+   "order": 702,
    "id": "ooparts",
    "code": "00.05",
    "title": "Out-of-Place Artefacts: Impossible Objects on Trial",
@@ -9186,7 +9351,7 @@
    "claim": "Are there manufactured objects older than humankind?"
   },
   {
-   "order": 692,
+   "order": 703,
    "id": "stones-ledger",
    "code": "06.09",
    "title": "Impossible Stones · The Ledger",
@@ -9199,7 +9364,7 @@
    "claim": "What stands, what waits, and what the stones never said."
   },
   {
-   "order": 693,
+   "order": 704,
    "id": "myths-ledger",
    "code": "11.08",
    "title": "Myths That Came True · The Ledger",
@@ -9212,7 +9377,7 @@
    "claim": "Which legends held up, and which didn't."
   },
   {
-   "order": 694,
+   "order": 705,
    "id": "unreadable-ledger",
    "code": "12.07",
    "title": "Unreadable · The Ledger",
@@ -9225,7 +9390,7 @@
    "claim": "What we can read, what we can't, and what was never there."
   },
   {
-   "order": 695,
+   "order": 706,
    "id": "giza-ledger",
    "code": "05.16",
    "title": "The Ledger: Under Giza",
@@ -9239,7 +9404,7 @@
    "hold": true
   },
   {
-   "order": 696,
+   "order": 707,
    "id": "sky-fell-ledger",
    "code": "03.06",
    "title": "The Sky Fell? · The Ledger",
@@ -9252,7 +9417,7 @@
    "claim": "What do we know about the end of the Ice Age?"
   },
   {
-   "order": 697,
+   "order": 708,
    "id": "underworlds-ledger",
    "code": "07.07",
    "title": "Underworlds · The Ledger",
@@ -9266,7 +9431,7 @@
    "hold": true
   },
   {
-   "order": 698,
+   "order": 709,
    "id": "sky-ledger",
    "code": "08.06",
    "title": "Sky Watchers · The Ledger",
@@ -9279,7 +9444,7 @@
    "claim": "What the ancients saw overhead, weighed."
   },
   {
-   "order": 699,
+   "order": 710,
    "id": "scripture-ledger",
    "code": "09.09",
    "title": "Scripture and Stone I · The Ledger",
@@ -9292,7 +9457,7 @@
    "claim": "Where do sacred texts meet the ground?"
   },
   {
-   "order": 700,
+   "order": 711,
    "id": "signs-ledger",
    "code": "02.06",
    "title": "The First Signs · The Ledger",
@@ -9305,7 +9470,7 @@
    "claim": "Marks, codes and records before writing, weighed."
   },
   {
-   "order": 701,
+   "order": 712,
    "id": "where-we-stand",
    "code": "00.01",
    "title": "Where is the rock going?",
@@ -9319,7 +9484,7 @@
    "hold": true
   },
   {
-   "order": 702,
+   "order": 713,
    "id": "evidence-grades",
    "code": "00.03",
    "title": "Seven Grades of Evidence",
@@ -9332,7 +9497,7 @@
    "claim": null
   },
   {
-   "order": 703,
+   "order": 714,
    "id": "lf-under-giza-c1",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -9349,7 +9514,7 @@
    "dur": 129.7
   },
   {
-   "order": 704,
+   "order": 715,
    "id": "lf-ufo-files-c1",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -9366,7 +9531,7 @@
    "dur": 128.2
   },
   {
-   "order": 705,
+   "order": 716,
    "id": "lf-under-giza-c2",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -9383,7 +9548,7 @@
    "dur": 139.7
   },
   {
-   "order": 706,
+   "order": 717,
    "id": "lf-ufo-files-c2",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -9400,7 +9565,7 @@
    "dur": 137.3
   },
   {
-   "order": 707,
+   "order": 718,
    "id": "lf-under-giza-c3",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -9417,7 +9582,7 @@
    "dur": 108.6
   },
   {
-   "order": 708,
+   "order": 719,
    "id": "lf-ufo-files-c3",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -9434,7 +9599,7 @@
    "dur": 115.7
   },
   {
-   "order": 709,
+   "order": 720,
    "id": "lf-under-giza-c4",
    "kind": "clip",
    "long": "lf-under-giza",
@@ -9451,7 +9616,7 @@
    "dur": 149.3
   },
   {
-   "order": 710,
+   "order": 721,
    "id": "lf-ufo-files-c4",
    "kind": "clip",
    "long": "lf-ufo-files",
@@ -9468,7 +9633,7 @@
    "dur": 112.0
   },
   {
-   "order": 711,
+   "order": 722,
    "id": "lf-atlantis-c1",
    "kind": "clip",
    "long": "lf-atlantis-v2",
@@ -9485,7 +9650,7 @@
    "dur": 100.4
   },
   {
-   "order": 712,
+   "order": 723,
    "id": "lf-ancient-astronauts-c1",
    "kind": "clip",
    "long": "lf-ancient-astronauts",
@@ -9502,7 +9667,7 @@
    "dur": 97.2
   },
   {
-   "order": 713,
+   "order": 724,
    "id": "lf-ancient-astronauts-c2",
    "kind": "clip",
    "long": "lf-ancient-astronauts",
@@ -9519,7 +9684,7 @@
    "dur": 142.1
   },
   {
-   "order": 714,
+   "order": 725,
    "id": "lf-atlantis-c3",
    "kind": "clip",
    "long": "lf-atlantis-v2",
@@ -9536,7 +9701,7 @@
    "dur": 129.2
   },
   {
-   "order": 715,
+   "order": 726,
    "id": "lf-ancient-astronauts-c3",
    "kind": "clip",
    "long": "lf-ancient-astronauts",
@@ -9553,7 +9718,7 @@
    "dur": 86.6
   },
   {
-   "order": 716,
+   "order": 727,
    "id": "lf-atlantis-c4",
    "kind": "clip",
    "long": "lf-atlantis-v2",
@@ -9570,7 +9735,7 @@
    "dur": 131.9
   },
   {
-   "order": 717,
+   "order": 728,
    "id": "lf-ancient-astronauts-c4",
    "kind": "clip",
    "long": "lf-ancient-astronauts",
@@ -9587,7 +9752,7 @@
    "dur": 84.8
   },
   {
-   "order": 718,
+   "order": 729,
    "id": "lf-atlantis-c5",
    "kind": "clip",
    "long": "lf-atlantis-v2",
@@ -9604,7 +9769,7 @@
    "dur": 82.4
   },
   {
-   "order": 719,
+   "order": 730,
    "id": "lf-impossible-stones-c1",
    "kind": "clip",
    "long": "lf-impossible-stones",
@@ -9621,7 +9786,7 @@
    "dur": 124.3
   },
   {
-   "order": 720,
+   "order": 731,
    "id": "lf-gobekli-c1",
    "kind": "clip",
    "long": "lf-gobekli",
@@ -9638,7 +9803,7 @@
    "dur": 128.4
   },
   {
-   "order": 721,
+   "order": 732,
    "id": "lf-impossible-stones-c2",
    "kind": "clip",
    "long": "lf-impossible-stones",
@@ -9655,7 +9820,7 @@
    "dur": 133.9
   },
   {
-   "order": 722,
+   "order": 733,
    "id": "lf-gobekli-c2",
    "kind": "clip",
    "long": "lf-gobekli",
@@ -9672,7 +9837,7 @@
    "dur": 107.5
   },
   {
-   "order": 723,
+   "order": 734,
    "id": "lf-impossible-stones-c3",
    "kind": "clip",
    "long": "lf-impossible-stones",
@@ -9689,7 +9854,7 @@
    "dur": 116.3
   },
   {
-   "order": 724,
+   "order": 735,
    "id": "lf-gobekli-c3",
    "kind": "clip",
    "long": "lf-gobekli",
@@ -9706,7 +9871,7 @@
    "dur": 132.5
   },
   {
-   "order": 725,
+   "order": 736,
    "id": "lf-impossible-stones-c4",
    "kind": "clip",
    "long": "lf-impossible-stones",
@@ -9723,7 +9888,7 @@
    "dur": 99.8
   },
   {
-   "order": 726,
+   "order": 737,
    "id": "lf-gobekli-c4",
    "kind": "clip",
    "long": "lf-gobekli",
@@ -9740,7 +9905,7 @@
    "dur": 141.8
   },
   {
-   "order": 727,
+   "order": 738,
    "id": "lf-gunung-padang-c1",
    "kind": "clip",
    "long": "lf-gunung-padang",
@@ -9757,7 +9922,7 @@
    "dur": 89.6
   },
   {
-   "order": 728,
+   "order": 739,
    "id": "lf-derinkuyu-c1",
    "kind": "clip",
    "long": "lf-derinkuyu",
@@ -9774,7 +9939,7 @@
    "dur": 115.8
   },
   {
-   "order": 729,
+   "order": 740,
    "id": "lf-gunung-padang-c2",
    "kind": "clip",
    "long": "lf-gunung-padang",
@@ -9791,7 +9956,7 @@
    "dur": 81.1
   },
   {
-   "order": 730,
+   "order": 741,
    "id": "lf-derinkuyu-c2",
    "kind": "clip",
    "long": "lf-derinkuyu",
@@ -9808,7 +9973,7 @@
    "dur": 93.4
   },
   {
-   "order": 731,
+   "order": 742,
    "id": "lf-gunung-padang-c3",
    "kind": "clip",
    "long": "lf-gunung-padang",
@@ -9825,7 +9990,7 @@
    "dur": 145.5
   },
   {
-   "order": 732,
+   "order": 743,
    "id": "lf-derinkuyu-c3",
    "kind": "clip",
    "long": "lf-derinkuyu",
@@ -9842,7 +10007,7 @@
    "dur": 140.3
   },
   {
-   "order": 733,
+   "order": 744,
    "id": "lf-gunung-padang-c4",
    "kind": "clip",
    "long": "lf-gunung-padang",
@@ -9859,7 +10024,7 @@
    "dur": 125.1
   },
   {
-   "order": 734,
+   "order": 745,
    "id": "lf-derinkuyu-c4",
    "kind": "clip",
    "long": "lf-derinkuyu",
@@ -9876,7 +10041,7 @@
    "dur": 114.8
   },
   {
-   "order": 735,
+   "order": 746,
    "id": "lf-sky-fell-c1",
    "kind": "clip",
    "long": "lf-sky-fell",
@@ -9893,7 +10058,7 @@
    "dur": 70.6
   },
   {
-   "order": 736,
+   "order": 747,
    "id": "lf-voynich-c1",
    "kind": "clip",
    "long": "lf-voynich",
@@ -9910,7 +10075,7 @@
    "dur": 125.8
   },
   {
-   "order": 737,
+   "order": 748,
    "id": "lf-sky-fell-c2",
    "kind": "clip",
    "long": "lf-sky-fell",
@@ -9927,7 +10092,7 @@
    "dur": 122.9
   },
   {
-   "order": 738,
+   "order": 749,
    "id": "lf-voynich-c2",
    "kind": "clip",
    "long": "lf-voynich",
@@ -9944,7 +10109,7 @@
    "dur": 97.4
   },
   {
-   "order": 739,
+   "order": 750,
    "id": "lf-sky-fell-c3",
    "kind": "clip",
    "long": "lf-sky-fell",
@@ -9961,7 +10126,7 @@
    "dur": 138.5
   },
   {
-   "order": 740,
+   "order": 751,
    "id": "lf-voynich-c3",
    "kind": "clip",
    "long": "lf-voynich",
@@ -9978,7 +10143,7 @@
    "dur": 126.1
   },
   {
-   "order": 741,
+   "order": 752,
    "id": "lf-sky-fell-c4",
    "kind": "clip",
    "long": "lf-sky-fell",
@@ -9995,7 +10160,7 @@
    "dur": 98.1
   },
   {
-   "order": 742,
+   "order": 753,
    "id": "lf-voynich-c4",
    "kind": "clip",
    "long": "lf-voynich",
@@ -10012,7 +10177,7 @@
    "dur": 123.8
   },
   {
-   "order": 743,
+   "order": 754,
    "id": "lf-sky-fell-c5",
    "kind": "clip",
    "long": "lf-sky-fell",
@@ -10029,7 +10194,7 @@
    "dur": 83.1
   },
   {
-   "order": 744,
+   "order": 755,
    "id": "lf-troy-c1",
    "kind": "clip",
    "long": "lf-troy",
@@ -10046,7 +10211,7 @@
    "dur": 86.4
   },
   {
-   "order": 745,
+   "order": 756,
    "id": "lf-sea-peoples-c1",
    "kind": "clip",
    "long": "lf-sea-peoples",
@@ -10063,7 +10228,7 @@
    "dur": 129.5
   },
   {
-   "order": 746,
+   "order": 757,
    "id": "lf-troy-c2",
    "kind": "clip",
    "long": "lf-troy",
@@ -10080,7 +10245,7 @@
    "dur": 95.6
   },
   {
-   "order": 747,
+   "order": 758,
    "id": "lf-sea-peoples-c2",
    "kind": "clip",
    "long": "lf-sea-peoples",
@@ -10097,7 +10262,7 @@
    "dur": 116.0
   },
   {
-   "order": 748,
+   "order": 759,
    "id": "lf-troy-c3",
    "kind": "clip",
    "long": "lf-troy",
@@ -10114,7 +10279,7 @@
    "dur": 109.2
   },
   {
-   "order": 749,
+   "order": 760,
    "id": "lf-sea-peoples-c3",
    "kind": "clip",
    "long": "lf-sea-peoples",
@@ -10131,7 +10296,7 @@
    "dur": 126.0
   },
   {
-   "order": 750,
+   "order": 761,
    "id": "lf-troy-c4",
    "kind": "clip",
    "long": "lf-troy",
@@ -10148,7 +10313,7 @@
    "dur": 83.7
   },
   {
-   "order": 751,
+   "order": 762,
    "id": "lf-sea-peoples-c4",
    "kind": "clip",
    "long": "lf-sea-peoples",
@@ -10165,7 +10330,7 @@
    "dur": 91.4
   },
   {
-   "order": 752,
+   "order": 763,
    "id": "lf-troy-c5",
    "kind": "clip",
    "long": "lf-troy",
@@ -10182,7 +10347,7 @@
    "dur": 118.0
   },
   {
-   "order": 753,
+   "order": 764,
    "id": "lf-alexandria-c1",
    "kind": "clip",
    "long": "lf-alexandria",
@@ -10199,7 +10364,7 @@
    "dur": 113.8
   },
   {
-   "order": 754,
+   "order": 765,
    "id": "lf-mkultra-c1",
    "kind": "clip",
    "long": "lf-mkultra",
@@ -10216,7 +10381,7 @@
    "dur": 125.0
   },
   {
-   "order": 755,
+   "order": 766,
    "id": "lf-alexandria-c2",
    "kind": "clip",
    "long": "lf-alexandria",
@@ -10233,7 +10398,7 @@
    "dur": 134.7
   },
   {
-   "order": 756,
+   "order": 767,
    "id": "lf-mkultra-c2",
    "kind": "clip",
    "long": "lf-mkultra",
@@ -10250,7 +10415,7 @@
    "dur": 93.9
   },
   {
-   "order": 757,
+   "order": 768,
    "id": "lf-alexandria-c3",
    "kind": "clip",
    "long": "lf-alexandria",
@@ -10267,7 +10432,7 @@
    "dur": 91.2
   },
   {
-   "order": 758,
+   "order": 769,
    "id": "lf-mkultra-c3",
    "kind": "clip",
    "long": "lf-mkultra",
@@ -10284,7 +10449,7 @@
    "dur": 93.4
   },
   {
-   "order": 759,
+   "order": 770,
    "id": "lf-alexandria-c4",
    "kind": "clip",
    "long": "lf-alexandria",
@@ -10301,7 +10466,7 @@
    "dur": 133.9
   },
   {
-   "order": 760,
+   "order": 771,
    "id": "lf-mkultra-c4",
    "kind": "clip",
    "long": "lf-mkultra",
@@ -10318,7 +10483,7 @@
    "dur": 93.8
   },
   {
-   "order": 761,
+   "order": 772,
    "id": "lf-mkultra-c5",
    "kind": "clip",
    "long": "lf-mkultra",
@@ -10335,7 +10500,7 @@
    "dur": 101.4
   },
   {
-   "order": 762,
+   "order": 773,
    "id": "lf-first-americans-c1",
    "kind": "clip",
    "long": "lf-first-americans",
@@ -10352,7 +10517,7 @@
    "dur": 83.9
   },
   {
-   "order": 763,
+   "order": 774,
    "id": "lf-arthur-c1",
    "kind": "clip",
    "long": "lf-arthur",
@@ -10369,7 +10534,7 @@
    "dur": 84.5
   },
   {
-   "order": 764,
+   "order": 775,
    "id": "lf-first-americans-c2",
    "kind": "clip",
    "long": "lf-first-americans",
@@ -10386,7 +10551,7 @@
    "dur": 111.0
   },
   {
-   "order": 765,
+   "order": 776,
    "id": "lf-arthur-c2",
    "kind": "clip",
    "long": "lf-arthur",
@@ -10403,7 +10568,7 @@
    "dur": 98.8
   },
   {
-   "order": 766,
+   "order": 777,
    "id": "lf-first-americans-c3",
    "kind": "clip",
    "long": "lf-first-americans",
@@ -10420,7 +10585,7 @@
    "dur": 131.4
   },
   {
-   "order": 767,
+   "order": 778,
    "id": "lf-arthur-c3",
    "kind": "clip",
    "long": "lf-arthur",
@@ -10437,7 +10602,7 @@
    "dur": 100.7
   },
   {
-   "order": 768,
+   "order": 779,
    "id": "lf-first-americans-c4",
    "kind": "clip",
    "long": "lf-first-americans",
@@ -10454,7 +10619,7 @@
    "dur": 78.6
   },
   {
-   "order": 769,
+   "order": 780,
    "id": "lf-arthur-c4",
    "kind": "clip",
    "long": "lf-arthur",
@@ -10471,7 +10636,7 @@
    "dur": 101.0
   },
   {
-   "order": 770,
+   "order": 781,
    "id": "lf-first-americans-c5",
    "kind": "clip",
    "long": "lf-first-americans",
@@ -10488,7 +10653,7 @@
    "dur": 98.9
   },
   {
-   "order": 771,
+   "order": 782,
    "id": "lf-arthur-c5",
    "kind": "clip",
    "long": "lf-arthur",
@@ -10505,7 +10670,7 @@
    "dur": 101.1
   },
   {
-   "order": 772,
+   "order": 783,
    "id": "lf-vinland-c1",
    "kind": "clip",
    "long": "lf-vinland",
@@ -10522,7 +10687,7 @@
    "dur": 111.1
   },
   {
-   "order": 773,
+   "order": 784,
    "id": "lf-knossos-c1",
    "kind": "clip",
    "long": "lf-knossos",
@@ -10539,7 +10704,7 @@
    "dur": 112.6
   },
   {
-   "order": 774,
+   "order": 785,
    "id": "lf-vinland-c2",
    "kind": "clip",
    "long": "lf-vinland",
@@ -10556,7 +10721,7 @@
    "dur": 96.6
   },
   {
-   "order": 775,
+   "order": 786,
    "id": "lf-knossos-c2",
    "kind": "clip",
    "long": "lf-knossos",
@@ -10573,7 +10738,7 @@
    "dur": 118.4
   },
   {
-   "order": 776,
+   "order": 787,
    "id": "lf-vinland-c3",
    "kind": "clip",
    "long": "lf-vinland",
@@ -10590,7 +10755,7 @@
    "dur": 96.4
   },
   {
-   "order": 777,
+   "order": 788,
    "id": "lf-knossos-c3",
    "kind": "clip",
    "long": "lf-knossos",
@@ -10607,7 +10772,7 @@
    "dur": 85.3
   },
   {
-   "order": 778,
+   "order": 789,
    "id": "lf-vinland-c4",
    "kind": "clip",
    "long": "lf-vinland",
@@ -10624,7 +10789,7 @@
    "dur": 85.9
   },
   {
-   "order": 779,
+   "order": 790,
    "id": "lf-knossos-c4",
    "kind": "clip",
    "long": "lf-knossos",
@@ -10641,7 +10806,7 @@
    "dur": 95.1
   },
   {
-   "order": 780,
+   "order": 791,
    "id": "lf-vinland-c5",
    "kind": "clip",
    "long": "lf-vinland",
@@ -10658,7 +10823,7 @@
    "dur": 105.2
   },
   {
-   "order": 781,
+   "order": 792,
    "id": "lf-knossos-c5",
    "kind": "clip",
    "long": "lf-knossos",
@@ -10675,7 +10840,7 @@
    "dur": 95.8
   },
   {
-   "order": 782,
+   "order": 793,
    "id": "lf-stargate-c1",
    "kind": "clip",
    "long": "lf-stargate",
@@ -10692,7 +10857,7 @@
    "dur": 98.3
   },
   {
-   "order": 783,
+   "order": 794,
    "id": "lf-piri-reis-c1",
    "kind": "clip",
    "long": "lf-piri-reis",
@@ -10709,7 +10874,7 @@
    "dur": 77.1
   },
   {
-   "order": 784,
+   "order": 795,
    "id": "lf-stargate-c2",
    "kind": "clip",
    "long": "lf-stargate",
@@ -10726,7 +10891,7 @@
    "dur": 93.4
   },
   {
-   "order": 785,
+   "order": 796,
    "id": "lf-piri-reis-c2",
    "kind": "clip",
    "long": "lf-piri-reis",
@@ -10743,7 +10908,7 @@
    "dur": 105.4
   },
   {
-   "order": 786,
+   "order": 797,
    "id": "lf-stargate-c3",
    "kind": "clip",
    "long": "lf-stargate",
@@ -10760,7 +10925,7 @@
    "dur": 130.7
   },
   {
-   "order": 787,
+   "order": 798,
    "id": "lf-piri-reis-c3",
    "kind": "clip",
    "long": "lf-piri-reis",
@@ -10777,7 +10942,7 @@
    "dur": 99.6
   },
   {
-   "order": 788,
+   "order": 799,
    "id": "lf-stargate-c4",
    "kind": "clip",
    "long": "lf-stargate",
@@ -10794,7 +10959,7 @@
    "dur": 141.2
   },
   {
-   "order": 789,
+   "order": 800,
    "id": "lf-piri-reis-c4",
    "kind": "clip",
    "long": "lf-piri-reis",
@@ -10811,7 +10976,7 @@
    "dur": 86.2
   },
   {
-   "order": 790,
+   "order": 801,
    "id": "lf-piri-reis-c5",
    "kind": "clip",
    "long": "lf-piri-reis",
@@ -10828,7 +10993,7 @@
    "dur": 106.3
   },
   {
-   "order": 791,
+   "order": 802,
    "id": "lf-roswell-c1",
    "kind": "clip",
    "long": "lf-roswell",
@@ -10845,7 +11010,7 @@
    "dur": 120.4
   },
   {
-   "order": 792,
+   "order": 803,
    "id": "lf-sphinx-c1",
    "kind": "clip",
    "long": "lf-sphinx",
@@ -10862,7 +11027,7 @@
    "dur": 81.4
   },
   {
-   "order": 793,
+   "order": 804,
    "id": "lf-roswell-c2",
    "kind": "clip",
    "long": "lf-roswell",
@@ -10879,7 +11044,7 @@
    "dur": 112.1
   },
   {
-   "order": 794,
+   "order": 805,
    "id": "lf-sphinx-c2",
    "kind": "clip",
    "long": "lf-sphinx",
@@ -10897,7 +11062,7 @@
    "hold": true
   },
   {
-   "order": 795,
+   "order": 806,
    "id": "lf-roswell-c3",
    "kind": "clip",
    "long": "lf-roswell",
@@ -10914,7 +11079,7 @@
    "dur": 115.5
   },
   {
-   "order": 796,
+   "order": 807,
    "id": "lf-sphinx-c3",
    "kind": "clip",
    "long": "lf-sphinx",
@@ -10931,7 +11096,7 @@
    "dur": 106.3
   },
   {
-   "order": 797,
+   "order": 808,
    "id": "lf-roswell-c4",
    "kind": "clip",
    "long": "lf-roswell",
@@ -10948,7 +11113,7 @@
    "dur": 117.5
   },
   {
-   "order": 798,
+   "order": 809,
    "id": "lf-sphinx-c4",
    "kind": "clip",
    "long": "lf-sphinx",
@@ -10965,7 +11130,7 @@
    "dur": 147.1
   },
   {
-   "order": 799,
+   "order": 810,
    "id": "lf-sphinx-c5",
    "kind": "clip",
    "long": "lf-sphinx",
@@ -10982,7 +11147,7 @@
    "dur": 82.5
   },
   {
-   "order": 800,
+   "order": 811,
    "id": "lf-herculaneum-c1",
    "kind": "clip",
    "long": "lf-herculaneum",
@@ -10999,7 +11164,7 @@
    "dur": 92.9
   },
   {
-   "order": 801,
+   "order": 812,
    "id": "lf-yonaguni-c1",
    "kind": "clip",
    "long": "lf-yonaguni",
@@ -11016,7 +11181,7 @@
    "dur": 79.4
   },
   {
-   "order": 802,
+   "order": 813,
    "id": "lf-herculaneum-c2",
    "kind": "clip",
    "long": "lf-herculaneum",
@@ -11033,7 +11198,7 @@
    "dur": 99.5
   },
   {
-   "order": 803,
+   "order": 814,
    "id": "lf-yonaguni-c2",
    "kind": "clip",
    "long": "lf-yonaguni",
@@ -11050,7 +11215,7 @@
    "dur": 80.5
   },
   {
-   "order": 804,
+   "order": 815,
    "id": "lf-herculaneum-c3",
    "kind": "clip",
    "long": "lf-herculaneum",
@@ -11067,7 +11232,7 @@
    "dur": 101.4
   },
   {
-   "order": 805,
+   "order": 816,
    "id": "lf-yonaguni-c3",
    "kind": "clip",
    "long": "lf-yonaguni",
@@ -11084,7 +11249,7 @@
    "dur": 104.7
   },
   {
-   "order": 806,
+   "order": 817,
    "id": "lf-herculaneum-c4",
    "kind": "clip",
    "long": "lf-herculaneum",
@@ -11101,7 +11266,7 @@
    "dur": 86.8
   },
   {
-   "order": 807,
+   "order": 818,
    "id": "lf-yonaguni-c4",
    "kind": "clip",
    "long": "lf-yonaguni",
@@ -11118,7 +11283,7 @@
    "dur": 112.4
   },
   {
-   "order": 808,
+   "order": 819,
    "id": "lf-herculaneum-c5",
    "kind": "clip",
    "long": "lf-herculaneum",
@@ -11135,7 +11300,7 @@
    "dur": 104.6
   },
   {
-   "order": 809,
+   "order": 820,
    "id": "lf-yonaguni-c5",
    "kind": "clip",
    "long": "lf-yonaguni",
@@ -11152,7 +11317,7 @@
    "dur": 107.6
   },
   {
-   "order": 810,
+   "order": 821,
    "id": "lf-antikythera-c1",
    "kind": "clip",
    "long": "lf-antikythera",
@@ -11169,7 +11334,7 @@
    "dur": 82.1
   },
   {
-   "order": 811,
+   "order": 822,
    "id": "lf-antikythera-c2",
    "kind": "clip",
    "long": "lf-antikythera",
@@ -11186,7 +11351,7 @@
    "dur": 89.7
   },
   {
-   "order": 812,
+   "order": 823,
    "id": "lf-antikythera-c3",
    "kind": "clip",
    "long": "lf-antikythera",
@@ -11203,7 +11368,7 @@
    "dur": 138.7
   },
   {
-   "order": 813,
+   "order": 824,
    "id": "lf-antikythera-c4",
    "kind": "clip",
    "long": "lf-antikythera",
@@ -11220,7 +11385,7 @@
    "dur": 81.8
   },
   {
-   "order": 814,
+   "order": 825,
    "id": "lf-antikythera-c5",
    "kind": "clip",
    "long": "lf-antikythera",
@@ -11237,7 +11402,7 @@
    "dur": 138.6
   },
   {
-   "order": 815,
+   "order": 826,
    "id": "lf-stonehenge-c1",
    "kind": "clip",
    "long": "lf-stonehenge",
@@ -11254,7 +11419,7 @@
    "dur": 110.23
   },
   {
-   "order": 816,
+   "order": 827,
    "id": "lf-rapa-nui-c1",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -11271,7 +11436,7 @@
    "dur": 77.5
   },
   {
-   "order": 817,
+   "order": 828,
    "id": "lf-stonehenge-c2",
    "kind": "clip",
    "long": "lf-stonehenge",
@@ -11288,7 +11453,7 @@
    "dur": 112.53
   },
   {
-   "order": 818,
+   "order": 829,
    "id": "lf-rapa-nui-c2",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -11305,7 +11470,7 @@
    "dur": 89.97
   },
   {
-   "order": 819,
+   "order": 830,
    "id": "lf-stonehenge-c3",
    "kind": "clip",
    "long": "lf-stonehenge",
@@ -11322,7 +11487,7 @@
    "dur": 100.13
   },
   {
-   "order": 820,
+   "order": 831,
    "id": "lf-rapa-nui-c3",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -11339,7 +11504,7 @@
    "dur": 94.27
   },
   {
-   "order": 821,
+   "order": 832,
    "id": "lf-stonehenge-c4",
    "kind": "clip",
    "long": "lf-stonehenge",
@@ -11356,7 +11521,7 @@
    "dur": 106.0
   },
   {
-   "order": 822,
+   "order": 833,
    "id": "lf-rapa-nui-c4",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -11373,7 +11538,7 @@
    "dur": 72.47
   },
   {
-   "order": 823,
+   "order": 834,
    "id": "lf-stonehenge-c5",
    "kind": "clip",
    "long": "lf-stonehenge",
@@ -11390,7 +11555,7 @@
    "dur": 119.2
   },
   {
-   "order": 824,
+   "order": 835,
    "id": "lf-rapa-nui-c5",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -11407,7 +11572,7 @@
    "dur": 72.67
   },
   {
-   "order": 825,
+   "order": 836,
    "id": "lf-rapa-nui-c6",
    "kind": "clip",
    "long": "lf-rapa-nui",
@@ -11424,7 +11589,7 @@
    "dur": 80.87
   },
   {
-   "order": 826,
+   "order": 837,
    "id": "lf-orion-c1",
    "kind": "clip",
    "long": "lf-orion",
@@ -11441,7 +11606,7 @@
    "dur": 100.2
   },
   {
-   "order": 827,
+   "order": 838,
    "id": "lf-amazon-cities-c1",
    "kind": "clip",
    "long": "lf-amazon-cities",
@@ -11458,7 +11623,7 @@
    "dur": 87.8
   },
   {
-   "order": 828,
+   "order": 839,
    "id": "lf-orion-c2",
    "kind": "clip",
    "long": "lf-orion",
@@ -11475,7 +11640,7 @@
    "dur": 113.1
   },
   {
-   "order": 829,
+   "order": 840,
    "id": "lf-amazon-cities-c2",
    "kind": "clip",
    "long": "lf-amazon-cities",
@@ -11492,7 +11657,7 @@
    "dur": 79.9
   },
   {
-   "order": 830,
+   "order": 841,
    "id": "lf-orion-c3",
    "kind": "clip",
    "long": "lf-orion",
@@ -11509,7 +11674,7 @@
    "dur": 109.73
   },
   {
-   "order": 831,
+   "order": 842,
    "id": "lf-amazon-cities-c3",
    "kind": "clip",
    "long": "lf-amazon-cities",
@@ -11526,7 +11691,7 @@
    "dur": 96.3
   },
   {
-   "order": 832,
+   "order": 843,
    "id": "lf-orion-c4",
    "kind": "clip",
    "long": "lf-orion",
@@ -11544,7 +11709,7 @@
    "hold": true
   },
   {
-   "order": 833,
+   "order": 844,
    "id": "lf-amazon-cities-c4",
    "kind": "clip",
    "long": "lf-amazon-cities",
@@ -11561,7 +11726,7 @@
    "dur": 101.6
   },
   {
-   "order": 834,
+   "order": 845,
    "id": "lf-orion-c5",
    "kind": "clip",
    "long": "lf-orion",
@@ -11578,7 +11743,7 @@
    "dur": 65.57
   },
   {
-   "order": 835,
+   "order": 846,
    "id": "lf-amazon-cities-c5",
    "kind": "clip",
    "long": "lf-amazon-cities",
@@ -11595,7 +11760,7 @@
    "dur": 112.13
   },
   {
-   "order": 836,
+   "order": 847,
    "id": "lf-denisovans-c1",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -11612,7 +11777,7 @@
    "dur": 101.33
   },
   {
-   "order": 837,
+   "order": 848,
    "id": "lf-denisovans-c2",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -11630,7 +11795,7 @@
    "hold": true
   },
   {
-   "order": 838,
+   "order": 849,
    "id": "lf-denisovans-c4",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -11647,7 +11812,7 @@
    "dur": 73.9
   },
   {
-   "order": 839,
+   "order": 850,
    "id": "lf-denisovans-c5",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -11664,7 +11829,7 @@
    "dur": 75.93
   },
   {
-   "order": 840,
+   "order": 851,
    "id": "lf-denisovans-c6",
    "kind": "clip",
    "long": "lf-denisovans",
@@ -11681,7 +11846,7 @@
    "dur": 77.37
   },
   {
-   "order": 841,
+   "order": 852,
    "id": "lf-egypt-tech-c1",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -11698,7 +11863,7 @@
    "dur": 110.87
   },
   {
-   "order": 842,
+   "order": 853,
    "id": "lf-nuclear-war-c1",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -11715,7 +11880,7 @@
    "dur": 124.3
   },
   {
-   "order": 843,
+   "order": 854,
    "id": "lf-egypt-tech-c2",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -11733,7 +11898,7 @@
    "hold": true
   },
   {
-   "order": 844,
+   "order": 855,
    "id": "lf-nuclear-war-c2",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -11750,7 +11915,7 @@
    "dur": 83.8
   },
   {
-   "order": 845,
+   "order": 856,
    "id": "lf-egypt-tech-c3",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -11767,7 +11932,7 @@
    "dur": 85.97
   },
   {
-   "order": 846,
+   "order": 857,
    "id": "lf-nuclear-war-c3",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -11784,7 +11949,7 @@
    "dur": 106.2
   },
   {
-   "order": 847,
+   "order": 858,
    "id": "lf-egypt-tech-c4",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -11801,7 +11966,7 @@
    "dur": 122.2
   },
   {
-   "order": 848,
+   "order": 859,
    "id": "lf-nuclear-war-c4",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -11818,7 +11983,7 @@
    "dur": 72.33
   },
   {
-   "order": 849,
+   "order": 860,
    "id": "lf-egypt-tech-c5",
    "kind": "clip",
    "long": "lf-egypt-tech",
@@ -11835,7 +12000,7 @@
    "dur": 101.4
   },
   {
-   "order": 850,
+   "order": 861,
    "id": "lf-nuclear-war-c5",
    "kind": "clip",
    "long": "lf-nuclear-war",
@@ -11852,7 +12017,7 @@
    "dur": 114.97
   },
   {
-   "order": 851,
+   "order": 862,
    "id": "lf-green-sahara-c1",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -11869,7 +12034,7 @@
    "dur": 97.67
   },
   {
-   "order": 852,
+   "order": 863,
    "id": "lf-malta-temples-c1",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -11886,7 +12051,7 @@
    "dur": 71.17
   },
   {
-   "order": 853,
+   "order": 864,
    "id": "lf-green-sahara-c2",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -11903,7 +12068,7 @@
    "dur": 89.9
   },
   {
-   "order": 854,
+   "order": 865,
    "id": "lf-malta-temples-c2",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -11921,7 +12086,7 @@
    "hold": true
   },
   {
-   "order": 855,
+   "order": 866,
    "id": "lf-green-sahara-c3",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -11938,7 +12103,7 @@
    "dur": 93.93
   },
   {
-   "order": 856,
+   "order": 867,
    "id": "lf-malta-temples-c3",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -11955,7 +12120,7 @@
    "dur": 107.77
   },
   {
-   "order": 857,
+   "order": 868,
    "id": "lf-green-sahara-c4",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -11972,7 +12137,7 @@
    "dur": 82.2
   },
   {
-   "order": 858,
+   "order": 869,
    "id": "lf-malta-temples-c4",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -11989,7 +12154,7 @@
    "dur": 74.53
   },
   {
-   "order": 859,
+   "order": 870,
    "id": "lf-green-sahara-c5",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -12006,7 +12171,7 @@
    "dur": 74.87
   },
   {
-   "order": 860,
+   "order": 871,
    "id": "lf-malta-temples-c5",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -12023,7 +12188,7 @@
    "dur": 102.2
   },
   {
-   "order": 861,
+   "order": 872,
    "id": "lf-green-sahara-c6",
    "kind": "clip",
    "long": "lf-green-sahara",
@@ -12040,7 +12205,7 @@
    "dur": 108.9
   },
   {
-   "order": 862,
+   "order": 873,
    "id": "lf-malta-temples-c6",
    "kind": "clip",
    "long": "lf-malta-temples",
@@ -12057,7 +12222,7 @@
    "dur": 75.0
   },
   {
-   "order": 863,
+   "order": 874,
    "id": "lf-carthage-c1",
    "kind": "clip",
    "long": "lf-carthage",
@@ -12074,7 +12239,7 @@
    "dur": 103.27
   },
   {
-   "order": 864,
+   "order": 875,
    "id": "lf-carthage-c2",
    "kind": "clip",
    "long": "lf-carthage",
@@ -12091,7 +12256,7 @@
    "dur": 82.8
   },
   {
-   "order": 865,
+   "order": 876,
    "id": "lf-carthage-c3",
    "kind": "clip",
    "long": "lf-carthage",
@@ -12108,7 +12273,7 @@
    "dur": 71.97
   },
   {
-   "order": 866,
+   "order": 877,
    "id": "lf-carthage-c4",
    "kind": "clip",
    "long": "lf-carthage",
@@ -12125,7 +12290,7 @@
    "dur": 95.23
   },
   {
-   "order": 867,
+   "order": 878,
    "id": "lf-carthage-c5",
    "kind": "clip",
    "long": "lf-carthage",
@@ -12142,7 +12307,7 @@
    "dur": 96.8
   },
   {
-   "order": 868,
+   "order": 879,
    "id": "lf-carthage-c6",
    "kind": "clip",
    "long": "lf-carthage",
@@ -12159,7 +12324,7 @@
    "dur": 91.4
   },
   {
-   "order": 869,
+   "order": 880,
    "id": "dc-bamberg",
    "code": "DC.01",
    "title": "The Mayor Who Was Called a Witch",

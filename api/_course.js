@@ -39,10 +39,10 @@ export async function runway() {
   if (kvReady()) { try { [done, skip] = await kv([["SMEMBERS", K.done], ["SMEMBERS", K.skip]]); } catch { } }
   const D = new Set(done || []), S = new Set(skip || []);
   const t = today();
-  const shortsReady = plan().films.filter(f => av.films[f.id] && !D.has(f.id) && !S.has(f.id)).length;
-  const shortsUnrendered = plan().films.filter(f => !av.films[f.id] && !D.has(f.id)).length;
+  const shortsReady = plan().films.filter(f => !f.hold && !f.retired && av.films[f.id] && !D.has(f.id) && !S.has(f.id)).length;
+  const shortsUnrendered = plan().films.filter(f => !f.hold && !f.retired && !av.films[f.id] && !D.has(f.id)).length;
   const perDay = d.mode === "off" ? 0 : (d.slots || []).length;
-  const longReady = longFilms().filter(f => av.films[f.id] && !D.has(f.id) && !S.has(f.id)).length;
+  const longReady = longFilms().filter(f => !f.hold && av.films[f.id] && !D.has(f.id) && !S.has(f.id)).length;
   const perWeek = d.long && d.long.on ? (d.long.days || []).length : 0;
   const sDays = perDay ? Math.floor(shortsReady / perDay) : null, lWeeks = perWeek ? Math.floor(10 * longReady / perWeek) / 10 : null;
   return {
