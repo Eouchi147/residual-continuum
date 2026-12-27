@@ -2,7 +2,7 @@
 
 Where the project stands now. Rewrite this file so it is true today; do not append to it.
 
-Last update: 27 Dec 2026. The posting queue holds the new films and the remakes (D67): 819 shorts and 56 long films in line, at two shorts a day and three long films a week.
+Last update: 27 Dec 2026. The posting queue holds the new films and the remakes (D67): 708 shorts and 54 long films still to post, all of them in the public stores films and films-2 (checked 27 Dec), at two shorts a day and three long films a week.
 
 ## What it is
 
