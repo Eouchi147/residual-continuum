@@ -19,7 +19,7 @@
    - Meta fetches the video itself and wants a plain video/mp4 that does not
      redirect, so it is given this site's own door (/api/studio?action=video).
 --------------------------------------------------------------------------- */
-import { env, SITE, siteUrl, sleep, errText, getTok, putTok, kv, kvReady, kget, K, videoUrl, doorUrl, clip, today, available } from "./_studio.js";
+import { env, SITE, siteUrl, sleep, errText, getTok, putTok, kv, kvReady, kget, K, videoUrl, videoUrls, doorUrl, clip, today, available } from "./_studio.js";
 import { zReady, zConnect, zAccess, zCreator, zPost, zStatus, zFinish } from "./_zernio.js";
 
 const cb = net => "https://" + SITE() + "/studio/callback/" + net;
@@ -196,7 +196,9 @@ async function ytLong(f, w, token, ctx, state, short) {
 /* the film's own thumbnail (<id>.thumb.jpg on the release); YouTube takes it
    once the channel is verified, and refuses politely before */
 async function ytThumb(videoId, id, token) {
-  const r = await fetch(await signedUrl(id, ".thumb.jpg"));
+  let r = await fetch(await signedUrl(id, ".thumb.jpg"));
+  /* a full store sends the thumbnail to the next one, apart from its film */
+  for (const u of videoUrls(id)) { if (r.ok) break; r = await fetch(u.replace(/\.mp4$/, ".thumb.jpg")); }
   if (!r.ok) throw new Error("no thumbnail on the release");
   const img = Buffer.from(await r.arrayBuffer());
   const u = await fetch("https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=" + encodeURIComponent(videoId), { method: "POST",
