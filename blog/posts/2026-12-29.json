@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-29",
+ "date": "2026-12-29",
+ "title": "A forearm bone from 140,000 years ago identifies a Denisovan",
+ "kicker": "Bone protein clues",
+ "dek": "Fossils from Bianfu Cave in Southwest China include the first confirmed Denisovan radius, identified through ancient protein analysis.",
+ "body": [
+  "Researchers found five Denisovan fossils at Bianfu Cave, a Paleolithic site in Yunnan Province, Southwest China. The remains date to between roughly 134,000 and 167,000 years ago and include two skull fragments, two teeth, and a fragment of the radius, one of the two long bones of the forearm.",
+  "The team screened more than 60,000 bone fragments using a two-step method. They first selected 22 fragments that looked like human bone by shape, then tested them with ZooMS, a technique that reads preserved proteins. Three bone fragments and two teeth carried Denisovan-specific protein variants.",
+  "The radius fragment is the only confirmed Denisovan forearm bone known. Its upper end is large, and the biceps tendon attachment faces inward, features seen in Neanderthals. Yet the overall shape and the cross-section of its neck look more like those of modern humans.",
+  "The skull fragments resemble H. heidelbergensis and other archaic humans of East Asia. The teeth carried protein markers showing they came from males. The protein family trees placed all five specimens with Denisova 3, a previously identified Denisovan fossil."
+ ],
+ "doesnt_show": "It does not show how Denisovans moved, what they ate, or whether they made tools at the site. It does not establish their full body shape or behavior.",
+ "settle": "More Denisovan postcranial bones from well-dated layers would settle how typical this mixed anatomy was.",
+ "firm": "strong",
+ "related": [
+  "denisovan-giants",
+  "other-humans"
+ ],
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+  "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+  "date": "2026-12-28"
+ },
+ "refs": [
+  {
+   "doi": "10.1038/s41586-026-10976-9",
+   "title": "Ancient proteins identify various Denisovan remains from Southwest China",
+   "container": "Nature",
+   "year": 2026,
+   "authors": [
+    "Huiyun Rao",
+    "Song Xing",
+    "Qijun Ruan",
+    "Fan Bai",
+    "Yuhao Zhao",
+    "Zhongyou Wu",
+    "Siyuan Tang",
+    "E. Andrew Bennett"
+   ]
+  }
+ ],
+ "image": null,
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}

@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-25T04:30:37.767Z",
+ "updated": "2026-12-30T04:30:27.027Z",
  "posts": [
+  {
+   "id": "2026-12-30",
+   "date": "2026-12-30",
+   "title": "Bronze Age builders raised new megalithic tombs on Spain's coast",
+   "kicker": "Trafalgar necropolis",
+   "dek": "Radiocarbon dates from 16 individuals show communal burials between 1875 and 1625 BC. The team argues the monuments themselves may be just as young.",
+   "firm": "plausible",
+   "image": null,
+   "source": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+   "source_title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast"
+  },
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
+   "title": "A forearm bone from 140,000 years ago identifies a Denisovan",
+   "kicker": "Bone protein clues",
+   "dek": "Fossils from Bianfu Cave in Southwest China include the first confirmed Denisovan radius, identified through ancient protein analysis.",
+   "firm": "strong",
+   "image": null,
+   "source": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "source_title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative"
+  },
   {
    "id": "2026-12-25",
    "date": "2026-12-25",
