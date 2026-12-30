@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-30",
+ "date": "2026-12-30",
+ "title": "Bronze Age builders raised new megalithic tombs on Spain's coast",
+ "kicker": "Trafalgar necropolis",
+ "dek": "Radiocarbon dates from 16 individuals show communal burials between 1875 and 1625 BC. The team argues the monuments themselves may be just as young.",
+ "body": [
+  "On the windblown coast of the Strait of Gibraltar, archaeologists have uncovered a burial complex that refuses to fit the textbook sequence. Across most of Iberia, the Bronze Age brought a shift from vast communal tombs to single graves. At Trafalgar, the old tradition not only persisted, it may have been built fresh.",
+  "The necropolis holds two chambers, each cradling multiple dead. Radiocarbon dates on 16 people cluster tightly between 1875 and 1625 BC. That makes this one of the last known megalithic cemeteries on the peninsula, centuries after the great Copper Age tombs fell silent elsewhere.",
+  "What makes the site startling is what is missing. No older pottery, no earlier bones, no trace of a Copper Age foundation. The researchers argue the monuments were raised in the early second millennium BC, purpose-built for Bronze Age communities who kept the collective rite alive.",
+  "If true, Trafalgar rewrites the closing chapter of Iberian megalithism. Instead of a long twilight of reuse, it shows a final flare of construction, a new sacred space laid out beside a sea that has since swallowed much of the coast.",
+  "The dunes are already moving back in. Powerful winds shift sand across the site each season, threatening to bury the chambers again. Continued excavation and preservation are a race against the same forces that hid the necropolis for millennia."
+ ],
+ "doesnt_show": "The construction date is inferred from the absence of earlier material, not directly dated. The hypothesis that the tombs were built in the Bronze Age remains untested by independent methods.",
+ "settle": "Optically stimulated luminescence dating of the monument stones or sediment sealed beneath them would confirm whether construction matches the burial dates.",
+ "firm": "plausible",
+ "related": [
+  "drowned-coasts",
+  "amazon-cities",
+  "tas-tepeler"
+ ],
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+  "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+  "date": "2026-12-27"
+ },
+ "refs": [
+  {
+   "doi": "10.1371/journal.pone.0359220",
+   "title": "The last builders of megaliths in the South of the Iberian peninsula? The Bronze Age necropolis of Trafalgar (Barbate, Cádiz, Spain)",
+   "container": "PLOS One",
+   "year": 2026,
+   "authors": [
+    "Eduardo Vijande-Vila",
+    "Serafín Becerra-Martín",
+    "Berta Morell-Rovira",
+    "Marta Díaz-Zorita Bonilla",
+    "Eduardo Molina-Piernas",
+    "Alejandro Muñoz-Muñoz",
+    "Adolfo Moreno-Márquez",
+    "Pablo González-Fernández"
+   ]
+  }
+ ],
+ "image": null,
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
