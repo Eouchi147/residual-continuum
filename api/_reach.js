@@ -7,10 +7,11 @@
    At each catch-up hour (dials.catchup.hours, UTC) one film that already went
    out somewhere is sent to the networks that missed it, the most watched
    first. It never sends a film to a network that has it, and leaves out what
-   is held, retired or replaced, the ledgers and the teasers. In "approve" mode
+   is held, retired or replaced, the ledgers and the teasers. A Facebook post from
+   before the app was public counts as missed (neverSeen in _studio.js). In "approve" mode
    it waits in the console for a yes, like any other post.
 --------------------------------------------------------------------------- */
-import { kv, K, kget, plan, available, getTok, isLedger, log } from "./_studio.js";
+import { kv, K, kget, plan, available, getTok, isLedger, log, neverSeen } from "./_studio.js";
 import { zReady } from "./_zernio.js";
 import { TT_STANDING, netStatus } from "./_nets.js";
 
@@ -28,9 +29,11 @@ const pairs = v => Array.isArray(v) ? Object.fromEntries(v.reduce((a, x, i) => (
 export async function missed(nets) {
   const [posted, skip, av, seen] = [pairs((await kv([["HGETALL", K.posted]]))[0]), new Set((await kv([["SMEMBERS", K.skip]]))[0] || []), await available(), (await kget("rc:x:mx:last")) || {}];
   const has = {}, note = (id, net) => (has[id] = has[id] || new Set()).add(net);
-  for (const k of Object.keys(posted)) { const i = k.lastIndexOf("|"); note(k.slice(0, i), k.slice(i + 1)); }
+  const unseen = [];
+  for (const k of Object.keys(posted)) { const i = k.lastIndexOf("|"), id = k.slice(0, i), net = k.slice(i + 1); note(id, net); if (neverSeen(net, posted[k])) unseen.push([id, net]); }
   /* films put on YouTube by hand are known only to the Explorer's reading, by their title */
   for (const f of seen.films || []) for (const n of Object.keys(f.nets || {})) note(f.film, n);
+  for (const [id, net] of unseen) has[id].delete(net);
   const views = Object.fromEntries((seen.films || []).map(f => [f.film, Number(f.total) || 0]));
   return plan().films
     .filter(f => has[f.id] && !f.hold && !skip.has(f.id) && !isLedger(f) && av.films[f.id])

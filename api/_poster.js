@@ -14,7 +14,7 @@
    A slot is claimed in the store before anything is sent (SET NX, ten
    minutes), so two runs can never send the same slot.
 --------------------------------------------------------------------------- */
-import { kv, kvReady, K, kget, kset, dials, film, nextFilms, nextLong, available, shape, log, today, errText, NETS } from "./_studio.js";
+import { kv, kvReady, K, kget, kset, dials, film, nextFilms, nextLong, available, shape, log, today, errText, NETS, neverSeen } from "./_studio.js";
 import { NETWORKS, filmBytes, checkAccess } from "./_nets.js";
 import { captionsFor } from "./_director.js";
 
@@ -87,7 +87,7 @@ export async function sendRecord(rec, opts = {}) {
     if (prev && (prev.ok || prev.pending) && !opts.force) continue;
     if (ctx.left() < 30e3) { rec.results[net] = { ...(prev || {}), ok: false, late: true, error: "the run ran out of time; it goes on the next run" }; continue; }
     const has = (await kv([["HGET", K.posted, f.id + "|" + net]]))[0];
-    if (has && !opts.force) { try { rec.results[net] = { ok: true, already: true, ...JSON.parse(has) }; } catch { } continue; }
+    if (has && !opts.force && !neverSeen(net, has)) { try { rec.results[net] = { ok: true, already: true, ...JSON.parse(has) }; } catch { } continue; }
     let r;
     try { r = await NETWORKS[net].send(f, rec.words[net], ctx); } catch (e) { r = { ok: false, error: errText(e) }; }
     if (r.pending) await log("pending", { film: f.id, net, note: r.note || "" });

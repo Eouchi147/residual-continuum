@@ -51,6 +51,16 @@ export const K = {
   ytday: d => "rc:yt:day:" + d,
 };
 
+/* Until 23 Dec 2026, 15:27 UTC the Meta app was not published, so what the studio posted on Facebook could be seen only by
+   people with a role on the app (163 of its reels: median 0 views). Such a post does not count as having gone out there. */
+export const PUBLIC_SINCE = { facebook: Date.parse("2026-12-23T15:27:00Z") };
+export function neverSeen(net, mark) {
+  const from = PUBLIC_SINCE[net]; if (!from || !mark) return false;
+  let m = mark; if (typeof m === "string") { try { m = JSON.parse(m); } catch { return false; } }
+  if (!m || m.by === "hand") return false;
+  const at = Date.parse(m.at || m.date || ""); return at > 0 && at < from;
+}
+
 export async function kget(key) { const v = (await kv([["GET", key]]))[0]; if (v == null) return null; try { return JSON.parse(v); } catch { return v; } }
 export async function kset(key, val, ex) {
   const c = ["SET", key, typeof val === "string" ? val : JSON.stringify(val)];

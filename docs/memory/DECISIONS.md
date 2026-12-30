@@ -132,3 +132,7 @@ The owner asked for everything that makes the project findable, for socials that
 - Search engines get one record for the publisher with its five accounts, real icon files, an About page, and the short answer of each case in its structured data. About repeats what the terms and the method page already said, nothing new.
 - Assistants: robots.txt names them and lets them in, training crawlers included, as before; llms.txt and llms-full.txt are drawn from the site.
 - New pages are announced through IndexNow once a day.
+
+## D72 · 30 Dec 2026 · Facebook gets the older films again
+Until 23 Dec 2026, 15:27 UTC the Meta app was unpublished, so everything the studio had posted on Facebook could be seen only by people with a role on the app: 163 reels with a median of 0 views. The 14 posted since 25 Dec have a median of 268. So a Facebook post from before that moment counts as missing (neverSeen in api/_studio.js), and the catch-up sends those films again, the most watched first. Films on hold and replaced films stay out, as before.
+Why it matters for followers: of 117 Instagram reels read that day, the 76 films of about two minutes brought 75 of the 78 follows; the 12 new ones of about one minute brought 1. The two groups differ in age and topic too, so this is a lead to test, not a proof. Those longer films are exactly what the catch-up sends.
