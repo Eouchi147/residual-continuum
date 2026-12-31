@@ -231,7 +231,7 @@ export async function replyRound(ctx, opts = {}) {
   let sent = 0;
   for (const c of fresh) {
     if (sent >= room || (ctx && ctx.left() < 95e3)) break;
-    let v; try { v = await answer(c.text, c.film); } catch (e) { errors.push("model: " + errText(e)); break; }   /* no model answered: next run */
+    let v; try { v = await answer(c.text, c.film, { recent: log.items.slice(0, 8).map(x => x.reply).filter(Boolean) }); } catch (e) { errors.push("model: " + errText(e)); break; }   /* no model answered: next run */
     await kv([["SADD", KE.replied, c.id]]);
     const base = { net: c.net, film: c.film, comment: clip(c.text, 300), at: new Date().toISOString(), why: clip(v.why, 80) };
     if (v.action === "flag") { flags.items.unshift({ ...base, why: clip(v.why, 160), id: c.id, post: c.post, draft: v.reply || "" }); continue; }
@@ -267,8 +267,8 @@ export async function tick(ctx, now = new Date()) {
 }
 
 /* the console's dry run: what would the studio say to this comment? Nothing is sent or kept. */
-export async function tryReply(text, film, style) {
-  const t0 = Date.now(), v = await answer(String(text || "").slice(0, 700), String(film || ""), { style: style || "" });
+export async function tryReply(text, film, style, check) {
+  const t0 = Date.now(), v = await answer(String(text || "").slice(0, 700), String(film || ""), { style: style || "", check: check || "" });
   return { ...v, ms: Date.now() - t0 };
 }
 /* the owner's yes to a suggested reply, on a comment that was left to them */
