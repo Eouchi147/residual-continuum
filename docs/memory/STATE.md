@@ -2,7 +2,7 @@
 
 Where the project stands now. Rewrite this file so it is true today; do not append to it.
 
-Last update: 30 Dec 2026. The catch-up sends the older films to Facebook again (D72). The posting queue holds the new films and the remakes (D67): 708 shorts and 54 long films still to post, all of them in the public stores films and films-2 (checked 27 Dec), at two shorts a day and three long films a week.
+Last update: 31 Dec 2026. One photo post a day goes out by itself since 1 Jan 2027, 120 of them ready to 30 April (D73). The catch-up sends the older films to Facebook again (D72). The posting queue holds the new films and the remakes (D67): 708 shorts and 54 long films still to post, all of them in the public stores films and films-2 (checked 27 Dec), at two shorts a day and three long films a week.
 
 ## What it is
 
@@ -17,6 +17,7 @@ A field guide to the human past built around one pattern: rises and collapses, d
 - Rooms on demand (22 Dec 2026, D60). Slow phone test (4x CPU, 1.6 Mbps, 150 ms), before and after: first page 773 to 202 KB, Home usable 3.6 to 1.3 s, main heading 3.6 to 1.5 s, a shared story open 5.2 to 3.0 s. The very first paint, still a dark screen, comes about 0.2 s later.
 - The site assistant (/api/ask) answers on free models only, re-picked from OpenRouter's catalogue every 30 minutes (SETUP.md).
 - The studio: every hour Vercel Cron calls /api/studio?action=due; at each posting hour the next finished film from rc-render's films release goes to the connected networks, after the owner's yes in Approve each mode or on its own in Automatic mode (SETUP.md).
+- Photo posts (D73): the same hourly run posts one a day at 13:00 UTC on Instagram, Facebook and TikTok, from studio/posts.json. The admin's Today page lists them and can hold any of them back; Settings has the switch and the hour (SETUP.md, Photo posts).
 - The films are rendered in the separate rc-render repo.
 - The redesign is live since 7 Dec 2026 (PR #4 merged).
 - Content update: 105 cases, 27 people, 24 wonders, 156 map pins; December 2026 findings on 27 older pages; four new pages (Alexander's tomb, the Stone Hills, poison arrows, Sak Tahn Waax); 56 daily posts, each checked against its source; 20 corrections logged.

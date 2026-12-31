@@ -342,6 +342,7 @@ async function pageToday(force, live) {
   </section>
   <section><h2>This week</h2><div class="week">${days.map(t => { const k = dayKey(t), past = d.records.filter(r => dayKey(slotAt(r.date, r.hour)) === k).sort((a, b) => slotAt(a.date, a.hour) - slotAt(b.date, b.hour)), soon = up.filter(u => dayKey(u.at) === k), nm = dayName(t);
       return `<div class="day ${nm === "Today" ? "now" : t > new Date() ? "later" : ""}"><h3>${esc(nm)}</h3><div>${past.map(r => { const [c, w] = outcome(r); return `<button class="slot" data-film="${esc(r.film)}"><span class="st"><i class="dot ${c}"></i>${esc(w)}</span><b>${esc(r.title || r.film)}</b></button>`; }).join("")}${soon.map(u => `<button class="slot" data-film="${esc(u.film)}"><span class="st">${clock(u.at)}</span><b>${esc(String(u.title).replace(/^Long film: /, ""))}</b></button>`).join("") || (past.length ? "" : `<p class="tiny muted" style="padding:8px 0">Nothing</p>`)}</div></div>`; }).join("")}</div></section>
+  <section id="posts" hidden></section>
   <section class="pulse">
     <a class="stat" href="#results"><span class="big num">${w ? fmt(w.uniques) : "·"}</span><p class="muted">website visitors in the last seven full days${w && w.was.uniques ? ", " + trend(w.uniques, w.was.uniques) : ""}</p>${v ? chart(v.series.slice(-14).map(x => ({ d: x.d, v: x.uniques })), { bars: true, unit: "visitors" }) : ""}</a>
     <a class="stat" href="#results"><span class="big num">${w ? fmt(w.pv) : "·"}</span><p class="muted">page views in the same week</p></a>
@@ -355,7 +356,7 @@ async function pageToday(force, live) {
     await busy(b, "Saving…", async () => { await api("dials", { patch: { mode: m } }); await again(); }); });
   if ($("#moreNeeds")) $("#moreNeeds").onclick = () => { S.allNeeds = true; show("today"); };
   if ($("#swap")) $("#swap").onclick = e => busy(e.currentTarget, "Holding…", async () => { await api("do", { tool: "skip", args: { id: nx.film } }); toast("Held back. The next one in line takes its place."); await again(); });
-  discovery(live);
+  discovery(live); picturePosts(live);
 }
 const last = (d, k) => { for (let i = d.series.length - 1; i >= 0; i--) if (d.series[i][k] != null) return d.series[i][k]; return null; };
 const add = (d, ks) => { const v = ks.map(k => last(d, k)).filter(x => x != null); return v.length ? v.reduce((a, b) => a + b, 0) : null; };
@@ -370,6 +371,18 @@ function span(v, n) {
   return { visits: sum(cut, "visits"), uniques: sum(cut, "uniques"), pv: sum(cut, "pv"), was: { uniques: sum(was, "uniques") } };
 }
 const trend = (a, b) => a === b ? "the same as the week before" : `${Math.abs(Math.round(100 * (a - b) / b))}% ${a > b ? "up" : "down"} on the week before`;
+/* the picture posts: today's, how it went, and what is coming, each with a way to hold it back */
+async function picturePosts(live, all) {
+  let p; try { p = await api("posts"); } catch { return; }
+  const el = $("#posts"); if (!el || !live() || !p.posts.length) return;
+  const at = x => slotAt(x.date, p.hour), today = new Date().toISOString().slice(0, 10), rows = all ? p.posts : p.posts.filter(x => x.date >= today).slice(0, 7);
+  el.innerHTML = `<h2>Photo posts</h2><p class="muted" style="margin:8px 0 18px">${p.on ? `One a day at ${clock(at(p.posts[0]))}, on Instagram, Facebook and TikTok. ${many(p.posts.filter(x => x.date >= today).length, "post")} ready, the last on ${esc(dateOf(p.posts[p.posts.length - 1].date))}.` : "Switched off in Settings."}</p>
+    ${rows.map(x => { const [c, w] = Object.keys(x.results).length ? outcome(x) : ["", ""]; return `<div class="opt" style="grid-template-columns:64px minmax(0,1fr) auto"><img src="${esc(x.cover)}" alt="" loading="lazy" style="width:64px;height:80px;object-fit:cover;border-radius:8px"><div><p class="small muted">${esc(dateOf(x.date))}${x.slides > 1 ? ", " + x.slides + " pictures" : ""}</p><b>${esc(x.title)}</b>${w ? `<p class="small"><i class="dot ${c}"></i> ${esc(w)}</p>` : ""}<details><summary class="small">The words</summary><p class="small" style="white-space:pre-wrap">${esc(x.text)}</p></details></div>${w ? "" : `<button class="btn ${x.held ? "gold" : "quiet"}" data-hold="${esc(x.id)}" data-on="${x.held ? "" : 1}">${x.held ? "Let it go out" : "Hold it back"}</button>`}</div>`; }).join("")}
+    ${all ? "" : `<button class="btn quiet" id="allPosts" style="margin-top:12px">Show all of them</button>`}`;
+  el.hidden = false;
+  $$("[data-hold]", el).forEach(b => b.onclick = () => busy(b, "Saving…", async () => { await api("posts", { id: b.dataset.hold, hold: !!b.dataset.on }); await picturePosts(live, all); toast("Saved"); }));
+  if ($("#allPosts")) $("#allPosts").onclick = () => picturePosts(live, true);
+}
 async function discovery(live) {
   let p; try { p = (await (await fetch("/blog/index.json", { cache: "no-store" })).json()).posts[0]; } catch { return; }
   const el = $("#disc"); if (!el || !p || !live()) return;
@@ -561,6 +574,8 @@ async function pageSettings(force, live) {
   <div class="set"><h2>When films go out</h2><div>
     <div class="opt" style="grid-template-columns:1fr"><div><b>Every day at</b><p class="small muted">In your time. One film each time, six times at most.</p></div><div class="chips" style="margin-top:8px">${D.slots.slice().sort((a, b) => byClock.indexOf(a) - byClock.indexOf(b)).map(h => `<button class="chip" data-hour="${h}" aria-label="Remove ${hourName(h)}">${hourName(h)} <svg class="ic" style="width:15px;height:15px"><use href="#i-x"/></svg></button>`).join("")}${D.slots.length < 6 ? `<select id="addHour" aria-label="Add a time"><option value="">Add a time</option>${opts(null, D.slots)}</select>` : ""}</div></div>
     <div class="opt"><div><b>Long films</b><p class="small muted">One film on each of these days, on YouTube and Facebook.</p></div>${T("longOn", L.on, "Long films")}</div>
+    <div class="opt"><div><b>Photo posts</b><p class="small muted">One a day, on Instagram, Facebook and TikTok.</p></div>${T("postsOn", D.posts.on, "Photo posts")}</div>
+    ${D.posts.on ? `<div class="opt" style="grid-template-columns:1fr;border:0;padding-top:0"><div class="chips"><select id="postsHour" aria-label="Time for photo posts">${opts(D.posts.hour)}</select></div></div>` : ""}
     ${L.on ? `<div class="opt" style="grid-template-columns:1fr;border:0;padding-top:0"><div class="chips">${[1, 2, 3, 4, 5, 6, 0].map(x => `<button class="chip" data-day="${x}" aria-pressed="${L.days.includes(x)}">${longDay(x, L.hour).slice(0, 3)}</button>`).join("")}<select id="longHour" aria-label="Time for long films">${opts(L.hour)}</select></div></div>` : ""}</div></div>
   <div class="set"><h2>Where they go</h2><div>${d.nets.map(n => `<div class="opt"><div><b>${NETS[n.net]}</b><p class="small muted">${n.connected ? "Signed in" + (n.who ? " as " + esc(n.who) : "") + ". " + many(n.posted, "film") + " posted." : n.ready ? "Not signed in." : "Its app keys are not in Vercel yet."}</p></div>${T("net-" + n.net, D.nets[n.net] !== false, "Post to " + NETS[n.net])}
       <details style="grid-column:1/-1"><summary class="small">${n.connected ? "Connection" : "Connect it"}</summary><p class="small muted">${esc(HELP[n.net] || "")}</p>${n.callback ? `<p class="small" style="margin-top:10px">Return address: <span class="code">${esc(n.callback)}</span></p>` : ""}${!n.ready && (n.vars || []).length ? `<p class="small" style="margin-top:8px">Keys to add in Vercel: ${n.vars.map(v => `<span class="code">${esc(v)}</span>`).join(" ")}</p>` : ""}
@@ -575,6 +590,7 @@ async function pageSettings(force, live) {
   $$("[data-hour]").forEach(b => b.onclick = () => save({ slots: D.slots.filter(h => h !== +b.dataset.hour) }, b));
   if ($("#addHour")) $("#addHour").onchange = async e => { const h = +e.target.value; try { await api("dials", { patch: { slots: [...D.slots, h] } }); await show("settings", true); toast("Saved"); } catch (x) { toast(x.message); } };
   const flip = (id, fn) => { const c = $("#" + id); c.onchange = async () => { c.disabled = true; try { await fn(c.checked); await show("settings", true); toast("Saved"); } catch (x) { c.checked = !c.checked; c.disabled = false; toast(x.message); } }; };
+  flip("postsOn", on => api("dials", { patch: { posts: { on } } })); if ($("#postsHour")) $("#postsHour").onchange = async e => { try { await api("dials", { patch: { posts: { hour: +e.target.value } } }); await show("settings", true); toast("Saved"); } catch (x) { toast(x.message); } };
   flip("longOn", on => api("dials", { patch: { long: { on } } })); flip("aiAct", on => api("dials", { patch: { ai: on ? "act" : "propose" } })); flip("aiCap", on => api("dials", { patch: { aiCaptions: on } })); flip("aiRep", on => api("engage_dial", { on }));
   d.nets.forEach(n => flip("net-" + n.net, on => api("dials", { patch: { nets: { [n.net]: on } } })));
   $$("[data-day]").forEach(b => b.onclick = () => { const x = +b.dataset.day; save({ long: { days: L.days.includes(x) ? L.days.filter(y => y !== x) : [...L.days, x] } }, b); });

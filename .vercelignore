@@ -5,6 +5,8 @@ docs/memory/
 docs/redesign/
 # the pictures used on the social profiles (made by tools/brand.mjs)
 docs/brand/
+# the picture posts for the social networks are fetched from GitHub, not from the site
+social/
 # the scripts that draw images and share cards; split.mjs stays, because the build runs it (vercel.json, buildCommand)
 tools/*
 !tools/split.mjs

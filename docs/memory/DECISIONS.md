@@ -136,3 +136,14 @@ The owner asked for everything that makes the project findable, for socials that
 ## D72 · 30 Dec 2026 · Facebook gets the older films again
 Until 23 Dec 2026, 15:27 UTC the Meta app was unpublished, so everything the studio had posted on Facebook could be seen only by people with a role on the app: 163 reels with a median of 0 views. The 14 posted since 25 Dec have a median of 268. So a Facebook post from before that moment counts as missing (neverSeen in api/_studio.js), and the catch-up sends those films again, the most watched first. Films on hold and replaced films stay out, as before.
 Why it matters for followers: of 117 Instagram reels read that day, the 76 films of about two minutes brought 75 of the 78 follows; the 12 new ones of about one minute brought 1. The two groups differ in age and topic too, so this is a lead to test, not a proof. Those longer films are exactly what the catch-up sends.
+
+## D73 · 31 Dec 2026 · Posts as well as films
+The owner asked for photo and text posts besides the films, months of them, tied to the time of year, and for all of it to go out with nobody doing anything and at no cost. Done in the project's own studio, not in Meta's planner: the hourly run that posts the films also posts one photo post a day on Instagram, Facebook and TikTok.
+- 120 posts, 1 January to 30 April 2027, one a day at 13:00 UTC, two hours before the first film. Words: tools/posts/*.txt. Pictures: drawn by tools/posts.mjs, 1080 by 1350. The studio's list: studio/posts.json.
+- Every post ends in a real question, because comments are what a post can earn that a film does not. No "tag a friend", no "comment YES": Facebook lowers posts that beg.
+- At most five hashtags (Instagram's limit). TikTok gets the pictures as a photo post without music.
+- Photos are free ones from Wikimedia Commons, each credited on the picture and in the caption, and satellite views from Copernicus Sentinel-2. No photo is made by an AI.
+- The pictures live in this repository's history, not on the site: they were committed in folder social/, taken out again in the next commit, and are served from raw.githubusercontent.com by the first commit's number ("base" in studio/posts.json). The pull request keeps that commit. So the site carries no extra weight and there is no store to pay for.
+- A day that is missed stays missed. A post is tried three times for a passing fault; where the network may have taken it but gave no answer, it is never sent again, so nothing appears twice.
+- X is left out (it is switched off and costs money), and YouTube has no way in for community posts. Threads, Pinterest and Bluesky stay out, as the owner said on 1 Oct 2026.
+Source: the owner's two messages of 31 Dec 2026.

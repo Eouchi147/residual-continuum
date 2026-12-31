@@ -1,0 +1,150 @@
+== 2027-03-01 baghdad-battery
+C Is this a battery? It is nearly 2,000 years old. | A clay jar from near Baghdad
+T Inside | A rolled tube of copper, with an iron rod in the middle, held by bitumen. Fill it with vinegar and it makes about half a volt or more.
+V It was a battery | Copies really work. Several together can give a weak current. Why put two metals in a jar with such care? | It was a jar for scrolls | No wires were found, nothing plated with electricity, no text. Similar jars held rolled papyrus. Bitumen covers the copper, so there is nowhere to connect.
+T Where is it now? | It was lost when the museum in Baghdad was looted in 2003. It has not been seen since, so nobody can test it again.
+Q Battery, scroll jar, or something we have not thought of?
+cap: Add vinegar and it makes electricity. That part is true, and you can try it at home.\n\nWhether anyone in ancient Iraq did it on purpose is another question. The jar itself disappeared in 2003, so the argument is stuck.\n\nWhat do you say: battery, scroll jar or something else?
+src: König 1938; Paszthory 1989; Bazes 2026
+tags: #baghdadbattery #mystery #ancienttechnology #mesopotamia #history
+== 2027-03-02 mansa-musa
+C He gave away so much gold that the price fell | Mansa Musa, 1324 | $musa
+T The richest traveller in history? | The ruler of Mali crossed the Sahara on his pilgrimage to Mecca, with a huge caravan. | $musa
+T Cairo | He was generous to everyone. A writer who visited about 12 years later heard that gold still had not got its price back.
+T Then he ran out | On the way home he had to borrow money in Cairo.
+T Europe drew him | On the Catalan Atlas of 1375, made on Majorca, he sits south of the Sahara with a gold disc in his hand. After that Europe wanted to know where the gold came from.
+T What he took home | Books, scholars and architects. Timbuktu became a city of learning.
+Q What would you do first with too much gold?
+cap: Every list of "the richest person ever" has him on top. Nobody can really work it out, because how do you count a man who owned the mines?\n\nWhat we can say: he spent so much in Cairo in 1324 that the gold price dropped, and then he had to borrow to get home.\n\nWhat would you do first with too much gold?
+src: Al-Umari, 14th century; Levtzion and Hopkins 1981; Catalan Atlas, BnF
+tags: #mansamusa #mali #africanhistory #gold #islamichistory
+== 2027-03-03 mammoths
+C There were still mammoths when people were writing | Today is World Wildlife Day | $mammoth
+T The great dying | About 13,000 years ago North America had mammoths, camels, horses and sloths the size of a car. Within a short time some 35 kinds of large animals were gone.
+V We hunted them | They had lived through many warm periods before. Then people came with good spears. | The world changed | The climate jumped from cold to warm and back. Some also see traces of a cosmic impact, which others strongly dispute.
+T The last ones | On Wrangel Island, off Siberia, a few hundred mammoths lived on until about 4,000 years ago. Cities and writing already existed. | $mammoth
+Q Should we bring them back?
+cap: Picture a scribe in Sumer pressing words into clay. On an island in the Arctic a mammoth is eating grass. Both on the same day.\n\nTheir last home was Wrangel Island, about 4,000 years ago.\n\nCompanies are now trying to make an elephant that looks like a mammoth. Should we?
+src: Faith and Surovell 2009, PNAS; Vartanyan et al. 1993, Nature; Dehasque et al. 2024, Cell
+tags: #worldwildlifeday #mammoth #iceage #extinction #history
+== 2027-03-04 longyou
+C A villager pumped a pond dry. Under it was this. | The Longyou caves, China, 1992 | $longyou
+T The pond had no bottom | So they said. Wu Anai and his neighbours pumped for 17 days and found a hall with pillars, cut into the rock. | $longyou
+N 24 | caverns or more. The largest halls cover over 1,000 square metres and reach up to 18 metres high. All cut by hand.
+T The marks | The walls are covered with neat parallel lines, as if one person had been in charge of every stroke.
+T The silence | About a million cubic metres of rock had to go somewhere. No old text mentions the work. Nobody knows where the rubble went.
+Q Why cover a whole hall with lines nobody would see?
+cap: For generations people fished in these ponds and said they had no bottom. In 1992 somebody rented pumps.\n\nNo writer of ancient China mentions the work, and that is odd in a country that recorded so much. Pottery points to more than 2,000 years ago.\n\nWhat were they for? A mine, a store, a hidden army?
+src: Yang, Yue and Li 2011; Li et al. 2009
+tags: #longyoucaves #china #mystery #archaeology #underground
+== 2027-03-05 ibn-al-haytham
+C You see because light goes into your eye, not out of it | Somebody had to prove that | $haytham
+T The old idea | Euclid and Ptolemy thought the eye sends out rays, like fingers. Great minds believed it for more than a thousand years.
+T A dark room in Cairo | Around 1020 Ibn al-Haytham let light through a small hole and watched what it did. Light travels in straight lines, from things to us. | $haytham
+T Why he matters | He asked for tests. Whoever studies the writings of the past, he wrote, should doubt them, and should doubt himself too.
+T A legend | They say he pretended to be mad to escape the anger of the caliph, and did his best work locked in his house. It is a good story. We cannot check it.
+T His book travelled | In Latin it was read by Roger Bacon and Kepler.
+Q When did you last change your mind because of a test?
+cap: Make a room dark. Leave a small hole. The world outside appears on the wall, upside down.\n\nIbn al-Haytham used rooms like that about a thousand years ago to show how sight works. His best tool was doubt, starting with himself.\n\nWhen did you last change your mind because you tested something?
+src: Sabra 1989, The Optics of Ibn al-Haytham; Lindberg 1976
+tags: #ibnalhaytham #goldenage #optics #science #islamichistory
+== 2027-03-06 vesuvius
+C Where on Earth is this? | Clue: about 600,000 people live on something that will wake up again | @vesuvius
+T Clue 2 | The grey circle in the middle is a crater. The sea is less than 10 km away.
+T The answer: Vesuvius, Italy | Pompeii lies on one side, Herculaneum on the other, with a modern city on top and all around. | @vesuvius
+T In 79 CE | One young man, Pliny, watched from across the bay and wrote it down: a cloud like a pine tree, darkness blacker than any night, people calling for their children.
+T Asleep since 1944 | The volcano is watched day and night. The plan is to move everybody within 72 hours.
+Q You have ten minutes to leave. What do you take?
+cap: Count the houses. That is Vesuvius, and those are people's homes, all the way up the slope.\n\nIn Pompeii somebody ran with their keys, somebody with a bag of coins, somebody stayed with a dog.\n\nYou have ten minutes. What do you take?
+src: Pliny the Younger, Letters 6.16 and 6.20; INGV Osservatorio Vesuviano
+tags: #vesuvius #pompeii #volcano #satellite #italy
+== 2027-03-07 lost-recipes
+C Five things we used to know how to make | And how much of each we got back | $greekfire
+T 1. Greek fire | The Byzantines shot fire that burned on water. The recipe was a state secret, kept so well that it was lost. We can only guess: probably crude oil. | $greekfire
+T 2. Damascus steel | Blades with a pattern like flowing water, from Indian wootz. The craft faded by the 19th century. Modern smiths have come close. | $damascus
+T 3. Roman concrete | It heals its own cracks. We worked out much of that only in the last ten years. | $pantheon
+T 4. Silphium | A plant from Libya worth its weight in silver. Rome ate it until it was gone. In 2021 a scientist said he may have found it growing in Türkiye.
+T 5. Egyptian blue | The first artificial colour we know of. Forgotten after Rome, rebuilt in the lab. It glows in infrared light.
+Q Which skill in your family will end with one person?
+cap: Knowledge does not need a disaster to disappear. It is enough that one generation does not teach the next.\n\nGreek fire was lost because it was too secret. Silphium because it was too good.\n\nIs there a skill or a recipe in your family that only one person still knows?
+src: Haldon 2006; Verhoeven et al. 1998; Seymour et al. 2023; Miski 2021
+tags: #lostknowledge #ancienttechnology #damascussteel #history #archaeology
+== 2027-03-08 birka
+C For 130 years, everyone called this warrior "he" | Grave Bj 581, Birka, Sweden | $birka
+T The perfect warrior's grave | A sword, an axe, a spear, arrows, two shields, two horses and a set of game pieces. Hjalmar Stolpe dug it up in the 1870s. | $birka
+T Somebody noticed | Anna Kjellström looked at the bones and said they looked like a woman's. Few people wanted to hear it.
+T 2017 | The DNA answered: two X chromosomes. The best known Viking warrior was a woman.
+T Then came the new questions | Were they really her weapons? Did she fight? Nobody had asked that when they thought it was a man.
+Q What else do we see only because we expect it?
+cap: The bones did not change. The weapons did not change. Only one word did, and suddenly people wanted more proof.\n\nThat is worth thinking about on International Women's Day.\n\nWhat else in history do we get wrong because we see what we expect?
+src: Hedenstierna-Jonson et al. 2017; Price et al. 2019, Antiquity
+tags: #womensday #vikings #birka #archaeology #womeninhistory
+== 2027-03-09 piri-reis
+C Does this map show Antarctica, 300 years too early? | Piri Reis, 1513 | $piri
+T Who drew it | An Ottoman admiral, on gazelle skin. He wrote that he used about 20 older maps, one of them by Columbus. Only a third of the map is left. | $piri
+V It is Antarctica | In 1965 Charles Hapgood said the southern coast matches land under the ice. If so, somebody mapped it before the ice, and he copied a copy. | It is South America | The coast bends east, perhaps to fit the skin. The notes speak of heat and big snakes. And the ice there is millions of years old.
+T The real loss | Columbus's own map of the Caribbean is gone. This is one of the closest things to it that we have.
+Q What do you see at the bottom of the map?
+cap: The map was forgotten until 1929, when it turned up in the Topkapı Palace in Istanbul.\n\nThe Antarctica idea does not hold up well: the notes on that coast mention heat. But a third of a map, built from 20 lost ones, leaves plenty to wonder about. Where is the rest?\n\nLook at the bottom of the map. What do you see?
+src: İnan 1954; McIntosh 2000, The Piri Reis Map of 1513; Hapgood 1966
+tags: #pirireis #oldmaps #mystery #ottoman #history
+== 2027-03-10 eid
+C Eid Mubarak | To everyone who is celebrating, from all of us here | $qarawiyyin
+T A feast that waits for the Moon | Eid al-Fitr begins when the new crescent is seen after Ramadan. That is why the day can differ from one country to another.
+T Travellers wrote about it | In the 14th century Ibn Battuta described Eid mornings from Mali to the Maldives: new clothes, drums, and a ruler walking to the prayer.
+T What stays the same | Prayer in the morning, something given to those who have less, and too much food on the table.
+Q What is on the table at your home today?
+cap: Eid Mubarak to everyone who is celebrating.\n\nSeven centuries ago Ibn Battuta spent Eid in one far away country after another, and wrote down what he saw. The details changed. The joy did not.\n\nWhat is on the table at your home today? Tell us the dish and where you are.
+src: Ibn Battuta, Rihla; Gibb 1958 to 1994
+tags: #eidmubarak #eidalfitr #islamichistory #ibnbattuta #history
+== 2027-03-11 knossos
+C The Minotaur's house has been found. Where is the maze? | Knossos, Crete | $knossos
+T The myth | A bull-headed monster in a labyrinth, young people sent in as food, a hero with a ball of thread.
+T The building | Arthur Evans dug here from 1900 and found a palace with hundreds of rooms on several floors. You really could get lost. | $knossos
+T The bulls | They are everywhere: horns on the roofs, and young people jumping over charging bulls on the walls.
+T One line on clay | A tablet from Knossos records honey for "the Lady of the Labyrinth". The word is older than the story we know.
+T A warning | Much of what visitors see is Evans's concrete and his imagination.
+Q Which monster do you think was once something real?
+cap: No monster has been found. A building where you could lose your way, a people obsessed with bulls, and a jar of honey for the Lady of the Labyrinth: those are real.\n\nMyths often wrap themselves round something.\n\nWhich other monster do you think was once something real?
+src: Evans 1921 to 1935; Linear B tablet KN Gg 702; Heraklion Archaeological Museum
+tags: #minotaur #knossos #crete #mythology #archaeology
+== 2027-03-12 al-qarawiyyin
+C People have been studying here for more than a thousand years | Al-Qarawiyyin, Fez, Morocco | $qarawiyyin
+T The story everyone tells | In 859 Fatima al-Fihri, a merchant's daughter, spent her inheritance on a mosque. It grew into a place of learning.
+T What historians say | The story comes from a writer 450 years later. A carved text found in the building names a prince, Dawud ibn Idris, and the year 877. So the details are still discussed.
+T What nobody disputes | Law, grammar, medicine and the stars were taught here for centuries. It is often called the oldest university still working. | $qarawiyyin
+T The library | It opened to the public again after a long repair led by an architect, Aziza Chaouni. An old iron door had four locks, with four people holding the keys.
+Q What is the oldest place you have learned something in?
+cap: Bologna, Oxford, Paris: old. Fez was already teaching.\n\nWas it really founded by Fatima al-Fihri? Tradition says yes, and historians want better proof. We like that both can be said out loud.\n\nWhat is the oldest place you ever learned something in?
+src: Ibn Abi Zar', 14th century; UNESCO, Medina of Fez; Deverdun 1957
+tags: #qarawiyyin #morocco #goldenage #islamichistory #history
+== 2027-03-13 malta
+C Where on Earth is this? | Clue: some of the oldest stone temples in the world stand on these two islands | @malta
+T Clue 2 | On the ground there are pairs of grooves in the rock, like cart tracks. Some run over the edge of cliffs.
+T The answer: Malta and Gozo | The Ġgantija temples on Gozo went up from about 3600 BCE. Gozo's people said a giant woman built them, with a child on her arm. | @malta
+T And then they stopped | Around 2500 BCE, after more than 1,000 years, the temple people are gone from the record. No sign of war. Bad harvests and thin soil are the main suspects.
+T Under the ground | The Hypogeum is a temple turned upside down: three floors cut into rock, with a room where a deep voice makes the whole place hum. | $hypogeum
+Q Have you been there? What did it feel like?
+cap: Two small, dry islands with hardly any trees, and more than 30 temple sites with stones weighing up to 20 tonnes or more.\n\nThe builders had no metal. After about a thousand years they stopped, and we do not know why.\n\nIf you have stood in one of these temples: what did it feel like?
+src: UNESCO; Trump 2002; Malone et al. 2020, FRAGSUS project
+tags: #malta #megaliths #satellite #temples #ancienthistory
+== 2027-03-14 al-kashi
+C 3.1415926535897932 | He had this in 1424, with a pen | $kashi
+T Pi Day | Jamshid al-Kashi worked at the observatory of Samarkand. He wanted the circle of the universe to be exact to the width of a horse's hair.
+T How he did it | He drew a shape with 805,306,368 sides, on paper only, and took square roots by hand, one after the other.
+N 16 decimals | all of them right. No one did better for about 170 years.
+T He also taught | His "Key to Arithmetic" was written for merchants, builders and surveyors. It explains decimal fractions in plain words. | $kashi
+Q How many digits do you know by heart? No cheating.
+cap: Six hundred years ago in Samarkand a man sat down with a pen and worked out pi to 16 decimals. His record stood for around 170 years.\n\nFor comparison: a few dozen digits are enough for the whole visible universe.\n\nHow many do you know by heart? No cheating.
+src: Al-Kashi, Treatise on the Circumference 1424; Luckey 1953; Hogendijk 2009
+tags: #piday #alkashi #goldenage #mathematics #islamichistory
+== 2027-03-15 ides-of-march
+C A coin that says: yes, we killed him | Rome, 42 BCE | $ides
+T Look at the back | Two daggers. Between them the cap given to freed slaves. Below: EID MAR, the Ides of March. | $ides
+T Look at the front | The head of Brutus. Caesar had been blamed for putting his own living face on coins. Now his killer did the same.
+T It paid his soldiers | Money was the fastest newspaper in Rome. Every man who was paid got the message.
+N $4.19 million | for a gold one, sold in 2020. The auction house's owner was later arrested in New York. The coin's papers were false, and it went back to Greece.
+Q Hero or murderer?
+cap: On 15 March 44 BCE Julius Caesar was stabbed by senators who said they were saving the Republic. Two years later Brutus put the daggers on his money.\n\nThe Republic died anyway.\n\nHero or murderer? Make your case.
+src: Crawford 508/3; Roma Numismatics 2020; Manhattan District Attorney 2023
+tags: #idesofmarch #juliuscaesar #ancientrome #coins #onthisday

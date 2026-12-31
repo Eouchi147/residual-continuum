@@ -1,0 +1,166 @@
+== 2027-03-16 white-sands
+C Someone carried a child across this mud, more than 10,000 years ago | We can still count every step | $whitesands
+T White Sands, New Mexico | A small person walked fast along a lake shore for about 1.5 km. Here and there a child's prints appear beside theirs, then disappear again. | $whitesands
+T Carried | Where the child is in their arms, the prints slide and turn outward a little. You can see the weight on one hip.
+T Not alone | A mammoth and a giant sloth crossed the same trail afterwards. The sloth seems to have stood up and turned round when it smelled people.
+T The way back | A few hours later the same person returned on nearly the same line. This time there are no child's prints.
+Q Where do you think they were going?
+cap: It is the longest trail of human footprints of its age that we know of. Someone in a hurry, a child on the hip, put down now and then to rest.\n\nThen they came back alone.\n\nWhere were they going, and why the hurry?
+src: Bennett et al. 2020, Quaternary Science Reviews; US National Park Service
+tags: #whitesands #footprints #iceage #archaeology #prehistory
+== 2027-03-17 newgrange
+C On the shortest day, for 17 minutes, light reaches the back of this hill | Newgrange, Ireland | $newgrange
+T A gap above the door | The builders left a small opening over the entrance. At sunrise around 21 December a line of light runs 19 metres down the passage. | $newgrange
+N 200,000 tonnes | of stone and earth, piled up around 3200 BCE. Some of the white quartz came from about 70 km away.
+T It was a story first | People nearby always said the Sun came in once a year. In 1967 Michael O'Kelly sat inside in the dark to check. They were right.
+T And it was forgotten | For more than 4,000 years the entrance was hidden. The builders left the door open for the light, and it kept coming with nobody there to see.
+Q What do you think they were waiting for in there?
+cap: Every winter tens of thousands of people enter a lottery for the chance to stand in this passage at sunrise. If it is cloudy, bad luck.\n\nThe farmers who built it had no metal and no writing. They still aimed a hill at the Sun.\n\nWhat do you think they were waiting for in there?
+src: O'Kelly 1982; UNESCO, Brú na Bóinne; Office of Public Works
+tags: #newgrange #ireland #solstice #megaliths #ancienthistory
+== 2027-03-18 nan-madol
+C A stone city on a reef, in the middle of the Pacific | Nan Madol, Micronesia | $nanmadol
+T About 100 small islands | All made by people, with canals between them, on the edge of the island of Pohnpei. | $nanmadol
+T The logs are stone | Lava can cool into long columns. The builders stacked them crosswise like firewood. Some corner stones weigh tens of tonnes. The walls are up to 8 metres high.
+T How did the stone get here? | The quarries are on the other side of the island. The story says two brothers, Olisihpa and Olosohpa, made the stones fly. Everyone who has tried it with rafts has had trouble.
+T No water, no food | Everything was brought by boat every day. Whoever ruled here wanted it that way. It kept the chiefs close, and watched.
+Q Would you rather believe the rafts or the flying stones?
+cap: No fresh water, no fields, and walls of stone logs up to 8 metres high, built on a coral reef from about 1180 CE.\n\nWe know roughly when and by whom. How they moved the heaviest stones over water has never been shown at full size.\n\nWhat is your idea?
+src: McCoy et al. 2016, Quaternary Research; UNESCO 2016; Hanlon 1988
+tags: #nanmadol #micronesia #megaliths #lostcity #mystery
+== 2027-03-19 sak-tahn-waax
+C We finally know the name of a Maya mathematician | Sak Tahn Waax, Xultun, about 780 CE | $dresden
+T The wall was a notebook | In a small room in Guatemala, scribes tried out their sums on the plaster. More than 50 short texts are left.
+T The sum | One of them brings together the cycles of Venus and Mars in a single huge number of days. At the end there is a name.
+T The Maya and Venus | Their books followed Venus so well that the tables stayed right to within about a day over a century. | $dresden
+T Why we know so little | In 1562 Diego de Landa burned the Maya books he could find. Four or so survived. This wall was under the ground, so he missed it.
+Q Which burned book would you bring back?
+cap: Greek mathematicians have statues. The Maya ones had no names, until a line on a wall gave us one.\n\nOnly about four Maya books are left. The rest went into the fire in the 16th century.\n\nWhich lost book, from anywhere, would you bring back?
+src: Saturno et al. 2012, Science; Dresden Codex, SLUB; Landa, Relación
+tags: #maya #mathematics #astronomy #xultun #history
+== 2027-03-20 chichen-itza
+C Today a snake of light comes down this pyramid | Chichen Itza, Mexico | $chichen
+T The equinox | Day and night are almost equal now. In the late afternoon the edge of the pyramid throws triangles of shadow, and they join up with a stone snake's head at the bottom. | $chichen
+T Did they mean it? | It is so good that it is hard to call it luck. But no Maya text mentions it, and the effect can be seen for weeks around the date.
+N 365 | steps, if you add the four stairs of 91 and the platform on top. That one is hard to put down to chance.
+T Clap your hands | At the foot of the stairs the echo comes back as a chirp, very like the call of the quetzal bird.
+Q On purpose or a happy accident?
+cap: Twice a year thousands of people come to watch a shadow walk down a staircase.\n\nThe number of steps looks like a calendar. The echo sounds like a holy bird. At what point do we stop calling it chance?\n\nOn purpose or a happy accident? What is your view?
+src: Carlson 1999; Šprajc and Sánchez Nava 2018; Declercq et al. 2004
+tags: #chichenitza #maya #equinox #archaeoastronomy #mexico
+== 2027-03-21 enheduanna
+C The first author we know by name was a woman | Ur, about 2300 BCE. Today is World Poetry Day. | $enheduanna
+T A princess with a job | Enheduanna was the daughter of Sargon of Akkad. He made her high priestess in the city of Ur. | $enheduanna
+T Then she was thrown out | A rebel drove her from the city. The poem about it says "I": I, who once sat in glory, was made to walk among thorns.
+T Something new | Kings had carved their deeds before. Here somebody describes making a text, and calls it something nobody had made before.
+T The doubt | Our copies are about 500 years younger than she was. Some scholars think later scribes wrote in her name. The disc with her picture proves that she lived.
+Q Who is a poet from your country that the world should know?
+cap: Before Homer, before any author we can name, a woman in Ur is said to have written about losing her home. About 4,300 years ago.\n\nWhether every line is hers is still argued about. That she lived is certain: her portrait and her name are on a stone disc.\n\nWho is a poet from your country that the rest of us should know?
+src: Penn Museum B16665; Helle 2023, Enheduana; Westenholz 1989
+tags: #enheduanna #worldpoetryday #mesopotamia #womeninhistory #literature
+== 2027-03-22 qanats
+C They brought rivers through the desert, underground, with no pump | Today is World Water Day | $qanat
+T From the air it looks like a row of anthills | Each one is a shaft. Below runs a tunnel with a very slight slope, from water under the hills to the village. | $qanat
+N 33 km | the length of the qanat of Gonabad in Iran. It has more than 400 shafts and has been running for well over 2,000 years.
+T Still in use | Tens of thousands still give water in Iran. The water stays cool and hardly any of it evaporates.
+T And ice in summer | Some fed a yakhchal, a clay dome that kept winter ice into the heat of July.
+T The danger | Deep electric pumps pull the water down, and the old tunnels run dry. In a few decades we can switch off what worked for 2,000 years.
+Q Which old idea should we bring back?
+cap: No engine, no electricity, no moving parts. A tunnel that slopes just enough, dug by hand in the dark.\n\nThe idea spread from Persia to Morocco, Spain and China.\n\nWhich old idea do you think we should bring back?
+src: UNESCO, The Persian Qanat 2016; Manuel, Lightfoot and Fattahi 2018
+tags: #worldwaterday #qanat #iran #ancientengineering #history
+== 2027-03-23 kalambo
+C Someone joined two logs together 476,000 years ago | Kalambo Falls, Zambia | $kalambo
+T It was not a branch that fell | A notch had been cut into the upper log so that it sat firmly on the lower one. The marks of the tools are still there.
+T Long before anyone expected it | Researchers date the earliest known fossils of our own species to about 300,000 years. These toolmakers worked long before that.
+T What was it? | A platform, a walkway, the floor of something by the water. You do not do this for one night.
+T Why we never knew | Wood rots. Here it stayed wet for nearly half a million years.
+Q How much else was built from wood, and is gone?
+cap: Two logs, one notch, 476,000 years.\n\nThe people of that time are usually drawn walking about with a stone in one hand. Somebody at Kalambo Falls looked at a piece of wood and saw a joint.\n\nWe call it the Stone Age because stone is what is left. How much do you think we are missing?
+src: Barham et al. 2023, Nature
+tags: #kalambofalls #zambia #archaeology #prehistory #history
+== 2027-03-24 crystal-skulls
+C Museums showed these skulls for a century. Then somebody used a microscope. | $crystal
+T The story | Aztec or Maya, thousands of years old, full of power. The British Museum has one. So does the Smithsonian. | $crystal
+T The dealer | Eugène Boban, a Frenchman who sold antiquities in the 1800s, had a hand in several of them.
+T The marks | Under the microscope you see the traces of a turning metal wheel. Ancient Mexico did not have such wheels.
+T The dust | One skull had grains of an abrasive that was first made in the 1890s.
+T The best part | The museums did the test themselves and published it. That is how it should work.
+Q Which famous object would you like to see tested next?
+cap: For over a hundred years they were shown as ancient treasure. The tests say: 19th or 20th century, modern tools, stone probably from Brazil or Madagascar.\n\nWe love a mystery. We love it more when somebody checks.\n\nWhich famous object would you like to see tested next?
+src: Sax, Walsh et al. 2008, Journal of Archaeological Science
+tags: #crystalskull #aztec #hoax #museum #history
+== 2027-03-25 teotihuacan
+C 100,000 people lived here. We do not know what they called it. | Teotihuacan, Mexico | $teotihuacan
+T The Aztecs found it empty | When they came, it had been in ruins for some 600 years. They called it the place where the gods were made. | $teotihuacan
+T The tunnel | In 2003 heavy rain opened a hole in front of one pyramid. Beneath it ran a tunnel 103 metres long, closed for some 1,800 years.
+L Inside | More than 50,000 objects; Rubber balls and jaguar bones; Small lakes of liquid mercury; Walls dusted with sparkling mineral, like a night sky
+T No kings | So far nobody has found a ruler's portrait or tomb. Most people lived in solid stone houses with painted walls. Was it a city without a king?
+Q What do you think the silver lakes were for?
+cap: One of the largest cities in the world in its time, and we do not know its name, its language or who ruled it.\n\nUnder one of its pyramids robots found small pools of mercury in a tunnel that glittered like the stars.\n\nWhat do you think that was for?
+src: Gómez Chávez, INAH; Cowgill 2015; Millon 1973
+tags: #teotihuacan #mexico #archaeology #mystery #ancienthistory
+== 2027-03-26 first-strike
+C "We are hungry." The first strike we know of. | Deir el-Medina, Egypt, about 1157 BCE | $strike
+T The best craftsmen in the country | They cut and painted the tombs in the Valley of the Kings. They were paid in grain. | $strike
+T The grain did not come | It was 18 days late, then later still. One morning they put down their tools, walked past the guard posts and sat down behind a temple.
+T What they said | We came here because of hunger and thirst. We have no clothes, no oil, no fish, no vegetables. Write to Pharaoh about it.
+T Who wrote it down | A scribe called Amennakht kept notes, day by day. The papyrus is in Turin now.
+T It worked | They got their grain. Then they had to do it again.
+Q Have you ever walked out of a job?
+cap: They were painting eternal life on the walls for a pharaoh, and there was no bread at home.\n\nSo they sat down. About 3,180 years ago. The officials tried promises first, then cakes, then paid.\n\nHave you ever walked out of a job? What was the last straw?
+src: Turin Strike Papyrus; Edgerton 1951, Journal of Near Eastern Studies
+tags: #ancientegypt #firststrike #workers #history #archaeology
+== 2027-03-27 bosumtwi
+C Where on Earth is this? | Clue: the lake is so round because it was made in seconds | @bosumtwi
+T Clue 2 | It is about 8 km across. People fish on it from flat wooden boards, without boats. By tradition, metal must not touch the water.
+T The answer: Lake Bosumtwi, Ghana | A meteorite hit here a little over a million years ago. Rain filled the hole. | @bosumtwi
+T Glass rain | Drops of melted rock flew as far as Côte d'Ivoire and into the Atlantic. That glass gave the crater away.
+T A sacred lake | For the Asante it is a place where souls say goodbye. The scientists and the villages agree on one thing: this is no ordinary lake.
+Q Is there a place near you that people treat with special respect?
+cap: A nearly perfect circle in the forest of Ghana. A piece of rock from space made it, a little over a million years ago.\n\nThe Asante held it sacred long before anyone knew about meteorites.\n\nIs there a place near you that people treat with special respect? What is its story?
+src: Koeberl et al. 1997; Jourdan et al. 2009; UNESCO Biosphere Reserve
+tags: #ghana #bosumtwi #meteorite #satellite #earthfromspace
+== 2027-03-28 rapa-nui
+C They said the statues walked. Nobody listened. | Rapa Nui, Easter Island | $moai
+T Alone in the ocean | The nearest people live about 2,000 km away. Even so, somebody found this triangle of rock in the Pacific. | @rapanui
+T Nearly 1,000 statues | Cut from one volcano and taken to every part of the coast. The largest one that was put up weighed around 80 tonnes. | $moai
+T How did they get there? | The islanders always said: they walked. Visitors smiled and drew sledges made of logs.
+T Then somebody tried it | In 2012, 18 people with three ropes made a copy of more than 4 tonnes rock from side to side. It walked 100 metres in about 40 minutes.
+T And the collapse? | The old tale says they ruined their island. New studies of soil and DNA find no crash before the Europeans came with disease and slave ships.
+Q What else have we been told that we did not listen to?
+cap: Ask how the statues moved and the answer has been the same for 300 years: they walked.\n\nIn 2012 a team tied three ropes to a copy. It walked.\n\nWhat else have local people been telling us all along?
+src: Lipo, Hunt and Haoa 2013; Lipo and Hunt 2025; Moreno-Mayar et al. 2024, Nature
+tags: #rapanui #easterisland #moai #oralhistory #archaeology
+== 2027-03-29 terracotta-army
+C On this day in 1974 farmers dug a well and hit an army | Lintong, near Xi'an, China | $terracotta
+T Yang Zhifa and his neighbours needed water | About four metres down the spade hit clay. They thought it was an old jar. It had a face. | $terracotta
+N 8,000 | soldiers, by estimate, with horses, chariots and more than 40,000 real bronze weapons. Most are still in the ground.
+T They were bright | Pink faces, purple trousers, green sleeves. In dry air the paint can curl off within minutes. That is one reason why the rest stay buried.
+T The tomb itself is closed | A historian wrote of rivers of mercury and crossbows that shoot by themselves. In the soil above it, mercury is far above normal.
+Q Open the tomb now, or wait until we can do it better?
+cap: 29 March 1974. A few farmers in a dry spring dig a well, and the ground looks back at them.\n\nThe army is world famous. The tomb it guards has never been opened. Measurements in the soil show a lot of mercury, just as an ancient historian said.\n\nWould you open it now, or wait?
+src: Portal 2007; Martinón-Torres et al. 2019, Scientific Reports; Zhao et al. 2020
+tags: #terracottaarmy #china #onthisday #archaeology #history
+== 2027-03-30 oklo
+C This nuclear reactor ran two billion years ago. Nobody built it. | Oklo, Gabon | $oklo
+T 1972 | A French laboratory weighs uranium from Gabon. Something is missing: 0.717 percent instead of 0.720. It does not sound like much. It set off an alarm.
+T The missing part had been burned | The ore held the same leftovers as a used fuel rod.
+T How nature did it | There was more of the right uranium then. Ground water slowed the neutrons. When it got hot, the water boiled away and the reactor stopped. Then it started again.
+N 30 minutes on | about two and a half hours off, for hundreds of thousands of years.
+T A gift for us | Most of the waste hardly moved. Engineers study Oklo to learn how to store ours.
+Q If you had found this, what would your first thought have been?
+cap: At least 16 natural reactors switched themselves on in what is now Gabon, some two billion years ago, and ran for ages with no operator.\n\nIt was solved because somebody did not ignore a difference of three thousandths of a percent.\n\nIf you had seen that number, what would your first thought have been?
+src: Meshik 2005, Scientific American; Gauthier-Lafaye et al. 1996
+tags: #oklo #gabon #nuclear #geology #science
+== 2027-03-31 alexandria
+C The Library of Alexandria did not burn down in one night | What happened is worse | $papyrus
+T 145 BCE: the first blow | A king threw the scholars out. The head librarian died in exile.
+T 48 BCE: a fire | Caesar's war burned books by the harbour. Yet years later Strabo was still working in Alexandria.
+T Then, slowly | Less money, fewer copies. In the 270s fighting destroyed the palace quarter where it had stood.
+T Papyrus dies by itself | A scroll has to be copied every few generations. When nobody pays for copying, a library burns without a flame. | $papyrus
+T And the caliph's order? | The tale that Umar had the books burned first appears about 500 years later. Historians have long rejected it.
+Q What are we losing right now because nobody is making a copy?
+cap: One great fire makes a better film. The truth is a budget cut that went on for centuries.\n\nNobody knows how many scrolls there were. We do know that most of what the ancient world wrote is gone, and most of it went quietly.\n\nWhat are we losing right now because nobody is making a copy?
+src: El-Abbadi 1990; Bagnall 2002; Strabo; Lewis 2008
+tags: #libraryofalexandria #books #ancienthistory #history #lostknowledge

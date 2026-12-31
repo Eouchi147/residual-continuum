@@ -1,5 +1,7 @@
 # OPEN · Residual Continuum
 
+- **Photo posts, first check (D73).** The first goes out on 1 Jan 2027 at 13:00 UTC. Next: see that it is public on Instagram, Facebook and TikTok. Then on 15 Jan compare comments, shares, saves and follows per post with the films, by kind of post, and write more of what works. Whose move: Claude.
+- **Photo posts run out on 30 April 2027.** Next: by 15 April write May to August in tools/posts/, draw them, and put a new "base" in studio/posts.json. Whose move: Claude.
 - **Films about moving facts (D67).** Before each of these posts, look for news: Kryptos, the Somerton man, Earhart, Cleopatra's tomb, the Indus script prize, Hawara, Homo naledi, Franklin. All were checked on 27 Dec 2026. Whose move: Claude.
 - **Check the reach changes (D50) two weeks after posting restarts.** Compare the catch-up posts on Instagram with new films, and look at the profile's covers. Whose move: Claude.
 - **Hide the old videos that say Israel.** The seven corrected films post under new ids (D21). The old copies stay on YouTube until their new versions are out there. Next: once posting works again and the new ones are public, the owner hides the old ones in YouTube Studio. Then check that the Atlantis film on the Watch page plays the new video. Whose move: the owner; Claude sends the list.

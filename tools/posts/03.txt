@@ -1,0 +1,144 @@
+== 2027-02-01 diquis-spheres
+C Who needs a perfect stone ball that weighs 15 tonnes? | The stone spheres of Costa Rica | $spheres
+N 300 | and more are known, from the size of an orange to more than 2.5 metres across. Most are very hard rock.
+T Found in 1930s banana fields | Workers clearing the jungle rolled them aside. Some were blown up with dynamite, because of a rumour of gold inside. There was none. | $spheres
+T The makers | Chiefdoms of the Diquís Delta, mostly after 1000 CE. They worked with fire, stone hammers and sand. No drawing of the method is left.
+T What for? | Some stood in lines beside the houses of leaders. Almost all have been moved, so the pattern they made is lost.
+Q What do you think the lines pointed to?
+cap: More than 300 stone balls, some nearly perfect, some heavier than two elephants. When the jungle was cleared, they were rolled away to decorate gardens.\n\nWith them went the one clue that mattered: where each one stood.\n\nWhat do you think they were for?
+src: UNESCO 2014; Hoopes 2010; Lothrop 1963
+tags: #costarica #stonespheres #archaeology #mystery #ancienthistory
+== 2027-02-02 green-sahara
+C Herds of cattle, painted on rock in the middle of the Sahara | Tassili n'Ajjer, Algeria. There used to be grass. | $sahara
+T It was green | From about 11,000 to 5,500 years ago the Sahara had lakes, rivers, grass, hippos and elephants. | $sahara
+T People lived on the shores | At Gobero in Niger lies a cemetery beside a vanished lake: about 200 graves, with bones of crocodiles, fish and hippos close by.
+T Then the rain moved | A small shift in the way Earth leans changed the monsoon. Within a few thousand years, sometimes much faster, the lakes were gone.
+T Where did they go? | Many moved to the last water left: the valley of the Nile. Soon after, that valley was full of villages.
+N 20,000 years | or so between one green Sahara and the next. It has happened many times.
+Q What do you think is still under the sand?
+cap: The biggest hot desert on Earth was a land of lakes while people were already making pottery and painting cattle on rocks.\n\nMost of it has never been dug.\n\nIf you could look under one part of the Sahara, where would you start?
+src: deMenocal et al. 2000; Tierney et al. 2017; Sereno et al. 2008; Kuper and Kröpelin 2006
+tags: #greensahara #sahara #africa #archaeology #climatehistory
+== 2027-02-03 neanderthals
+C Everything we said about Neanderthals was unfair | Stooped, stupid, silent | $neanderthal
+T Where the picture came from | In 1911 to 1913 Marcellin Boule described one skeleton from La Chapelle-aux-Saints as a bent, dull brute. The man had bad arthritis. He was old and sick. | $neanderthal
+T He was looked after | He had lost most of his teeth and could hardly have managed alone. Somebody helped him to eat.
+L What we have found since | Glue made from birch bark; Deep-cave rings built from broken stalagmites, about 176,000 years old; String twisted from bark fibre; Eagle claws that look like jewellery
+T Did they paint? | In 2018 dates from three Spanish caves pointed to paintings more than 64,000 years old. Other experts dispute the dates. The question is open.
+Q Who else have we misjudged from one bad description?
+cap: One sick old man, described badly in 1913, gave Neanderthals their name as fools for the rest of the century.\n\nGlue, string, rings built deep inside a cave. The more carefully we look, the cleverer they get.\n\nWho else in history have we misjudged from one bad description?
+src: Boule 1911 to 1913; Trinkaus 1985; Jaubert et al. 2016, Nature; Hardy et al. 2020; Hoffmann et al. 2018
+tags: #neanderthal #prehistory #archaeology #science #history
+== 2027-02-04 nazca
+C You can only see it properly from the sky. They had no way up. | The hummingbird of Nazca, Peru, 93 metres long | $nazca
+N 303 | new figures were found in 2022 and 2023 with aircraft and artificial intelligence. It took nearly a century to find the 430 before that. | $nazca
+V Made for the people walking | Many small figures sit beside old footpaths. The lines are paths too: you walk the shape, perhaps in a ceremony for water. | Made for the sky | The biggest animals make little sense from the ground. Perhaps they were meant for eyes above, not for people at all.
+T How | Lift the dark stones and pale ground shows. With ropes and stakes, a small group can lay out a huge figure in days. That has been tested.
+Q Who was meant to see them?
+cap: How they did it is the easy part: move the dark stones, follow a rope. Volunteers have copied a giant figure in days.\n\nWhy they did it is another matter. And nobody expected artificial intelligence to find 303 more of them.\n\nWho do you think was meant to see them?
+src: Sakai et al. 2024, PNAS; UNESCO; Nickell 1983
+tags: #nazcalines #peru #mystery #archaeology #ancienthistory
+== 2027-02-05 xin-zhui
+C She died 2,100 years ago. Her skin was still soft. | Xin Zhui, Lady Dai, China | $xinzhui
+T How they found her | In the early 1970s workers digging an air raid shelter near Changsha hit a tomb. It was sealed with thick charcoal and white clay.
+T Doctors could examine her like a new patient | Her joints still bent. There was still blood in her veins. They could tell her blood type.
+N 138 | melon seeds in her stomach and gut. She ate the fruit shortly before she died, so it was summer.
+T A modern illness | She was about 50, overweight, with blocked arteries and gallstones. The likely cause of death was her heart. | $xinzhui
+T The liquid | She lay in a clear fluid nobody has fully explained. No other body has been kept quite like this.
+Q If doctors examined you in 2,000 years, what would they learn about your life?
+cap: A noblewoman of the Han dynasty eats melon, falls ill and dies. More than 2,100 years later doctors find the seeds.\n\nThe tomb was packed with silk, lacquer, books and recipes, enough for a very comfortable afterlife. Her heart did not get the message.\n\nWhat would they learn about your life?
+src: Hunan Museum; Mawangdui excavation reports
+tags: #ladydai #china #mummy #archaeology #history
+== 2027-02-06 ring-eclipse
+C Today the Sun becomes a ring | 6 February 2027 | $annular
+T Where | The path runs over Chile, Argentina and Uruguay, crosses the Atlantic, and ends over West Africa, from Côte d'Ivoire to Nigeria. A partial eclipse can be seen far on either side.
+N 7 min 51 s | at the longest point, out over the ocean. For a ring eclipse that is very long.
+T Why a ring? | The Moon is near its farthest point, so it looks a little too small to cover the Sun. A thin circle of fire stays. | $annular
+T People saw this coming long ago | Babylonian sky watchers found that eclipses come back after 18 years, 11 days and 8 hours. The bronze machine from Antikythera had a dial for it.
+T Never look straight at it | Not even during the ring. Use real eclipse glasses, or let the light fall through a small hole onto paper.
+Q Where are you watching from?
+cap: Today the Moon slides in front of the Sun and is a little too small to hide it. What is left is a ring.\n\nIt is visible from southern South America and, near sunset, from West Africa. Please use proper eclipse glasses.\n\nThe big one comes on 2 August. Where are you watching from today?
+src: NASA eclipse tables (Espenak); Freeth et al. 2008, Nature
+tags: #solareclipse #ringoffire #astronomy #eclipse2027 #antikythera
+== 2027-02-07 crescent
+C For most of history, a month began when somebody saw this | The new crescent moon | $crescent
+T Tonight, millions of people look up | Ramadan is expected to begin around now. In many countries it starts only when trusted eyes have seen the thin new Moon after sunset.
+T It is harder than it sounds | The crescent is paler than you think, low in the west, and gone within the hour. Clouds, dust or a hill are enough to hide it.
+T It gave us good astronomy | Scholars of the Islamic world worked out tables that say where and when the crescent can be seen. Al-Battani and al-Biruni both wrote about the problem.
+T Much older still | A notched bone and scratched stones tens of thousands of years old may be counts of the Moon. That reading is debated.
+Q When did you last go outside just to look for the Moon?
+cap: Ramadan Mubarak to everyone who is about to begin.\n\nBefore clocks and phones, a month started when somebody saw a thin line of light in the west and told the others. Many people still do it that way.\n\nWill you look for it where you are? Tell us what you see.
+src: King 1993, Astronomy in the Service of Islam; al-Biruni, Chronology
+tags: #ramadan #crescentmoon #moon #astronomy #history
+== 2027-02-08 astrolabe
+C What is this? | It fits in your hand. A thousand years ago it did the work of a dozen gadgets. | $astrolabe
+T An astrolabe | It is a map of the sky, pressed flat, with parts that turn. Greek thinkers had the idea. Makers in the Islamic world turned it into a masterpiece. | $astrolabe
+L What one could tell you | The time, by day or by night; The hour of sunrise; The direction of prayer; The height of a tower; Which stars are up right now
+T Who made them | In the 10th century al-Ijliyya, a woman in Aleppo, made astrolabes for the ruler Sayf al-Dawla. That is nearly all we know about her.
+T About a thousand uses | is what one 10th century writer, al-Sufi, is said to have counted.
+Q Which app on your phone would you swap for this?
+cap: Clock, compass, star map, measuring tool. No battery.\n\nThe astrolabe was the smartphone of the Middle Ages, and the finest ones were made in cities such as Baghdad, Isfahan and Toledo.\n\nWhich app on your phone would you swap for it?
+src: King 2005, In Synchrony with the Heavens; Ibn al-Nadim, al-Fihrist
+tags: #astrolabe #goldenage #islamichistory #astronomy #ancienttechnology
+== 2027-02-09 house-of-wisdom
+C How a book survives 1,500 years: it moves house | From Athens to Baghdad to your maths class | $baghdad
+T 1. Alexandria | Greek thinkers write on geometry, medicine and the stars. Papyrus rots, so a book lives only if somebody copies it.
+T 2. Edessa and Gundeshapur | Syriac Christian scholars keep the texts and translate them.
+T 3. Baghdad | From the 8th century, patrons pay well for books in Greek, Persian and Sanskrit. Hunayn ibn Ishaq and his circle put Galen into Arabic. Paper makes it affordable. | $baghdad
+T They did not only copy | Al-Khwarizmi wrote the book that gave algebra its name. Our word algorithm comes from his.
+T 4. Toledo | In the 12th century translators turn the Arabic into Latin. Then the first universities fill with it.
+Q Which book would you carry out of a burning library?
+cap: Every link in this chain could have broken. Somebody in Alexandria, Edessa, Baghdad or Toledo decided that a book was worth months of work.\n\nThat is how ideas survive a collapse. Not by being true, but by being copied.\n\nWhich one book would you carry out of a burning library?
+src: Gutas 1998, Greek Thought, Arabic Culture; Al-Khalili 2010
+tags: #houseofwisdom #goldenage #baghdad #books #history
+== 2027-02-10 dark-ages
+C "The Dark Ages": a thousand years when nothing happened | Dark for whom? | $jazari
+T The name was an insult | Petrarch, a poet of the 14th century, thought the centuries after Rome were darkness. The label stuck, mostly for a corner of Europe.
+L Meanwhile, elsewhere | Baghdad: algebra and hospitals; China: printing, the compass and gunpowder; The Maya: tables that follow Venus for centuries; Ghana and Mali: cities of trade and learning; Córdoba: running water and great libraries
+T Even in Europe | Eyeglasses, mechanical clocks, windmills and cathedrals all come from the Middle Ages.
+T It did get dark once | In 536 a volcano dimmed the Sun for more than a year. That was real darkness, and people lived through it.
+Q Which "dark age" were you taught about in school?
+cap: One poet disliked the centuries before him, called them dark, and we have been repeating it for 600 years.\n\nWhile parts of Europe struggled, others were measuring the Earth, printing books and naming the stars.\n\nWhat were you taught about the Middle Ages, and where did you go to school?
+src: Mommsen 1942, Speculum; Sigl et al. 2015, Nature
+tags: #darkages #medievalhistory #goldenage #history #mythbusting
+== 2027-02-11 women-of-science
+C They did the work. Then they nearly vanished. | Women of early science
+T Merit-Ptah? | You may have read of "the first woman doctor". She was probably invented by a mix-up in the 1930s. A real one was Peseshet, overseer of women physicians in Egypt.
+T Tapputi | Around 1200 BCE a tablet from Assyria names a woman who ran perfume making and distilled with a still. She may be the first chemist we can name.
+T Hypatia | She taught mathematics and astronomy in Alexandria, and was killed by a mob in 415. None of her books survive under her name.
+T Al-Ijliyya | A 10th century maker of astrolabes in Aleppo. One line in one catalogue is all that kept her.
+T Trota | A healer of 12th century Salerno who wrote on women's medicine. Later editors made her a man.
+Q Whose name should be on this list?
+cap: A tablet, a line in a catalogue, a name changed by an editor. That is how close these women came to being forgotten completely.\n\nWe should be careful too: one famous "first woman doctor" was a modern mistake.\n\nWhose name should be on this list? From any century, and any country.
+src: Kwiecinski 2020; Ibn al-Nadim, al-Fihrist; Green 2001, The Trotula; Dzielska 1995
+tags: #womeninscience #history #hypatia #science #ancienthistory
+== 2027-02-12 al-biruni
+C He measured the size of the Earth from one mountain | About a thousand years ago | $biruni
+T The idea | Climb a mountain whose height you know. Measure how far the horizon drops below level. The bigger the Earth, the smaller the drop.
+T The place | A fort called Nandana, in today's Pakistan. Al-Biruni looked out over a flat plain and measured an angle of about half a degree.
+N About 1% | or 2% off the true size, by the usual reading. It depends on how long his unit, the cubit, really was.
+T And that is one page of his work | He wrote about the calendars of many peoples, the density of stones, the religions of India and the chance that Earth turns. | $biruni
+Q How far have you gone to find out whether something is true?
+cap: One man, one mountain, one angle. Around 1020 al-Biruni worked out how big the Earth is without leaving the hilltop.\n\nThe exact error is argued about, because nobody is sure how long his cubit was. The method is still beautiful.\n\nCould you do it, with a stick, a hill and a clear day?
+src: Al-Biruni, al-Qanun al-Masʿudi; Gómez 2014; Sparavigna 2014
+tags: #albiruni #goldenage #islamichistory #mathematics #science
+== 2027-02-13 kangaroo
+C Where on Earth is this? | Clue: when people landed here in 1802 it was empty. But stone tools lay on the ground. | @kangaroo
+T Clue 2 | The mainland is only about 14 km away. The people there called it the land of the dead.
+T The answer: Kangaroo Island, Australia | Until about 10,000 years ago you could walk there. Then the sea rose and cut it off. | @kangaroo
+T Somebody stayed | Campsites show people living there long after the water came. Then the signs stop, perhaps 2,000 to 4,000 years ago. Nobody knows what happened to them.
+T The story on the other side | The Ngarrindjeri tell how Ngurunderi made the sea rise as his wives walked across. That could be a memory of a real walk.
+Q Did they leave, or did the last one die here?
+cap: A big, green island, with stone tools and nobody home.\n\nPeople were cut off here when the sea rose, and lived on for thousands of years. Then they were gone. On the shore opposite, a story remembers the time you could still walk across.\n\nDid they leave, or did the last one die here?
+src: Lampert 1981; Nunn and Reid 2016, Australian Geographer; Berndt and Berndt 1993
+tags: #kangarooisland #australia #oralhistory #satellite #mystery
+== 2027-02-14 valdaro
+C They have been holding each other for 6,000 years | Valdaro, near Mantua, Italy | $valdaro
+T Found in 2007 | Two young people, buried face to face, arms and legs around each other. Neither was much older than 20.
+T Were they killed? | The bones show no sign of violence. A flint blade lay by the neck of one and others by the other's leg. They look like grave goods.
+T They were not separated | Archaeologists lifted the whole block of earth, so that they could stay as they were found. | $valdaro
+T What we do not know | Who they were to each other, how they died, and who laid them down so carefully.
+Q What do you think their story was?
+cap: We do not know their names, their language, or how they died. Somebody who did know laid them down like this, about 6,000 years ago.\n\nThe diggers could have taken the bones out one by one, as usual. They decided not to.\n\nWhat do you think their story was?
+src: Archaeological Superintendency of Lombardy, 2007; National Archaeological Museum of Mantua
+tags: #loversofvaldaro #archaeology #italy #history #neolithic

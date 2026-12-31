@@ -80,6 +80,14 @@ Every hour Vercel Cron calls `/api/studio?action=due`. At each posting hour (UTC
 
 **TikTok** goes through Zernio (`api/_zernio.js`), because TikTok keeps posts from an unaudited app private and does not audit tools that only serve their owner. To turn it on: (1) sign up at zernio.com and connect the TikTok account there; (2) make an API key in Zernio and put it in Vercel as `ZERNIO_API_KEY` (Production), then redeploy; (3) in the console, Networks, TikTok, press Connect; (4) open any film, and in its TikTok panel choose who can watch and what viewers may do, then press "Use these choices for scheduled TikTok posts". Nothing is posted before step 4. From then on each new film goes to TikTok too, and catching up sends it the older ones. To stop, switch TikTok off in the console. Posts carry TikTok's AI label, because the narrators are AI voices. If Zernio holds several TikTok accounts, name ours in `ZERNIO_TIKTOK`.
 
+### Photo posts
+One a day at 13:00 UTC, on Instagram, Facebook and TikTok, by the same hourly run (api/_posts.js). The words are in tools/posts/*.txt, the pictures are drawn from them, and studio/posts.json is the list the studio reads.
+
+- **The switch and the hour**: admin, Settings. **Hold one back**: admin, Today, Photo posts.
+- **When they go out**: only in Automatic mode, on their own date, within ten hours of the set time. A missed day is not caught up.
+- **A new batch**: write the posts in tools/posts/, put the photos in one folder as `<key>_0.jpg` with a credits.json, and run `FONTS=<unpacked @fontsource fonts> PICS=<photos> SATS=<satellite views> node tools/posts.mjs`. It refuses nothing by itself but lists every fault: long dashes, faith and pyramid rule, Israel for the land, too many tags, no question, a missing photo.
+- **Where the pictures live**: commit social/ on the branch, take the number of that commit, run the script again with `BASE=https://raw.githubusercontent.com/<owner>/<repo>/<commit>/social/`, then remove social/ in the next commit and squash the pull request. Older posts that have not gone out yet must be in the new batch too, because there is one base for all.
+
 ## What you set up once (Vercel → residual-continuum → Settings)
 
 | What | Where |

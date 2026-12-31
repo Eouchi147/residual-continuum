@@ -244,6 +244,10 @@ export async function runDue(opts = {}) {
   const now = new Date(), date = today(now), hour = now.getUTCHours();
   /* one line an hour in Vercel's logs: enough to see why nothing went out */
   console.log("studio: " + JSON.stringify({ mode: d.mode, slots: d.slots, start: d.start, on: NETS.filter(n => d.nets[n] !== false), access: out.access, recent: await recentState() }));
+  if (!d.start || date >= d.start) {
+    try { const P = await import("./_posts.js"); out.posts = await P.postsDue(d, date, hour, ctx); }
+    catch (e) { out.postsError = errText(e); await log("failed", { note: "picture posts: " + errText(e) }); }
+  }
   if (d.mode !== "off" && (!d.start || date >= d.start)) {
     /* the latest slot hour that has come, within the last three hours: a run
        that was missed catches up, a whole missed day does not flood */

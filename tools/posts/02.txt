@@ -1,0 +1,137 @@
+== 2027-01-18 dodecahedron
+C What is this for? Nobody knows. | Hollow bronze, twelve sides, every hole a different size. Roman. | $dodecahedron
+N 130 | or so have been found, from 4 to 11 cm across, across Rome's northern provinces. Not one in Italy.
+T No Roman ever mentions them | No drawing, no letter, no joke, no label. For an empire that wrote everything down, that is strange.
+L More than 50 ideas so far | A candle holder; A tool for measuring distance; A gauge for knitting gloves; A gauge for water pipes; A thing for fortune tellers; A test piece to show off a metalworker's skill
+T They mattered to someone | Several were found with coins or placed with the dead. One dug up in Norton Disney, England, in 2023 was in perfect condition, buried on purpose. | $dodecahedron
+Q So, what is it?
+cap: About 130 of these have turned up in Britain, France, Germany and the lands around. None in Italy. No ancient text says what they were for.\n\nThere are more than 50 theories. Archaeologists do not agree on one of them.\n\nYour turn: what is it? Wild answers are welcome, the experts have had theirs.
+src: Norton Disney History and Archaeology Group 2024; Gallo-Roman Museum, Tongeren
+tags: #romandodecahedron #ancientrome #mystery #archaeology #history
+== 2027-01-19 derinkuyu
+C In 1963 a man knocked down a wall at home and found a city | Derinkuyu, Türkiye | $derinkuyu
+N 85 metres deep | with up to 18 levels reported, and more than 50 air shafts.
+T Stone doors | Round stones rolled across the tunnels. They were made to be closed from the inside, one level at a time. | $derinkuyu
+T A whole town could wait it out | Stables, stores, kitchens, wells and chapels. Christian communities hid here from raids and made it much bigger.
+T Who started it? | Digging rock leaves no date. The oldest rooms could belong to the Phrygians, or to people before them. We simply do not know.
+Q How long could you live down there?
+cap: Behind an ordinary basement wall in Cappadocia there was a room. Behind the room, a passage. Then level after level, down to about 85 metres.\n\nPeople hid here for centuries. Who cut the first room is an open question.\n\nHow long could you live down there: a day, a month, a year?
+src: Nývlt et al. 2016; UNESCO World Heritage, Göreme and Cappadocia
+tags: #derinkuyu #cappadocia #undergroundcity #archaeology #history
+== 2027-01-20 roman-concrete
+C Our concrete cracks in 50 years. Theirs heals itself. | The Pantheon's dome in Rome, about 1,900 years old | $pantheon
+T The recipe | Volcanic ash, lime, lumps of rock, and sea water for harbours. Vitruvius wrote part of it down. We could read it and still not copy it.
+T The white lumps | For a long time the white specks in it were called bad mixing. In 2023 a team at MIT and Harvard showed they may be the secret.
+T It repairs itself | Water enters a crack, meets a lump of lime, and new crystals grow and close the gap. In the lab, cracks half a millimetre wide sealed.
+N 8% | of the world's carbon emissions come from making cement today. Concrete that lasts for centuries would matter.
+Q What else did we stop knowing how to do?
+cap: Modern concrete is stronger on day one. Roman concrete is still standing on day 700,000.\n\nPart of the reason may be small white lumps of lime that people used to call sloppy work. When a crack opens, they help close it.\n\nWhat else did we stop knowing how to do?
+src: Seymour et al. 2023, Science Advances; Jackson et al. 2017; Lehne and Preston 2018
+tags: #romanconcrete #ancientrome #engineering #history #pantheon
+== 2027-01-21 sacsayhuaman
+C No mortar. No two stones alike. Not even a blade fits between them. | Sacsayhuamán, above Cusco, Peru | $sacsay
+N 120 tonnes | at least, for the largest stone. Some estimates go to 200.
+V The Inca built it | The Spanish asked, and people told them. In 1553 Cieza de León wrote of 20,000 workers taking turns, with ropes, ramps and years of patience. | The Inca found it | Some people see two styles: giant perfect blocks below, smaller rough ones above, and wonder if the Inca built on something older.
+T What the stones show | Hammer marks, half finished blocks in quarries, and drag marks on Inca sites nearby. Experiments show stone hammers can shape such joints, slowly. | $sacsay
+T What is still open | Nobody has shown, at full size, how stones of 100 tonnes were lifted, tested and fitted again and again until they locked.
+Q How would you fit a 100 tonne stone to its neighbour?
+cap: The walls of Sacsayhuamán have come through centuries of earthquakes in one of the shakiest places on Earth. The joints lock like a jigsaw.\n\nThe evidence points to the Inca. How they did the fitting is still argued about.\n\nHow would you do it, with rope, stone tools and 20,000 people?
+src: Cieza de León 1553; Protzen 1986, Scientific American; Bauer 2004
+tags: #sacsayhuaman #inca #peru #megaliths #ancientengineering
+== 2027-01-22 claudia-severa
+C A birthday invitation, 1,900 years old | Written by a woman on a cold Roman frontier | $severa
+T Vindolanda, northern Britain, about 100 CE | Claudia Severa is married to one Roman commander. Her friend Sulpicia Lepidina is married to another, some distance away.
+T A scribe wrote most of it | Please come on 11 September for my birthday. You will make the day more enjoyable for me.
+T Then she took the pen | At the bottom she added a goodbye in her own, less tidy hand, calling Lepidina her dearest soul. | $severa
+T The oldest of its kind | It is the earliest Latin handwriting by a woman that we know of. It is not a law or a prayer. It is a friend, asking a friend to come.
+Q Which message of yours would you want somebody to find in 2,000 years?
+cap: The oldest known Latin handwriting by a woman is not a speech. It is the end of a birthday invitation, written on a sliver of wood as thin as a postcard.\n\nIt was thrown on a rubbish heap in wet ground, and that saved it.\n\nWe do not know if Lepidina made it to the party. Which message of yours would you want somebody to find in 2,000 years?
+src: Vindolanda Tablets 291, British Museum; Bowman and Thomas 1994
+tags: #vindolanda #ancientrome #womeninhistory #history #letters
+== 2027-01-23 santorini
+C Where on Earth is this? | Clue: the ring used to be one round island | @santorini
+T Clue 2 | More than 3,500 years ago the middle blew out, and the sea came in.
+T The answer: Santorini, Greece | The ancient name is Thera. The white dots on the edge of the cliff are villages. The dark islands in the middle are new lava. | @santorini
+T A town under the ash | At Akrotiri, houses stand two and three floors high, with wall paintings and drains. No bodies and very little gold. It seems the people had time to leave.
+T When? | Tree rings and radiocarbon say around 1600 BCE. Older Egyptian dates say about 100 years later. Experts are still arguing over a single century.
+Q Would you live on the edge of that cliff?
+cap: A Bronze Age volcano opened this island like an eggshell. Under the ash lies Akrotiri, a town with paintings, running drains and no bodies.\n\nSo the people got a warning, and they listened. Where they went, nobody knows.\n\nAbout 15,000 people live there now. Would you?
+src: Friedrich et al. 2006, Science; Pearson et al. 2018; Akrotiri excavations
+tags: #santorini #volcano #akrotiri #satellite #ancienthistory
+== 2027-01-24 shigir
+C On this day in 1890, gold miners pulled a giant out of a bog | The Shigir Idol, Urals | $shigir
+T Ten pieces of wood | They lay about four metres down in the peat. Put together, they made a figure more than five metres tall, covered in faces and zigzags. | $shigir
+T For a century, nobody took the age seriously | In 1997 it was dated to about 9,500 years. Many said hunters could not have made it.
+N 11,600 years | the age found when the clean inner wood was tested, published in 2018. It is the oldest known large wooden sculpture on Earth.
+T Think about what is missing | Wood rots. This one fell into the one place that keeps it. How many others stood in forests, and left nothing at all?
+Q What do you think the faces say?
+cap: 24 January 1890: miners in the Urals find carved wood four metres down in a peat bog. It turned out to be about as old as Göbekli Tepe.\n\nStone survives, so we call it the Stone Age. This figure hints at a whole world of wood that rotted away.\n\nThere are several faces on it. What do you think they are saying?
+src: Zhilin et al. 2018, Antiquity; Sverdlovsk Regional Museum
+tags: #shigiridol #archaeology #onthisday #prehistory #mystery
+== 2027-01-25 plain-of-jars
+C What were these for? | More than 2,100 giant stone jars on the hills of Laos | $jars
+T Some are three metres tall | They stand alone or in crowds of up to 400, at more than 120 places. Many had been cut far from where they stand.
+L What people have said | A giant king brewed drinks in them to toast a victory; They caught rain for travellers on a trade road; They held the dead until only the bones were left
+T What the diggers found | Burnt bones, teeth, glass beads and iron around the jars. In the 1930s Madeleine Colani said: this is a cemetery.
+T Why so few digs? | Laos is the most heavily bombed country in history per person. Many jar fields still have to be cleared of bombs before anyone can dig. | $jars
+Q Burial jars, or did burials come later to something older?
+cap: Thousands of giant stone jars stand on hills in Laos. The local story says a giant king filled them. Archaeologists found bones and beads beside many of them.\n\nHere is the catch: graves around a jar can be younger than the jar.\n\nWhat do you think they were made for?
+src: Shewan et al. 2021, PLOS ONE; Colani 1935; UNESCO 2019
+tags: #plainofjars #laos #megaliths #archaeology #mystery
+== 2027-01-26 cascadia
+C On this night in 1700, the sea came for the coast. Nobody wrote it down. | At least, nobody in America did
+T The people remembered | Nations along the Pacific coast, from Vancouver Island to California, tell of a night when the ground shook and the water took whole villages.
+T The trees remembered | Dead cedars still stand in salt water in Washington State. The land dropped under them, all at once. Their last ring grew in 1699.
+T Japan wrote it down | Waves came ashore there with no earthquake before them. Officials noted the damage and the hour, and could not explain it.
+T Put together | In 1996 scientists worked back from Japan's records: about 9 in the evening, 26 January 1700, magnitude about 9.
+Q Which old story from your home could be a real memory?
+cap: 26 January 1700, about 9 in the evening. One of the strongest earthquakes we know of hit the Pacific coast of North America.\n\nWe know the hour because of three witnesses: the stories of the Native nations, the rings of drowned trees, and tax officials in Japan.\n\nFor a long time only the last one was called evidence. Which old story from your home could be a real memory?
+src: Satake et al. 1996, Nature; Atwater et al. 2005, USGS; Ludwin et al. 2005
+tags: #cascadia #onthisday #earthquake #oralhistory #history
+== 2027-01-27 troy
+C "Troy is only a story" | Until people started digging | $troy
+T Homer's city | For centuries many scholars treated the Trojan War as pure myth. A city like that, they said, was a poet's invention.
+T The amateur and the hill | Frank Calvert, who owned part of the hill of Hisarlik, was sure it was Troy. Heinrich Schliemann dug there from 1870, took the credit, and cut straight through the layers he was looking for. | $troy
+N 9 cities | at least, one on top of the other. One of them ended in fire around 1180 BCE, with arrowheads in the ruins.
+T A name in the archives | Hittite tablets speak of a kingdom in the same region called Wilusa, and a king called Alaksandu. In early Greek, Troy's other name was Wilios.
+Q Which other myth should somebody go and dig for?
+cap: A poem kept a city alive for about 3,000 years, while experts said it had never been there.\n\nThe horse, the gods and Helen are another matter. But there was a strong city, in the right place, and it burned.\n\nWhich other myth should somebody go and dig for?
+src: Blegen et al. 1950 to 1958; Korfmann; Latacz 2004
+tags: #troy #homer #archaeology #mythology #ancienthistory
+== 2027-01-28 delphi
+C Kings asked her before they went to war | The oracle of Delphi: breath of the earth, or good theatre? | $delphi
+T For a thousand years | A woman called the Pythia sat in a small room under Apollo's temple and answered questions.
+T What the ancients said | A sweet smelling breath came out of the ground. Plutarch, who worked there as a priest, said it had grown weaker by his day.
+V There was a gas | Two faults cross near the temple. In 2001 researchers reported traces of ethylene, a sweet smelling gas that can cloud the mind. | There was no gas | Others say the amounts are far too small, and that the crack in the floor was never found. Ritual and expectation are enough.
+T Either way | The answers were famous for fitting whatever happened next.
+Q If you could ask one question, would you want the true answer?
+cap: Croesus asked if he should attack Persia. He was told a great empire would fall. It did. It was his.\n\nWas the priestess breathing something from the rock, or was she simply very good at her job? The two camps have been arguing since 2001.\n\nWhich side sounds right to you?
+src: Plutarch, De defectu oraculorum; de Boer, Hale and Chanton 2001, Geology; Foster and Lehoux 2007
+tags: #delphi #ancientgreece #oracle #mystery #history
+== 2027-01-29 kushim
+C The first person in history whose name we can read was not a king | He was probably an accountant | $kushim
+T Uruk, about 3000 BCE | Somebody signs for barley. A lot of barley: about 135,000 litres over 37 months.
+T The signature | Two signs that may be read "Ku" and "Shim". It appears on more than a dozen tablets. It may be a name, or the title of an office. | $kushim
+T Not a hero | Our first known signature is not under a poem, a law or a victory. It is under a receipt.
+T Why it matters | Writing seems to have begun here because somebody had to keep count. Stories came centuries later.
+Q What small thing with your name on it might outlive you?
+cap: Kings had monuments. Kushim had paperwork, and it lasted longer.\n\nAbout 5,000 years ago somebody in Uruk signed for barley, and the clay survived. It may be the oldest personal name we can read.\n\nWhat small thing with your name on it might outlive you?
+src: Nissen, Damerow and Englund 1993, Archaic Bookkeeping
+tags: #kushim #mesopotamia #firstwriting #history #archaeology
+== 2027-01-30 carolina-bays
+C Where on Earth is this? And what made the ovals? | Clue: there are about 500,000 of them, and they point the same way | @bays
+T Clue 2 | They run along the Atlantic side of the United States, from New Jersey to Florida. On the ground you could stand in one and never know.
+T The answer: the Carolina Bays | Shallow ovals with sandy rims, some a few steps wide, some several kilometres. Nobody noticed the pattern until aircraft took pictures in the 1930s. | @bays
+V Something from the sky | In 1933 two scientists asked if a swarm of meteorites had made them. Later others suggested chunks of ice thrown out by an impact in the north. | Wind and water | The sand rims have many different ages, over tens of thousands of years. Steady wind over shallow ponds can shape ovals that line up.
+Q Wind and water, or something from the sky?
+cap: Half a million ovals, lined up like a school of fish, and almost nobody who lives among them knows.\n\nThe different ages speak for wind and water. The perfect shapes keep the other idea alive.\n\nWhich one do you find easier to believe?
+src: Prouty 1952; Sharitz 2003; Melton and Schriever 1933
+tags: #carolinabays #geology #satellite #mystery #earthfromspace
+== 2027-01-31 ten-thousand-years
+C Everyone is gone. Ten thousand years pass. What is left of us? | Be honest
+L Gone | Phones; Books; Films and photographs; Most steel; Almost all wood and cloth
+L Still there | Ceramics, toilets included; Cut stone; Glass; Gold; Our quarries, tunnels and mines
+T Now turn it round | If a people as clever as us lived 12,000 years ago, and built in wood, cloth and rope, what would we expect to find?
+Q What would they get completely wrong about us?
+cap: In ten thousand years nobody will find your photos. They might find your toilet, and wonder what kind of ceremony it was for.\n\nThat is worth remembering when we look at the past. We only see what does not rot.\n\nWhat would the archaeologists of the future get completely wrong about us?
+tags: #history #archaeology #future #ancientcivilizations #thoughtexperiment

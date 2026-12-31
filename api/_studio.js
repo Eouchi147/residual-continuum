@@ -156,15 +156,17 @@ export const DEFAULT_DIALS = {
   /* catching up (api/_reach.js): at these UTC hours one film that already went
      out somewhere goes to the networks that missed it, the most watched first */
   catchup: { on: true, hours: [1, 17] },
+  /* the picture posts (api/_posts.js): one a day at this UTC hour, on the networks above that take pictures */
+  posts: { on: true, hour: 13, nets: {} },
 };
 export async function dials() {
   let d = {};
   if (kvReady()) { try { d = (await kget(K.dials)) || {}; } catch { } }
-  return { ...DEFAULT_DIALS, ...d, nets: { ...DEFAULT_DIALS.nets, ...(d.nets || {}) }, long: { ...DEFAULT_DIALS.long, ...(d.long || {}) }, catchup: { ...DEFAULT_DIALS.catchup, ...(d.catchup || {}) } };
+  return { ...DEFAULT_DIALS, ...d, nets: { ...DEFAULT_DIALS.nets, ...(d.nets || {}) }, long: { ...DEFAULT_DIALS.long, ...(d.long || {}) }, catchup: { ...DEFAULT_DIALS.catchup, ...(d.catchup || {}) }, posts: { ...DEFAULT_DIALS.posts, ...(d.posts || {}) } };
 }
 export async function setDials(patch) {
   const cur = await dials();
-  const next = { ...cur, ...patch, nets: { ...cur.nets, ...((patch && patch.nets) || {}) }, long: { ...cur.long, ...((patch && patch.long) || {}) }, catchup: { ...cur.catchup, ...((patch && patch.catchup) || {}) } };
+  const next = { ...cur, ...patch, nets: { ...cur.nets, ...((patch && patch.nets) || {}) }, long: { ...cur.long, ...((patch && patch.long) || {}) }, catchup: { ...cur.catchup, ...((patch && patch.catchup) || {}) }, posts: { ...cur.posts, ...((patch && patch.posts) || {}) } };
   if (!["off", "approve", "auto"].includes(next.mode)) throw new Error("mode must be off, approve or auto");
   if (!["propose", "act"].includes(next.ai)) throw new Error("ai must be propose or act");
   next.slots = [...new Set((next.slots || []).map(Number).filter(h => Number.isInteger(h) && h >= 0 && h <= 23))].sort((a, b) => a - b).slice(0, 6);
@@ -176,6 +178,8 @@ export async function setDials(patch) {
   next.long.teaser = !!next.long.teaser;
   next.catchup.on = !!next.catchup.on;
   next.catchup.hours = [...new Set((next.catchup.hours || []).map(Number).filter(h => Number.isInteger(h) && h >= 0 && h <= 23))].sort((a, b) => a - b).slice(0, 4);
+  next.posts.on = !!next.posts.on; next.posts.hour = Number(next.posts.hour);
+  if (!Number.isInteger(next.posts.hour) || next.posts.hour < 0 || next.posts.hour > 23) throw new Error("the picture posts' hour must be 0 to 23 (UTC)");
   await kset(K.dials, next);
   return next;
 }
