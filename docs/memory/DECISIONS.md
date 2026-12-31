@@ -147,3 +147,12 @@ The owner asked for photo and text posts besides the films, months of them, tied
 - A day that is missed stays missed. A post is tried three times for a passing fault; where the network may have taken it but gave no answer, it is never sent again, so nothing appears twice.
 - X is left out (it is switched off and costs money), and YouTube has no way in for community posts. Threads, Pinterest and Bluesky stay out, as the owner said on 1 Oct 2026.
 Source: the owner's two messages of 31 Dec 2026.
+
+## D74 · 31 Dec 2026 · The automatic replies answer in the voice the owner approved
+The owner approved nine replies word for word, chose to keep the automatic ones on, and then asked for the automatic ones "to reply like you". Done in api/_replies.js:
+- The approved replies are the examples of tone. A reply answers what was said, gives the viewer what is right, adds one fact, and often ends with one short question. It is in the viewer's language and at most 400 characters.
+- More comments get an answer: corrections, disagreement, short real reactions and criticism of the AI voice, not only questions and praise. Spam, bare emoji and pure insults are still skipped.
+- Facts come from the post, its sources and our own pages. Code refuses a number or a name that is not in them, and the standing rules on faith, land and the pyramids. A second, different model then reads each reply. Two refusals and the comment goes to the owner.
+- Faith, politics, health, the law, money and people still go to the owner, now with a suggested reply on the Today page that can be changed and sent from there.
+- Picture posts are read as well as films. Still at most 3 a run and 10 a day, on Facebook and Instagram only: the project has no way in for YouTube and TikTok comments, so those are answered by hand.
+Source: the owner's messages of 31 Dec 2026.
