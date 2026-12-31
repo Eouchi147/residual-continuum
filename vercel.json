@@ -194,7 +194,7 @@
     },
     "api/studio.js": {
       "maxDuration": 300,
-      "includeFiles": "studio/plan.json"
+      "includeFiles": "studio/{plan,posts}.json"
     },
     "api/hit.js": {
       "maxDuration": 10

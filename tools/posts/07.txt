@@ -1,0 +1,316 @@
+== 2027-04-01 famous-fakes
+C Four fakes that fooled the experts | One of them for 41 years | $piltdown
+T 1. Piltdown, 1912 | A skull from an English gravel pit was hailed as a human forerunner. It was a modern human skull with the jaw of an orangutan, stained and filed. It was exposed in 1953. | $piltdown
+T 2. The Cardiff Giant, 1869 | A stone man three metres tall, "found" behind a barn in New York State. The owner had paid for it himself. When P. T. Barnum could not buy it, he had a copy made, and showed a fake of the fake. | $cardiffgiant
+T 3. The Hitler diaries, 1983 | A German magazine paid millions. The paper glowed under ultraviolet light, because it was made after the war.
+T 4. The Fujimura finds, 2000 | A Japanese archaeologist found older and older tools wherever he dug. A newspaper filmed him burying them the night before.
+T What they have in common | Each one told people what they already wanted to hear.
+Q Which one would have fooled you?
+cap: No April fool from us today. Just four from history that worked far too well.\n\nThe best fakes were not the most skilful. They were the most welcome.\n\nWhich one would have fooled you? Be honest.
+src: De Groote et al. 2016; Tribble 2009; Hamilton 1991; Hudson 2005
+tags: #aprilfools #hoax #piltdown #history #archaeology
+== 2027-04-02 pompeii-graffiti
+C "I wonder, wall, that you have not collapsed" | Pompeii's walls were its social media | $pompeii
+T Yes, that was really written there | "... under the weight of so much rubbish." One writer liked it so much that it appears in several places. | $pompeii
+L Others wrote | Gaius was here with his friend; Vote for so and so, the fruit sellers want him; Someone at this inn waters the drinks; The one who loves shall prosper; A copper pot is missing from this shop, reward
+N 11,000 | or more bits of writing have been recorded. Many are signed by weavers, bakers and slaves. We meet people no historian ever mentioned.
+T Without the volcano | rain and fresh paint would have washed it all away. A disaster kept their jokes.
+Q What did you once write on a wall, a desk or a tree?
+cap: Love, insults, election posters and lost property. Pompeii's walls would feel familiar to anyone with a phone.\n\nEven the complaint that everyone posts too much is there.\n\nWhat did you once write on a wall, a desk or a tree? It has probably been long enough to admit it.
+src: Corpus Inscriptionum Latinarum IV; Benefiel 2010; Ancient Graffiti Project
+tags: #pompeii #graffiti #ancientrome #funnyhistory #archaeology
+== 2027-04-03 yonaguni
+C Where on Earth is this? | Clue: divers found giant steps under the sea off this island | @yonaguni
+T Clue 2 | It is the last island in its country. On a clear day you can see Taiwan.
+T The answer: Yonaguni, Japan | In 1986 a diver looking for hammerhead sharks found terraces, straight edges and right angles, from about 5 to 25 metres down. | @yonaguni
+V People made it | Masaaki Kimura sees stairs, a road and even a carved face. The sea was low enough at the end of the Ice Age for it to stand on dry land. | The sea made it | The sandstone there splits in flat layers and at right angles all by itself. It is one piece with the bedrock. No tools have been confirmed.
+T Perhaps both | Some think people worked on rock that nature had begun.
+Q You have dived down and you are standing on it. What do you look for first?
+cap: Steps as tall as a person, corners like a building, under water off the last island of Japan.\n\nMost geologists say it is natural rock. We think you have to see the photos of the terraces before you make up your mind, so look them up and come back.\n\nNature, people or both?
+src: Schoch 1999; Kimura 2004; Ogata et al. 2020
+tags: #yonaguni #japan #underwater #mystery #satellite
+== 2027-04-04 one-object
+C One object from today. It has to explain us in 5,000 years. | What do you put in the box?
+L Our short list | A bent paper clip; A child's drawing on a fridge; A phone that will never switch on again; A plastic bottle; A bag of seeds; A pair of glasses
+T There is only one rule | Nobody will be able to read our writing.
+Q What goes in the box?
+cap: You may leave one object for people in 5,000 years. They cannot read anything we write.\n\nWe argued about it for a while. The paper clip got more votes than the phone.\n\nWhat goes in your box, and what would it tell them?
+tags: #timecapsule #history #archaeology #question #future
+== 2027-04-05 stone-vases
+C Drilled out of solid granite, thinner than your finger | Egypt's stone vases | $vases
+T Older than you would think | Many were already old when they were stored under the Step Pyramid at Saqqara. More than 40,000 were found there. | $vases
+T The puzzle | Granite and diorite are very hard. Some of the pots have narrow necks and wide hollow bellies, cut from the inside.
+V Patient hands | Egyptian drawings show a drill with stone weights. With sand as grit, modern testers have hollowed out hard stone. It took weeks. | A lost method | New scans of some vases show roundness within hundredths of a millimetre. Fans say no hand does that. Many of these vases have no known find place.
+T The next step | Scan vases from museums, with a known history, and publish everything. That has begun.
+Q What would you need to see to change your mind?
+cap: Hold a jar like that and you ask: how? We ask too.\n\nThere are drawings of the drill, and tests show that sand and patience cut granite. The very best pieces still surprise the people who measure them.\n\nWhat would you need to see to change your mind, in either direction?
+src: Stocks 2003; Lacau and Lauer 1959, 1965; Aston 1994
+tags: #ancientegypt #stonevases #saqqara #ancienttechnology #mystery
+== 2027-04-06 old-copper
+C They were working metal in America 9,500 years ago | The Old Copper people of the Great Lakes | $copper
+T Lying on the ground | Around Lake Superior you can find nearly pure copper. People heated it, hammered it and made spears, knives and fish hooks. | $copper
+T Among the earliest anywhere | As early as almost any metalwork we know in the world. It is hardly ever in the schoolbooks.
+T Then they stopped | After thousands of years copper was used mostly for jewellery. Tests say: for many jobs, bone and stone were just as good and much less work.
+T The big rumour | "A billion pounds are missing, shipped to Bronze Age Europe." The number goes back to a loose guess from the 1800s. The copper's chemistry has not matched so far.
+Q Is it progress if you give a technology up because you do not need it?
+cap: Thousands of years before most of the world had a copper knife, people near Lake Superior were hammering them.\n\nThen they went back to stone and bone for everyday tools. Not because they forgot, but because it was less work.\n\nIs that a step back, or is it wisdom?
+src: Pompeani et al. 2021, Radiocarbon; Bebber and Eren 2018
+tags: #oldcopper #greatlakes #nativeamericanhistory #archaeology #metallurgy
+== 2027-04-07 drifting-continents
+C "Utter, damned rot" | That was one verdict on the man who said continents move | $wegener
+T Look at a map | Africa and South America fit together. Children see it. In 1912 Alfred Wegener, who studied weather, took it seriously. | $wegener
+T His evidence | The same fossils on both sides of an ocean. The same rocks. Traces of ice in places that are hot today.
+T What was missing | He could not say what moved them. So they laughed at him, and not only at that part.
+T He never found out | Wegener died on the ice of Greenland in November 1930, a few days after he turned 50.
+T The 1960s | Ships measured the sea floor and saw it growing. Within about ten years almost everybody agreed.
+Q Which strange fit have you noticed that nobody could explain to you?
+cap: He was a weather man, so geologists did not want to hear it from him. He had the pattern but not the engine.\n\nHe was right about the pattern. It took about 50 years.\n\n"We do not know how" is not the same as "it did not happen". Where else might that apply?
+src: Wegener 1915; Oreskes 1999, The Rejection of Continental Drift; Frankel 2012
+tags: #continentaldrift #wegener #geology #science #history
+== 2027-04-08 temples-that-sing
+C Hum one deep note in this room, and the walls join in | The Hypogeum, Malta | $hypogeum
+T Under the streets of Paola | Three floors cut from the rock with stone and antler, more than 5,000 years ago. In one small room a deep voice fills the whole building. | $hypogeum
+N 16 seconds | how long a low note can hang in the air there. A concert hall manages about two.
+T Not only there | In stone chambers in Ireland and Britain, researchers measured strong echoes at 95 to 120 hertz. That is a man's voice, humming low.
+T Shell trumpets in the Andes | At Chavín in Peru, 20 old conch trumpets were found next to stone galleries that carry and bend the sound. | $chavin
+V They planned it | Similar tones in different places, and instruments right beside them. | The rock does it | Any small stone room rings at some low note. We must be careful not to hear what we hope for.
+Q Where is the best echo you have ever heard?
+cap: We usually look at ancient places in silence. Perhaps we are missing half of them.\n\nIn a dark room in Malta a low voice lasts for up to 16 seconds. Whether the builders planned that is hard to prove. That they noticed is hard to doubt.\n\nWhere is the best echo you ever heard?
+src: Till 2017, Antiquity; Jahn, Devereux and Ibison 1996; Kolar 2013
+tags: #hypogeum #malta #acoustics #archaeology #mystery
+== 2027-04-09 naia
+C She went looking for water in the dark | Naia, about 15 years old, Mexico, some 12,500 years ago | $naia
+T The cave was dry then | The sea was much lower. She went more than half a kilometre in, it seems with a torch. Then the floor stopped.
+T Thirty metres down | She fell into a pit so wide that her light would not have shown her the other side. Her hip was broken. | $naia
+T She was not the only one | Sabre-toothed cats, giant sloths and bears had fallen into the same pit. The divers named it Hoyo Negro, the black hole.
+T Then the water came | The ice melted, the sea rose and the cave filled up. Nobody touched her until 2007.
+T What she told us | Her skull looks unlike those of today's Native Americans. Her DNA says she belongs to them. Faces change. Family stays.
+Q If you could tell her one thing, what would it be?
+cap: A girl of about 15, alone, in a cave without end. She had already had a child, and she had often been hungry.\n\nDivers named her Naia. She is one of the oldest and most complete skeletons in the Americas, and she settled an old argument about who the first Americans were.\n\nIf you could tell her one thing, what would it be?
+src: Chatters et al. 2014, Science; Chatters et al. 2017, PaleoAmerica
+tags: #naia #hoyonegro #mexico #firstamericans #archaeology
+== 2027-04-10 luxor-sky
+C Where on Earth is this? | Clue: on 2 August it will be dark here for more than six minutes, in the middle of the day | @luxor
+T Clue 2 | On one side of the river stand the temples of the living. On the other side are the tombs.
+T The answer: Luxor, Egypt | The green line is the Nile. Karnak and Luxor Temple are on the east bank. The Valley of the Kings lies in the hills to the west. | @luxor
+N 6 min 20 s | of total eclipse on 2 August 2027. Nowhere on land that is easy to reach gets a longer one until 2114.
+T Old Egypt and the eclipse | They wrote down almost everything. About total eclipses we have next to nothing. Some think the scribes did not dare.
+Q Are you going?
+cap: Black land, red land. From up here you see why every ancient town stood on the same green line.\n\nOn 2 August the shadow of the Moon crosses right here, for longer than almost any of us will ever see again.\n\nAre you going? Where will you be standing?
+src: NASA eclipse tables (Espenak); UNESCO, Ancient Thebes
+tags: #luxor #egypt #eclipse2027 #satellite #nile
+== 2027-04-11 drowned-places
+C Five drowned places you could swim through | All of them real | $atlit
+T 1. Pavlopetri, Greece | Streets, houses and graves of a Bronze Age town, three or four metres under the surface. You can see it with a snorkel.
+T 2. Atlit Yam, Palestine | A village around 9,000 years old, with a well and a ring of standing stones.
+T 3. Thonis-Heracleion, Egypt | Ancient writers mentioned it. Nobody could find it. In 2000 Franck Goddio did, seven kilometres off the coast, with giant statues lying on the sand.
+T 4. Port Royal, Jamaica | The pirates' town. On 7 June 1692 an earthquake put most of it under water in minutes. A watch from the bottom had stopped at 11:43.
+T 5. Shicheng, China | The Lion City was flooded on purpose in 1959 for a dam. Its carved gates still stand in the dark green water.
+Q Which one would you dive first?
+cap: Atlantis gets all the attention. These five have maps.\n\nOne went down in minutes, one over generations, and one because somebody signed a paper.\n\nWhich one would you dive first?
+src: Henderson et al. 2011; Galili et al. 1993; Goddio 2007; UNESCO; Hamilton 2006
+tags: #sunkencity #underwaterarchaeology #diving #history #atlantis
+== 2027-04-12 rosetta-stone
+C For 1,400 years nobody on Earth could read this | Then came a stone with a boring text on it | $rosetta
+T The last ones who knew | The latest hieroglyphs we know were cut in 394 CE, on the island of Philae. After that the pictures were silent.
+T July 1799 | Soldiers were rebuilding a fort at Rosetta. In the wall was a stone with one text, written three ways. One of them was Greek. | $rosetta
+T The text? | Tax breaks for priests. The most important stone in the history of writing is about paperwork.
+T Somebody had begun long before | In the 9th or 10th century Ibn Wahshiyya in Iraq had already seen that some signs stand for sounds. Europe took no notice.
+T September 1822 | Champollion runs to his brother, calls out "I have it!", and faints. So the family story goes.
+Q What would you have carved in three languages?
+cap: Three thousand years of texts, all over the walls, and nobody who could read a single word. Then a block turned up in an old fort.\n\nChampollion got there because he knew Coptic, the last form of the old language. Nothing had ever been completely lost.\n\nWhat one message would you carve in three languages for the future?
+src: British Museum EA24; Parkinson 1999, Cracking Codes; El-Daly 2005
+tags: #rosettastone #hieroglyphs #ancientegypt #languages #history
+== 2027-04-13 apophis
+C In exactly two years this rock will pass below our satellites | Friday 13 April 2029
+N 340 metres | across. The asteroid is called Apophis. It will come within about 32,000 km of us. That is close.
+T It will not hit us | In 2004 there was a small worry. Since then it has been measured with radar. NASA rules out an impact for at least 100 years.
+T You can see it | No telescope needed. A star that moves, visible from Europe, Africa and western Asia. Up to two billion people could look up.
+T We have been hit before | In 1908 something exploded over Siberia and flattened about 80 million trees. A city in the wrong place would have been gone.
+T What would be left? | In ten thousand years a story, perhaps: the night the sky fell. There are many stories like that already.
+Q Where will you be that evening?
+cap: Put it in your calendar: 13 April 2029. An asteroid as tall as the Eiffel Tower goes by, closer than many satellites, and you will be able to see it with your own eyes.\n\nIt will miss. People before us were not always so lucky.\n\nWhere will you be watching from?
+src: NASA JPL, Center for Near Earth Object Studies 2021; ESA
+tags: #apophis #asteroid #space #astronomy #tunguska
+== 2027-04-14 vinland
+C "Vikings in America" was a fairy tale. Until 1960. | L'Anse aux Meadows, Newfoundland | $vinland
+T The sagas said it plainly | Leif Eriksson sailed west and found a land with wild grapes. Most scholars called it a legend.
+T A couple asked the fishermen | Helge and Anne Stine Ingstad went from village to village. George Decker showed them some bumps in the grass. | $vinland
+T Underneath | Turf houses like those in Iceland, iron nails and a spindle whorl.
+N 1021 CE | A storm on the Sun in 993 left its mark in every tree on Earth. Count 28 rings from there to the bark, and you know when the wood was cut.
+T They did not stay long | The people who already lived there were many. The sagas say so too.
+Q Which other "fairy tale" would you go and check?
+cap: Leif did not get a holiday, but he did get a date. In 1021 somebody with an iron axe cut down a tree in Newfoundland. That is exact to the year.\n\nIt was found because two people listened to an old story and asked the neighbours.\n\nWhich other "fairy tale" would you go and check?
+src: Ingstad 1977; Wallace 2003; Kuitems et al. 2022, Nature
+tags: #vikings #vinland #lanseauxmeadows #archaeology #history
+== 2027-04-15 hand-stencils
+C The oldest message in the world: I was here | Today is World Art Day | $hands
+T How it is done | Hold your hand to the rock. Blow paint over it. Take the hand away. | $hands
+T Everywhere | Argentina, France, Spain, Borneo, Australia. People who never met did the same thing.
+T How old? | Hands on the island of Sulawesi in Indonesia are among the oldest dated paintings we know, tens of thousands of years old. New dates keep pushing the line back.
+T Whose hands? | One study of French and Spanish caves measured the fingers. It said most of them were women's. Others were children's.
+T Missing fingers | In some caves fingers are missing. Lost to frost, cut off on purpose, or bent down like a sign? Nobody knows.
+Q If you pressed your hand on a rock today, where would it be?
+cap: Hold your hand up to the screen. Somebody did the same with a wall, and we can still see it.\n\nNo name, no date, no explanation. Yet everybody understands it at once.\n\nWhere would you leave your hand?
+src: Aubert et al. 2014, Nature; Snow 2013, American Antiquity; Cueva de las Manos, UNESCO
+tags: #worldartday #caveart #handprints #prehistory #archaeology
+== 2027-04-16 tollund-man
+C They called the police. He had been dead for 2,400 years. | Tollund Man, Denmark | $tollund
+T 8 May 1950 | Two brothers are cutting peat for the stove. A face looks up at them, so fresh that they think of a new murder. | $tollund
+T The bog kept him | No air, cold, acid water. His skin turned to leather. You can see the stubble on his chin.
+T His last meal | Porridge of barley, flax and weed seeds, with fish. It was cooked in a clay pot and slightly burnt.
+T The rope | It is still around his neck. Then somebody closed his eyes and his mouth, and laid him down as if asleep.
+V A gift to the gods | Many bog bodies were killed in the same careful way, in places where people also left treasure. | A punishment | A Roman writer says that the Germanic tribes drowned certain offenders in bogs.
+Q Why would you close the eyes of a man you had just hanged?
+cap: He looks as if he will wake up any moment. Around 400 BCE somebody hanged him, and then treated him gently.\n\nWe know what he ate. We know he had not shaved. We do not know why he had to die.\n\nWhat do you think happened that day?
+src: Museum Silkeborg; Nielsen et al. 2021, Antiquity; Tacitus, Germania
+tags: #tollundman #bogbody #denmark #ironage #archaeology
+== 2027-04-17 toba
+C Where on Earth is this? | Clue: about 74,000 years ago this lake was one of the biggest explosions people have ever lived through | @toba
+T Clue 2 | It is 100 km long. The island in the middle is about as big as Singapore, and it is still slowly rising.
+T The answer: Lake Toba, Sumatra | It blew out some 2,800 cubic kilometres of rock. Ash fell on India, on Arabia and even in southern Africa. | @toba
+T Did it nearly finish us? | That was the big idea of 1998: a winter lasting years, and only a few thousand people left alive.
+T What the ground says | In India stone tools lie under the ash and above it. In South Africa people carried on as if nothing had happened. We are tougher than we thought.
+Q What do you think got them through it?
+cap: The largest eruption of the last two million years or so, and people were there.\n\nFor a while it was thought that only a handful survived. Then archaeologists dug through the ash, and found the same people on both sides of it, still making tools.\n\nWhat do you think got them through it?
+src: Petraglia et al. 2007, Science; Smith et al. 2018, Nature; Ambrose 1998
+tags: #toba #supervolcano #sumatra #satellite #prehistory
+== 2027-04-18 heritage-day
+C Seven places to see before you die that your friends have never heard of | It is World Heritage Day. Save this one. | $kailasa
+T 1. Kailasa, India | A temple cut out of a mountain from the top down, in one piece. | $kailasa
+T 2. Petra by its water, Jordan | Everybody looks at the front. The real wonder is the pipes that kept a desert city alive. | $petra
+T 3. Nan Madol, Micronesia | A town of stone logs on a coral reef. | $nanmadol
+T 4. Derinkuyu, Türkiye | Rooms for thousands of people, 85 metres down. | $derinkuyu
+T 5. Great Zimbabwe | Walls of nearly a million stones, with no mortar. | $zimbabwe
+T 6 and 7. Two for the road | Tassili n'Ajjer in Algeria, a gallery of cattle and swimmers in the desert. And the Plain of Jars in Laos.
+Q Which place in your country does nobody know about, and should?
+cap: You do not need an eighth photo of the Eiffel Tower.\n\nHere are seven places that leave people speechless, and where you may still have some room to stand.\n\nNow you: which place in your country does nobody know about, and should?
+src: UNESCO World Heritage List
+tags: #worldheritageday #travel #unesco #ancienthistory #hiddengems
+== 2027-04-19 kailasa
+C They did not build this. They took everything else away. | Kailasa temple, Ellora, India | $kailasa
+T From the top down | They started on the cliff and cut downwards. Every elephant, pillar and bridge had to be in somebody's head before the first blow. | $kailasa
+N 200,000 tonnes | of basalt or more had to go. There was no adding a stone, and no second try.
+T How long? | People often say 18 years. That is only how long one king ruled. Several kings probably worked on it.
+T Can that be done? | One scholar worked it out: 250 cutters, about five and a half years for the rough shape, if everyone digs their share every day. The carving comes on top.
+T No plans survive | Not a drawing, not a model.
+Q What is the biggest thing you have made without a second try?
+cap: Most buildings go up. This one came down, out of a cliff, in one piece, about 1,250 years ago.\n\nOne wrong blow and an elephant has no trunk, for ever.\n\nWhat is the biggest thing you ever made with no second try?
+src: Dhavalikar 1982; Britannica; Archaeological Survey of India
+tags: #kailasatemple #ellora #india #ancientengineering #architecture
+== 2027-04-20 year-536
+C The worst year to be alive | 536. One historian's choice, and it is a strong one.
+T The Sun went dim | "The Sun gave light without brightness, like the Moon," wrote Procopius, "for the whole year." Snow fell in China in summer.
+T Why? | Ice from Greenland and Antarctica holds the answer: a huge volcano in the north, and another one four years later. We are still looking for the first.
+T Then hunger | "A failure of bread," say the Irish chronicles. Trees all over the world grew thin rings.
+T Then plague | In 541 it arrived in Egypt, a year later in Constantinople. It came back again and again for 200 years.
+T And then | Trade grew again. By 660 lead dust in the ice shows that people were smelting silver again. It passed.
+Q Which year would you put on the list?
+cap: People in 536 did not know why the Sun had gone pale. They could not look it up. They only knew that nothing was growing.\n\nMedieval historian Michael McCormick calls it one of the worst times to be alive, if not the worst.\n\nWhich year would you put on that list, and why?
+src: Procopius, Wars 4.14.5; Sigl et al. 2015, Nature; Loveluck et al. 2018, Antiquity
+tags: #year536 #volcano #darkages #climatehistory #history
+== 2027-04-21 pantheon
+C 1,900 years old. No steel. Still the record holder. | The Pantheon, Rome | $pantheon
+N 43.3 metres | wide, and exactly as high. A ball would fit inside. It is still the largest dome of plain concrete in the world.
+T How it stays up | It gets thinner and lighter towards the top. At the bottom the concrete is mixed with heavy stone. At the top it is pumice, which floats on water.
+T The hole | nine metres across, open to the sky. Rain falls in and runs off through small drains in the floor. | $pantheon
+T Happy birthday, Rome | Around 21 April the midday Sun shines straight on to the doorway. Whether the emperor was meant to walk into that light is a lovely idea. Nobody has proved it.
+Q Which building of ours will still stand in 1,900 years?
+cap: Tradition says Rome was founded on 21 April. On that date, at noon, light through the hole in the Pantheon's roof lands on the door.\n\nThe dome has stood for 1,900 years without a single bar of steel. Today we often plan for 50 or 100.\n\nWhich building of ours will still be standing in 1,900 years?
+src: Mark and Hutchinson 1986; Wilson Jones 2003; Hannah and Magli 2011
+tags: #pantheon #ancientrome #architecture #engineering #history
+== 2027-04-22 amazon-cities
+C "Untouched jungle." People had been gardening there for thousands of years. | Today is Earth Day | $amazon
+T A priest told us | In 1542 Gaspar de Carvajal went down the Amazon and wrote of towns, one after the other. People called him a liar.
+T Then lasers looked through the leaves | In Ecuador: 6,000 platforms with straight roads, up to about 2,500 years old. In Bolivia: towns with canals, dams and mounds 22 metres high. | $amazon
+T Black earth | The ground is mostly poor. So people made good soil themselves from charcoal, bones and waste. It is still fertile today.
+T Then sickness | Diseases from Europe killed most of them. Within a few generations trees stood on the streets.
+T So the forest is | in part a very old garden.
+Q Is a place "wild" if somebody has cared for it for thousands of years?
+cap: The first European to describe the Amazon wrote about large towns. Since nobody saw them later, he was called a liar for centuries.\n\nLasers have now found the roads.\n\nIs a place "wild" if people have cared for it for thousands of years?
+src: Rostain et al. 2024, Science; Prümers et al. 2022, Nature; Carvajal 1542
+tags: #earthday #amazon #lostcities #archaeology #lidar
+== 2027-04-23 herculaneum
+C These lumps of charcoal are books. We are learning to read them. | Today is World Book Day | $herculaneum
+T 79 CE | Vesuvius bakes a whole library in Herculaneum. Some 1,800 rolls and pieces. If you unroll one, it falls apart. | $herculaneum
+T So do not unroll it | Scan it, flatten it in the computer, and teach the machine to see ink on charcoal.
+T October 2023 | A student, Luke Farritor, finds the first whole word in a closed scroll: porphyras, purple.
+T A few months later | Three young people read more than 2,000 letters. The author is writing about pleasure, and asks whether things that are rare are better.
+T What else is there? | Part of the villa has never been dug. There may be more shelves.
+Q Which lost book do you hope is down there?
+cap: Nobody has opened this scroll since the year 79, and nobody ever will. We are reading it closed.\n\nThe first word was "purple". A student found it.\n\nThe rest of the villa is still under 20 metres of volcanic rock. Which lost book do you hope is down there?
+src: Vesuvius Challenge 2023 and 2024; Sider 2005
+tags: #worldbookday #herculaneum #vesuviuschallenge #books #ancientrome
+== 2027-04-24 gibraltar
+C Where on Earth is this? | Clue: if you closed this gap, a sea would dry up | @gibraltar
+T Clue 2 | It is 14 km wide. Two continents, and you can see one from the other.
+T The answer: the Strait of Gibraltar | About six million years ago the way was shut. The Mediterranean gets more sun than rain, so it shrank. What was left was salt, in places more than a kilometre thick. | @gibraltar
+T Then it opened | 5.3 million years ago the Atlantic broke through. One estimate says that at its height the sea could have risen ten metres a day.
+T Or was it slower? | Other researchers find signs of a gentler return. The channel cut into the sea floor is there. How fast it was cut is being argued about.
+Q Would you rather have watched it dry up or fill?
+cap: The bottom of the Mediterranean was once a white desert, kilometres below the level of the ocean.\n\nThen the Atlantic came through this gap. It may be one of the largest floods written in the rocks.\n\nWould you rather have watched it dry up, or fill?
+src: Garcia-Castellanos et al. 2009, Nature; Krijgsman et al. 1999; Micallef et al. 2018
+tags: #gibraltar #mediterranean #geology #satellite #megaflood
+== 2027-04-25 north-star
+C The North Star is on loan | In 12,000 years it will be a different one | $vega
+T Earth wobbles | like a spinning top, very slowly. One turn takes about 26,000 years. The pole of the sky draws a circle among the stars. | $vega
+L Who has had the job | About 2800 BCE: Thuban, in the Dragon; About 1000 BCE: no bright star at all; Today: Polaris; In about 12,000 years: Vega, one of the brightest of all
+T It also dates things | If an old text or building points to a star, you can work out when it pointed exactly. It is tempting. It is also easy to get wrong, because there are many stars.
+T Who noticed? | Hipparchus is credited, around 130 BCE. Some think others knew long before him. The proof is missing.
+Q Do you know how to find north at night?
+cap: Every traveller who ever followed the North Star had it only for a while. In the time of the first cities it was another star, and for some centuries there was none.\n\nIn about 12,000 years it will be Vega, and she is much brighter.\n\nCan you find north without your phone? Tell us how.
+src: Hipparchus in Ptolemy, Almagest; Meeus 1997
+tags: #northstar #polaris #astronomy #stars #navigation
+== 2027-04-26 stones-from-the-sky
+C Stones do not fall from the sky, said the learned men | Then 3,000 of them landed on a French town | $meteorite
+T The farmers saw it | They told of fire, thunder and hot stones in the field. Scholars put it down to lightning, or to imagination.
+T 26 April 1803 | At one in the afternoon some 3,000 stones came down on L'Aigle in France. Too many witnesses to laugh at. | $meteorite
+T The man who asked | Young Jean-Baptiste Biot walked from village to village. He listened to everybody, drew a map, and compared the stones.
+T A few months later | he read his report in Paris. After that hardly anybody doubted it.
+Q What do people report today that experts smile at?
+cap: On this day in 1803 it rained stones on a town in France, at lunchtime, in front of everyone.\n\nThe farmers had been right all along. What changed was that a scientist went and asked them.\n\nWhat do people report today that experts smile at? And who is going to ask them?
+src: Biot 1803; Gounelle 2006, Meteoritics and Planetary Science
+tags: #meteorite #onthisday #laigle #space #history
+== 2027-04-27 damascus-steel
+C Steel with a pattern like flowing water | The secret of Damascus blades | $damascus
+T It began in India | Small cakes of wootz steel, melted in closed clay pots. Merchants took them to Persia and Syria. Smiths there made the blades. | $damascus
+T What people said | They cut silk in the air. They could split a rock. The stories grew with the price.
+T Then it was gone | In the 18th and 19th centuries the craft died out. The sons did not know what the fathers had known.
+T A lead | In the 1990s the metallurgist John Verhoeven and the smith Al Pendray made such blades again. They think a trace of vanadium in certain Indian ore did it. When that ore ran out, the recipe stopped working.
+T Imagine that | You do everything as your father did, and it does not work any more. Nobody can tell you why.
+Q Have you ever followed a family recipe that would not come out right?
+cap: A craft can die with everybody doing everything right. The ore changed, the pattern vanished, and no smith could say why.\n\nThat is one explanation for the end of true Damascus steel. It was brought back in a workshop in Florida.\n\nHave you ever followed a family recipe that would not come out right?
+src: Verhoeven, Pendray and Dauksch 1998, JOM; Reibold et al. 2006, Nature
+tags: #damascussteel #wootz #blacksmith #metallurgy #history
+== 2027-04-28 griffin
+C Did a dinosaur give us the griffin? | A lovely idea. Then someone checked. | $griffin
+T The idea | A beak, four legs, a shield behind the head. Protoceratops lies in the Gobi, bleached and easy to see. In the 1990s Adrienne Mayor said: gold seekers saw it and told others. | $griffin
+T It was in every book | It fits so nicely. Monster explained.
+T The check | In 2024 two palaeontologists looked closely. The bones are not where the gold was. They are hard to see in the rock. And there were griffins in art long before the trade routes ran that way.
+T Which means | People could simply have joined a lion and an eagle. We have imagination.
+Q Which explanation do you like too much to check?
+cap: We would love it to be true too. That is the trouble with it.\n\nA beautiful explanation needs the same test as an ugly one. This one did not come through very well.\n\nWhich explanation do you like so much that you would rather not check it?
+src: Mayor 2000, The First Fossil Hunters; Witton and Hing 2024, Interdisciplinary Science Reviews
+tags: #griffin #protoceratops #dinosaurs #mythology #history
+== 2027-04-29 big-void
+C There is an empty space in the Great Pyramid. Nobody has been inside. | $giza
+T How do you look through stone? | With particles from space. Muons rain down on us all the time. Where there is a hole, more of them get through.
+N 30 metres | at least, is how long the Big Void is. It lies above the Grand Gallery. Three different teams saw it with three different methods, in 2017.
+T Then they proved it can work | A smaller corridor behind the north face was found the same way. In 2023 a camera went in. It was there, exactly where the muons said.
+V Part of the building | Egyptologists point to gaps left to take weight off the stone, or to help with building. | A room | Nobody closes off 30 metres for nothing. It could hold what no one has seen since the builders left.
+T What is certain | It is there. What it is, and who left it, we do not know yet.
+Q What do you hope is in there?
+cap: The most studied building on Earth, and in 2017 it turned out to have a space at least 30 metres long that nobody knew about.\n\nNobody has found a way in. Nobody wants to drill blindly, and rightly so.\n\nWhat do you hope is in there? And what do you think is really in there?
+src: Morishima et al. 2017, Nature; Procureur et al. 2023, Nature Communications
+tags: #greatpyramid #bigvoid #giza #mystery #ancientegypt
+== 2027-04-30 eclipse-countdown
+C In 94 days it goes dark | 2 August 2027 | $eclipse
+T The path | Spain, Morocco, Algeria, Tunisia, Libya, Egypt, Saudi Arabia, Yemen, Somalia. The shadow crosses all of them in one afternoon.
+N 6 min 23 s | at its longest, near Luxor. That is about three times as long as most. The next longer one on easily reached land comes in 2114. | $eclipse
+T What happens | The light goes thin and the shadows sharp. Birds stop singing. It gets cold. Then you see the Sun's crown, and people around you start to cry or shout.
+T People have always worked on this | Babylonian clay tablets held lists of eclipses for centuries. Al-Biruni explained how to work out a longitude from one. Now your phone does it.
+T Take care | Eclipse glasses until it is completely covered, and again the moment the first light returns.
+Q Will you be in the path? From where?
+cap: If you only ever travel once for something in the sky, make it this.\n\n2 August 2027, more than six minutes of darkness over southern Spain, North Africa and Arabia. Rooms in Luxor are going fast.\n\nWill you be in the path? Say where, perhaps somebody here will be standing next to you.
+src: NASA eclipse tables (Espenak); Steele 2000
+tags: #eclipse2027 #solareclipse #luxor #astronomy #travel

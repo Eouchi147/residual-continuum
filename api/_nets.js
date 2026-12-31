@@ -839,6 +839,7 @@ export const ALL_NETWORKS = { youtube, tiktok, instagram, facebook, threads, x, 
 import { NETS as LIVE } from "./_studio.js";
 export const NETWORKS = Object.fromEntries(LIVE.map(n => [n, ALL_NETWORKS[n]]));
 export const callbackUrl = cb;
+export { GRAPH, jfetch, said, metaTok, igPublish, igStatus };          // for the picture posts (api/_posts.js)
 
 /* what the console shows for a network: never a token */
 export async function netStatus(net) {

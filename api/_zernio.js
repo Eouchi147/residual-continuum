@@ -108,6 +108,28 @@ export async function zPost(f, s, caption, filmBytes) {
   return { ok: true, publishId: id };
 }
 
+/* a picture post: TikTok shows the pictures as slides; Zernio fetches them from their public addresses */
+export async function zPhotos(ref, pictures, s, caption) {
+  const a = await zAccount(); if (!a.ok) return a;
+  const past = await kget(memo(ref));
+  if (past && past.id) {
+    const was = await look(past.id);
+    if (was.state === "done" || was.state === "waiting") return { ok: true, publishId: past.id };
+    if (was.state === "unknown") return { ok: false, error: was.error };
+  }
+  const key = past && !past.id ? past.key : crypto.randomUUID();
+  await kset(memo(ref), { key });
+  const x = await call("POST", "/posts", {
+    content: String(caption || "").slice(0, 2200), externalId: ref, scheduledFor: new Date(Date.now() + 60e3).toISOString(),
+    mediaItems: pictures.map(url => ({ type: "image", url })), platforms: [{ platform: "tiktok", accountId: a.account }],
+    tiktokSettings: { privacy_level: s.privacy, allow_comment: !!s.comment, content_preview_confirmed: true, express_consent_given: true },
+  }, { "Idempotency-Key": key });
+  const id = String((x.j.post && x.j.post._id) || (x.j.details && x.j.details.existingPostId) || "");
+  if (!id) return { ok: false, error: x.error };
+  await kset(memo(ref), { key, id, at: new Date().toISOString() });
+  return { ok: true, publishId: id };
+}
+
 /* for the console's panel, in the words TikTok's own API uses */
 export async function zStatus(id) {
   const x = await look(id);

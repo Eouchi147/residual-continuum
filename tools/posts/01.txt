@@ -1,0 +1,161 @@
+== 2027-01-01 cosmic-calendar
+C All of written history fits in the last 12 seconds of the year | Squeeze the whole age of the universe into one calendar year | $sky
+T 1 January | The universe begins. Astronomers put that about 13.8 billion years ago, so each day on this calendar lasts about 38 million years.
+T Early September | The Sun and the Earth form, about 4.5 billion years ago. Two thirds of the year has already gone.
+T 30 December | The great dinosaurs disappear, about 66 million years ago.
+T 31 December, 11:59 pm | The great ice sheets are still melting. Someone carves the pillars of Göbekli Tepe with about 26 seconds to go.
+N 12 seconds | The oldest writing we can read, clay receipts from Uruk, arrives with about 12 seconds left. Every king, book and war you ever heard of happens after that.
+Q What do you think happened in the seconds we have no writing for?
+cap: Happy New Year. If the whole age of the universe were one calendar year, every written word in history would fit in the last 12 seconds before midnight.\n\nEverything before that comes to us as stones, bones, seeds and stories. That is the part we spend our days on.\n\nWhat do you think happened in the seconds nobody wrote down?
+src: After Carl Sagan's cosmic calendar; Planck Collaboration 2020 for the age of the universe
+tags: #history #archaeology #space #ancienthistory #newyear
+== 2027-01-02 richat
+C Where on Earth is this? | Clue: it is about 40 km wide, and people only saw its full shape from the air and from orbit | @richat
+T Clue 2 | It sits in one of the driest places on the planet. Astronauts use it as a landmark.
+T The answer: the Richat Structure, Mauritania | People call it the Eye of the Sahara. For a while scientists thought a meteorite made it. | @richat
+T What the rock says | It is a dome of rock pushed up from below about 100 million years ago, then worn flat. Hard rings stand up, soft rings sink.
+T And Atlantis? | The rings do look like Plato's city, and that is why millions of people ask. The rocks show no canals, walls or harbour. Stone Age hand axes, on the other hand, lie there in great numbers.
+Q Did you get it from the first picture?
+cap: A bullseye 40 km wide in the middle of the Sahara. No filter, just a satellite looking straight down.\n\nSwipe for the clue and the answer. Tell us honestly: did you get it from the first picture, or did you say something else?
+src: Matton and Jébrak 2014, Journal of African Earth Sciences; NASA Earth Observatory
+tags: #geography #sahara #satellite #earthfromspace #atlantis
+== 2027-01-03 one-question
+C You can ask one person from the ancient world one question | Any place, any century. They have to tell the truth.
+L Some people we would like to sit down with | The surveyor who laid out the Nazca lines; The scribe who copied the Voynich manuscript; The foreman at Baalbek; A child who left a handprint in an Ice Age cave; The last librarian of Alexandria
+Q Who do you ask, and what is the question?
+cap: You get one ancient person, one question, and they have to answer truthfully.\n\nOurs goes to the foreman at Baalbek: how did you move the 800 tonne blocks, and why did you leave the bigger ones in the quarry?\n\nWho do you ask, and what is the question?
+tags: #history #ancienthistory #archaeology #question #mystery
+== 2027-01-04 antikythera
+C What is this? | Divers pulled it from a shipwreck in 1901. It is about 2,000 years old. | $antikythera
+T It looked like a lump of green bronze | Then a gear wheel was noticed inside it. Nobody expected gears like that from the ancient world.
+N 30 gears | survive, cut by hand, with teeth about 1.6 mm apart. A 2021 study rebuilt the whole machine with 69.
+T It is a computer for the sky | Turn a handle and pointers showed the Sun, the Moon and its phases, and the months when an eclipse could come.
+T Then silence | Nothing as complex is known again for more than a thousand years. Machines like this do not come from nowhere, so others must have existed.
+Q Where did the rest of them go?
+cap: A handle, at least 30 bronze gears and a dial that warned of eclipses, on a ship that sank around 60 BCE.\n\nCicero mentions machines like this, so it was not the only one. Bronze was valuable and was melted down. This one survived because it was lost at sea.\n\nWhat else do you think we lost because somebody needed the metal?
+src: Freeth et al. 2006, Nature; Freeth et al. 2021, Scientific Reports
+tags: #antikythera #ancienttechnology #archaeology #history #engineering
+== 2027-01-05 gobekli-tepe
+C They carved this before anyone here had a farm | Göbekli Tepe, Türkiye, from about 9600 BCE | $gobekli
+N 5.5 metres | the height of the two central pillars in Enclosure D. They have arms, hands and belts. They are people, or something like people.
+T No metal. No wheel. No writing. | Yet the builders quarried, carved and raised pillars that weigh many tonnes, and covered them with foxes, cranes, scorpions and vultures. | $gobekli
+T It turned the story round | Textbooks said farming came first, then villages, then monuments. Here the monuments stand among people who still hunted.
+T And it was not alone | Karahan Tepe is about 46 km away, with its own pillars. Several more hills like them are being dug now.
+Q What would make hunters stop and build something this big?
+cap: Around 9600 BCE, people who still lived by hunting raised carved pillars up to 5.5 metres tall on a hill in what is now Türkiye.\n\nMost of the site is still under the ground. Every season adds something.\n\nIf you had to guess: a temple, a meeting place, a memorial, or something we have no word for?
+src: DAI Göbekli Tepe project; Karul 2021; Dietrich et al. 2019
+tags: #gobeklitepe #archaeology #ancienthistory #mystery #history
+== 2027-01-06 altamira
+C The experts said this was a fake | They were wrong for 22 years | $altamira
+T 1879, northern Spain | Marcelino Sanz de Sautuola is searching a cave floor. His young daughter María looks up and sees painted animals on the ceiling.
+T "Too good" | When he published it in 1880, leading prehistorians said Ice Age people could not paint like this. Some hinted at a modern forger.
+T He died in 1888 | His find was still doubted, and so was his name.
+T Then the caves kept coming | Painted and engraved caves turned up in France, sealed under ancient layers. In 1902 Émile Cartailhac, his loudest critic, published an apology: "Mea culpa d'un sceptique".
+Q Which discovery being laughed at today will get its apology next?
+cap: A little girl looked up and saw bison on the ceiling of a cave. The experts of the day said Stone Age people could never have painted them.\n\nIt took 22 years for the apology, and the man who published the find did not live to read it.\n\nWhich idea do you think is getting the same treatment today?
+src: Cartailhac 1902, L'Anthropologie; Museo de Altamira
+tags: #caveart #altamira #archaeology #history #iceage
+== 2027-01-07 voynich
+C 240 pages. Nobody can read a single one. | The Voynich manuscript: a real language, or beautiful nonsense? | $voynich
+T What we know | The calfskin dates to 1404 to 1438. It has about 38,000 words in letters found in no other book. | $voynich
+V It is a real language | Its words follow patterns close to real languages, and several trained hands wrote it. That is a lot of work for a joke. | It means nothing | Its words repeat in strange ways no known language does. A clever method can make text like this without any meaning.
+T Every "solved" so far has failed | Code breakers of two world wars tried. So have computers. No reading has yet held up on a second page.
+Q Language, code or hoax: which one, and why?
+cap: Six hundred years old, 240 pages of plants, stars and bathing figures, and not one sentence anyone can read.\n\nWe have looked at both sides and neither one wins yet.\n\nLanguage, code or hoax? Give us your best reason.
+src: Hodgins, University of Arizona 2011; Bowern and Lindemann 2021; Beinecke Library MS 408
+tags: #voynich #mystery #codebreaking #history #manuscript
+== 2027-01-08 otzi
+C He was murdered 5,300 years ago. We know his last meal. | Ötzi, found in the ice of the Alps in 1991 | $otzi
+T The hikers thought he was a lost climber | He was still wearing his gear: a bearskin hat, grass-stuffed shoes and an axe with a blade of almost pure copper. | $otzi
+T His last hours | He ate dried ibex and red deer with einkorn wheat. A deep cut in his right hand was a few days old.
+T The arrow | Ten years after the find, an X-ray showed an arrowhead in his left shoulder. It had cut an artery. Someone shot him from behind.
+N 61 tattoos | mostly short lines, many of them over joints that were worn and must have hurt.
+Q They left the copper axe beside him. Why would a killer do that?
+cap: The oldest unsolved murder we can still examine. A man in his mid 40s, shot in the back high in the Alps, his valuable copper axe left lying beside him.\n\nSo it was probably not a robbery.\n\nWhat is your theory?
+src: South Tyrol Museum of Archaeology; Maixner et al. 2018, Current Biology; Samadelli et al. 2015
+tags: #otzi #iceman #archaeology #truecrime #history
+== 2027-01-09 scablands
+C Where on Earth is this? | Clue: one man said water did this in days. Geologists laughed at him for decades. | @scabland
+T Clue 2 | The dark scars are bare rock. The pale patches are deep soil that the water did not reach.
+T The answer: the Channeled Scablands, Washington State | An ice dam about 600 metres high held back a lake the size of a small sea. When it failed, the water crossed the state at motorway speed. | @scabland
+T The man who was right | J Harlen Bretz said so in 1923. The field came round in the 1960s and 1970s. In 1979, at 96, he received geology's highest medal in America.
+Q Have you ever stood somewhere that made you think: water did this?
+cap: These scars were cut by some of the largest floods we know of, near the end of the Ice Age.\n\nJ Harlen Bretz worked it out on foot in the 1920s. He waited more than 50 years for his medal, and is said to have joked that all his enemies were dead, so he had no one to gloat over.\n\nDid you guess the place?
+src: Bretz 1923; Soennichsen 2008; Geological Society of America
+tags: #geology #scablands #satellite #iceage #earthfromspace
+== 2027-01-10 lost-place
+C One lost place will be found this year. You choose which. | Whole, untouched, and open to visitors
+L The list | The tomb of Alexander the Great; The Library of Alexandria's last shelves; The city of Akkad, capital of the first empire; The tomb of Genghis Khan; The Hanging Gardens of Babylon
+Q Which one do you open first?
+cap: Five places that ancient writers describe and nobody has found.\n\nAkkad is the strange one. It ruled an empire more than 4,000 years ago, scribes wrote about it for centuries, and we still do not know where it stood.\n\nWhich one do you open first? If yours is not on the list, add it.
+tags: #lostcities #archaeology #history #mystery #ancienthistory
+== 2027-01-11 lycurgus
+C This cup is green. Now put a light inside it. | Rome, 4th century | $lycurgus
+T It turns red | Light falling on it from outside makes it green. Light passing through it makes it glow like a ruby. | $lycurgus
+N 70 nanometres | the size of the silver and gold particles in the glass. About a thousand of them would fit across a human hair.
+T Skill or luck? | The makers ground metal into glass in tiny, exact amounts. A few other pieces of such glass exist, so it was done more than once. They could not have seen why it worked.
+Q Can people master something they cannot explain?
+cap: The Lycurgus Cup is green in daylight and red when lit from inside. The cause is silver and gold particles about 70 nanometres wide, in glass made some 1,600 years ago.\n\nIn 2013 engineers in Illinois built a sensor on the same effect.\n\nSkill, luck or lost knowledge: what do you think?
+src: Freestone et al. 2007, Gold Bulletin; Barber and Freestone 1990; British Museum
+tags: #ancientrome #nanotechnology #glass #archaeology #history
+== 2027-01-12 drowned-coasts
+C A whole continent's worth of land is under the sea | And people lived on it
+N 120 metres | how much lower the sea stood about 20,000 years ago, when ice covered much of the north.
+T Britain was not an island | Doggerland joined it to Europe. Fishing nets still bring up antler points and mammoth bones from the North Sea floor.
+T The water could come fast | About 14,500 years ago the sea rose some 14 to 18 metres in about 350 years. People would have seen it happen within one life.
+T We have barely looked | People like to live by the coast. Most coasts of that age are now under water, so a large part of the early story is down there too.
+T It is not all guesswork | Off the coast of Palestine, the drowned village of Atlit Yam still has a stone well and a ring of standing stones, 8 to 12 metres down.
+Q If you could drain one sea for a day, which one?
+cap: Around 20,000 years ago the sea stood some 120 metres lower. Then the ice melted, and the coasts where people lived went under.\n\nAlmost nobody has dug there. It is one of the biggest blank pages in history.\n\nIf you could drain one sea for a day and walk around, which one would you pick?
+src: Lambeck et al. 2014, PNAS; Deschamps et al. 2012, Nature; Gaffney et al. 2007
+tags: #doggerland #iceage #underwaterarchaeology #history #lostworlds
+== 2027-01-13 clovis
+C "Nobody lived in America before 13,000 years ago" | Careers were risked saying otherwise | $clovis
+T The rule | Spear points like these turned up across North America, all about 13,000 years old. For decades, they marked the first people. Older sites had to be mistakes. | $clovis
+T The people who said no | Tom Dillehay dug at Monte Verde in Chile and got about 14,500 years. In 1997 a group of sceptics went, looked, and most of them agreed.
+T Then a lake shore in New Mexico | Human footprints at White Sands were dated to 23,000 to 21,000 years ago, and tested again by other methods in 2023.
+T It is still a fight | In 2026 a new paper questioned the age of Monte Verde, and the excavators answered. The old rule has fallen all the same.
+Q Who do you think walked into America first, and how?
+cap: For about half a century, the rule was simple: nobody was in America before the Clovis hunters, about 13,000 years ago. Finds that were older were called errors.\n\nThen came footprints more than 20,000 years old.\n\nBy land, along the coast by boat, or some way we have not thought of? What is your guess?
+src: Waters et al. 2020; Dillehay 1997; Bennett et al. 2021 and Pigati et al. 2023, Science
+tags: #clovis #firstamericans #archaeology #history #prehistory
+== 2027-01-14 baalbek
+C This stone weighs about 1,000 tonnes. Somebody meant to move it. | Baalbek, Lebanon | $baalbek
+N 800 tonnes | each. Three blocks that size were moved from the quarry and set several metres up in the temple platform.
+T The bigger ones never left | Three even larger stones still lie in the quarry. One, found in 2014, is estimated at about 1,650 tonnes. | $baalbek
+V Roman engineers | The style, tool marks and quarry fit Rome's work on the temple. Pulleys, capstans and a short downhill road make it hard, but possible. | Something older | The platform sits on older remains, no Roman text explains how it was done, and no writer boasts about it. That silence is odd.
+Q Why cut stones that big when smaller ones would do?
+cap: The heaviest building stones we know of lie at Baalbek in Lebanon. Three blocks of about 800 tonnes were lifted into place. The ones left in the quarry are even bigger.\n\nMost archaeologists credit Rome, and the evidence is good. Nobody wrote down how.\n\nWhich side are you on, and what would change your mind?
+src: Adam 1977; Ruprechtsberger 1999; Abdul Massih 2015
+tags: #baalbek #megaliths #lebanon #ancientengineering #mystery
+== 2027-01-15 ea-nasir
+C The oldest customer complaint we know is 3,750 years old | And he was furious | $eanasir
+T The customer | Nanni, a buyer in the city of Ur, about 1750 BCE. He sent his man with silver, and was offered bad copper.
+T The complaint | He had a clay tablet covered in small signs, front and back. In short: you promised me good metal, your people were rude to mine, and you kept my money.
+T The seller | Ea-nasir, a merchant who shipped copper up the Gulf. Other unhappy letters were found in what seems to be his house.
+T He kept them | Clay is heavy and cheap. He could have thrown them away. He kept his bad reviews.
+Q What is the worst thing a seller ever did to you?
+cap: One star. Would not buy copper again.\n\nAround 1750 BCE a man called Nanni was so angry about a delivery of bad copper that he had his complaint pressed into clay. It is in the British Museum today, and his seller is famous for it.\n\nWhat is the worst thing a seller ever did to you? Nanni would like to know.
+src: British Museum 131236; Oppenheim 1967, Letters from Mesopotamia; Leemans 1960
+tags: #eanasir #mesopotamia #history #archaeology #funnyhistory
+== 2027-01-16 rungholt
+C Where on Earth is this? | Clue: on this night in 1362 the sea took a town here | @wadden
+T Clue 2 | Twice a day this sea floor goes dry. Walkers cross it on foot, and now and then they find old ploughed fields.
+T The answer: the Wadden Sea, northern Germany | Somewhere in this mud lies Rungholt, a rich trading town. The storm tide of 15 to 16 January 1362 swallowed it. People call it the Grote Mandrenke, the great drowning of men. | @wadden
+T Legend, until it was not | In 2023 researchers announced they had mapped the place under the mud, with a row of mounds and the footings of a large church.
+T The bells | Sailors said that on a calm day you can still hear the bells of Rungholt under the water.
+Q Is there a drowned village in the stories where you come from?
+cap: On the night of 15 January 1362 a storm tide came in from the North Sea and did not leave. A town called Rungholt was gone by morning.\n\nFor centuries many people thought it was only a legend. In 2023 a team found the remains of its church under the mud.\n\nIs there a drowned village in the stories where you come from?
+src: Kiel University and Mainz University, 2023; Hadler et al.
+tags: #rungholt #lostcity #northsea #history #satellite
+== 2027-01-17 found-by-accident
+C Five huge discoveries made by people who were looking for something else | Number 4 was a dog's idea, or so the story goes | $lascaux
+T 1. A Dead Sea cave | In 1946 or 1947 a young Bedouin shepherd threw a stone into a cave at Qumran, Palestine, and heard a jar break. Inside were the first Dead Sea Scrolls. | $qumran
+T 2. A basement wall | In 1963 a man in Cappadocia knocked through a wall at home and found a room, then a passage. It led to Derinkuyu, a town cut up to 85 metres down. | $derinkuyu
+T 3. A well | In 1974 farmers digging for water in China hit a clay head. Under their field stood an army. | $terracotta
+T 4. A dog | In September 1940 four teenagers went into a hole near Montignac, France. The story says their dog Robot found it first. The walls of Lascaux were waiting. | $lascaux
+T 5. A stone in a wall | In July 1799 French soldiers were repairing a fort near Rosetta, Egypt, and saw three kinds of writing on one block. | $rosetta
+Q What is the best thing you ever found by accident?
+cap: A thrown stone, a basement wall, a dry well, a curious dog and a broken fort. That is how we got some of the greatest finds in history.\n\nIt makes you wonder what is under the places nobody has bumped into yet.\n\nWhat is the best thing you ever found by accident?
+src: UNESCO; Emperor Qinshihuang's Mausoleum Site Museum; French Ministry of Culture; British Museum
+tags: #archaeology #discovery #history #lascaux #didyouknow

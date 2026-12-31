@@ -193,6 +193,7 @@ export default async function handler(req, res) {
       /* the dashboard (admin.html): everything Today and Results show, and every film */
       case "pilot": { const P = await import("./_pilot.js"); return json(res, 200, await P.pilot(await setupState())); }
       case "pilot_films": { const P = await import("./_pilot.js"); return json(res, 200, await P.films()); }
+      case "posts": { const P = await import("./_posts.js"); return json(res, 200, req.method === "POST" && A.id ? await P.hold(String(A.id), !!A.hold) : await P.postList()); }
       case "log": return json(res, 200, { log: await readLog(Math.min(200, Number(A.n) || 80)) });
       case "discovery_now": {
         if (req.method !== "POST") return json(res, 405, { error: "POST only" });

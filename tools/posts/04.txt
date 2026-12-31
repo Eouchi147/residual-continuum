@@ -1,0 +1,139 @@
+== 2027-02-15 meteor-dagger
+C This blade did not come from any mine on Earth | It came from the sky | $dagger
+T Found on Tutankhamun's body | In 1925 Howard Carter unwrapped the mummy and found an iron dagger. The young king died around 1323 BCE. Working iron from ore was still very rare then.
+N 11% nickel | and a trace of cobalt. In 2016 X-rays showed the mix you find in iron meteorites. | $tut
+T They knew | Later Egyptian texts have a word for iron that means "iron from the sky".
+T A royal gift? | Letters from the king of Mitanni, in Syria, list an iron dagger with a gold hilt sent to Tutankhamun's grandfather. It could be this one.
+Q If a meteorite landed in your garden, what would you make from it?
+cap: A star fell. Somebody picked it up, heated it, hammered it and gave it an edge. In the end it lay beside a boy king.\n\nThe blade still shows hardly any rust after more than 3,300 years.\n\nIf a meteorite landed in your garden, what would you have made from it?
+src: Comelli et al. 2016, Meteoritics and Planetary Science; Matsui et al. 2022
+tags: #tutankhamun #meteorite #ancientegypt #archaeology #history
+== 2027-02-16 tut-opened
+C On this day in 1923 a wall was opened, and nobody spoke | The burial chamber of Tutankhamun | $tut
+T 16 February 1923 | Howard Carter had found the stairs in November. Now, in front of some 20 guests, he took the stones out of the sealed door.
+T Behind it: a wall of gold | It was the side of a shrine so big that it nearly filled the room. Inside it stood another, then two more, then the stone box and three coffins. | $tut
+T What went wrong later | The mummy was stuck fast with hardened resin. To get it out, the team cut it apart. Today nobody would.
+T The curse | Lord Carnarvon died seven weeks later from an infected mosquito bite. A 2002 study of the people who were there found that they did not die early.
+Q Should tombs be opened at all?
+cap: On 16 February 1923 Howard Carter opened the last sealed door of Tutankhamun's tomb. Newspapers needed a curse to go with the gold, and they got one.\n\nWe learned a huge amount. We also cut a young man's body into pieces.\n\nShould tombs be opened at all? Where would you draw the line?
+src: Griffith Institute, Carter archive; Nelson 2002, BMJ
+tags: #tutankhamun #onthisday #ancientegypt #archaeology #history
+== 2027-02-17 hittites
+C An empire so lost that people doubted it existed | The Hittites | $hattusa
+T A superpower | Around 1300 BCE they fought Egypt to a standstill. Then their capital was emptied, and within a few centuries they were a name in a few old books.
+T Nobody knew where | Travellers saw carved gates in the middle of Türkiye in the 1830s and could not say whose they were. | $hattusa
+T The library that talked | From 1906 diggers at Hattusa found some 30,000 pieces of clay tablets. In 1915 Bedřich Hrozný cracked the language with one sentence about bread and water.
+T Among them | A peace treaty with Egypt. A copy hangs at the United Nations in New York.
+T Why they fell | Drought, hunger, war or all of it. The capital was not simply burned. It looks as if the court had packed up and left.
+Q Which empire of today will be the hardest to believe in, 3,000 years from now?
+cap: They signed a treaty with Egypt as equals. Three thousand years later scholars were not sure they had been real.\n\nA whole empire can fall out of memory. It came back because somebody found the filing cabinet.\n\nWhich power of today will people find hardest to believe in, 3,000 years from now?
+src: Bryce 2005, The Kingdom of the Hittites; Manning et al. 2023, Nature
+tags: #hittites #hattusa #lostempire #archaeology #ancienthistory
+== 2027-02-18 sphinx-rain
+C Did rain carve the Sphinx? | If it did, it could be far older than the textbooks say | $sphinx
+T The argument | In the early 1990s the geologist Robert Schoch looked at the walls around the Sphinx and saw deep, rounded grooves. That, he said, is what heavy rain does. | $sphinx
+T Why that matters | Heavy rain in Egypt mostly belongs to an earlier, wetter time. So he put the oldest parts thousands of years earlier.
+V Older | The grooves run from top to bottom and are deepest where water would pour in. The body is far more worn than nearby tombs that are said to be as old. | The usual date | Most Egyptologists date it to about 2500 BCE: it fits the quarry and causeway of Khafre. Salt and rare storms can wear soft layers quickly.
+T What is missing | No text from the time says who carved it or when. For a statue that size, that is a remarkable silence.
+Q Which piece of evidence would settle it for you?
+cap: Nobody signed the Sphinx. Most Egyptologists connect it with Khafre. A few geologists look at the same stone and see many more centuries of rain.\n\nWe do not know for sure, and we think it is more honest to say so.\n\nWhich piece of evidence would settle it for you?
+src: Schoch 1992; Lehner and Hawass 2017; Reader 2001, Archaeometry
+tags: #sphinx #giza #ancientegypt #mystery #geology
+== 2027-02-19 al-jazari
+C He built a robot band in the year 1200 | Meet al-Jazari | $jazari
+T An engineer with a palace job | He worked for the rulers of Diyarbakır, in today's Türkiye. In 1206 he finished a book with 50 machines and told readers how to build them. | $jazari
+L Some of them | A boat with four mechanical musicians; A clock shaped like an elephant; A hand washing machine with a servant that offers a towel; A pump with a crank, one of the first we know; Locks with several dials
+T The elephant clock | A bowl with a hole sinks in a hidden water tank. Every half hour a ball drops, a bird turns and a rider beats a drum. He mixed ideas from India, Egypt, Greece, Persia and China on purpose.
+T He was honest | He wrote that he left out what he had not tried himself.
+Q Which of these would you want at home?
+cap: Four mechanical musicians in a boat, playing for guests on a palace lake. Change the pegs and the rhythm changes. That was around 1200.\n\nAl-Jazari wrote his book so that a craftsman could build every machine in it. People still do.\n\nWhich one would you want at home: the clock, the band or the hand washing servant?
+src: Hill 1974, The Book of Knowledge of Ingenious Mechanical Devices; al-Jazari 1206
+tags: #aljazari #goldenage #robotics #islamichistory #engineering
+== 2027-02-20 crater-lake
+C Where on Earth is this? | Clue: people watched this mountain vanish, and they still tell the story | @crater
+T Clue 2 | The lake is nearly 600 metres deep, and no river runs into it.
+T The answer: Crater Lake, Oregon | A volcano called Mount Mazama stood here. About 7,700 years ago it emptied itself and fell in. | @crater
+T The story of the Klamath | Llao, chief of the world below, fought Skell, chief of the sky, from two mountains. Fire fell, and in the end Llao's mountain broke and he was thrown down inside.
+T Were they there? | Sandals woven from sagebrush were found beneath the ash of the same eruption. Somebody lived in the region when it blew.
+Q What is the oldest story your family tells?
+cap: Geologists worked out in the 20th century that a mountain had collapsed here. The Klamath had been saying so for much longer.\n\nIf that story goes back to the eruption, it has been told for about 7,700 years. That is roughly 300 generations.\n\nWhat is the oldest story your family tells?
+src: Bacon and Lanphere 2006; Zdanowicz et al. 1999; Connolly and Barker 2004; Deur 2002
+tags: #craterlake #oregon #oralhistory #volcano #satellite
+== 2027-02-21 unread-scripts
+C Five scripts nobody alive can read | Today is International Mother Language Day | $rongorongo
+T 1. Linear A | The Minoans of Crete wrote it. We can guess at the sounds. We do not know the language. | $linear
+T 2. The Indus signs | Thousands of short texts, mostly on seals, about five signs each. Some doubt that it is writing at all. In 2025 the state of Tamil Nadu offered a million dollars for the answer. | $indus
+T 3. Rongorongo | Glyphs cut into wood on Rapa Nui. About two dozen pieces are left. Raiders and disease took the last people who knew. | $rongorongo
+T 4. The Phaistos Disc | One clay disc, stamped with 45 different signs in a spiral. There is nothing else like it. | $phaistos
+T 5. Proto-Elamite | Iran, about 3100 BCE. One of the oldest writing systems, still mostly closed.
+Q If you could read just one of them, which would it be?
+cap: Of the roughly 7,000 languages spoken today, about half may be gone by the end of this century. This is what that looks like afterwards.\n\nReal messages, from real people, and nobody left to say what they mean.\n\nWhich one would you want to read? And how do you say "good morning" in your mother tongue?
+src: UNESCO; Farmer, Sproat and Witzel 2004; Horley 2021; Godart 1995
+tags: #motherlanguageday #lostlanguages #linguistics #mystery #ancienthistory
+== 2027-02-22 abu-simbel
+C Twice a year, the Sun walks 60 metres into this mountain | 22 February is one of the days | $abusimbel
+T How it works | The temple of Abu Simbel faces the sunrise. Around 22 February and 22 October the light runs down the whole length and lands on the statues at the back. | $abusimbel
+T One stays in the dark | Four figures sit there. The light touches three. Ptah, who was linked with the underworld, stays mostly in shadow.
+T Then they moved the mountain | In the 1960s the new dam at Aswan would have drowned it. Teams cut the temple into more than 1,000 blocks and rebuilt it about 65 metres higher.
+T Nearly perfect | Before the move the light is said to have come a day earlier. Even with modern machines, copying the old work exactly was hard.
+Q Have you ever seen a building play with light like this?
+cap: More than 3,200 years ago somebody planned a corridor that the Sun would walk through twice a year.\n\nIn the 1960s engineers from many countries sawed the whole thing apart and put it back together on higher ground. The Sun still comes.\n\nHave you ever seen a building play with light like this? Where?
+src: UNESCO, Abu Simbel campaign 1964 to 1968; Belmonte and Shaltout 2009
+tags: #abusimbel #ancientegypt #archaeoastronomy #nubia #history
+== 2027-02-23 stone-hills
+C Göbekli Tepe was not alone | It had neighbours, and they are just as strange | $karahan
+T Karahan Tepe | Ten stone pillars cut from the living rock stand in a pit. A human head, cut from the same rock, looks out at them from the wall. | $karahan
+T Sayburç | A carved bench, 3.7 metres long: two people, two leopards and a bull. The excavator calls it the oldest known scene that tells a story.
+T A whole landscape | Türkiye's Stone Hills project counts more than ten sites within a day's walk or two of each other. Most have barely been opened.
+T So the question changed | It is no longer "how did one group do this?" It is "how many people shared this, and for how long?"
+Q What would you call people who built this before farming?
+cap: For years Göbekli Tepe looked like a miracle standing by itself. Then the hills around it started to answer.\n\nPillars, faces, leopards, benches. Different places, one world, more than 11,000 years ago.\n\nWe still have no name for these people. What would you call them?
+src: Karul 2021; Özdoğan 2022, Antiquity; Taş Tepeler project
+tags: #karahantepe #gobeklitepe #archaeology #prehistory #mystery
+== 2027-02-24 great-zimbabwe
+C They saw this wall and refused to believe Africans had built it | Great Zimbabwe | $zimbabwe
+N Nearly 1,000,000 | granite blocks in the outer wall, up to 11 metres high, with no mortar at all. | $zimbabwe
+T The lie | Colonial writers gave it to Phoenicians, Arabs, even the Queen of Sheba. Diggers threw away evidence that said otherwise.
+T The answer was clear by 1905 | David Randall-MacIver found only African work. In 1929 Gertrude Caton-Thompson dug again and said the same. The government of Rhodesia still pressed guidebooks to hide it into the 1970s.
+T Who built it | The ancestors of today's Shona people, from about the 11th century. They traded gold and ivory for beads and Chinese bowls.
+T The country took its name | In 1980 Rhodesia became Zimbabwe.
+Q Which piece of history were you taught wrong on purpose?
+cap: The evidence was there in 1905. It was repeated in 1929. For decades people were still told that somebody else must have built it, because the truth was inconvenient.\n\nHistory is not always lost. Sometimes it is hidden.\n\nWhich piece of history do you feel you were taught wrong on purpose?
+src: Randall-MacIver 1906; Caton-Thompson 1931; Garlake 1982; Chirikure et al. 2017
+tags: #greatzimbabwe #africanhistory #archaeology #history #zimbabwe
+== 2027-02-25 band-of-holes
+C 5,200 holes on a mountain ridge. What are they for? | Monte Sierpe, Peru
+T From above it looks like a film strip | A band 1.5 km long, climbing over the hills. Each hole is one or two metres wide and often lined with stones.
+L What people have said | Graves; Defence; Stores for food; Fog traps; Mining
+T A new idea, in 2025 | Drones showed the holes come in blocks with repeated numbers, such as nine rows of eight. It looks like bookkeeping.
+T What was in them | Traces of maize and basket plants. So perhaps goods were brought here, laid in the holes and counted: first a market, later an Inca tax office.
+Q A market, a tax office, or something else?
+cap: It may be a spreadsheet you can walk through.\n\nMonte Sierpe has about 5,200 holes in neat blocks along a ridge in Peru. Pilots photographed them in the 1930s, and no one could say why they were there. The latest study thinks people used them to swap goods and count tax.\n\nDoes that convince you? What is your idea?
+src: Bongers et al. 2025, Antiquity; Shippee 1933
+tags: #bandofholes #peru #inca #mystery #archaeology
+== 2027-02-26 timbuktu
+C They hid the library in metal boxes and drove it out at night | Timbuktu, 2012 | $timbuktu
+T A city of books | From the 13th century, families in Timbuktu collected works on law, medicine, mathematics and the stars, and passed them on for generations. | $timbuktu
+T Then armed men came | In 2012 fighters took the city. Shrines were smashed. The books could be next.
+T The librarians | Abdel Kader Haidara and hundreds of helpers packed manuscripts in footlockers. They went out by car, by cart and by river boat, past the checkpoints.
+N 350,000 | manuscripts reached Bamako, by their count. Around 4,000 were burned or stolen.
+Q What would you risk your life to save?
+cap: Before they left, armed men set fire to manuscripts in Timbuktu. By then most of the books were already gone.\n\nLibrarians, drivers, boatmen and teenagers had moved some 350,000 of them, box by box, for months. Nobody ordered them to.\n\nWhat would you risk that much to save?
+src: Hammer 2016, The Bad-Ass Librarians of Timbuktu; SAVAMA-DCI; UNESCO
+tags: #timbuktu #manuscripts #africanhistory #islamichistory #books
+== 2027-02-27 angkor
+C Where on Earth is this? | Clue: the green hides the outline of one of the largest cities of its time | @angkor
+T Clue 2 | The big rectangle is water, about 8 km long. It was dug by hand.
+T The answer: Angkor, Cambodia | The temples are famous. The city around them, made of wood, is gone. | @angkor
+T Then a laser looked through the trees | Flights in 2012 and 2015 showed roads, ponds and house mounds across the jungle floor. In the 13th century as many as 700,000 to 900,000 people may have lived in the wider area.
+T Why did they leave? | Long droughts, then violent rains that broke the canals, war, and trade that moved to the coast. A slow goodbye. The temples were never completely abandoned.
+Q Which city of today could the jungle take back first?
+cap: From above you can still see the lines of Angkor: a moat, a reservoir 8 km long, straight edges nature did not draw.\n\nIt was one of the biggest cities in the world, held together by water. When the water failed, so did the city.\n\nWhich city of today do you think nature would take back first?
+src: Evans et al. 2013, PNAS; Klassen et al. 2021, Science Advances; Buckley et al. 2010
+tags: #angkor #cambodia #satellite #lostcity #history
+== 2027-02-28 time-machine
+C You have one day in the past. You can only watch. | You cannot touch, speak or change anything
+L Pick one | The first night at Göbekli Tepe; The day Vesuvius went quiet before it went off; A market in Baghdad in the year 850; The launch of a boat for Rapa Nui; The last evening in a city that everybody was leaving
+Q Where do you go, and what do you look at first?
+cap: One day. You can look, but nobody can see you, and you cannot change a thing.\n\nWe would go to Giza on any day while the stones were moving, and settle a few arguments.\n\nWhere do you go, and what do you look at first?
+tags: #history #timetravel #ancienthistory #question #mystery
