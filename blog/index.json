@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-30T04:30:27.027Z",
+ "updated": "2026-12-31T04:30:31.225Z",
  "posts": [
+  {
+   "id": "2026-12-31",
+   "date": "2026-12-31",
+   "title": "Flint mines in southeast England may have Mesolithic roots",
+   "kicker": "Deep time",
+   "dek": "A new paper argues that Neolithic flint mines could mark earlier Mesolithic territories and that axe deposition rituals began before farming arrived.",
+   "firm": "plausible",
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Grimes_Graves_%2C_neolithic_flint_mine_-_geograph.org.uk_-_1007207.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "Grimes Graves , neolithic flint mine - geograph.org.uk - 1007207.jpg"
+   },
+   "source": "Archaeologia Polona",
+   "source_url": "https://doi.org/10.23858/apa64.2026.4335",
+   "source_title": "Problems Relating to the Origin and Interpretation of Prehistoric Flint Mines in Southeast England"
+  },
   {
    "id": "2026-12-30",
    "date": "2026-12-30",

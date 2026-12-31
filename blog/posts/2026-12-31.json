@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-31",
+ "date": "2026-12-31",
+ "title": "Flint mines in southeast England may have Mesolithic roots",
+ "kicker": "Deep time",
+ "dek": "A new paper argues that Neolithic flint mines could mark earlier Mesolithic territories and that axe deposition rituals began before farming arrived.",
+ "body": [
+  "Flint mines across the British Isles have long been labeled Neolithic. A paper in Archaeologia Polona challenges that by tracking the axeheads themselves. Mesolithic tranchet axes appear in large numbers across southeast England, and most are thought to come from surface flint.",
+  "The author proposes that eroding chalk cliffs in the English Channel exposed the best flint seams, giving Mesolithic groups detailed knowledge of where to dig long before Neolithic miners arrived. This geological classroom would have been visible from the coast and from boats.",
+  "Ritual deposition of axeheads in watery places, rivers, springs, marshes, is shown to begin in the Mesolithic. The paper suggests this shared practice may have smoothed the cultural transition when farming communities appeared, creating a common symbolic language across the shift.",
+  "The mines may sit on top of older procurement grounds where indigenous hunter-gatherers first supplied raw material to pioneer farmers."
+ ],
+ "doesnt_show": "The paper does not present new excavations, radiocarbon dates from mine shafts, or tool marks that show Mesolithic mining. It builds a model from axe distributions, geology and deposition patterns.",
+ "settle": "Dated charcoal or antler picks from deep mine contexts showing pre-Neolithic activity would settle the question.",
+ "firm": "plausible",
+ "related": [
+  "drowned-coasts",
+  "first-americans"
+ ],
+ "source": {
+  "name": "Archaeologia Polona",
+  "url": "https://doi.org/10.23858/apa64.2026.4335",
+  "title": "Problems Relating to the Origin and Interpretation of Prehistoric Flint Mines in Southeast England",
+  "date": "2026-12-29"
+ },
+ "refs": [
+  {
+   "doi": "10.23858/apa64.2026.4335",
+   "title": "Problems Relating to the Origin and Interpretation of Prehistoric Flint Mines in Southeast England",
+   "container": "Archaeologia Polona",
+   "year": 2026,
+   "authors": [
+    "David Field",
+    "Peter Topping"
+   ]
+  }
+ ],
+ "image": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Grimes_Graves_%2C_neolithic_flint_mine_-_geograph.org.uk_-_1007207.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Grimes_Graves_,_neolithic_flint_mine_-_geograph.org.uk_-_1007207.jpg",
+  "licence": "CC BY-SA 2.0",
+  "title": "Grimes Graves , neolithic flint mine - geograph.org.uk - 1007207.jpg",
+  "credit": "Ashley Dace"
+ },
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
