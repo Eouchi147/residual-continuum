@@ -305,7 +305,7 @@ export default async function handler(req, res) {
       /* a dry run: the reply the studio would give, nothing sent */
       case "engage_try": {
         if (req.method !== "POST") return json(res, 405, { error: "POST only" });
-        const G = await import("./_engage.js"); return json(res, 200, await G.tryReply(A.text, A.film, A.style));
+        const G = await import("./_engage.js"); return json(res, 200, await G.tryReply(A.text, A.film, A.style, A.check));
       }
       case "engage_send": {
         if (req.method !== "POST") return json(res, 405, { error: "POST only" });
