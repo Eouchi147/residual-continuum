@@ -68,6 +68,8 @@ How the pages work is in README.md, "Every story has a page of its own". What ne
 
 **Ask** opens the AI from any page.
 
+**Comments.** About every three hours the studio reads new comments under its own Facebook and Instagram posts and answers up to 3 a run, 10 a day (`api/_engage.js`; the voice, the facts and the checks are in `api/_replies.js`). What it leaves to the owner appears on Today, with a suggested reply where there is one. A dry run that sends nothing: POST `/api/studio?action=engage_try` with `{"text": "the comment", "film": "the film's id"}`, signed in; `"style"` tries another instruction text without a deploy.
+
 Files: `admin.html`, `api/studio.js` (the one endpoint), `api/_pilot.js` (what the dashboard reads), `api/_studio.js` (store, session, dials, plan), `api/_nets.js` (one module per network), `api/_poster.js` (the hourly poster), `api/_director.js` (the AI's actions and chat), `api/_explorer.js` (its daily thinking), `studio/plan.json` (the films in posting order, with their captions and sources).
 
 The earlier console also showed the AI's journal, playbook, experiments, trend radar and weekly review, the daily list of videos to comment on, and the follow-and-join checklist. They are no longer on a page. The code behind them still runs, and its endpoints in `api/studio.js` are unchanged.

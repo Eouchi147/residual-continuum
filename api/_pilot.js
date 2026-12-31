@@ -54,7 +54,7 @@ export function needsYou({ dials: d, setup = {}, records = [], nets = [], posted
   const said = /^(Posts to \S+ keep failing|Connect \S+ or switch it off|The hourly runs have stopped|Posts stuck in processing)$/;
   for (const o of orders) if (o.status === "open" && o.for === "sam" && !said.test(o.title)) out.push({ kind: "request", level: 2, id: o.id, title: o.title, why: o.why || "", at: o.at });
 
-  for (const f of flags) out.push({ kind: "comment", level: 2, id: f.id, net: f.net, film: f.film, comment: f.comment, why: f.why || "", at: f.at });
+  for (const f of flags) out.push({ kind: "comment", level: 2, id: f.id, net: f.net, film: f.film, comment: f.comment, why: f.why || "", draft: f.draft || "", at: f.at });
 
   if (rw && d.mode !== "off" && rw.shorts && rw.shorts.days != null && rw.shorts.days < 14) out.push({ kind: "runway", level: 2, days: rw.shorts.days, ready: rw.shorts.ready });
 

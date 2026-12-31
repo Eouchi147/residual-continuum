@@ -303,7 +303,7 @@ function needCard(n, i) {
     case "connect": return c(NETS[n.net] + " is on, but not connected", p("Films cannot go there until you sign in."), `${n.ready ? `<button class="btn gold" data-a="connect">Connect</button>` : `<a class="btn gold" href="#settings">See what it needs</a>`}<button class="btn quiet" data-a="off">Turn it off</button>`);
     case "idea": return c(esc(idea(n)), ideaMore(n) + p(n.why), `<button class="btn gold" data-a="yes">Yes</button><button class="btn quiet" data-a="no">No</button>`);
     case "request": return c(esc(n.title), p(n.why), `<button class="btn" data-a="done">Done</button><button class="btn quiet" data-a="dismiss">Not needed</button>`);
-    case "comment": return c(`A comment on ${esc(NETS[n.net] || n.net)} for you`, `<blockquote>${esc(n.comment)}</blockquote>` + p((n.film ? "Under “" + titleOf(n.film) + "”. " : "") + (n.why ? "Left to you: " + n.why + "." : "")), `<button class="btn" data-a="done">Dealt with</button>`);
+    case "comment": return c(`A comment on ${esc(NETS[n.net] || n.net)} for you`, `<blockquote>${esc(n.comment)}</blockquote>` + p((n.film ? "Under “" + titleOf(n.film) + "”. " : "") + (n.why ? "Left to you: " + n.why + "." : "")) + (n.draft ? `<label class="small muted" for="dr_${esc(n.id)}">Suggested reply, yours to change</label><textarea id="dr_${esc(n.id)}" data-draft rows="4" maxlength="600" style="width:100%">${esc(n.draft)}</textarea>` : ""), `${n.draft ? `<button class="btn gold" data-a="send">Send this reply</button>` : ""}<button class="btn" data-a="done">Dealt with</button>`);
     case "runway": return c(`Films run out in ${many(n.days, "day")}`, p(many(n.ready, "finished film") + " left at today's pace. More need to be made, or fewer posted each day."), `<a class="btn" href="#settings">Change the pace</a>`);
   }
   return "";
@@ -319,7 +319,8 @@ async function needDo(n, act, btn) {
     if (act === "retry") { let ok = 0, last = ""; for (const p of n.posts) { try { const x = ((await api("retry", { date: p.date, hour: p.hour, net: n.net })).record.results || {})[n.net] || {}; if (x.ok || x.pending) ok++; else last = x.error || ""; } catch (e) { last = e.message; } } toast(ok === n.posts.length ? NETS[n.net] + " took " + (ok === 1 ? "it" : "all " + ok) : `${NETS[n.net]} took ${ok} of ${n.posts.length}. ${last}`); }
     if (n.kind === "idea") { await api("proposal", { id: n.id, yes: act === "yes" }); toast(act === "yes" ? "Done" : "Dropped"); }
     if (n.kind === "request") await api("explorer_order", { id: n.id, status: act === "done" ? "done" : "dismissed" });
-    if (n.kind === "comment") await api("engage_mark", { kind: "flag", id: n.id, status: "done" });
+    if (n.kind === "comment" && act === "send") { const el = document.getElementById("dr_" + n.id), r = await api("engage_send", { id: n.id, text: el ? el.value : "" }); if (!r.ok) throw new Error(r.error || "It was not sent"); toast("Sent"); }
+    else if (n.kind === "comment") await api("engage_mark", { kind: "flag", id: n.id, status: "done" });
     await again();
   });
 }

@@ -302,6 +302,15 @@ export default async function handler(req, res) {
         const G = await import("./_engage.js"); const t0 = Date.now(), ctx = { left: () => 250e3 - (Date.now() - t0) };
         return json(res, 200, { result: A.what === "replies" ? await G.replyRound(ctx, { force: true }) : await G.buildEngage(ctx) });
       }
+      /* a dry run: the reply the studio would give, nothing sent */
+      case "engage_try": {
+        if (req.method !== "POST") return json(res, 405, { error: "POST only" });
+        const G = await import("./_engage.js"); return json(res, 200, await G.tryReply(A.text, A.film, A.style));
+      }
+      case "engage_send": {
+        if (req.method !== "POST") return json(res, 405, { error: "POST only" });
+        const G = await import("./_engage.js"); return json(res, 200, await G.sendDraft(String(A.id || ""), String(A.text || "")));
+      }
       case "engage_redraft": {
         if (req.method !== "POST") return json(res, 405, { error: "POST only" });
         const G = await import("./_engage.js"); return json(res, 200, await G.redraft(String(A.id || "")));

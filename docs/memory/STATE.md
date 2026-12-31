@@ -2,7 +2,7 @@
 
 Where the project stands now. Rewrite this file so it is true today; do not append to it.
 
-Last update: 31 Dec 2026. One photo post a day goes out by itself since 1 Jan 2027, 120 of them ready to 30 April (D73). The catch-up sends the older films to Facebook again (D72). The posting queue holds the new films and the remakes (D67): 708 shorts and 54 long films still to post, all of them in the public stores films and films-2 (checked 27 Dec), at two shorts a day and three long films a week.
+Last update: 31 Dec 2026. The studio answers Facebook and Instagram comments in the voice the owner approved (D74). One photo post a day goes out by itself since 1 Jan 2027, 120 of them ready to 30 April (D73). The catch-up sends the older films to Facebook again (D72). The posting queue holds the new films and the remakes (D67): 708 shorts and 54 long films still to post, all of them in the public stores films and films-2 (checked 27 Dec), at two shorts a day and three long films a week.
 
 ## What it is
 

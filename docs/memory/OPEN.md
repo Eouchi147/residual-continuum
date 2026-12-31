@@ -1,5 +1,7 @@
 # OPEN · Residual Continuum
 
+- **The new automatic replies, first week (D74).** Next: on 5 Jan 2027 read what they sent (admin action engage) against the comments, and correct the style text in api/_replies.js if one sounds wrong. Whose move: Claude.
+- **YouTube and TikTok comments are answered by hand (D74).** Next: look at both when the socials are checked. Whose move: Claude drafts, the owner says yes.
 - **Photo posts, first check (D73).** The first goes out on 1 Jan 2027 at 13:00 UTC. Next: see that it is public on Instagram, Facebook and TikTok. Then on 15 Jan compare comments, shares, saves and follows per post with the films, by kind of post, and write more of what works. Whose move: Claude.
 - **Photo posts run out on 30 April 2027.** Next: by 15 April write May to August in tools/posts/, draw them, and put a new "base" in studio/posts.json. Whose move: Claude.
 - **Films about moving facts (D67).** Before each of these posts, look for news: Kryptos, the Somerton man, Earhart, Cleopatra's tomb, the Indus script prize, Hawara, Homo naledi, Franklin. All were checked on 27 Dec 2026. Whose move: Claude.

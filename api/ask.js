@@ -70,7 +70,7 @@ const norm = (s) => String(s || "").toLowerCase()
 /* Keyword retrieval. The corpus is a few hundred passages; embeddings would be
  over-engineering and another dependency. Headings are weighted because on
  this site they carry the topic. */
-function retrieve(question) {
+export function retrieve(question) {
  const terms = norm(question).filter((t) => t.length > 2 && !STOP.has(t));
  if (!terms.length) return [];
  const scored = kb.chunks.map((c) => {
