@@ -202,6 +202,19 @@ async function ourPosts(days = 21) {
   return out.sort((a, b) => b.at.localeCompare(a.at));          /* newest first */
 }
 
+/* Somebody wrote back under a reply of ours: the last word in the thread is theirs, not ours. We answer at
+   most twice in one thread, so no argument runs forever. Answers from before this was built are left to the owner. */
+const BACK_SINCE = Date.parse("2026-12-31T17:30:00Z");
+export function answered(p, c, ids) {
+  const ig = p.net === "instagram", mine = x => ig ? "@" + (x.username || "") === ids.ig : !!(x.from && x.from.id === ids.pageId);
+  const all = ((ig ? c.replies : c.comments) || {}).data || [], at = x => String(x.timestamp || x.created_time || ""), say = x => String((ig ? x.text : x.message) || "").trim();
+  const list = [...all].sort((a, b) => at(a).localeCompare(at(b))), ours = list.filter(mine).length, last = list[list.length - 1];
+  if (!ours || ours > 2 || mine(last) || !say(last)) return null;
+  const t = Date.parse(at(last)); if (!(t > BACK_SINCE) || Date.now() - t > 14 * 864e5) return null;
+  const line = x => (mine(x) ? "We: " : "A viewer: ") + clip(say(x), 220);
+  return { net: p.net, film: p.film, post: p.id, id: last.id, to: c.id, who: ig ? last.username || "" : "", text: say(last), at: at(last), thread: [c, ...list.slice(0, -1)].slice(-5).map(line).join("\n") };
+}
+
 export async function replyRound(ctx, opts = {}) {
   const { metaGet, metaReply, metaIds } = await import("./_nets.js");
   const d = await dials();
@@ -213,10 +226,11 @@ export async function replyRound(ctx, opts = {}) {
   const done = new Set(((await kv([["SMEMBERS", KE.replied]]))[0]) || []);
   const fresh = [], errors = [];
   await pool(posts, 5, async p => {
-    const path = p.net === "instagram" ? `${p.id}/comments?fields=id,text,timestamp,username,replies{username}&limit=25` : `${p.id}/comments?fields=id,message,created_time,from{id},comment_count&filter=toplevel&order=reverse_chronological&limit=25`;
+    const path = p.net === "instagram" ? `${p.id}/comments?fields=id,text,timestamp,username,replies.limit(25){id,username,text,timestamp}&limit=25` : `${p.id}/comments?fields=id,message,created_time,from{id},comment_count,comments.limit(25){id,message,created_time,from{id}}&filter=toplevel&order=reverse_chronological&limit=25`;
     const r = await metaGet(p.net, path);
     if (!r.ok) { if (errors.length < 3) errors.push(p.net + ": " + r.error); return; }
     for (const c of r.j.data || []) {
+      const back = answered(p, c, ids); if (back && !done.has(back.id)) { fresh.push(back); continue; }
       if (done.has(c.id)) continue;
       const mine = p.net === "instagram" ? ("@" + (c.username || "")) === ids.ig || (c.replies && (c.replies.data || []).some(x => ("@" + x.username) === ids.ig)) : (c.from && c.from.id === ids.pageId) || c.comment_count > 0;
       if (mine) continue;
@@ -231,12 +245,12 @@ export async function replyRound(ctx, opts = {}) {
   let sent = 0;
   for (const c of fresh) {
     if (sent >= room || (ctx && ctx.left() < 95e3)) break;
-    let v; try { v = await answer(c.text, c.film, { recent: log.items.slice(0, 8).map(x => x.reply).filter(Boolean) }); } catch (e) { errors.push("model: " + errText(e)); break; }   /* no model answered: next run */
+    let v; try { v = await answer(c.text, c.film, { thread: c.thread || "", recent: log.items.slice(0, 8).map(x => x.reply).filter(Boolean) }); } catch (e) { errors.push("model: " + errText(e)); break; }   /* no model answered: next run */
     await kv([["SADD", KE.replied, c.id]]);
     const base = { net: c.net, film: c.film, comment: clip(c.text, 300), at: new Date().toISOString(), why: clip(v.why, 80) };
-    if (v.action === "flag") { flags.items.unshift({ ...base, why: clip(v.why, 160), id: c.id, post: c.post, draft: v.reply || "" }); continue; }
+    if (v.action === "flag") { flags.items.unshift({ ...base, why: clip(v.why, 160), id: c.id, to: c.to || "", who: c.who || "", post: c.post, draft: v.reply || "" }); continue; }
     if (v.action !== "reply") continue;
-    const r = await metaReply(c.net, c.id, v.reply);
+    const r = await metaReply(c.net, c.to || c.id, (c.net === "instagram" && c.who ? "@" + c.who + " " : "") + v.reply);
     if (!r.ok) { errors.push(c.net + " reply: " + r.error); await kv([["SREM", KE.replied, c.id]]); if (/permission|scope|(#10)|(#200)/i.test(r.error)) break; continue; }
     sent++; log.items.unshift({ ...base, reply: v.reply });
   }
@@ -278,7 +292,7 @@ export async function sendDraft(id, text) {
   if (!c) return { ok: false, error: "that comment is not waiting any more" };
   if (!say) return { ok: false, error: "there is no reply to send" };
   const { metaReply } = await import("./_nets.js");
-  const r = await metaReply(c.net, c.id, say); if (!r.ok) return r;
+  const r = await metaReply(c.net, c.to || c.id, (c.net === "instagram" && c.who ? "@" + c.who + " " : "") + say); if (!r.ok) return r;
   await mark("flag", id);
   const log = (await kget(KE.replies)) || { items: [] };
   log.items.unshift({ net: c.net, film: c.film, comment: c.comment, reply: say, why: "sent by the owner", at: new Date().toISOString() }); log.items = log.items.slice(0, 60);
