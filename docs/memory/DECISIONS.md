@@ -156,3 +156,13 @@ The owner approved nine replies word for word, chose to keep the automatic ones 
 - Faith, politics, health, the law, money and people still go to the owner, now with a suggested reply on the Today page that can be changed and sent from there.
 - Picture posts are read as well as films. Still at most 3 a run and 10 a day, on Facebook and Instagram only: the project has no way in for YouTube and TikTok comments, so those are answered by hand.
 Source: the owner's messages of 31 Dec 2026.
+
+## D75 · 31 Dec 2026 · Replies: confident and unbothered
+The owner, on seeing the first replies: more assertive and confident from now on, made to engage and hold attention, a little savage when a comment deserves it. Then, on a sample that ended in "Your move": it sounded angry. No insults, no needless tension; unbothered at all times, with the facts "in a nice packaged savage way". Then: the voice on social follows the voice of the site and the films, no judgement, only the facts, everything there for people to weigh; and savage to trolls and to those who deserve it. And funny where it fits. The aim is reach and following. Replaces the calm tone of D74; the nine replies already posted stay as they are. In api/_replies.js:
+- Two gears. Almost everybody gets the facts, laid out to weigh, with no verdict on them or their idea. Trolls and insults, which used to be skipped, get one dry savage line and a fact; slurs, threats and hate are still skipped.
+- New examples. The fact does the damage and the words stay nice. No apology, no dare, no quarrel, and a light question about the subject that makes a viewer want to answer.
+- Somebody who writes back under one of our replies gets an answer too, at most twice in one thread. On 31 Dec two of nine did within three hours, and nothing was reading it.
+- A joke is never about the person. A family memory gets plain warmth.
+- Still true: nothing misleading, no invented crowd, and no "comment YES" bait, which Facebook lowers.
+- Bolder wording needs harder checks: two models read each draft and either can stop it, up to three drafts, and code refuses a copied example, quarrel words and the wrong language. In the trial a bold draft had claimed the dodecahedra have "no flat base", which our sources do not say.
+Source: the owner's messages of 31 Dec 2026.
