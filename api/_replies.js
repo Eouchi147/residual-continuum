@@ -100,6 +100,9 @@ export function faults(reply, facts, comment = "") {
   const r = String(reply || ""), pool = facts + " " + HOUSE + " " + comment;
   if (r.length < 8) return "too short";
   if (r.length > MAX_REPLY) return "longer than " + MAX_REPLY + " characters";
+  const plain = t => fold(t).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  if (plain(comment).length > 11 && plain(r).includes(plain(comment))) return "it repeats the comment word for word";
+  if (/\b(?:the|these|our) facts (?:say|show|do|above|below|given)/i.test(r) || /\bFACTS\b/.test(r)) return "it talks about its instructions";
   if (BANNED.test(r)) return "wording we never use: " + r.match(BANNED)[0];
   if (ORIGINS_BAD.test(r)) return "it states the age or the builders of the pyramids as fact";
   if (FAITH_BAD.test(r)) return "it breaks the rule on faith";
@@ -128,7 +131,7 @@ flag: religion or faith, politics, the name or the fate of a country today, heal
 How we sound when we reply:
 - Answer exactly what the person said, in the first sentence. No greeting, no "Great question", no summary of their comment.
 - Calm and level, also when they are rude. Give them what is right in their comment first, then add what we know.
-- One concrete fact from the FACTS, the one that moves the talk forward. If the FACTS do not hold the answer, say plainly that it is not known or that we do not have it. Never fill the gap yourself.
+- One concrete fact from the FACTS, the one that moves the talk forward. If the FACTS do not hold the answer, say plainly that it is not known or that we do not have it. Never fill the gap yourself. That something was never found, or that no example shows it, is a fact too: say it only when the FACTS do.
 - Often end with one short, real question about their view. Not when they asked something simple, and never two questions.
 - Plain, spoken words. 1 to 4 short sentences, ${MAX_REPLY - 60} characters at most.
 - Write in the language of the comment.
@@ -149,15 +152,15 @@ async function write(comment, facts, opts) {
   });
 }
 
-/* The second reader lists every claim and says which FACTS carry it. A refusal has to point at words
+/* The second reader lists every claim and copies the FACTS that carry it. A refusal has to point at words
    that are really in the reply, so a model that only dislikes the tone cannot block it. */
 export const CHECK = `You check the facts in a reply before a history channel posts it. The reply answers a viewer's comment.
-List each statement in the reply about history, science, a place, a find or a person. For each one, say if it is supported.
-supported is true when the FACTS or the comment say it in any words, when it follows from them, when it is simple arithmetic or undisputed general knowledge, or when it only says that something is unknown, debated or possible.
-supported is false when it adds a detail that is nowhere in them, says more than they do, or contradicts them.
-Leave out questions, thanks, opinions, courtesies and anything the channel says about itself. Do not judge tone, style or language.
-Then set sensitive to true only if the reply itself talks about religion, today's politics or health.
-Answer with JSON only: {"claims": [{"words": "the exact words from the reply", "supported": true}], "sensitive": false}`;
+List each statement in the reply about history, science, a place, a find or a person. For each one, first look for the words in the FACTS or the comment that carry it and copy them into "from". If there are none, leave "from" empty and set supported to false.
+A statement that something is absent, was never found, or that nobody wrote about it is a claim like any other: it needs FACTS that say so. "None of them has traces of wax" is not supported when the FACTS do not speak of wax.
+supported is true when the words you copied say it in any language, when it follows from them, when it is simple arithmetic or something every schoolchild knows, when the reply only says that something is unknown, debated or possible, or when it calls the viewer's own idea an idea or a guess.
+Leave out questions, thanks, jokes, opinions, courtesies and anything the channel says about itself. Do not judge tone or style.
+Then set sensitive to true only if the reply itself talks about religion, today's politics or health, and give the languages of the comment and of the reply as two-letter codes.
+Answer with JSON only: {"claims": [{"words": "the exact words from the reply", "from": "the exact words from the FACTS or the comment", "supported": true}], "sensitive": false, "comment_language": "en", "reply_language": "en"}`;
 
 async function check(comment, reply, facts, exclude, style) {
   return chatFree({
@@ -168,7 +171,9 @@ async function check(comment, reply, facts, exclude, style) {
     parse: t => {
       const o = extractJSON(t); if (!o || !Array.isArray(o.claims) || typeof o.sensitive !== "boolean") throw new Error("no verdict");
       const flat = x => fold(x).replace(/[^\p{L}\p{N}]+/gu, " ").trim(), whole = flat(reply);
-      const bad = o.claims.find(c => c && c.supported === false && flat(c.words).length > 7 && whole.includes(flat(c.words)));
+      const bad = o.claims.find(c => c && c.supported === false && !/\?\s*$/.test(String(c.words)) && flat(c.words).length > 7 && whole.includes(flat(c.words)));
+      const [a, b] = [o.comment_language, o.reply_language].map(x => String(x || "").toLowerCase().slice(0, 2));
+      if (!bad && !o.sensitive && a && b && a !== b && comment.trim().split(/\s+/).length > 2) return { ok: false, sensitive: false, why: `the comment is in "${a}" and the reply in "${b}"` };
       return { ok: !bad && !o.sensitive, sensitive: o.sensitive, why: bad ? "the facts do not say this: " + clip(bad.words, 110) : o.sensitive ? "it touches faith, politics or health" : "" };
     },
   });
