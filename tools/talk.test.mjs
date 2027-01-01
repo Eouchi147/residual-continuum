@@ -41,9 +41,18 @@ t("said to us, then viewers went on", fb(["john", "hm", 20], [["us", "Which line
 t("thanks", ig(klaas, [["us", "@klaas It works.", 8], ["klaas", "@residualcontinuum thanks!", 7]]), "");
 t("thanks, with a question", ig(klaas, [["us", "@klaas It works.", 8], ["klaas", "@residualcontinuum thanks, and who found the first?", 7]]), "us", "r1");
 t("our own comment is last", ig(klaas, [["klaas", "anyone?", 9], ["us", "@klaas It works.", 8]]), "");
-const v = (to, o = {}) => ({ to, fight: false, closing: false, opening: false, ...o }), r = (name, mode, votes, go) => { n++; let x; try { x = !ruling(mode, votes); } catch { x = "throws"; } if (x !== go) bad++; console.log(x === go ? "ok  " : "FAIL", "ruling:", name, x); };
-r("one sees a fight", "us", [v("us"), v("us", { fight: true })], false); r("both us", "us", [v("us"), v("everyone")], true); r("marked for us, one doubts", "us", [v("us"), v("viewer")], true); r("marked for us, both doubt", "us", [v("unclear"), v("viewer")], false);
-r("maybe, split", "maybe", [v("us"), v("unclear")], false); r("maybe, agreed", "maybe", [v("us"), v("us")], true); r("maybe, one voice", "maybe", [v("us")], "throws");
-r("room, one opening", "room", [v("viewer", { opening: true }), v("viewer")], false); r("room, both", "room", [v("viewer", { opening: true }), v("everyone", { opening: true })], true);
+const v = (to, o = {}) => ({ to, fight: false, closing: false, opening: false, ...o }), r = (name, mode, votes, go, many = true) => { n++; let x; try { x = !ruling(mode, votes, many); } catch { x = "throws"; } if (x !== go) bad++; console.log(x === go ? "ok  " : "FAIL", "ruling:", name, x); };
+r("one sees a fight", "us", [v("us"), v("us", { fight: true })], false); r("both us", "us", [v("us"), v("everyone")], true); r("marked for us, one doubts", "us", [v("us"), v("another")], true); r("marked for us, both doubt", "us", [v("unclear"), v("another")], false);
+r("one rude viewer, one sees a fight", "us", [v("us"), v("us", { fight: true })], true, false); r("maybe, split", "maybe", [v("us"), v("unclear")], false); r("maybe, agreed", "maybe", [v("us"), v("us")], true); r("maybe, one voice", "maybe", [v("us")], "throws");
+r("room, one opening", "room", [v("another", { opening: true }), v("another")], false); r("room, both", "room", [v("another", { opening: true }), v("everyone", { opening: true })], true);
+/* fixed rules on the wording of a reply */
+const { faults } = await import(ROOT + "_replies.js"), F = "Ice Age foragers had the skill. The bone is about 31,000 years old, from Borneo. Ramesses III in Year 8, c. 1177 BCE. Around 1200 BCE the palaces burned.";
+const w = (name, reply, said, refused) => { n++; const x = faults(reply, F, said); const ok = !!x === refused; if (!ok) bad++; console.log(ok ? "ok  " : "FAIL", "wording:", name, "=>", x || "fine"); };
+w("the era line nobody asked for", "Same year either way: 25,000 BC, 25,000 BCE. The child lived for years after.", "Done by an Einstein 25,000 years ago. And then lost for 20,000 years.", true);
+w("years ago turned into BC", "That puts it at 31,000 BC, in Borneo.", "how old", true);
+w("years ago as they are", "The bone is 31,000 years old and from Borneo.", "how old", false);
+w("a date with its era", "Ramesses III wrote it down around 1177 BCE.", "who wrote it", false);
+w("the era line when somebody asks", "1200 BC and 1200 BCE are one and the same year. The palaces burned in both.", "It's BC, not BCE, stop it", false);
+w("an example's opening", "Filed carefully, between the bones and the spears.", "you are idiots", true);
 console.log(n - bad + " of " + n + " right"); if (process.env.SHOW) console.log(transcript(fb(["john", "It's BC", 20], fight)));
 process.exit(bad ? 1 : 0);

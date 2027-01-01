@@ -175,5 +175,6 @@ On 31 Dec 2026, 21:01 UTC, the studio answered a line one viewer had written to 
 - Viewers talking calmly among themselves: one fact for everybody, once, an hour after their last line, only if both models see that it would help. No "you", no question, no side, no names. Never on faith or politics.
 - The reply is written and checked with the conversation in view, and a checker now also refuses a reply that does not answer what was said. Just before sending, the thread is read again; if it moved on, nothing is sent.
 - On Facebook the reply goes under the very message it answers.
+- The first rehearsal on live comments opened an answer about surgery "25,000 years ago" with "Same year either way: 25,000 BC, 25,000 BCE", taken over from an example. So: the line on BC and BCE exists only when somebody raises it, an example about the same subject is not shown to the writer, six words in a row or the same opening as an example is refused, and "years ago" can never turn into "BC". A redraft is told every earlier fault.
 - What was left alone is listed with the reason (action engage, "quiet"), not sent to the owner as work.
 Source: the owner's messages of 31 Dec 2026.
