@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31T04:30:31.225Z",
+ "updated": "2027-01-01T04:30:33.369Z",
  "posts": [
+  {
+   "id": "2027-01-01",
+   "date": "2027-01-01",
+   "title": "A lost family of crocodiles ruled Australasia for fifty million years",
+   "kicker": "Mekosuchines",
+   "dek": "Fossils reveal a vanished world of giant ambush predators, island dwarfs, and land-hunting crocodiles that survived until humans arrived.",
+   "firm": "strong",
+   "image": null,
+   "source": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+   "source_title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?"
+  },
   {
    "id": "2026-12-31",
    "date": "2026-12-31",

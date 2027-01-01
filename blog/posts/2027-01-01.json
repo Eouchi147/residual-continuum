@@ -1,0 +1,48 @@
+{
+ "id": "2027-01-01",
+ "date": "2027-01-01",
+ "title": "A lost family of crocodiles ruled Australasia for fifty million years",
+ "kicker": "Mekosuchines",
+ "dek": "Fossils reveal a vanished world of giant ambush predators, island dwarfs, and land-hunting crocodiles that survived until humans arrived.",
+ "body": [
+  "Modern saltwater crocodiles are the last survivors of a much stranger cast. For over fifty million years, a distinct group called mekosuchines dominated Australasia as apex predators. They included giant semi-aquatic hunters, dwarf species under two meters on Pacific islands, and terrestrial forms with blade-like serrated teeth that likely stalked prey on land.",
+  "A review of the past 129,000 years draws on fragmentary remains from more than twenty archaeological and palaeontological sites across Australia, New Guinea, and the southwest Pacific. On the Australian mainland, mekosuchine fossils vanish after about forty thousand years ago, with no bones in archaeological layers and no depictions in rock art that dates back around twenty thousand years.",
+  "The picture shifts on islands like New Caledonia, Vanuatu, and Fiji. There, small terrestrial mekosuchines survived much longer. Their remains appear in human middens alongside artifacts, and one limb bone from Vanuatu bears gnaw marks from rats introduced by people. The known record of these island crocodiles ends within a few centuries of human settlement.",
+  "Indigenous Australians coexisted with modern crocodiles for millennia, occasionally eating them and crafting pendants from teeth, but such finds are rare. Adult saltwater crocodiles are enormous and lethal; engaging them was hazardous and mostly avoided. The dwarf island mekosuchines, by contrast, were accessible targets for hunters.",
+  "The cause of the mainland mekosuchine disappearance remains a mystery, occurring alongside the wider Australian megafauna extinctions. On the islands, the timing and association with human artifacts and invasive species point toward direct or indirect human involvement in their loss."
+ ],
+ "doesnt_show": "The study does not demonstrate that humans hunted mainland mekosuchines, nor does it show climate change was not the primary driver of their extinction there. No mekosuchine bones have been found in Australian archaeological contexts.",
+ "settle": "Dated mekosuchine bones from a securely stratified Australian archaeological layer would confirm direct human overlap on the mainland.",
+ "firm": "strong",
+ "related": [
+  "megafauna-extinction",
+  "aboriginal-sea",
+  "first-americans"
+ ],
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+  "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+  "date": "2026-12-31"
+ },
+ "refs": [
+  {
+   "doi": "10.1093/zoolinnean/zlag065",
+   "title": "The late Quaternary crocodylian record from Australasia",
+   "container": "Zoological Journal of the Linnean Society",
+   "year": 2026,
+   "authors": [
+    "Jorgo Ristevski",
+    "Julien Louys",
+    "Sue O’Connor",
+    "Adam M Yates",
+    "Molly Husdell",
+    "Gilbert J Price",
+    "Sean Ulm",
+    "Ian J McNiven"
+   ]
+  }
+ ],
+ "image": null,
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}
