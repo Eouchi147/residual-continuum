@@ -300,12 +300,12 @@ export default async function handler(req, res) {
       case "engage_run": {
         if (req.method !== "POST") return json(res, 405, { error: "POST only" });
         const G = await import("./_engage.js"); const t0 = Date.now(), ctx = { left: () => 250e3 - (Date.now() - t0) };
-        return json(res, 200, { result: A.what === "replies" ? await G.replyRound(ctx, { force: true }) : await G.buildEngage(ctx) });
+        return json(res, 200, { result: A.what === "replies" ? await G.replyRound(ctx, A.dry === true ? { dry: true, max: Math.min(8, Number(A.max) || 4), since: A.since === undefined ? undefined : Number(A.since), only: Array.isArray(A.only) ? A.only.map(String) : null } : { force: true }) : await G.buildEngage(ctx) });
       }
       /* a dry run: the reply the studio would give, nothing sent */
       case "engage_try": {
         if (req.method !== "POST") return json(res, 405, { error: "POST only" });
-        const G = await import("./_engage.js"); return json(res, 200, await G.tryReply(A.text, A.film, A.style, A.check));
+        const G = await import("./_engage.js"); return json(res, 200, await G.tryReply(A.text, A.film, A.style, A.check, { talk: A.talk, hours: Number(A.hours) || 0, gate: A.gate }));
       }
       case "engage_send": {
         if (req.method !== "POST") return json(res, 405, { error: "POST only" });

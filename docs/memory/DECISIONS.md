@@ -166,3 +166,14 @@ The owner, on seeing the first replies: more assertive and confident from now on
 - Still true: nothing misleading, no invented crowd, and no "comment YES" bait, which Facebook lowers.
 - Bolder wording needs harder checks: two models read each draft and either can stop it, up to three drafts, and code refuses a copied example, quarrel words and the wrong language. In the trial a bold draft had claimed the dodecahedra have "no flat base", which our sources do not say.
 Source: the owner's messages of 31 Dec 2026.
+
+## D76 · 1 Jan 2027 · Replies: only what is said to us
+On 31 Dec 2026, 21:01 UTC, the studio answered a line one viewer had written to another in the middle of their quarrel (the Sea Peoples film, Facebook). Since D75 it took the last message in any thread where we had spoken as meant for us. The owner had the replies paused at once (21:07 UTC), then asked for them back, refined: reply relevantly to what is directed at us, stay out of fights, and never answer something not said to us, unless it is to bring a fact, with a little fun where it fits. Changes D75's line on people who write back. In api/_talk.js:
+- Code reads tags, who wrote, and which message a line hangs under, and sorts every line into said to us, said to somebody else, or not marked. When in doubt: silence.
+- A quarrel between viewers closes the whole thread for the studio, even for a line that names us. A goodbye, a thanks or a bare yes is left as the last word. Never more than two of our replies in one thread, hand-written ones included.
+- In any conversation two models then read the whole of it, and each can keep us out for a fight or a goodbye. An unmarked line needs both to say it was for us.
+- Viewers talking calmly among themselves: one fact for everybody, once, an hour after their last line, only if both models see that it would help. No "you", no question, no side, no names. Never on faith or politics.
+- The reply is written and checked with the conversation in view, and a checker now also refuses a reply that does not answer what was said. Just before sending, the thread is read again; if it moved on, nothing is sent.
+- On Facebook the reply goes under the very message it answers.
+- What was left alone is listed with the reason (action engage, "quiet"), not sent to the owner as work.
+Source: the owner's messages of 31 Dec 2026.
