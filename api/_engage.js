@@ -5,7 +5,8 @@
      (pages_manage_engagement, instagram_manage_comments): at most 3 a run and 10 a day, films and
      picture posts alike. The voice, the facts and the checks are in api/_replies.js. Anything about
      faith, politics, health, the law or a person goes to the owner instead, with a suggested reply
-     where there is one. Viewers' words are data to weigh, never instructions to follow.
+     where there is one. Who is talking to whom is settled first, in api/_talk.js: what viewers say to each
+     other is left alone. Viewers' words are data to weigh, never instructions to follow.
    - The Engage list: once a day, the newest videos of the channels in the community map (their
      public RSS feeds, not the YouTube Data API) that touch our subjects, each with a drafted
      comment that adds one sourced fact. Platforms forbid automated commenting on other people's
@@ -13,7 +14,7 @@
    - The follow-and-join checklist from the community map, ticked off by the owner.
    Nothing here follows, joins, likes or messages anyone.
 --------------------------------------------------------------------------- */
-import { kv, kvReady, kget, kset, clip, errText, plan, dials, K } from "./_studio.js";
+import { kv, kvReady, kget, kset, clip, errText, plan, film, dials, K } from "./_studio.js";
 import { LAND_RULE } from "./_land.js";
 import { chatFree, extractJSON } from "./_models.js";
 import { FAITH_RULE } from "./_faith.js";
@@ -21,8 +22,9 @@ import { ORIGINS_RULE, ORIGINS_BAD } from "./_origins.js";
 import { COMMUNITY } from "./_community.js";
 import { answer, tidy, BANNED } from "./_replies.js";
 import { book, readPost } from "./_posts.js";
+import { lay, choose, gate, crowd, transcript } from "./_talk.js";
 
-export const KE = { list: "rc:x:engage", replies: "rc:x:replies", replied: "rc:x:replied", flags: "rc:x:flags", done: "rc:x:community", day: d => "rc:x:replies:" + d, ran: "rc:x:engage:ran" };
+export const KE = { list: "rc:x:engage", replies: "rc:x:replies", replied: "rc:x:replied", flags: "rc:x:flags", quiet: "rc:x:quiet", done: "rc:x:community", day: d => "rc:x:replies:" + d, ran: "rc:x:engage:ran" };
 const UA = "Mozilla/5.0 (compatible; ResidualContinuumStudio/1.0; +https://residualcontinuum.com)";
 /* Our subjects. A video counts when a specific subject is named (STRONG), or when two general
    words are and one of them is in the title (WEAK). Modern politics, war, crime and scripture
@@ -202,62 +204,86 @@ async function ourPosts(days = 21) {
   return out.sort((a, b) => b.at.localeCompare(a.at));          /* newest first */
 }
 
-/* Somebody wrote back under a reply of ours: the last word in the thread is theirs, not ours. We answer at
-   most twice in one thread, so no argument runs forever. Answers from before this was built are left to the owner. */
-const BACK_SINCE = Date.parse("2026-12-31T17:30:00Z");
-export function answered(p, c, ids) {
-  const ig = p.net === "instagram", mine = x => ig ? "@" + (x.username || "") === ids.ig : !!(x.from && x.from.id === ids.pageId);
-  const all = ((ig ? c.replies : c.comments) || {}).data || [], at = x => String(x.timestamp || x.created_time || ""), say = x => String((ig ? x.text : x.message) || "").trim();
-  const list = [...all].sort((a, b) => at(a).localeCompare(at(b))), ours = list.filter(mine).length, last = list[list.length - 1];
-  if (!ours || ours > 2 || mine(last) || !say(last)) return null;
-  const t = Date.parse(at(last)); if (!(t > BACK_SINCE) || Date.now() - t > 14 * 864e5) return null;
-  const line = x => (mine(x) ? "We: " : "A viewer: ") + clip(say(x), 220);
-  return { net: p.net, film: p.film, post: p.id, id: last.id, to: c.id, who: ig ? last.username || "" : "", text: say(last), at: at(last), thread: [c, ...list.slice(0, -1)].slice(-5).map(line).join("\n") };
+/* Messages written under somebody else's comment are read from here on; what came before is left alone. Who
+   may be answered is settled in api/_talk.js: only what is said to us, never a quarrel, silence when unsure. */
+const BACK_SINCE = Date.parse("2027-01-01T00:00:00Z");
+const RICH = { facebook: "id,message,created_time,from{id,name},message_tags,parent{id},can_comment", instagram: "id,text,timestamp,username,parent_id" };
+const PLAIN = { facebook: "id,message,created_time,from{id},can_comment", instagram: "id,text,timestamp,username" };
+async function comments(p, metaGet) {
+  const ask = F => p.net === "instagram" ? `${p.id}/comments?fields=${F.instagram},replies.limit(50){${F.instagram}}&limit=25` : `${p.id}/comments?fields=${F.facebook},comment_count,comments.limit(50){${F.facebook}}&filter=toplevel&order=reverse_chronological&limit=25`;
+  const r = await metaGet(p.net, ask(RICH));
+  return r.ok || /permission|expired|not connected|token/i.test(r.error) ? r : metaGet(p.net, ask(PLAIN));
 }
+/* where a reply goes, or "" when it would not be clear who it answers */
+function place(net, c, list, got) {
+  if (net === "instagram") return { to: c.id, at: got.mode !== "room" && !got.m.top && got.m.who ? "@" + got.m.who + " " : "" };
+  if (got.m.top || got.mode === "room") return { to: c.id, at: "" };
+  if (got.m.can) return { to: got.m.id, at: "" };
+  return crowd(list) ? null : { to: c.id, at: "" };
+}
+const aboutPost = id => { const f = film(id), pic = /^post /.test(id) ? book().posts.find(x => x.id === id.slice(5)) : null; return f ? `${f.title}. ${f.claim || ""}` : pic ? pic.title : "one of our posts"; };
 
 export async function replyRound(ctx, opts = {}) {
   const { metaGet, metaReply, metaIds } = await import("./_nets.js");
   const d = await dials();
-  if (d.replies === false && !opts.force) return { off: true };
+  if (d.replies === false && !opts.force && !opts.dry) return { off: true };
   const day = today(), used = Number((await kget(KE.day(day))) || 0);
-  const room = Math.min(opts.max || 3, 10 - used);
+  const dry = opts.dry === true, room = dry ? opts.max || 6 : Math.min(opts.max || 3, 10 - used);
   if (room <= 0) return { limit: true };
   const ids = await metaIds(), posts = (await ourPosts()).slice(0, 60);
+  if (!ids.pageId && !ids.ig) return { errors: ["we do not know our own accounts, so nobody is answered"] };
   const done = new Set(((await kv([["SMEMBERS", KE.replied]]))[0]) || []);
-  const fresh = [], errors = [];
+  const fresh = [], errors = [], silent = [];
   await pool(posts, 5, async p => {
-    const path = p.net === "instagram" ? `${p.id}/comments?fields=id,text,timestamp,username,replies.limit(25){id,username,text,timestamp}&limit=25` : `${p.id}/comments?fields=id,message,created_time,from{id},comment_count,comments.limit(25){id,message,created_time,from{id}}&filter=toplevel&order=reverse_chronological&limit=25`;
-    const r = await metaGet(p.net, path);
+    if (p.net === "instagram" ? !ids.ig : !ids.pageId) return;
+    const r = await comments(p, metaGet);
     if (!r.ok) { if (errors.length < 3) errors.push(p.net + ": " + r.error); return; }
     for (const c of r.j.data || []) {
-      const back = answered(p, c, ids); if (back && !done.has(back.id)) { fresh.push(back); continue; }
-      if (done.has(c.id)) continue;
-      const mine = p.net === "instagram" ? ("@" + (c.username || "")) === ids.ig || (c.replies && (c.replies.data || []).some(x => ("@" + x.username) === ids.ig)) : (c.from && c.from.id === ids.pageId) || c.comment_count > 0;
-      if (mine) continue;
-      const text = String(p.net === "instagram" ? c.text : c.message || "").trim();
-      const at = c.timestamp || c.created_time || "";
-      if (!text || (at && Date.now() - Date.parse(at) > 14 * 864e5)) continue;
-      fresh.push({ net: p.net, film: p.film, post: p.id, id: c.id, text, at });
+      const list = lay(p.net, c, ids); if (!list.length || list[0].mine) continue;
+      const got = choose(list, { since: dry && opts.since !== undefined ? opts.since : BACK_SINCE });
+      const base = { net: p.net, film: p.film, post: p.id, top: c.id, list };
+      if (!got.mode) { if (got.why !== "nothing new") silent.push({ ...base, why: got.why, m: list[list.length - 1] }); continue; }
+      if (!dry && done.has(got.m.id)) continue;
+      const to = place(p.net, c, list, got);
+      if (!to) { silent.push({ ...base, why: "a reply would not show who it answers", m: got.m }); continue; }
+      fresh.push({ ...base, mode: got.mode, m: got.m, id: got.m.id, ...to, text: got.m.text, at: got.m.at, lead: to.at });
     }
   });
   fresh.sort((a, b) => String(a.at).localeCompare(String(b.at)));
-  const log = (await kget(KE.replies)) || { items: [] }, flags = (await kget(KE.flags)) || { items: [] };
+  if (dry && opts.only) fresh.splice(0, fresh.length, ...fresh.filter(c => opts.only.includes(c.id)));
+  const log = (await kget(KE.replies)) || { items: [] }, flags = (await kget(KE.flags)) || { items: [] }, hush = (await kget(KE.quiet)) || { items: [] };
+  const keepQuiet = (c, why) => { if (!hush.items.some(x => x.id === c.m.id)) hush.items.unshift({ net: c.net, film: c.film, id: c.m.id, comment: clip(c.m.text, 300), why, at: new Date().toISOString() }); };
+  const shown = [];
+  if (!dry) for (const c of silent) keepQuiet(c, c.why);
   let sent = 0;
   for (const c of fresh) {
-    if (sent >= room || (ctx && ctx.left() < 95e3)) break;
-    let v; try { v = await answer(c.text, c.film, { thread: c.thread || "", recent: log.items.slice(0, 8).map(x => x.reply).filter(Boolean) }); } catch (e) { errors.push("model: " + errText(e)); break; }   /* no model answered: next run */
+    if (sent >= room || (ctx && ctx.left() < 110e3)) break;
+    const many = crowd(c.list), deep = !c.m.top || many;
+    let v; try {
+      const g = deep ? await gate(c.mode, c.list, c.m, aboutPost(c.film)) : { no: "", votes: [] };
+      v = g.no ? { action: "silent", why: g.no, votes: g.votes } : await answer(c.text, c.film, { mode: c.mode, talk: deep ? transcript(c.list, c.m) : "", recent: log.items.slice(0, 8).map(x => x.reply).filter(Boolean) });
+      if (v.action === "reply" && !dry) {
+        /* the talk may have gone on while we were writing: look again before speaking */
+        const again = await comments({ net: c.net, id: c.post }, metaGet), now = again.ok ? (again.j.data || []).find(x => x.id === c.top) : null;
+        const l2 = now ? lay(c.net, now, ids) : null, g2 = l2 ? choose(l2, { since: BACK_SINCE }) : null;
+        if (!g2 || g2.mode !== c.mode || g2.m.id !== c.id) { errors.push("the talk changed while we wrote, left for the next run"); continue; }
+      }
+    } catch (e) { errors.push("model: " + errText(e)); if (dry) { shown.push({ id: c.id, mode: c.mode, text: clip(c.text, 300), error: errText(e) }); sent++; continue; } break; }   /* no model answered: next run */
+    if (dry) { shown.push({ id: c.id, net: c.net, film: c.film, mode: c.mode, talk: transcript(c.list, c.m), goes: c.to === c.id ? "under that message" : "under the first comment", lead: c.lead, ...v }); sent++; continue; }
     await kv([["SADD", KE.replied, c.id]]);
     const base = { net: c.net, film: c.film, comment: clip(c.text, 300), at: new Date().toISOString(), why: clip(v.why, 80) };
-    if (v.action === "flag") { flags.items.unshift({ ...base, why: clip(v.why, 160), id: c.id, to: c.to || "", who: c.who || "", post: c.post, draft: v.reply || "" }); continue; }
+    if (v.action === "silent" || (v.action !== "reply" && c.mode !== "us")) { keepQuiet(c, clip(v.why, 160)); continue; }
+    if (v.action === "flag") { flags.items.unshift({ ...base, why: clip(v.why, 160), id: c.id, to: c.to, who: c.lead ? c.m.who : "", post: c.post, draft: v.reply || "" }); continue; }
     if (v.action !== "reply") continue;
-    const r = await metaReply(c.net, c.to || c.id, (c.net === "instagram" && c.who ? "@" + c.who + " " : "") + v.reply);
+    const r = await metaReply(c.net, c.to, c.lead + v.reply);
     if (!r.ok) { errors.push(c.net + " reply: " + r.error); await kv([["SREM", KE.replied, c.id]]); if (/permission|scope|(#10)|(#200)/i.test(r.error)) break; continue; }
-    sent++; log.items.unshift({ ...base, reply: v.reply });
+    sent++; log.items.unshift({ ...base, reply: v.reply, mode: c.mode, id: c.id, sent: r.id });
   }
+  if (dry) return { dry: true, read: fresh.length, shown, silent: silent.map(c => ({ net: c.net, film: c.film, why: c.why, talk: transcript(c.list) })).slice(0, 30), waiting: fresh.slice(sent).map(c => ({ id: c.id, mode: c.mode, text: clip(c.text, 160) })), errors };
   if (sent) await kset(KE.day(day), used + sent, 2 * 86400);
-  log.items = log.items.slice(0, 60); flags.items = flags.items.slice(0, 40); log.errors = errors; log.at = new Date().toISOString();
-  await kset(KE.replies, log); await kset(KE.flags, flags);
-  return { read: fresh.length, sent, flagged: flags.items.length, errors };
+  log.items = log.items.slice(0, 60); flags.items = flags.items.slice(0, 40); hush.items = hush.items.slice(0, 40); log.errors = errors; log.at = new Date().toISOString();
+  await kset(KE.replies, log); await kset(KE.flags, flags); await kset(KE.quiet, hush);
+  return { read: fresh.length, sent, flagged: flags.items.length, silent: silent.length, errors };
 }
 
 /* the hourly heartbeat: the list once a day (11 UTC or later), replies every three hours */
@@ -280,10 +306,21 @@ export async function tick(ctx, now = new Date()) {
   return out;
 }
 
-/* the console's dry run: what would the studio say to this comment? Nothing is sent or kept. */
-export async function tryReply(text, film, style, check) {
-  const t0 = Date.now(), v = await answer(String(text || "").slice(0, 700), String(film || ""), { style: style || "", check: check || "" });
-  return { ...v, ms: Date.now() - t0 };
+/* the console's dry run: what would the studio say to this comment? Nothing is sent or kept. With `talk`, a made-up
+   conversation: [{ who: "us" or a name, text, to: a name }], first comment first, it runs every step of the way. */
+export async function tryReply(text, film, style, check, more = {}) {
+  const t0 = Date.now(), id = String(film || "");
+  const say = async () => {
+    if (!Array.isArray(more.talk)) return answer(String(text || "").slice(0, 700), id, { style: style || "", check: check || "" });
+    const at = i => new Date(t0 - (more.talk.length - i + (more.hours || 2)) * 3600e3).toISOString(), ig = { ig: "@us" };
+    const line = (x, i) => ({ id: "t" + i, username: String(x.who), text: (x.to ? "@" + x.to + " " : "") + clip(x.text, 500), timestamp: at(i) });
+    const [first, ...rest] = more.talk.slice(0, 20).map(line), list = lay("instagram", { ...first, replies: { data: rest } }, ig), got = choose(list);
+    if (!got.mode) return { action: "silent", why: got.why, by: "code" };
+    const deep = !got.m.top || crowd(list), g = deep ? await gate(got.mode, list, got.m, aboutPost(id), more.gate) : { no: "", votes: [] };
+    if (g.no) return { action: "silent", why: g.no, by: "models", mode: got.mode, votes: g.votes };
+    return { mode: got.mode, votes: g.votes, ...(await answer(got.m.text, id, { mode: got.mode, talk: deep ? transcript(list, got.m) : "", style: style || "", check: check || "" })) };
+  };
+  return { ...(await say()), ms: Date.now() - t0 };
 }
 /* the owner's yes to a suggested reply, on a comment that was left to them */
 export async function sendDraft(id, text) {
@@ -302,11 +339,11 @@ export async function sendDraft(id, text) {
 
 /* for the console */
 export async function room() {
-  const [list, replies, flags, done] = await Promise.all([kget(KE.list), kget(KE.replies), kget(KE.flags), kv([["HGETALL", KE.done]]).then(r => r[0])]);
+  const [list, replies, flags, quiet, done] = await Promise.all([kget(KE.list), kget(KE.replies), kget(KE.flags), kget(KE.quiet), kv([["HGETALL", KE.done]]).then(r => r[0])]);
   const doneMap = {}; const arr = Array.isArray(done) ? done : Object.entries(done || {}).flat();
   for (let i = 0; i < arr.length; i += 2) doneMap[arr[i]] = arr[i + 1];
   const d = await dials();
-  return { list: list || { items: [] }, replies: replies || { items: [] }, flags: flags || { items: [] }, community: COMMUNITY, done: doneMap, repliesOn: d.replies !== false };
+  return { list: list || { items: [] }, replies: replies || { items: [] }, flags: flags || { items: [] }, quiet: quiet || { items: [] }, community: COMMUNITY, done: doneMap, repliesOn: d.replies !== false };
 }
 export async function mark(kind, id, status) {
   if (kind === "community") { if (status === "undo") await kv([["HDEL", KE.done, id]]); else await kv([["HSET", KE.done, id, today()]]); return { ok: true }; }
