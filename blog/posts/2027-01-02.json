@@ -1,0 +1,36 @@
+{
+ "id": "2027-01-02",
+ "date": "2027-01-02",
+ "title": "A Neolithic mining landscape joins the world heritage list",
+ "kicker": "Poland flint mines",
+ "dek": "The Krzemionki region preserves underground galleries and a nearby settlement where striped flint was quarried and worked thousands of years ago. UNESCO recognized the complex in 2019.",
+ "body": [
+  "In 1922 geologist Jan Samsonowicz identified the Neolithic mining field at Krzemionki Opatowskie, launching a century of research into how Middle Neolithic communities extracted banded flint from deep underground.",
+  "The UNESCO inscription covers three mine sites, Krzemionki Opatowskie, Borownia and Korycizna, plus the Gawroniec settlement at Ćmielów, linked to the earliest phases of striped flint exploitation.",
+  "Axe-heads made from this distinctive flint by Globular Amphora communities are described as the most carefully worked flint products in eastern central Europe.",
+  "The article presents new radiocarbon dates for Krzemionki, refining the chronology of mining activity, while noting that Korycizna has never been excavated and that further work at Krzemionki and Borownia is still needed."
+ ],
+ "doesnt_show": "The new radiocarbon dates are not given in the summary, and the extent of the settlement at Gawroniec remains undescribed.",
+ "settle": "Publication of the new radiocarbon results and the first excavations at Korycizna would clarify the timeline and scale of the mining complex.",
+ "firm": "strong",
+ "related": [],
+ "source": {
+  "name": "Archaeologia Polona",
+  "url": "https://doi.org/10.23858/apa64.2026.4531",
+  "title": "Prehistoric Flint Mines and a Neolithic Village from Poland on the World Heritage List",
+  "date": "2026-12-29"
+ },
+ "refs": [
+  {
+   "doi": "10.23858/apa64.2026.4531",
+   "title": "Prehistoric Flint Mines and a Neolithic Village from Poland on the World Heritage List",
+   "container": "Archaeologia Polona",
+   "year": 2026,
+   "authors": [
+    "Jacek Lech"
+   ]
+  }
+ ],
+ "image": null,
+ "drafted": "Written with a free AI model from the source above, checked automatically for the site's rules. Report an error and it will be corrected in place, with a note."
+}

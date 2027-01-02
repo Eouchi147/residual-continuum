@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-01T04:30:33.369Z",
+ "updated": "2027-01-02T04:30:37.499Z",
  "posts": [
+  {
+   "id": "2027-01-02",
+   "date": "2027-01-02",
+   "title": "A Neolithic mining landscape joins the world heritage list",
+   "kicker": "Poland flint mines",
+   "dek": "The Krzemionki region preserves underground galleries and a nearby settlement where striped flint was quarried and worked thousands of years ago. UNESCO recognized the complex in 2019.",
+   "firm": "strong",
+   "image": null,
+   "source": "Archaeologia Polona",
+   "source_url": "https://doi.org/10.23858/apa64.2026.4531",
+   "source_title": "Prehistoric Flint Mines and a Neolithic Village from Poland on the World Heritage List"
+  },
   {
    "id": "2027-01-01",
    "date": "2027-01-01",
